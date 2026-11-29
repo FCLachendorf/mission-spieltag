@@ -77,3 +77,7 @@ Trainingsstangen (Bündel 64×156, einzeln 16×156), Ballsack leer/voll (96×96)
 
 - [x] `props/decoration_1.png`, `decoration_2.png`, `decoration_3.png`: 128×128. Eigene Boxen mit Lichterkette/Kugeln, Zuckerstangen, Kränzen/Girlanden ersetzen die Materialkisten-Platzhalter. Alle drei im Treffpunkt hinter der Sitzbank; getrennte Außenablagen.
 - [x] Kleintor-Textur für die Schussübung ohne Torwart verwendet. Für die nächste Ballführungsmechanik keine neue Pflichttextur erforderlich.
+
+## GUI und Insider als nächstes (ab 0.20)
+
+Keine neuen Trainings- oder Pflicht-Buttontexturen nötig. Für den Abschluss der Containerdetails: `props/album_closed.png` (32×32, transparent), `album/cover.png` (eigenes Cover im ursprünglichen Hochformat) und `props/bra_wall.png` (64×64, transparent). Genaue Reihenfolge und GUI-Umfang in UI-DESIGN.md.

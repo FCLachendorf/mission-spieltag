@@ -1,3 +1,13 @@
+## Test 0.20
+
+Der Trainingsparcours wird tatsächlich genutzt: automatische Bewegung von oben nach unten, frei links/rechts lenken, an der Aufstellfigur vorbei, drei Stangen und Hütchen im Slalom. Fehler starten nur den aktuellen Abschnitt neu. Der absolvierte Parcours wird gespeichert; danach Schießen bis zu drei Treffern.
+
+Neue Schussmechanik: erster Tipp fixiert die X-Achse, zweiter die Höhe; der dritte startet 1,5 Sekunden Kraftverfolgung. Finger oder Maus müssen dem beweglichen grünen Bereich mindestens 65 % der aktiven Zeit folgen. Richtung/Höhe reichen über das Tor hinaus; ungenaue Kraftkontrolle ergibt einen zu schwachen Schuss. Noch ohne Torwart. Kein Wischschuss und keine festen Schieberegler mehr.
+
+Dekoboxen sind frei auf die drei Außenplätze verteilbar. Gespeichert wird die Zuordnung von Karton zu Platz, mit Migration älterer Lieferungen. Belegte Plätze und doppelte Lieferungen werden abgewiesen.
+
+Nächster fest eingeplanter Schritt: GUI und Containerdetails vor weiteren Stadionfunktionen; siehe UI-DESIGN.md. Vollständiger visueller Handytest der neuen Mechanik steht noch aus.
+
 ## Test 0.19
 
 Weihnachtsdekoration ist optional. Drei echte decoration_1/2/3-Texturen (128×128) stehen hinter der Sitzbank im Treffpunkt. Drei getrennte Ablagen am Container: links, Mitte, rechts; anschließend für 20 Taler dekorieren. Training und seine gespeicherten Lieferungen sind unabhängig von gekaufter Dekoration.
