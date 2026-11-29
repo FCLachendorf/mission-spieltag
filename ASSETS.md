@@ -64,3 +64,7 @@ Die lokalen Quelldateien sind maßgeblich. In 0.14 wurden alle 61 Quelldateien g
 ## Uwe (0.16)
 
 - [x] `characters/uwe/uwe_neutral.png`, `uwe_explain.png`, `uwe_point.png`, `uwe_think.png`, `uwe_happy.png`: jeweils 156×192, transparent. Als Dialogfiguren eingebaut. Weitere Laufanimationen sind dafür nicht erforderlich.
+
+## Dekotransport (0.17)
+
+Drei Boxen mit Lichterkette, Kugeln und Girlanden nutzen vorerst die vorhandene Materialkiste mit verschiedenfarbigen Bändern und eigener Beschriftung. Keine neuen Pflichttexturen. Individuelle Kistenbilder können später ergänzt werden.

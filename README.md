@@ -1,3 +1,7 @@
+## Test 0.17
+
+Aufgabenfolge: sechs Fundstücke, Fenster, Außenrestaurierung, Innenraum sortieren, drei unterschiedliche Dekoboxen einzeln zur DEKO-Ablage hinaustragen, dort Dekoration für 20 Taler aufhängen. Ausbau-Schild restauriert nur noch außen. Belegte Hände verhindern weitere Aufnahmen; Rücklege-Taste für Schaufel, Sortiermaterial und Dekoboxen. Uwes neue Hinweise werden am Button angekündigt und nur auf Wunsch geöffnet; Begrüßung bleibt automatisch. Uwe 15 % größer. Fortschritt, getragene Boxen und bereits gekaufte Dekoration bleiben erhalten.
+
 ## Test 0.16
 
 Uwe Bartsch als wiederkehrender Begleiter mit fünf Posen und Sprechblase. Schneller Textaufbau, Tippen zum vollständigen Anzeigen, danach Weiter. Wichtige Dialoge pausieren das Spiel; abgeschlossene Gespräche werden gespeichert. Uwe-Button wiederholt den aktuellen Auftrag. Begrüßung und Hinweise zu Material, Container und Heizung; Trainingsaufgaben bleiben der nächste Entwicklungsschritt.
