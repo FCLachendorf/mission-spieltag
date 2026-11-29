@@ -13,3 +13,7 @@ Noch vor weiteren Stadionfunktionen: Rückmeldungen zum neuen Heft und den Marki
 - `assets/album/cover_front.png`, `cover_back.png`: 288×384, unverändert.
 - `assets/album/normal cards/` und `shiny/`: 26 unterschiedliche Sticker; Reihenfolge siehe README.md.
 - `assets/props/bra_wall.png`: 64×208, Seitenverhältnis erhalten.
+
+## Ergänzung 0.22
+
+Druckvorlagen und eingeklebte Karten sind getrennte Ebenen. BH-Wanddarstellung auf ein Drittel der Figurenhöhe reduziert. Dekoboxen haben Kollision und Tiefenverdeckung. Als nächste freiwillige Bild-Ergänzungen sind eine einzelne Papierseite, Tisch und L-Bank unter ASSETS.md spezifiziert. Rückseitentext wird erst nach Auswahl gesetzt.

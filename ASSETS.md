@@ -88,3 +88,12 @@ Keine neuen Trainings- oder Pflicht-Buttontexturen nötig. Für den Abschluss de
 - [x] 26 Sticker aus `album/normal cards/` und `album/shiny/`, dazu die bereitgestellten leeren Karten unter `album/empty cards/` übernommen. p19 normal aus dem bisherigen Vereins-Repository ergänzt.
 - [x] `props/bra_wall.png`, 64×208: Originalformat unterstützt, Wandansicht und Inspektion.
 - [x] Vorder-/Rückseite, Doppelseiten, Wischen, begrenzte Pfeilnavigation, feste Klebeversätze, Sticker-Großansicht und Ladefehler-Behandlung.
+
+## Papier und Innenmöbel – nächste sinnvolle Ergänzungen
+
+- [x] Gedruckte Stickerplätze: Die vorhandenen `album/empty cards/pXX_l.png` werden in 0.22 fest und gerade unter den leicht versetzten Stickerbildern angezeigt.
+- [ ] `album/page_background.png` – 288×384, eine einzelne Buchseite. Helles, ruhiges Papier mit dezenter Randgestaltung. Ohne Stickerformen, Überschriften oder Seitenzahlen; diese werden im Code angeordnet. Der aktuelle Papierhintergrund funktioniert auch ohne eigene Textur.
+- [ ] `props/meeting_table.png` – 128×96, transparent. Graue Tischplatte mit blauem Rand, leicht von oben gesehen, passend zum Tisch im echten Container. Keine Gegenstände einzeichnen; das Heft liegt als eigenes Objekt darauf.
+- [ ] `props/meeting_bench.png` – 256×128, transparent. Ganze L-förmige Holzbank mit roten/schwarzen Kissen, gleiche Blickrichtung wie der bisherige Innenraum. Abweichende Zeichenfläche ist möglich; große transparente Ränder bitte vermeiden.
+
+Nur eine fertige Variante je Möbelstück nötig. Kein neues GUI- oder Partikelpaket erforderlich. Ein Rückseitentext wird nach Auswahl im Code über die freie Coverbox gesetzt.

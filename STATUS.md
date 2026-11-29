@@ -1,3 +1,13 @@
+## Test 0.22
+
+Gedruckte Stickerformen liegen als feste, gerade Ebene unter den Karten. Nur die aufgeklebten Vorderseiten einschließlich Glanz und Schatten erhalten die stabilen Klebeversätze. Alle bereits vorhandenen empty-cards-Dateien werden dafür verwendet.
+
+Der BH an der Wand ist auf exakt ein Drittel der gerenderten Spielerhöhe verkleinert, mit erhaltenem Seitenverhältnis. Interaktionspunkt und Beschriftung sind an die neue Wandposition angepasst; die Inspektion zeigt weiterhin die große Textur.
+
+Restende Dekoboxen haben Bodenellipsen und werden gemeinsam mit Spieler, Schneehaufen und Vegetation nach Tiefe gezeichnet. Hinter den Kartons wird die Figur teilweise verdeckt; durch die Bodenfläche kann sie nicht laufen. Beim Abstellen unter der Spielfigur wird ein naher freier Standpunkt gewählt. Alte Spielstände innerhalb neuer Boxenkollisionen bleiben sicher ladbar; Fortschritt und freie Kartonzuordnung bleiben erhalten.
+
+Seitenhintergrund sowie Innenraum-Tisch und L-Bank sind optionale nächste Art-Dateien, siehe ASSETS.md. Rückseitentext ist noch nicht festgelegt und bleibt unverändert.
+
 ## Test 0.21
 
 Sammelheft mit eigenen Cover- und Kartenbildern, vollständig lokal im Repository: Vorderseite, Doppelseite 1–2, Doppelseite 3–4, Rückseite. Erste Innenseite enthält Kader p26 und Logo p25; erste 3×3-Spielerseite beginnt mit p23/p24, daneben ein freies Feld, dann p13/p14/p19 und p22/p20/p16. Nächste Seite beginnt mit p09. Alle 26 Sticker erscheinen genau einmal.
