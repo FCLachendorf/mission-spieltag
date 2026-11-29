@@ -72,3 +72,8 @@ Drei Boxen mit Lichterkette, Kugeln und Girlanden nutzen vorerst die vorhandene 
 ## Training und Anrufe (0.18)
 
 Trainingsstangen (Bündel 64×156, einzeln 16×156), Ballsack leer/voll (96×96), Kleintor (96×64) und Aufstellfigur (64×128) sind vorhanden. Materialtransport und Stationsaufbau verwenden diese Bilder. Keine neuen Pflichttexturen für den nächsten Slalom-/Torschuss-Schritt. Flutlicht an/aus, Großtor und Bank sind ebenfalls synchronisiert, aber noch nicht als Stadionausbau spielbar.
+
+## Optionale Dekoration (0.19)
+
+- [x] `props/decoration_1.png`, `decoration_2.png`, `decoration_3.png`: 128×128. Eigene Boxen mit Lichterkette/Kugeln, Zuckerstangen, Kränzen/Girlanden ersetzen die Materialkisten-Platzhalter. Alle drei im Treffpunkt hinter der Sitzbank; getrennte Außenablagen.
+- [x] Kleintor-Textur für die Schussübung ohne Torwart verwendet. Für die nächste Ballführungsmechanik keine neue Pflichttextur erforderlich.

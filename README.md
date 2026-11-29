@@ -1,3 +1,11 @@
+## Test 0.19
+
+Weihnachtsdekoration ist optional. Drei echte decoration_1/2/3-Texturen (128×128) stehen hinter der Sitzbank im Treffpunkt. Drei getrennte Ablagen am Container: links, Mitte, rechts; anschließend für 20 Taler dekorieren. Training und seine gespeicherten Lieferungen sind unabhängig von gekaufter Dekoration.
+
+Uwes Hinweise auf kurze Texte reduziert, schnellerer Textaufbau. Kurze Tipp-Ankündigung (0,5 Sekunden Abstand, 0,65 Sekunden sichtbar) statt längerem Anrufablauf. Kleintor 25 % kleiner und auf der Linie, getragene Trainingsgeräte ohne Verkleinerung.
+
+Neue Schussübung am Kleintor ohne Torwart: vom Ball nach oben wischen, Richtung und Stärke bestimmen Treffer; alternativ Regler und Schießen-Taste. Drei Treffer als Lernziel, unbegrenzt wiederholbar. Treffer und Versuche werden gespeichert. Gemeinsame Schussauswertung berücksichtigt optional einen späteren Torwart; das Finale selbst ist noch nicht implementiert. Tests prüfen optionale Deko, getrennte Ablagen, Größen, Schussgesten, Fehlschüsse, doppelte Eingaben und Speichern.
+
 ## Test 0.18
 
 Uwe ruft nach Fortschritten deutlich sichtbar an: 1,8 Sekunden Abstand, dann mindestens 2,5 Sekunden Ankündigung. Gespräch startet automatisch nach kurzem Stillstand; laufende Bewegung, Halteaktionen und Minispiele werden nicht unterbrochen. Annehmen und Später sind möglich. Neuer Hinweis nach dem Fenster. Containertüren erst nach sechs Fundstücken und gereinigtem Fenster freischaufelbar, auch direkt im Minispielstart geprüft.
