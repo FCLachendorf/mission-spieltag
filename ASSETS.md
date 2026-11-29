@@ -81,3 +81,10 @@ Trainingsstangen (Bündel 64×156, einzeln 16×156), Ballsack leer/voll (96×96)
 ## GUI und Insider als nächstes (ab 0.20)
 
 Keine neuen Trainings- oder Pflicht-Buttontexturen nötig. Für den Abschluss der Containerdetails: `props/album_closed.png` (32×32, transparent), `album/cover.png` (eigenes Cover im ursprünglichen Hochformat) und `props/bra_wall.png` (64×64, transparent). Genaue Reihenfolge und GUI-Umfang in UI-DESIGN.md.
+
+## Sammelheft und Fundstück (0.21)
+
+- [x] `album/cover_front.png` und `album/cover_back.png`, 288×384. Originale Cover einschließlich Tischobjekt verwendet; `album_closed.png` ist nicht nötig.
+- [x] 26 Sticker aus `album/normal cards/` und `album/shiny/`, dazu die bereitgestellten leeren Karten unter `album/empty cards/` übernommen. p19 normal aus dem bisherigen Vereins-Repository ergänzt.
+- [x] `props/bra_wall.png`, 64×208: Originalformat unterstützt, Wandansicht und Inspektion.
+- [x] Vorder-/Rückseite, Doppelseiten, Wischen, begrenzte Pfeilnavigation, feste Klebeversätze, Sticker-Großansicht und Ladefehler-Behandlung.

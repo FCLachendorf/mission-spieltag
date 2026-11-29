@@ -1,30 +1,15 @@
-# Nächstes festes Arbeitspaket: GUI und Containerdetails
+# GUI und Containerdetails – Stand 0.21
 
-Nach dem Test von 0.20 folgt das GUI-Paket vor Verkaufsstand, Tribüne und weiteren Stadionfunktionen. Die Steuerungsarten stehen jetzt fest: Laufen, Halten, Dialog, Wischen, Dribbeln, Timing und Kraftverfolgung.
+Abgeschlossen: eigenes Heft auf dem Tisch mit Vorder-/Rückcover, vier Innenseiten als zwei Doppelseiten, 26 lokale Sticker mit festen Klebeversätzen, Pfeile/Wischen/Tastatur, Sticker-Vergrößerung und Fehlerbehandlung. Eigene BH-Wandtextur und Fundstückansicht. Separate album_closed-Textur ist nicht erforderlich.
 
-## Gemeinsamer Stil
+Gemeinsame Pixelrahmen, Buttonzustände, eckige Interaktionsklammern am Objekt und segmentierte Haltefortschritte sind umgesetzt. Schriften bleiben Minecraftia und RasterForge. Keine neuen Pflicht-GUI-Texturen nötig.
 
-- Minecraftia für Texte, RasterForge für Titel; Rot/Schwarz als Vereinsakzent, warme helle Flächen und dunkle Konturen.
-- Eckige Pixelrahmen, einheitliche Abstände und Zustände: normal, gedrückt, fokussiert, gesperrt und fertig.
-- Buttons mit mindestens 44 Pixeln Touchfläche; schmale Handys im Querformat (640×360 und 844×390) prüfen.
-- Hauptaufgabe kompakt, Details bei Bedarf öffnen. Nebenaufgaben visuell getrennt, kein konkurrierendes Pflichtziel.
-- Bereichsname, Taler, Minimap, gehaltenes Objekt und Menü erhalten feste Plätze.
-- Interaktionen: deutliche Pixelmarkierung am Objekt, passende Aktionsbezeichnung und gut erkennbarer Haltefortschritt. Die bisherigen Bodenellipsen sind noch Prototypen.
-- Reparatur, Training, Dialog und Sammelheft erhalten denselben Rahmen- und Buttonstil; spielbezogene Anzeigen bleiben auf das jeweilige Minispiel beschränkt.
-- GUI zunächst in CSS/Canvas fertigstellen. Keine neuen Pflicht-Buttontexturen nötig.
+Nächste visuelle Prüfung: Querformat 640×360 und 844×390, Touchflächen, Bildgrößen im Heft, Lesbarkeit und Übersicht der bestehenden HUD-Elemente. Die Spiel-/Navigationslogik ist getestet; eine vollständige visuelle Handyprüfung ist noch offen.
 
-## Containerdetails in diesem Paket abschließen
+Noch vor weiteren Stadionfunktionen: Rückmeldungen zum neuen Heft und den Markierungen einarbeiten, HUD-Abstände und Aufgabenanzeige im praktischen Handytest abstimmen. Danach Verkaufsstand und weitere Ausbauten.
 
-1. Sammelheft: eigene Welttextur und Cover; konsistente Blätteransicht, Seitennummern, Navigation, Laden/Fehlerzustände. Die Karten sind bereits echte Karten aus dem öffentlichen Vereins-Sammelheft-Repository.
-2. BH: eigene Wandtextur statt gezeichneter Platzhalterform; richtiger Anker und Größe, mit passender kurzer Fundstück-Ansicht.
-3. Prüfung: keine überlappenden Touchflächen, lesbare Umlaute, saubere Rückkehr ins Spiel, Pausen und gespeicherter Fortschritt.
+## Verwendete Dateien
 
-## Dafür noch bereitstellen
-
-| Datei | Vorschlag | Zweck |
-|---|---|---|
-| `assets/props/album_closed.png` | 32×32, transparent | Geschlossenes Sammelheft auf dem Tisch |
-| `assets/album/cover.png` | Eigenes fertiges Cover, ursprüngliches Hochformat; gerne mindestens 512 Pixel breit | Große Heftansicht |
-| `assets/props/bra_wall.png` | 64×64, transparent, inklusive Aufhängung | Insider an der Wand |
-
-Erst nach diesem Paket geht es mit weiteren Stadionausbauten weiter. Die Heftkarten müssen nicht neu gezeichnet werden.
+- `assets/album/cover_front.png`, `cover_back.png`: 288×384, unverändert.
+- `assets/album/normal cards/` und `shiny/`: 26 unterschiedliche Sticker; Reihenfolge siehe README.md.
+- `assets/props/bra_wall.png`: 64×208, Seitenverhältnis erhalten.

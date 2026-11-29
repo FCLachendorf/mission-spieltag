@@ -1,3 +1,13 @@
+## Test 0.21
+
+Sammelheft mit eigenen Cover- und Kartenbildern, vollständig lokal im Repository: Vorderseite, Doppelseite 1–2, Doppelseite 3–4, Rückseite. Erste Innenseite enthält Kader p26 und Logo p25; erste 3×3-Spielerseite beginnt mit p23/p24, daneben ein freies Feld, dann p13/p14/p19 und p22/p20/p16. Nächste Seite beginnt mit p09. Alle 26 Sticker erscheinen genau einmal.
+
+Leicht ungleich eingeklebte Sticker mit festen Winkeln und Versätzen. Pfeile nur in verfügbare Richtung, Wischen und Tastatur blättern Doppelseiten. Antippen vergrößert einzelne Karten. Lade-/Fehleranzeige und erneutes Laden; verspätete Antworten alter Seiten werden ignoriert. Keine separate album_closed-Textur nötig: Das echte Cover liegt leicht gedreht auf dem Tisch.
+
+BH-Wandtextur in ihrem 64×208-Seitenverhältnis und eigener Fundstück-Ansicht eingebaut. Einheitliche Pixelrahmen/Buttons und segmentierte Interaktionsmarkierungen ersetzen weitere Prototyp-Formen. Spiel pausiert bei Heft- und Fundstückansichten. Karton-/Trainingsfortschritt bleibt erhalten. Praktischer Handytest der neuen Darstellung steht noch aus.
+
+Hinweis zur Asset-Vollständigkeit: p19_n.jpg fehlte im neuen lokalen Albumordner und wurde aus dem bestehenden öffentlichen Vereins-Sammelheft-Repository unverändert ergänzt. Alle anderen neuen Albumdateien stammen aus den hochgeladenen Assets.
+
 ## Test 0.20
 
 Der Trainingsparcours wird tatsächlich genutzt: automatische Bewegung von oben nach unten, frei links/rechts lenken, an der Aufstellfigur vorbei, drei Stangen und Hütchen im Slalom. Fehler starten nur den aktuellen Abschnitt neu. Der absolvierte Parcours wird gespeichert; danach Schießen bis zu drei Treffern.
