@@ -89,7 +89,15 @@ Keine neuen Trainings- oder Pflicht-Buttontexturen nötig. Für den Abschluss de
 - [x] `props/bra_wall.png`, 64×208: Originalformat unterstützt, Wandansicht und Inspektion.
 - [x] Vorder-/Rückseite, Doppelseiten, Wischen, begrenzte Pfeilnavigation, feste Klebeversätze, Sticker-Großansicht und Ladefehler-Behandlung.
 
-## Papier und Innenmöbel – nächste sinnvolle Ergänzungen
+## Eingebaut in 0.23
+
+- `album/page_background.png`: 288x384, mit oberer Titelbox; Ueberschriften werden dort daruebergelegt.
+- `props/meeting_table.png`: 172x64, Originalformat und transparente Raender beruecksichtigt.
+- `props/meeting_bench.png`: 172x96, U-Form mit freiem Innenbereich; hinten rechts im Treffpunkt mit getrennter Tiefenzeichnung der Lehne und Seitenarme.
+
+Alle drei Dateien sind integriert. Keine weiteren Pflichttexturen fuer diese Aenderungen erforderlich. Sticker-Zoom entfernt. Die folgende Liste beschreibt die urspruengliche Grafik-Anfrage, nicht noch fehlende Dateien.
+
+## Papier und Innenmöbel - urspruengliche Anfrage
 
 - [x] Gedruckte Stickerplätze: Die vorhandenen `album/empty cards/pXX_l.png` werden in 0.22 fest und gerade unter den leicht versetzten Stickerbildern angezeigt.
 - [ ] `album/page_background.png` – 288×384, eine einzelne Buchseite. Helles, ruhiges Papier mit dezenter Randgestaltung. Ohne Stickerformen, Überschriften oder Seitenzahlen; diese werden im Code angeordnet. Der aktuelle Papierhintergrund funktioniert auch ohne eigene Textur.

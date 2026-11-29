@@ -130,6 +130,12 @@ Buildings preserve aspect ratio: container 288x192, garage 192x96. Shovel poses 
 
 PrÃƒÂ¼fung: Gates in beide Richtungen, ungÃƒÂ¼ltige ÃƒÅ“bergÃƒÂ¤nge, Erkundungsmaske/Speicherstand, Migration, einmalige MÃƒÂ¼llbelohnung, Album-Paginierung und Bewegungspause. BrowserprÃƒÂ¼fung bei 844Ãƒâ€”390 fÃƒÂ¼r beide AuÃƒÅ¸enÃƒÂ¼bergÃƒÂ¤nge, Innenraum und Originalkarten.
 
+## Aktuell: 0.23
+
+Innenraum mit eigener U-Bank hinten rechts, Tisch, erreichbaren Dekoboxen links und verdoppeltem BH rechts. Trikots vergroessert, Ablagen an echte Regalboeden angepasst. Heftbilder werden beim Betreten des Containers vorgeladen und decodiert; keine leeren Zwischenansichten beim Blaettern, Fehler bleiben wiederholbar. Sticker-Zoom entfernt; Seitentitel im oberen Feld der neuen Seitentextur.
+
+Visuelle Hilfe nach vier Sekunden Untatigkeit in den Minispielen; sie aendert niemals den Spielstand oder den Putzfortschritt. Eingabe blendet sie aus. Automatisierte Logikpruefungen bestanden; visuelle Handypruefung steht aus.
+
 ## Neu in 0.5
 
 - Minecraftia fÃƒÂ¼r FlieÃƒÅ¸texte, RasterForge fÃƒÂ¼r ÃƒÅ“berschriften; beide WOFF2-Dateien lokal. Nunito bleibt als Fallback erhalten. Beide neuen Dateien enthalten ÃƒÂ¤ÃƒÂ¶ÃƒÂ¼Ãƒâ€žÃƒâ€“ÃƒÅ“ÃƒÅ¸, anhand ihrer cmap-Tabellen geprÃƒÂ¼ft.

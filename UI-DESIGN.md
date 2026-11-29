@@ -1,4 +1,6 @@
-# GUI und Containerdetails – Stand 0.21
+# GUI und Containerdetails - Stand 0.23
+
+Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
 Abgeschlossen: eigenes Heft auf dem Tisch mit Vorder-/Rückcover, vier Innenseiten als zwei Doppelseiten, 26 lokale Sticker mit festen Klebeversätzen, Pfeile/Wischen/Tastatur, Sticker-Vergrößerung und Fehlerbehandlung. Eigene BH-Wandtextur und Fundstückansicht. Separate album_closed-Textur ist nicht erforderlich.
 

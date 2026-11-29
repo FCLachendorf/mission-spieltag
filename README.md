@@ -1,3 +1,13 @@
+## Test 0.23
+
+Neue U-Bank hinten rechts im Treffpunkt, eigener Tisch mit Heft und doppelt so grosser BH an der rechten Wand. Die Dekoboxen stehen erreichbar links neben der Bank. Trikots sind 25 % groesser; einsortierte Gegenstaende stehen auf den echten Regalboeden. Bei zwei Gegenstaenden bleibt das mittlere von drei Faechern frei.
+
+Alle Heftbilder werden beim Betreten vorgeladen, mit hoechstens vier gleichzeitigen Downloads und vorab abgeschlossenem Bild-Decoding. Beim Blaettern bleibt die aktuelle Seite sichtbar, bis die naechste bereit ist; Ladefehler lassen sich erneut versuchen. Sticker haben keine Vergroesserungsfunktion mehr. Die neue Seitentextur wird verwendet, ihre obere Titelbox enthaelt die Seitenueberschrift.
+
+Nach vier Sekunden ohne Eingabe zeigen rein visuelle Geisterhinweise die Bedienung der Fenster-, Schnee- und Trainingsaufgaben. Sie erzeugen keinen Fortschritt, putzen keine Pixel und verschwinden bei echter Eingabe. Reduzierte Bewegung wird beruecksichtigt.
+
+Geprueft: Erreichbarkeit der Innenraumaktionen, Regalhoehen, begrenztes Vorladen mit Decoding und Fehlerwiederholung, Seitenwechsel ohne leere Zwischenansicht, entfernte Stickerinteraktion und Geisterhinweise ohne Spielfortschritt sowie bestehende Spielablauf-Tests. Die neue Darstellung muss noch praktisch auf einem Handy geprueft werden.
+
 ## Test 0.22
 
 Gedruckte Stickerformen liegen als feste, gerade Ebene unter den Karten. Nur die aufgeklebten Vorderseiten einschließlich Glanz und Schatten erhalten die stabilen Klebeversätze. Alle bereits vorhandenen empty-cards-Dateien werden dafür verwendet.

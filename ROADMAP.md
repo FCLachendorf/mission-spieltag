@@ -1,4 +1,6 @@
-# Reihenfolge ab 0.21
+# Reihenfolge ab 0.23
+
+Erledigt in 0.23: eigene Innenmoebel, Heftpapier mit Titelbox, vorab geladene Heftbilder, entfernter Sticker-Zoom, passende Regalhoehen und automatische visuelle Hilfen nach vier Sekunden ohne Eingabe. Naechster Schritt bleibt der praktische Handytest dieser Details und der Trainingsbedienung; danach Verkaufsstand und Stadionausbau.
 
 1. Erledigt: Containeraufgaben, optionale Dekoration, Materialtransport, Aufbau und tatsächlich spielbarer Dribbelparcours mit anschließendem Timing-/Kraftschießen.
 2. Jetzt: Schwierigkeit und Bedienung dieses Trainings auf dem Handy abstimmen. Keine neue Trainings-Zeichenrunde erforderlich.
