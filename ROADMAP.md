@@ -1,10 +1,8 @@
 # Nächste Schritte
 
-1. 0.14: Alle aktuellen Assets synchronisieren, sechs gezielte Mischgruppen am Kartenrand; freie Wege, Eingänge und Aufgaben prüfen.
-2. Trainingsfeld längs ausrichten; kurze Aufgabenfolge: Geräte holen, Hütchen/Stangen platzieren, Aufstellfiguren aufstellen. Vorhandene Texturen zuerst nutzen.
-3. Kreidewagen sinnvoll einsetzen: eine kurze gesteuerte Linienaufgabe statt bloßem Kaufen; deutliches Vorher/Nachher auf dem Feld.
-4. Verkaufsstand herrichten und kurze Bestellrunde. Texturen siehe ASSETS.md, Paket 2.
-5. Tribüne und Flutlicht als sichtbare Fortschritte, anschließend Fußballfinale und Advent-Hinweis.
-6. Einführung, Gastspiel/Anmeldung und individuelle Figur erst nach einer vollständigen spielbaren Runde. GitHub Pages speichert bisher lokal; kontobasierte Spielstände brauchen einen Serverdienst.
-
-Mehr Effekte haben derzeit weniger Nutzen als verständliche Ziele und unterschiedliche Tätigkeiten. Insider, Bilder und eigenes Sammelheft ergänzen den fertigen Ablauf.
+- Erledigt bis 0.18: Container außen und innen herrichten; drei Dekoboxen transportieren; Weihnachtsdekoration; Uwe mit angekündigten Anrufen; Trainingsmaterial liefern und drei Stationen aufbauen.
+- Als Nächstes: Ball am Fuß bewegen, kurzer Slalom und Trainings-Torschuss. Bestehende Spieler- und Ballbilder zunächst verwenden; keine neue Pflicht-Zeichenrunde.
+- Danach: Verkaufsstand und Stadionausbau. Flutlicht, Großtor und Bank liegen bereits vor. Bilder von Verkaufsstand und Tribüne vor der Umsetzung prüfen, falls noch nicht vorhanden.
+- Kurz vor dem Finale: Hauptplatz längs ausrichten, Heizung und Kreidewagen sinnvoll in die Spieltagsvorbereitung einbauen.
+- Finale: Elfmeterschießen und Advent-Hinweis. Gesamte Hauptgeschichte auf 15–20 Minuten abstimmen.
+- Einführung mit Uwe weiter verfeinern; Konten und geräteübergreifende Spielstände brauchen später einen Serverdienst.

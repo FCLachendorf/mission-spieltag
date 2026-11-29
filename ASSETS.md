@@ -68,3 +68,7 @@ Die lokalen Quelldateien sind maßgeblich. In 0.14 wurden alle 61 Quelldateien g
 ## Dekotransport (0.17)
 
 Drei Boxen mit Lichterkette, Kugeln und Girlanden nutzen vorerst die vorhandene Materialkiste mit verschiedenfarbigen Bändern und eigener Beschriftung. Keine neuen Pflichttexturen. Individuelle Kistenbilder können später ergänzt werden.
+
+## Training und Anrufe (0.18)
+
+Trainingsstangen (Bündel 64×156, einzeln 16×156), Ballsack leer/voll (96×96), Kleintor (96×64) und Aufstellfigur (64×128) sind vorhanden. Materialtransport und Stationsaufbau verwenden diese Bilder. Keine neuen Pflichttexturen für den nächsten Slalom-/Torschuss-Schritt. Flutlicht an/aus, Großtor und Bank sind ebenfalls synchronisiert, aber noch nicht als Stadionausbau spielbar.

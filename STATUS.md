@@ -1,3 +1,9 @@
+## Test 0.18
+
+Uwe ruft nach Fortschritten deutlich sichtbar an: 1,8 Sekunden Abstand, dann mindestens 2,5 Sekunden Ankündigung. Gespräch startet automatisch nach kurzem Stillstand; laufende Bewegung, Halteaktionen und Minispiele werden nicht unterbrochen. Annehmen und Später sind möglich. Neuer Hinweis nach dem Fenster. Containertüren erst nach sechs Fundstücken und gereinigtem Fenster freischaufelbar, auch direkt im Minispielstart geprüft.
+
+Erster Trainingsabschnitt: Nach der Weihnachtsdekoration Trainingsmaterial und Ballsack einzeln am Geräteraum abholen, ins Trainingsfeld bringen und drei Stationen aufbauen. Feld längs ausgerichtet; vorhandene Stangen, Hütchen, Aufstellfigur, Ballsack und Kleintor eingesetzt. Transport und Stationen werden gespeichert, volle Hände bleiben gesperrt. Dribbeln und Torschuss sind noch nicht implementiert. Vier neue Stadiontexturen synchronisiert und für spätere Ausbauten verfügbar.
+
 ## Test 0.17
 
 Aufgabenfolge: sechs Fundstücke, Fenster, Außenrestaurierung, Innenraum sortieren, drei unterschiedliche Dekoboxen einzeln zur DEKO-Ablage hinaustragen, dort Dekoration für 20 Taler aufhängen. Ausbau-Schild restauriert nur noch außen. Belegte Hände verhindern weitere Aufnahmen; Rücklege-Taste für Schaufel, Sortiermaterial und Dekoboxen. Uwes neue Hinweise werden am Button angekündigt und nur auf Wunsch geöffnet; Begrüßung bleibt automatisch. Uwe 15 % größer. Fortschritt, getragene Boxen und bereits gekaufte Dekoration bleiben erhalten.
