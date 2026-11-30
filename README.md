@@ -1,3 +1,11 @@
+## Test 0.36 - Zaeune entfernt und Tribuene vollstaendig gesperrt
+
+Zaeune komplett aus der Laufzeit entfernt: keine Bildladeeintraege, keine Zeichenobjekte, keine Planung/Caches und keine Zaunkollision. Die aeusseren Kartengrenzen und Bereichsuebergaenge bleiben erhalten. Die Boden-Zwischenspeicherung aus 0.35 bleibt aktiv.
+
+Die bisher nur am unteren Rand gesperrte Tribuene hat jetzt drei Kollisionsflaechen passend zu den gestuften Reihen der gespiegelten Grafik. Obere Sitzreihen, Mittelteil und unterer Aufgang sind nicht mehr begehbar. Transparente Bereiche oberhalb der niedrigen Stufe sowie die Wege rundherum bleiben frei. Alte Speicherpositionen innerhalb der Tribuene werden beim Laden durch die bestehende sichere Positionspruefung abgefangen.
+
+Pruefung 0.36: bestehende Regressionen und Kollisionspruefungen fuer alle drei Stufen sowie alte Speicherpositionen bestehen. Chrome-Pruefung bei 1280x720, 844x390 und 1933x938: keine Zaun-Texturanfragen, Figur stoppt beim Laufen an der Tribuene. Kein physischer Handytest. Versionsparameter 36.
+
 ## Test 0.35 - Zeichenlast reduziert und Tribuene gedreht
 
 Der feste Boden wird einmal je Bereich/Heizungszustand in eine wiederverwendete 960 Pixel breite Zeichenflaeche gerendert. Pro Bild wird nur deren sichtbarer Ausschnitt gezeichnet. Der Rasen wird ebenfalls in dieser Flaeche vorbereitet und nicht staendig ueber die ganze Karte gekachelt. Die Zeichenflaeche wird bei Bereichswechsel oder An-/Abschalten der Heizung neu befuellt, nicht bei Bewegung. Maximal eine solche Flaeche bleibt gespeichert.

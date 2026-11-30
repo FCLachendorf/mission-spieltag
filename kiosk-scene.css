@@ -20,8 +20,8 @@
 #kitchen-hand-text{min-width:0}#kitchen-hand{filter:drop-shadow(1px 2px #0008)}
 #kitchen-scene .kitchen-ingredient{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:#59462fdd;border:2px solid #ac9064;box-shadow:inset 1px 1px #e2bd7b;font-size:clamp(8px,1.2vw,12px);color:#fff0c9;padding:3px}
 .kitchen-ingredient-icon{width:80%;height:40%;background-repeat:no-repeat;image-rendering:pixelated}
-#kitchen-hit-ingredient-sausage .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_sausage.png?v=35-performance');background-size:780.4878% 1636.3636%;background-position:47.3118% 57.3964%}
-#kitchen-hit-ingredient-fries .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_fries.png?v=35-performance');background-size:680.8511% 1800%;background-position:70.3297% 55.8824%}
+#kitchen-hit-ingredient-sausage .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_sausage.png?v=36-no-fences');background-size:780.4878% 1636.3636%;background-position:47.3118% 57.3964%}
+#kitchen-hit-ingredient-fries .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_fries.png?v=36-no-fences');background-size:680.8511% 1800%;background-position:70.3297% 55.8824%}
 #kitchen-scene .kitchen-customer{top:26.6667%;width:16.25%;height:22.7778%;background:transparent;border:0;padding:0;margin:0;display:block;box-shadow:none;overflow:hidden}
 #kitchen-scene .kitchen-customer.selected{background:transparent;border:0}
 .customer-body{position:absolute;width:58%;height:110.4%;left:21%;top:27%;object-fit:fill;image-rendering:pixelated;pointer-events:none}
@@ -45,8 +45,8 @@
 #kitchen-cold-meter{display:flex;gap:2px}.kitchen-chill-segment{flex:1;min-width:0;height:100%;background:#122e39}.kitchen-chill-segment i{display:block;height:100%;width:0;background:#7bd5f1}
 #kitchen-progress-fill-fries{display:none!important}#kitchen-progress-fries:not([hidden]){display:flex;gap:2px}.kitchen-fryer-segment{flex:1;min-width:0;height:100%;background:#1d2017}.kitchen-fryer-segment i{display:block;height:100%;width:0;background:#e6c76c}
 #kitchen-scene .kitchen-plate-target:after{display:none!important}
-#kitchen-hit-ingredient-sausage .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/frozen_sausage.png?v=35-performance');background-size:contain;background-position:center}
-#kitchen-hit-ingredient-fries .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/frozen_fries.png?v=35-performance');background-size:contain;background-position:center}
+#kitchen-hit-ingredient-sausage .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/frozen_sausage.png?v=36-no-fences');background-size:contain;background-position:center}
+#kitchen-hit-ingredient-fries .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/frozen_fries.png?v=36-no-fences');background-size:contain;background-position:center}
 #kitchen-full-crate-0,#kitchen-full-crate-1,#kitchen-full-crate-2,#kitchen-empty-crate-0,#kitchen-empty-crate-1,#kitchen-empty-crate-2{top:78.6111%;width:8.25%;height:14.6667%}#kitchen-full-crate-0{left:17.5%}#kitchen-full-crate-1{left:24.21875%}#kitchen-full-crate-2{left:30.9375%}#kitchen-empty-crate-0{left:41.5625%}#kitchen-empty-crate-1{left:48.28125%}#kitchen-empty-crate-2{left:55%}#kitchen-full-label{left:25%;top:76.7%}#kitchen-empty-label{left:51%;top:76.7%}#kitchen-fx{z-index:3;pointer-events:none}
 
 /* Three lost customers end the shift; each mark remains readable without colour. */
