@@ -1,3 +1,15 @@
+## Test 0.35 - Zeichenlast reduziert und Tribuene gedreht
+
+Der feste Boden wird einmal je Bereich/Heizungszustand in eine wiederverwendete 960 Pixel breite Zeichenflaeche gerendert. Pro Bild wird nur deren sichtbarer Ausschnitt gezeichnet. Der Rasen wird ebenfalls in dieser Flaeche vorbereitet und nicht staendig ueber die ganze Karte gekachelt. Die Zeichenflaeche wird bei Bereichswechsel oder An-/Abschalten der Heizung neu befuellt, nicht bei Bewegung. Maximal eine solche Flaeche bleibt gespeichert.
+
+Zaungeometrie und Zeichenobjekte werden je Bereich einmal geplant und wiederverwendet. Ausserhalb des sichtbaren Ausschnitts liegende Zaunabschnitte werden nicht gezeichnet. Kollisionsdaten und Durchgaenge bleiben erhalten. Hinter den bildschirmfuellenden Trainings-/Elfmeter- und Kioskspielen pausiert die verdeckte Weltzeichnung einschliesslich Schneefall; die Minispiele und ihre Zeitmessung laufen weiter.
+
+Die Tribuene rechts des Platzes ist horizontal gespiegelt und blickt jetzt zum Feld. Position, Groesse und Kollision bleiben erhalten, beide Abnutzungszustaende verwenden die gleiche Orientierung.
+
+Messung im gleichen Chrome-Testaufbau (1280x720, 180 Bilder je Bereich): etwa 468 auf 122 Zeichenaufrufe im Hof, 461 auf 114 beim Training, 479 auf 122 im kalten Stadion, 764 auf 123 mit aufgetautem Rasen. Die Werte nach der Aenderung enthalten das einmalige Vorbereiten des Bodens. Das sind ca. 75-84 % weniger Aufrufe; daraus wird keine feste Bildrate fuer ein physisches Handy abgeleitet. CPU-Profil vor/nach der Aenderung aufgenommen.
+
+Pruefung: Wiederverwendung des Bodens und der Zaunobjekte, Neubefuellung bei Bereichs-/Heizungswechsel, Begrenzung auf den sichtbaren Ausschnitt, keine verdeckte Weltzeichnung bei geoeffnetem Kiosk, Spiegelung beider Tribuenenversionen. Bestehende Spiel-/Kreide-/Sammelheft-/Pokaltests bestehen. Chrome-Pruefung mit Maus-/Touch-Eingaben bei 1280x720, 844x390 und 1933x938 sowie Stadion-Screenshots kontrolliert. Keine PNGs geaendert. Skript-/Grafikversion 35.
+
 ## Test 0.34 - Feste Fensterplaetze und laengeres Hauptfeld
 
 Kioskkunden erhalten beim Ankommen einen festen von drei Plaetzen. Nach Bedienung oder Weggehen bleibt dieser Platz frei, bis ein neuer Gast kommt; andere Gaeste ruecken nicht nach. Bestellungen und Trefferflaechen folgen der Platznummer statt dem Array-Index. Die drei Figuren stehen enger innerhalb des tatsaechlichen transparenten Fensters (x=88..217) und werden hinter kiosk_inside / kiosk_inside_trash gezeichnet. Sprechblasen und Geduldsbalken bleiben bedienbar davor.
