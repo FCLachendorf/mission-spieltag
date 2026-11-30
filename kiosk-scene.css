@@ -1,0 +1,41 @@
+/* All kiosk layers share the scene's 320x180 coordinate system, filling the viewport. */
+#kitchen{inset:0;padding:0!important;margin:0;border:0!important;box-shadow:none!important;border-radius:0;width:100vw;max-width:none;height:100dvh;max-height:none;background:#16271f;overflow:hidden}
+#kitchen[open]{display:block}
+#kitchen-scene{position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;aspect-ratio:auto;overflow:hidden}
+#kitchen .kitchen-top{position:absolute;left:0;top:0;width:100%;height:34px;padding:1px 8px;background:#0a1e1688;z-index:20;gap:12px;box-sizing:border-box}
+#kitchen .kitchen-top h2{font-size:clamp(11px,1.5vw,17px)}
+#kitchen #kitchen-status{position:absolute;bottom:0;left:0;width:100%;height:22px;padding:2px 8px;box-sizing:border-box;background:#0a1e16b0;color:#fff4d1;z-index:20;font-size:clamp(8px,1.4vh,11px)}
+#kitchen-fridge-bottle{left:11.25%;top:50%;width:1.5625%;height:8.3333%}
+#kitchen-returns{left:21.25%;top:62.22%;width:1.5625%;height:8.3333%}
+#kitchen-scene .kitchen-plate-target{border:0;background:transparent;border-radius:0}#kitchen-scene .kitchen-plate-target:after{content:"";position:absolute;left:11.76%;top:30.43%;width:64.7%;height:31.88%;border:1px dashed #d4ba7b66;border-radius:35%;background:#e0b46508;pointer-events:none}#kitchen-scene .kitchen-plate-target[data-occupied="1"]:after{display:none}
+#kitchen-prep-plate-0,#kitchen-prep-plate-1,#kitchen-prep-plate-2{top:64.4444%;width:3.4375%;height:4.0741%}
+#kitchen-prep-plate-0{left:24.6875%}#kitchen-prep-plate-1{left:29.6875%}#kitchen-prep-plate-2{left:34.6875%}
+#kitchen-full-crate-0,#kitchen-full-crate-1,#kitchen-full-crate-2,#kitchen-empty-crate-0,#kitchen-empty-crate-1,#kitchen-empty-crate-2{top:82.2222%;width:7.5%;height:13.3333%}
+#kitchen-full-crate-0{left:19.375%}#kitchen-full-crate-1{left:27.1875%}#kitchen-full-crate-2{left:35%}
+#kitchen-empty-crate-0{left:54.375%}#kitchen-empty-crate-1{left:62.1875%}#kitchen-empty-crate-2{left:70%}
+#kitchen-full-label{left:23%;top:79.4%}#kitchen-empty-label{left:58%;top:79.4%}
+#kitchen-hand-bar{position:absolute;top:38px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:8px;max-width:92vw;padding:4px 8px;background:#172e24eb;border:1px solid #d9bc77;color:#ffedbf;font-size:clamp(10px,1.4vw,14px);z-index:30}
+#kitchen-hand-bar[hidden]{display:none}
+#kitchen-hand-bar button{font-size:11px;min-height:30px;margin:0;padding:3px 8px;white-space:nowrap}
+#kitchen-hand-text{min-width:0}#kitchen-hand{filter:drop-shadow(1px 2px #0008)}
+#kitchen-scene .kitchen-ingredient{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;background:#59462fdd;border:2px solid #ac9064;box-shadow:inset 1px 1px #e2bd7b;font-size:clamp(8px,1.2vw,12px);color:#fff0c9;padding:3px}
+.kitchen-ingredient-icon{width:80%;height:40%;background-repeat:no-repeat;image-rendering:pixelated}
+#kitchen-hit-ingredient-sausage .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_sausage.png?v=31-kiosk');background-size:780.4878% 1636.3636%;background-position:47.3118% 57.3964%}
+#kitchen-hit-ingredient-fries .kitchen-ingredient-icon{background-image:url('assets/minigames/kiosk/kiosk_fries.png?v=31-kiosk');background-size:680.8511% 1800%;background-position:70.3297% 55.8824%}
+#kitchen-scene .kitchen-customer{top:26.6667%;width:16.25%;height:22.7778%;background:transparent;border:0;padding:0;margin:0;display:block;box-shadow:none;overflow:hidden}
+#kitchen-scene .kitchen-customer.selected{background:transparent;border:0}
+.customer-body{position:absolute;width:58%;height:110.4%;left:21%;top:27%;object-fit:fill;image-rendering:pixelated;pointer-events:none}
+
+.customer-bubble{position:absolute;left:12%;right:12%;top:0;height:40%;display:flex;align-items:center;justify-content:center;gap:8%;padding:2px;background:#fff6dc;border:2px solid #655237;box-sizing:border-box;pointer-events:none}
+.customer-bubble:after{content:'';position:absolute;left:43%;bottom:-5px;width:7px;height:5px;background:#fff6dc;border-right:2px solid #655237;border-bottom:2px solid #655237}
+.customer-food{width:55%;height:94%;object-fit:contain;image-rendering:pixelated}.customer-beer{width:13%;height:95%;object-fit:contain;image-rendering:pixelated}
+.customer-bubble img[hidden]{display:none}
+#kitchen-scene .kitchen-customer .patience{position:absolute;bottom:0;left:25%;width:50%;height:4px}
+#kitchen-scene .kitchen-customer.selected .customer-bubble{border-color:#e3ad45}
+#kitchen-quantity-sausage,#kitchen-quantity-fries{position:absolute;bottom:100%;left:0;width:100%;font-size:clamp(8px,1.4vh,12px);color:#fff0ce;text-shadow:1px 1px #000;text-align:center}
+
+#kitchen #kitchen-status{height:auto;min-height:16px;bottom:1px;background:transparent;text-shadow:1px 1px #000;pointer-events:none}
+
+.kitchen-cook-progress{top:70.5556%;height:1.1111%}#kitchen-scene .kitchen-ingredient{font-size:clamp(8px,1vw,12px);line-height:1.1}.kitchen-ingredient-icon{flex:0 0 40%;min-height:8px}
+
+#kitchen-scene button{-webkit-tap-highlight-color:transparent}#kitchen-hand-bar button{min-height:36px}

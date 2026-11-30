@@ -1,3 +1,11 @@
+## Erhalten und eingebaut in 0.31
+
+- Kreidewagen: line_marker_up.png, line_marker_down.png und aktualisierte Seitenansicht vorhanden und richtungsabhaengig integriert. Nicht erneut zeichnen.
+- Gruene Kisten: alle Fuellstaende von deposit_crate_green_0.png bis deposit_crate_green_filled_6.png vorhanden und verwendet.
+- Kiosk: vorhandene Figur vorlaeufig als Gast, Bildbestellungen aus den vorhandenen Teller-/Flaschenbildern. Separate Gastvarianten koennen spaeter ergaenzt werden; fuer diesen Test ist keine neue Pflichtgrafik erforderlich.
+
+Die folgenden Abschnitte dokumentieren aeltere Zeichenanfragen. Bereits als integriert genannte Dateien werden nicht nochmals benoetigt.
+
 ## Kiosk-Update 0.30
 
 Der eigene gesamte Innenraum und alle bisher hochgeladenen Prozess-/Teller-/Flaschenbilder sind integriert. Separate Grill-, Fritteusen- und Kuehlschrankbilder aus der urspruenglichen Liste werden fuer diesen Ansatz nicht mehr benoetigt. Die Geraete sind Teil des 320x180-Hintergrunds. Die Lebensmittel-Overlays bleiben ebenfalls 320x180 und behalten ihre Originalposition.

@@ -1,3 +1,7 @@
+## Stand 0.31
+
+Kioskbildschirm, Gaeste mit Bildbestellungen, Zutaten/Chargen, drei Tellerplaetze, Kistenbestaende und Handbedienung ueberarbeitet. Richtungsbilder des Kreidewagens integriert. Browser-/Touch-Emulation kontrolliert. Jetzt diese Fassung praktisch am Handy auf Lesbarkeit, Greifbarkeit und Spielbalance pruefen; keine weiteren Spielsysteme davor einfuehren.
+
 # Naechste Schritte ab 0.29
 
 Die Spielmechaniken sind eine ueberarbeitete Testfassung, kein abgenommener Gesamtstand.

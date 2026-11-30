@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.30
+# GUI und Containerdetails - Stand 0.31
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -47,3 +47,7 @@ Kiosk mit drei Stationen und Kundenauswahl statt zweier Halteaufgaben. Kreidewag
 ## Kiosk-Szene 0.30
 
 Alle Scene-Hotspots beziehen sich auf die unveraenderte Zeichenflaeche 320x180. Die Overlays nutzen denselben Rahmen in 16:9. Kundenkarten liegen im schwarzen Fenster; Bierkuehlung links, Tellerablage links vom Grill, Rueckgabeflaschen daneben, volle/leere Kiste unten, Muelleimer unten links. Maus/Touch haben dieselben Koordinaten; Tastaturaktivierung der Hotspots ist ebenfalls moeglich. Menue-Vorschau hat eigene Rundendaten ohne Aufgabenbelohnung.
+
+## Kiosk 0.31
+
+Eigener Stil in kiosk-scene.css, nach den bisherigen Oberflaechenregeln geladen. Keine zentrierte, verkleinerte Szenenbox. Szenenkoordinaten werden auf die volle aktuelle Browserflaeche abgebildet. Gaeste/Sprechblasen im Fenster, drei Teller links am Grill, Zutaten unten rechts, volle Kisten links und Leergut rechts. Handzustand als ausdrueckliche Anzeige, ohne Stellplatz unten rechts. Blick-/Interaktionskontrolle in Chrome mit drei Viewportgroessen und Touch-Emulation durchgefuehrt. Gaeste verwenden vorerst die bestehende Spielfigur.

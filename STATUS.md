@@ -1,3 +1,15 @@
+## Test 0.31 - bildfuellender Kiosk und nachvollziehbare Mengen
+
+Kiosk fuellt die Browserflaeche ohne aeusseren Dialograhmen. Hintergrund, Lebensmittel und Trefferbereiche nutzen dieselben relativen Szenenkoordinaten. Kleine HUD-Elemente liegen darueber; eigener Vollbild-Schalter im Kiosk. Das Fenster zeigt Gaeste aus der vorhandenen Figur mit Bildbestellungen in Sprechblasen statt grosser Textkarten. Der transparente Fensterausschnitt zeigt keinen zufaelligen Ausschnitt der Spielwelt mehr.
+
+Links drei volle Kisten mit je sechs Flaschen, rechts drei Leergutkisten. Alle sieben gelieferten Fuellstandsvarianten 0 bis 6 werden aus dem jeweiligen Bestand gewaehlt. Aufnehmen, Rueckgabe und Abbrechen erhalten den Bestand. Zutatenfaecher: eine Grillladung enthaelt acht Wuerstchen, eine Fritteusenladung zwei Portionen. Portionen werden einzeln entnommen und verschwinden einzeln aus dem Overlay. Keine kostenlose Speisenerzeugung durch Antippen des leeren Geraets. Drei unabhaengige Tellerplaetze ersetzen den einzelnen Ablageplatz.
+
+Kleinere Teller und Flaschen. Kein unsichtbarer oder automatisch unten rechts geparkter Handgegenstand: beim Ziehen folgt er dem Finger, danach zeigt eine Handanzeige den Inhalt und bietet Zuruecklegen/Wegwerfen. Falsche Abgaben verbrauchen nichts. Gar-/Verbrennzeiten fuer groessere Chargen angepasst. 
+
+Kreidewagen: aktualisierte Seitenansicht sowie line_marker_up.png und line_marker_down.png werden richtungsabhaengig verwendet; Fuss-/Spuranker bleibt gleich.
+
+Pruefung: bisherige Spielablauf-Tests; Zutatennachschub, 8/2 Portionen, drei Tellerplaetze, sieben Kistenbilder, Bestandsbilanz und Abbrechen, zehn Kunden erreichbar. Zusaetzlich echter Headless-Chrome-Browser bei 1280x720, 844x390 mit Touch-Emulation und 1933x938: Szenenrechteck exakt gleich Viewport, native Eingaben fuer Kiste/Kuehlschrank/Zutaten/Grill/Teller, Ruecklegen-Schalter und Screenshotkontrolle. Eine reale Handypruefung bleibt offen.
+
 ## Test 0.30 - eigener Kiosk-Innenraum
 
 Eigene 320x180-Szene mit deckungsgleichen Lebensmittel-Overlays, ohne einzelne Maschinenbilder neu zu positionieren. Grill-/Fritteusen-Overlays und verbrannte Varianten liegen ueber dem gesamten Originalhintergrund. Hintergrund mit offenem Muelleimer beim Ziehen zur Entsorgung. Eigene Teller fuer Wurst, Pommes und gemischte Bestellung. Neue Aussenvarianten des Kiosks ebenfalls aktualisiert.
