@@ -1,3 +1,9 @@
+## Test 0.25
+
+Tisch und Heft um 94 Weltpixel nach unten versetzt. Ein durchgehender Gang zwischen Bank und Tisch sowie Wege links und rechts bleiben erreichbar. Bankkollision umfasst jetzt auch die Kissenarme, Fussbereiche und Boxen unter der Rueckenbank; Tischkollision umfasst die sichtbare Ausdehnung bis zu den Beinen. Elliptische Standflaeche der Figur (10 x 6 Weltpixel Radius) statt eines einzelnen Punkts bei den Moebelkollisionen.
+
+Pruefung: konkrete ehemalige Ueberlappungspositionen gesperrt, Wegsuche vom Eingang in den Bankzwischenraum und um beide Tischseiten, reale Tastaturbewegung von vier Seiten und diagonal gegen die Moebel, Heft-/Fundstueck-/Dekoboxaktionen erreichbar. Bestehende Ablauf-, Speicher-, Album- und Minispieltests bestanden. Kein visueller Handytest durchgefuehrt.
+
 ## Test 0.24
 
 Innenraum-Proportionen korrigiert: Figur drinnen 35 % groesser, einschliesslich Schaufel, Schatten und getragener Gegenstaende; Fussanker und Aussengroesse bleiben gleich. Bank 10 % kleiner, ihre sichtbare rechte Kante liegt direkt an der rechten Wand. Kollisionen folgen der neuen Bankgeometrie. Tisch und Wandfundstueck werden nach der Bank gezeichnet; der BH haengt sichtbar an der rechten Wand und ist jetzt 64 Weltpixel hoch.

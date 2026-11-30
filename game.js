@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='24-room';
+const ASSET_VERSION='25-collision';
 const KEY='fcl-mission-spieltag-v2',W=960,H=704,T=32;
 const files={grass:'tiles/grass.png',path:'tiles/path.png',snow:'tiles/snow.png',ball:'props/ball.png',box:'props/box.png',red:'props/cone_red.png',yellow:'props/cone_yellow.png',kit:'props/kit.png',deposit_green:'props/deposit_crate_green.png',deposit_yellow:'props/deposit_crate_yellow.png',shelf:'props/shelf_empty.png',shovel:'props/snow_shovel.png',snow_small:'environment/snow_pile_small.png',snow_mid:'environment/snow_pile_mid.png',snow_big:'environment/snow_pile_big.png',trash:'props/trash_bag.png'};
 for(const d of ['front','back','left','right'])for(const p of ['s','w'])files[d+'_'+p]=`characters/player_${d}_${p}.png`;
@@ -27,12 +27,13 @@ const TRASH=[{zone:'base',x:340,y:530},{zone:'training',x:180,y:490},{zone:'stad
 const GATES={base:[{id:'to-training',type:'travel',x:906,y:400,to:'training',sx:250,sy:400,label:'Zum Trainingsfeld',duration:450},{id:'to-stadium',type:'travel',x:480,y:650,to:'stadium',sx:480,sy:145,label:'Zum Spieltag',duration:450}],training:[{id:'to-base',type:'travel',x:54,y:400,to:'base',sx:710,sy:400,label:'Zum Containerhof',duration:450}],stadium:[{id:'to-base',type:'travel',x:480,y:105,to:'base',sx:480,sy:600,label:'Zum Containerhof',duration:450}]};
 const SORT_ITEMS=[{k:'ball',group:'balls',name:'Fu\xdfball',x:140,y:440},{k:'kit',group:'kits',name:'Trikot',x:220,y:380},{k:'red',group:'training',name:'Rotes H\xfctchen',x:165,y:535},{k:'ball',group:'balls',name:'Fu\xdfball',x:365,y:520},{k:'kit',group:'kits',name:'Trikot',x:375,y:410},{k:'yellow',group:'training',name:'Gelbes H\xfctchen',x:300,y:480}];
 const INDOOR_PLAYER_SCALE=1.35;
-const MEETING={bench:{x:814-165*279/172,y:132,w:279,h:279*96/172},table:{x:600,y:232,w:176,h:176*64/172},book:{x:688,y:254},bra:{x:822,y:178,h:64}};
+const MEETING={bench:{x:814-165*279/172,y:132,w:279,h:279*96/172},table:{x:600,y:326,w:176,h:176*64/172},book:{x:688,y:348},bra:{x:822,y:178,h:64}};
 const benchScale=MEETING.bench.w/172;
-const MEETING_COLLISIONS=[[10,12,155,36],[10,40,20,44],[143,40,22,44]].map(([x,y,w,h])=>({x:MEETING.bench.x+x*benchScale,y:MEETING.bench.y+y*benchScale,w:w*benchScale,h:h*benchScale}));
-MEETING_COLLISIONS.push({x:MEETING.table.x+5,y:MEETING.table.y+12,w:165,h:48});
+const MEETING_COLLISIONS=[[7,12,159,44],[7,35,27,49],[143,35,23,49]].map(([x,y,w,h])=>({x:MEETING.bench.x+x*benchScale,y:MEETING.bench.y+y*benchScale,w:w*benchScale,h:h*benchScale}));
+MEETING_COLLISIONS.push({x:MEETING.table.x+5*176/172,y:MEETING.table.y+176/172,w:162*176/172,h:61*176/172});
+const INDOOR_FOOTPRINT={rx:10,ry:6};
 const SHELF_LEVELS=[16,36,56];
-function meetingBlocked(x,y){return MEETING_COLLISIONS.some(r=>x>r.x&&x<r.x+r.w&&y>r.y&&y<r.y+r.h);}
+function meetingBlocked(x,y){const {rx,ry}=INDOOR_FOOTPRINT;return MEETING_COLLISIONS.some(r=>{const nearX=Math.max(r.x,Math.min(x,r.x+r.w)),nearY=Math.max(r.y,Math.min(y,r.y+r.h));return((x-nearX)/rx)**2+((y-nearY)/ry)**2<=1;});}
 function shelfSlot(shelf,index,count){return{x:shelf.x,y:248+SHELF_LEVELS[count===2?(index?2:0):index%3]};}
 function shelfContents(shelf){const ids=state.sorted.filter(i=>SORT_ITEMS[i].group===shelf.group),total=SORT_ITEMS.filter(o=>o.group===shelf.group).length;if(!state.container)return[];if(ids.length<total)return ids.map((id,i)=>({k:SORT_ITEMS[id].k,...shelfSlot(shelf,i,ids.length)}));return SHELF_LEVELS.flatMap((level,row)=>[-14,0,14].map((dx,col)=>({k:shelf.group==='balls'?'ball':shelf.group==='kits'?'kit':(row+col)%2?'yellow':'red',x:shelf.x+dx,y:248+level})));}
 function drawShelfItem(k,x,y){const p=PROP_SIZE[k],h=Math.min(14,p.h),w=p.w*h/p.h,foot=p.foot/(p.sourceH||32);ctx.drawImage(imgs[k],x-w/2,y-h*foot,w,h);}
