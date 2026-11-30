@@ -1,3 +1,13 @@
+## Test 0.33 - Drei verlorene Kunden und verlaessliches Ablegen
+
+Ziel der Kiosk-Schicht: zehn Kunden innerhalb von drei Minuten bedienen. Drei X oben in der Bildschirmmitte markieren verlorene Kunden; beim dritten roten X endet die Runde sofort ohne Erfolg. Ein Neustart setzt alle drei Markierungen zurueck. Gleichzeitiges Ablaufen mehrerer Bestellungen wird ebenfalls gezaehlt. Der normale Zeitablauf und der Erfolg bei zehn Kunden bleiben erhalten.
+
+Gezogene Gegenstaende folgen jetzt direkt dem Zeiger ohne kuenstlichen Hoehenversatz. Bei einem ungueltigen Ziel, ausserhalb der Szene oder abgebrochener Touch-Geste kehren Flaschen, Zutaten, Teller und gegartes/verbranntes Essen zum Ursprung zurueck. Mengen, Tellerinhalt und Garzustand bleiben erhalten. Antippen zum Aufnehmen und anschliessendes Antippen zum Ablegen bleiben moeglich.
+
+Papierschalen um 10 % vergroessert, etwas links/oben platziert. Kisten und ihre Trefferflaechen um zwei Szenenpixel angehoben; Pommesbeutel im Zutatenfach und beim Tragen vergroessert. Die beiden aktualisierten verbrannten Einzeltexturen (96x32 / 96x64) ersetzen alte Ausschnitte der grossen Szenenbilder. Rauchvarianten behalten ihre unterschiedlichen 3-, 8- und 16-Pixel-Groessen.
+
+Pruefung: bestehende Regressionen und neue Verlust-/Neustarttests, automatische Rueckgabe mit Bestandserhaltung, Zeigerposition, neue Einzelbilder und Rauchgroessen bestehen. Chrome mit nativen Maus-/Touch-Eingaben bei 1280x720, 844x390 und 1933x938 geprueft; Screenshots kontrolliert, dritte verlorene Bestellung beendet die Runde. Kein physischer Handytest. PNG-Abgleich aller lokalen Quelldateien: zwei geaenderte verbrannte Texturen uebernommen. Grafik-/Skript-Version 33 erzwingt frisches Laden.
+
 ## Test 0.32 - Einzelportionen und getrennte Zubereitungsplaetze
 
 Drei unabhaengige Kuehlschrankplaetze mit jeweils eigener Flasche und Kuehlzeit. Drei getrennte Balken zeigen den Fortschritt; kalte und warme Flaschen verwenden die jeweiligen eigenen Bilder. Eine vierte Flasche kann keinen belegten Platz ueberschreiben.

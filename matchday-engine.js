@@ -10,6 +10,7 @@
   tick(dt){if(!this.started||this.ended||!Number.isFinite(dt)||dt<=0)return;dt=Math.min(dt,180-this.elapsed);this.elapsed+=dt;
    this.tickStations(dt);
    for(const c of this.customers)c.patience-=dt;const before=this.customers.length;this.customers=this.customers.filter(c=>c.patience>0);this.lost+=before-this.customers.length;
+   if(this.lost>=(this.lossLimit??Infinity)){this.ended=true;this.won=false;return;}
    this.spawnIn-=dt;if(this.customers.length<3&&this.spawnIn<=0){this.spawn();this.spawnIn=7;}
    if(this.elapsed>=180){this.ended=true;this.won=this.served>=10;}
   }
@@ -18,7 +19,7 @@
   serve(id,k){if(!this.started||this.ended||!FOOD.includes(k)||this.stock[k]<1)return false;const c=this.customers.find(c=>c.id===id);if(!c||!c.items.includes(k)||c.delivered.includes(k))return false;this.stock[k]--;c.delivered.push(k);if(c.items.every(k=>c.delivered.includes(k))){this.served++;this.customers=this.customers.filter(x=>x.id!==id);if(this.served>=10){this.ended=this.won=true;}}return true;}
  }
  class KioskRound extends CookingRound{
-  reset(){super.reset();this.hand=null;this.handPlate=[];this.handOrigin=null;this.handCount=1;this.plates=[[],[],[]];this.fullCrates=[6,6,6];this.emptyCrates=[0,0,0];this.emptyBottles=0;this.returnedBottles=0;this.discarded=0;this.times={sausage:{cook:6,burn:24},fries:{cook:7,burn:20},beer:TIMES.beer};this.units={sausage:Array.from({length:8},()=>this.emptyUnit()),fries:Array.from({length:2},()=>this.emptyUnit()),beer:Array.from({length:3},()=>this.emptyUnit())};this.syncStations();}
+  reset(){super.reset();this.lossLimit=3;this.hand=null;this.handPlate=[];this.handOrigin=null;this.handCount=1;this.plates=[[],[],[]];this.fullCrates=[6,6,6];this.emptyCrates=[0,0,0];this.emptyBottles=0;this.returnedBottles=0;this.discarded=0;this.times={sausage:{cook:6,burn:24},fries:{cook:7,burn:20},beer:TIMES.beer};this.units={sausage:Array.from({length:8},()=>this.emptyUnit()),fries:Array.from({length:2},()=>this.emptyUnit()),beer:Array.from({length:3},()=>this.emptyUnit())};this.syncStations();}
   emptyUnit(){return{phase:'idle',time:0};}
   get plate(){return this.plates[0];}set plate(v){this.plates[0]=v;}
   get active(){return this.started&&!this.ended;}
