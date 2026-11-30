@@ -1,3 +1,11 @@
+## Test 0.24
+
+Innenraum-Proportionen korrigiert: Figur drinnen 35 % groesser, einschliesslich Schaufel, Schatten und getragener Gegenstaende; Fussanker und Aussengroesse bleiben gleich. Bank 10 % kleiner, ihre sichtbare rechte Kante liegt direkt an der rechten Wand. Kollisionen folgen der neuen Bankgeometrie. Tisch und Wandfundstueck werden nach der Bank gezeichnet; der BH haengt sichtbar an der rechten Wand und ist jetzt 64 Weltpixel hoch.
+
+Jedes fertig sortierte Regal erhaelt neun passende Vorratsobjekte auf drei Boeden. Das gilt getrennt fuer Baelle, Trikots und Trainingsmaterial. Die Ergaenzung ist rein visuell und aus dem vorhandenen Sortierfortschritt abgeleitet; keine neuen Belohnungen, Gegenstaende oder Sammelaufgaben. Alte Spielstaende werden automatisch passend dargestellt.
+
+Pruefung: Innen-/Aussenmassstab und Fussanker aller Richtungen, Schaufelanker, Wandanschluss, Zeichenreihenfolge, erreichbare Heft-/Fundstueck-/Kartonaktionen, kategorieweise Regalbefuellung und Erhalt nach Laden; bestehende Spielablauf-Tests bestanden. Praktischer Handytest der neuen Proportionen steht aus.
+
 ## Test 0.22
 
 Gedruckte Stickerformen liegen als feste, gerade Ebene unter den Karten. Nur die aufgeklebten Vorderseiten einschließlich Glanz und Schatten erhalten die stabilen Klebeversätze. Alle bereits vorhandenen empty-cards-Dateien werden dafür verwendet.

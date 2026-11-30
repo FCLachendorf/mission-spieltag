@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.23
+# GUI und Containerdetails - Stand 0.24
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -19,3 +19,7 @@ Noch vor weiteren Stadionfunktionen: Rückmeldungen zum neuen Heft und den Marki
 ## Ergänzung 0.22
 
 Druckvorlagen und eingeklebte Karten sind getrennte Ebenen. BH-Wanddarstellung auf ein Drittel der Figurenhöhe reduziert. Dekoboxen haben Kollision und Tiefenverdeckung. Als nächste freiwillige Bild-Ergänzungen sind eine einzelne Papierseite, Tisch und L-Bank unter ASSETS.md spezifiziert. Rückseitentext wird erst nach Auswahl gesetzt.
+
+## Proportionen 0.24
+
+Bank um 10 % verkleinert und an die rechte Wand geschoben. Figur nur im Innenraum um 35 % vergroessert. BH 64 Weltpixel hoch an der rechten Wand; Tisch und Wandobjekt werden von der Bank nicht mehr ueberzeichnet. Vollstaendig sortierte Kategorien zeigen automatisch gefuellte Regale. Keine neuen Texturen erforderlich.
