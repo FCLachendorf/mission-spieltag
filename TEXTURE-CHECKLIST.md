@@ -1,3 +1,7 @@
+## Erhalten und eingebaut in 0.32
+
+Wurst-Zweierpackung, Pommesbeutel, einzelne fertige Wurst/Pommes, leere Papierschale, sechs Leergut-Kistenvarianten, Fensterlandschaft sowie je vier Dampf-/Rauchbilder sind eingebaut. Die vorhandenen Dateinamen werden verwendet; nichts umbenennen oder nochmals zeichnen. Alle 151 Quell-PNGs wurden auf Aktualisierungen geprueft.
+
 ## Erhalten und eingebaut in 0.31
 
 - Kreidewagen: line_marker_up.png, line_marker_down.png und aktualisierte Seitenansicht vorhanden und richtungsabhaengig integriert. Nicht erneut zeichnen.

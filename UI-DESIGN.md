@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.31
+# GUI und Containerdetails - Stand 0.32
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -51,3 +51,7 @@ Alle Scene-Hotspots beziehen sich auf die unveraenderte Zeichenflaeche 320x180. 
 ## Kiosk 0.31
 
 Eigener Stil in kiosk-scene.css, nach den bisherigen Oberflaechenregeln geladen. Keine zentrierte, verkleinerte Szenenbox. Szenenkoordinaten werden auf die volle aktuelle Browserflaeche abgebildet. Gaeste/Sprechblasen im Fenster, drei Teller links am Grill, Zutaten unten rechts, volle Kisten links und Leergut rechts. Handzustand als ausdrueckliche Anzeige, ohne Stellplatz unten rechts. Blick-/Interaktionskontrolle in Chrome mit drei Viewportgroessen und Touch-Emulation durchgefuehrt. Gaeste verwenden vorerst die bestehende Spielfigur.
+
+## Kiosk 0.32
+
+Drei Kuehlschrankspalten und zwei explizite Pommeskorb-Ziele. Einzelne Grillplaetze werden nach Zustand gezeichnet; die Lebensmittel-PNGs bleiben unveraendert. Neue leere Papierschalen ersetzen Platzhalterumrisse. Kistenbilder inklusive Leerflaschenvarianten sind mit ihren sichtbaren Raendern in die Faecher eingepasst. Winterlicher Fensterhintergrund und eigene Pixel-Dampf-/Rauchbilder ergaenzen die Szene.

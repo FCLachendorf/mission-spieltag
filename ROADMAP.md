@@ -1,3 +1,7 @@
+## Stand 0.32
+
+Neue kleine Zutatenmengen und drei parallel kuehlende Flaschen, getrennte Grill-/Fritteusenplaetze, eigene Portionsgrafiken, leere Schalen, Leerflaschenbilder, Partikel und Fensterhintergrund eingebaut. Alle Quell-PNGs verglichen und aktualisiert. Jetzt den gesamten Kioskablauf praktisch auf dem Handy abstimmen; keine neuen Pflichtgrafiken fuer diesen Test.
+
 ## Stand 0.31
 
 Kioskbildschirm, Gaeste mit Bildbestellungen, Zutaten/Chargen, drei Tellerplaetze, Kistenbestaende und Handbedienung ueberarbeitet. Richtungsbilder des Kreidewagens integriert. Browser-/Touch-Emulation kontrolliert. Jetzt diese Fassung praktisch am Handy auf Lesbarkeit, Greifbarkeit und Spielbalance pruefen; keine weiteren Spielsysteme davor einfuehren.

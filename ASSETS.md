@@ -126,3 +126,7 @@ minigames/kiosk/: kiosk_inside.png, kiosk_inside_trash.png, kiosk_sausage.png, k
 ## Eingebaut in 0.31
 
 props/line_marker.png (aktualisiert), line_marker_up.png, line_marker_down.png, jeweils 96x96. props/deposit_crate_green_0.png und deposit_crate_green_filled_1.png bis filled_6.png, jeweils 64x64. Alle Varianten werden aktiv verwendet; alte Kistendateien bleiben fuer andere Spielobjekte erhalten. Die Lebensmittel-Overlays werden bei angebrochenen Chargen ausschnittweise gezeichnet, die Original-PNGs bleiben unveraendert.
+
+## Eingebaut und aufgefrischt in 0.32
+
+minigames/kiosk/background_window.png (320x180), empty_plate.png/fries.png/frozen_sausage.png (96x64), frozen_fries.png (64x96), sausage.png (96x32). props/deposit_crate_green_empty_1.png bis empty_6.png (64x64), particles/hot_1.png bis hot_4.png und smoke_1.png bis smoke_4.png (8x8). Aktualisiert: buildings/kiosk_worn.png, props/red_key.png, training_dummy.png und training_pole.png; die Stange ist jetzt 16x128.

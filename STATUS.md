@@ -1,3 +1,15 @@
+## Test 0.32 - Einzelportionen und getrennte Zubereitungsplaetze
+
+Drei unabhaengige Kuehlschrankplaetze mit jeweils eigener Flasche und Kuehlzeit. Drei getrennte Balken zeigen den Fortschritt; kalte und warme Flaschen verwenden die jeweiligen eigenen Bilder. Eine vierte Flasche kann keinen belegten Platz ueberschreiben.
+
+Eine Wurstpackung enthaelt zwei Wuerstchen und belegt zwei freie von acht Grillplaetzen. Vier Packungen fuellen den Grill. Jeder Platz hat eine eigene Gar-/Verbrennzeit. Ein Pommesbeutel befuellt genau einen ausgewaehlten der beiden Koerbe, der zweite Korb braucht einen weiteren Beutel. Einzelne fertige Portionen verwenden sausage.png und fries.png, rohe Packungen frozen_sausage.png/frozen_fries.png. Drei leere Papierschalen sind mit empty_plate.png von Anfang an sichtbar.
+
+Leergutkisten verwenden jetzt die eigens gelieferten empty_1 bis empty_6, nicht die Vollflaschenbilder. Kisten um 10 % vergroessert und mit transparenten Raendern enger in die beiden offenen Faechern unter der Theke gestellt. background_window.png liegt unveraendert hinter dem Fensterausschnitt. hot_1..4 markieren fertiges Essen und vorbereitete Teller; smoke_1..4 verbranntes Essen. Bei reduzierter Bewegung bleiben die Hinweise statisch.
+
+PNG-Abgleich: alle 151 PNG-Dateien im lokalen Asset-Quellordner verglichen, 24 neue/geaenderte Dateien uebernommen. Darunter auch kiosk_worn.png, red_key.png, training_dummy.png und training_pole.png. Keine nur im Repository vorhandenen Dateien geloescht. Neue Versionsparameter laden die Grafiken frisch.
+
+Pruefung: vier Zweierpackungen/acht Plaetze, belegte Koerbe, getrennte Gar-/Kuehlzeiten, drei Flaschen und Abweisung einer vierten, Bestands- und Ruecklegepruefungen, zehn Kunden weiterhin erreichbar, Dampf-/Rauchdarstellung ohne Spielstandsveraenderung. Echte Chrome-Browserpruefung mit nativen Eingaben bei 1280x720, 844x390 mit Touch und 1933x938; Screenshots der Szene geprueft. Bestehende Spiel-/Kreide-/Heft-/Pokaltests bestehen. Physischer Handytest noch offen.
+
 ## Test 0.31 - bildfuellender Kiosk und nachvollziehbare Mengen
 
 Kiosk fuellt die Browserflaeche ohne aeusseren Dialograhmen. Hintergrund, Lebensmittel und Trefferbereiche nutzen dieselben relativen Szenenkoordinaten. Kleine HUD-Elemente liegen darueber; eigener Vollbild-Schalter im Kiosk. Das Fenster zeigt Gaeste aus der vorhandenen Figur mit Bildbestellungen in Sprechblasen statt grosser Textkarten. Der transparente Fensterausschnitt zeigt keinen zufaelligen Ausschnitt der Spielwelt mehr.
