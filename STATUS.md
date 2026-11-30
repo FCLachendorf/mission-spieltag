@@ -1,3 +1,13 @@
+## Test 0.27
+
+Trainingsdialog mit voller verfuegbarer Feldbreite, kompakter Kopf-/Bedienzeile und adaptiver Canvas-Aufloesung. Feldhintergrund fuellt die Buehne aus; Grafik und Eingabekoordinaten verwenden denselben gleichmaessigen Massstab ohne Sprite-Verzerrung. Breite und schmale Viewports sowie Eingabe-Ruecktransformationen getestet.
+
+Kraftwertung verwendet dieselbe begrenzte horizontale Markerposition wie die Anzeige. Ein gefangener Finger darf unter den Balken gleiten. Die vertikale Fingerposition beeinflusst die Wertung nicht mehr; Touch-Abbruch/Loslassen entfernt die aktive Position. Zweiter Finger oder fremde Maus koennen den aktiven Zeiger nicht uebernehmen. Erfolgreiche volle Kraftwertung mit Finger unterhalb des Canvas getestet.
+
+Regale 50 % groesser an der Rueckwand (Oberkante 153), alle drei Ablagehoehen und Vorratsobjekte skaliert. Kollisionsflaechen entsprechen den einzelnen Regalen statt der bisherigen grossen unsichtbaren Sperrzone. Abgabeaktionen stehen davor. Tisch und Heft um 18 Weltpixel zur Bank gerueckt; Seitenwege und Gang bleiben erreichbar.
+
+Bestehende Spielablauf- und Laufwegtests bestanden. Praktische visuelle Handypruefung bleibt erforderlich.
+
 ## Test 0.26
 
 Banktextur in hinteren Mittelteil und vordere Seitenarme getrennt. Auch die unterhalb der bisherigen horizontalen Trennlinie liegenden Boxen und Bankfuesse in der Mitte werden jetzt hinter der Figur gezeichnet. Die Seitenarme behalten ihre Tiefenverdeckung. Kein Teil der Textur fehlt oder wird doppelt gezeichnet.
