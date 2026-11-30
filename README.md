@@ -1,3 +1,9 @@
+## Test 0.26
+
+Banktextur in hinteren Mittelteil und vordere Seitenarme getrennt. Auch die unterhalb der bisherigen horizontalen Trennlinie liegenden Boxen und Bankfuesse in der Mitte werden jetzt hinter der Figur gezeichnet. Die Seitenarme behalten ihre Tiefenverdeckung. Kein Teil der Textur fehlt oder wird doppelt gezeichnet.
+
+Tisch um 10 % vergroessert, mit unveraenderter rechter Kante fuer den rechten Laufweg. Heft bleibt mittig auf dem Tisch; Kollision skaliert aus denselben Tischmassen. Tests fuer die konkrete Figurposition im Gang, vollstaendige und eindeutige Texturaufteilung, beide Seitenwege, Erreichbarkeit und bestehende Spielablaeufe bestanden. Visuelle Handypruefung steht aus.
+
 ## Test 0.25
 
 Tisch und Heft um 94 Weltpixel nach unten versetzt. Ein durchgehender Gang zwischen Bank und Tisch sowie Wege links und rechts bleiben erreichbar. Bankkollision umfasst jetzt auch die Kissenarme, Fussbereiche und Boxen unter der Rueckenbank; Tischkollision umfasst die sichtbare Ausdehnung bis zu den Beinen. Elliptische Standflaeche der Figur (10 x 6 Weltpixel Radius) statt eines einzelnen Punkts bei den Moebelkollisionen.

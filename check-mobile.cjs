@@ -147,7 +147,7 @@ for(const [key,foot] of Object.entries(t.PLAYER_FOOT)){const inside=t.spriteLayo
 const indoorShovel=t.spriteLayout('back_shovel_s',200,300);assert(Math.abs(indoorShovel.x+32*.525*1.35-200)<.00001);assert(Math.abs(indoorShovel.y+86*.525*1.35-300)<.00001);
 assert.equal(t.MEETING.bench.w,310*.9);assert(Math.abs(t.MEETING.bench.x+165*t.MEETING.bench.w/172-814)<.00001);
 b.imageCalls.length=0;t.state.x=660;t.state.y=350;t.drawDepthActors();const benchIndices=b.imageCalls.map((c,i)=>c.src.includes('meeting_bench')?i:-1).filter(i=>i>=0),tableIndex=b.imageCalls.findIndex(c=>c.src.includes('meeting_table')),braIndex=b.imageCalls.findIndex(c=>c.src.includes('bra_wall'));
-assert.equal(benchIndices.length,2);assert(benchIndices.every(i=>i<tableIndex));assert(benchIndices.every(i=>i<braIndex));assert(braIndex<tableIndex);assert.equal(b.imageCalls[braIndex].args[3],64);
+assert.equal(benchIndices.length,4);assert(benchIndices.every(i=>i<tableIndex));assert(benchIndices.every(i=>i<braIndex));assert(braIndex<tableIndex);assert.equal(b.imageCalls[braIndex].args[3],64);
 // Each completed shelf gets permanent-looking stock on all three boards without awarding or saving extra items.
 for(const shelf of t.SHELVES){t.state.sorted=[];assert.equal(t.shelfContents(shelf).length,0);const ids=t.SORT_ITEMS.map((o,i)=>o.group===shelf.group?i:-1).filter(i=>i>=0);t.state.sorted=[ids[0]];assert.equal(t.shelfContents(shelf).length,1);t.state.sorted=ids;const snap=JSON.stringify(t.state),balance=t.coins(),stock=t.shelfContents(shelf);assert.equal(stock.length,9);assert.deepEqual([...new Set(stock.map(o=>o.y))],[264,284,304]);assert(stock.every(o=>o.x>=shelf.x-14&&o.x<=shelf.x+14));assert.equal(JSON.stringify(t.state),snap);assert.equal(t.coins(),balance);t.save();const reloaded=setup(JSON.parse(b.saved['fcl-mission-spieltag-v2']));await flush();assert.equal(reloaded.sandbox.test.shelfContents(shelf).length,9);}
 // The new passage between table and bench is connected from the doorway and both table sides.
@@ -163,4 +163,11 @@ for(const [x,y,keysToPress,frames] of [[688,430,['w'],50],[688,290,['s'],50],[55
  for(let step=0;step<frames;step++){tick+=40;t.frame(tick);assert(!t.blocked(t.state.x,t.state.y),'movement entered furniture');}
  for(const key of keysToPress)b.events.keyup({key});
 }
+// Rear bank feet/boxes must be behind the character in the aisle, even below the horizontal image split.
+b=setup({container:true,items:[0,1,2,3,4,5]});await flush();t=b.sandbox.test;t.state.room='meeting';t.state.x=660;t.state.y=240;assert(!t.blocked(t.state.x,t.state.y));b.imageCalls.length=0;t.drawDepthActors();
+const playerDraw=b.imageCalls.findIndex(c=>c.src.includes('player_front_s')),benchParts=b.imageCalls.map((c,i)=>({c,i})).filter(({c})=>c.src.includes('meeting_bench'));
+assert.equal(benchParts.length,4);for(const {c,i} of benchParts){const [sx,sy,sw,sh]=c.args;const crossesMiddle=sx<143&&sx+sw>34;if(crossesMiddle)assert(i<playerDraw,'rear bank strip overlays player');else assert(i>playerDraw,'near arms must retain depth masking');}
+// Source regions cover the texture exactly once: no missing or doubled three-pixel strip at the split.
+for(let sy=0;sy<96;sy++)for(let sx=0;sx<172;sx++)assert.equal(benchParts.filter(({c})=>sx>=c.args[0]&&sx<c.args[0]+c.args[2]&&sy>=c.args[1]&&sy<c.args[1]+c.args[3]).length,1);
+assert(Math.abs(t.MEETING.table.w-176*1.1)<.00001);assert(Math.abs(t.MEETING.table.x+t.MEETING.table.w-776)<.00001);assert(Math.abs(t.MEETING.book.x-(t.MEETING.table.x+t.MEETING.table.w/2))<.00001);
 console.log('PASS: furniture layout and reachable actions, correct shelf boards, bigger shirt and wall souvenir; bounded album preloading/decode, page readiness and retry, no sticker zoom; idle-only ghost demonstrations without progress, input dismissal and reduced motion; all existing game/progression tests.');})().catch(e=>{console.error(e);process.exitCode=1});

@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='25-collision';
+const ASSET_VERSION='26-bench';
 const KEY='fcl-mission-spieltag-v2',W=960,H=704,T=32;
 const files={grass:'tiles/grass.png',path:'tiles/path.png',snow:'tiles/snow.png',ball:'props/ball.png',box:'props/box.png',red:'props/cone_red.png',yellow:'props/cone_yellow.png',kit:'props/kit.png',deposit_green:'props/deposit_crate_green.png',deposit_yellow:'props/deposit_crate_yellow.png',shelf:'props/shelf_empty.png',shovel:'props/snow_shovel.png',snow_small:'environment/snow_pile_small.png',snow_mid:'environment/snow_pile_mid.png',snow_big:'environment/snow_pile_big.png',trash:'props/trash_bag.png'};
 for(const d of ['front','back','left','right'])for(const p of ['s','w'])files[d+'_'+p]=`characters/player_${d}_${p}.png`;
@@ -27,10 +27,10 @@ const TRASH=[{zone:'base',x:340,y:530},{zone:'training',x:180,y:490},{zone:'stad
 const GATES={base:[{id:'to-training',type:'travel',x:906,y:400,to:'training',sx:250,sy:400,label:'Zum Trainingsfeld',duration:450},{id:'to-stadium',type:'travel',x:480,y:650,to:'stadium',sx:480,sy:145,label:'Zum Spieltag',duration:450}],training:[{id:'to-base',type:'travel',x:54,y:400,to:'base',sx:710,sy:400,label:'Zum Containerhof',duration:450}],stadium:[{id:'to-base',type:'travel',x:480,y:105,to:'base',sx:480,sy:600,label:'Zum Containerhof',duration:450}]};
 const SORT_ITEMS=[{k:'ball',group:'balls',name:'Fu\xdfball',x:140,y:440},{k:'kit',group:'kits',name:'Trikot',x:220,y:380},{k:'red',group:'training',name:'Rotes H\xfctchen',x:165,y:535},{k:'ball',group:'balls',name:'Fu\xdfball',x:365,y:520},{k:'kit',group:'kits',name:'Trikot',x:375,y:410},{k:'yellow',group:'training',name:'Gelbes H\xfctchen',x:300,y:480}];
 const INDOOR_PLAYER_SCALE=1.35;
-const MEETING={bench:{x:814-165*279/172,y:132,w:279,h:279*96/172},table:{x:600,y:326,w:176,h:176*64/172},book:{x:688,y:348},bra:{x:822,y:178,h:64}};
+const MEETING={bench:{x:814-165*279/172,y:132,w:279,h:279*96/172},table:{x:776-176*1.1,y:326,w:176*1.1,h:176*1.1*64/172},book:{x:776-176*1.1/2,y:326+22*1.1},bra:{x:822,y:178,h:64}};
 const benchScale=MEETING.bench.w/172;
 const MEETING_COLLISIONS=[[7,12,159,44],[7,35,27,49],[143,35,23,49]].map(([x,y,w,h])=>({x:MEETING.bench.x+x*benchScale,y:MEETING.bench.y+y*benchScale,w:w*benchScale,h:h*benchScale}));
-MEETING_COLLISIONS.push({x:MEETING.table.x+5*176/172,y:MEETING.table.y+176/172,w:162*176/172,h:61*176/172});
+MEETING_COLLISIONS.push({x:MEETING.table.x+5*MEETING.table.w/172,y:MEETING.table.y+MEETING.table.h/64,w:162*MEETING.table.w/172,h:61*MEETING.table.h/64});
 const INDOOR_FOOTPRINT={rx:10,ry:6};
 const SHELF_LEVELS=[16,36,56];
 function meetingBlocked(x,y){const {rx,ry}=INDOOR_FOOTPRINT;return MEETING_COLLISIONS.some(r=>{const nearX=Math.max(r.x,Math.min(x,r.x+r.w)),nearY=Math.max(r.y,Math.min(y,r.y+r.h));return((x-nearX)/rx)**2+((y-nearY)/ry)**2<=1;});}
@@ -164,7 +164,7 @@ function travel(a){if(state.room||!GATES[state.zone].some(g=>g.id===a.id&&g.to==
 function checkTransition(){if(state.room)return;if(state.zone==='base'&&state.x>=W-44&&Math.abs(state.y-400)<58)travel(GATES.base[0]);else if(state.zone==='base'&&state.y>=H-44&&Math.abs(state.x-480)<58)travel(GATES.base[1]);else if(state.zone==='training'&&state.x<=44&&Math.abs(state.y-400)<58)travel(GATES.training[0]);else if(state.zone==='stadium'&&state.y<=84&&Math.abs(state.x-480)<58)travel(GATES.stadium[0]);}
 function drawMinimap(){const m=$('minimap'),c=m.getContext('2d'),mw=m.width,mh=m.height,z=state.room?'container':state.zone,ww=state.room?880:W,hh=state.room?700:H,sx=mw/ww,sy=mh/hh;c.fillStyle='#b8cec2';c.fillRect(0,0,mw,mh);const rect=(x,y,w,h,color)=>{c.fillStyle=color;c.fillRect(x*sx,y*sy,w*sx,h*sy);};if(state.room){rect(80,128,752,480,'#ad9877');rect(430,128,20,480,'#69715e');}else if(z==='base'){rect(0,368,W,64,'#a38d63');rect(448,400,64,H-400,'#a38d63');for(const b of exterior)rect(b.x,b.y,b.w,b.h,'#566e5d');}else if(z==='training'){rect(0,368,400,64,'#a38d63');rect(350,185,420,320,'#70958a');}else{rect(448,72,64,120,'#a38d63');rect(pitch.x,pitch.y,pitch.w,pitch.h,state.heating?'#44794d':'#92aaa0');}if(!state.room){for(const g of GATES[z])rect(g.x-10,g.y-10,20,20,'#7fa9dc');objects.forEach((o,i)=>{if(o.zone===z&&!state.items.includes(i))rect(o.x-6,o.y-6,12,12,'#d8b461');});}if(!state.room)for(const v of VEGETATION)if(v.zone===z)rect(v.x-6,v.y-6,12,12,v.k.startsWith('tree')?'#315b42':'#688468');const seen=new Set(state.explored[z]);c.fillStyle='#101e19';for(let y=0;y<11;y++)for(let x=0;x<15;x++)if(!seen.has(y*15+x))c.fillRect(x*64*sx,y*64*sy,64*sx+.7,64*sy+.7);c.fillStyle='#fff1c1';c.beginPath();c.arc(state.x*sx,state.y*sy,3,0,7);c.fill();c.strokeStyle='#7d452e';c.lineWidth=1;c.stroke();c.strokeStyle='#6d8b76';c.strokeRect(.5,.5,mw-1,mh-1);}
 function drawAlbumProp(){ctx.save();ctx.translate(MEETING.book.x,MEETING.book.y);ctx.rotate(-.18);ctx.scale(1,.72);fill(-11,-14,25,33,'#423528');fill(-12,-15,24,32,'#d9ceb3');ctx.drawImage(imgs.album_cover,-12,-17,24,32);ctx.restore();}
-function drawMeetingBench(front){const b=MEETING.bench,cut=52,sy=front?cut:0,sh=front?96-cut:cut;ctx.drawImage(imgs.meeting_bench,0,sy,172,sh,b.x,b.y+sy*b.h/96,b.w,sh*b.h/96);}
+function drawMeetingBench(front){const b=MEETING.bench,parts=front?[[0,52,34,44],[143,52,29,44]]:[[0,0,172,52],[34,52,109,44]];for(const [sx,sy,sw,sh] of parts)ctx.drawImage(imgs.meeting_bench,sx,sy,sw,sh,b.x+sx*b.w/172,b.y+sy*b.h/96,sw*b.w/172,sh*b.h/96);}
 function drawMeetingTable(){const b=MEETING.table;ctx.drawImage(imgs.meeting_table,b.x,b.y,b.w,b.h);drawAlbumProp();}
 function drawClubDetails(){sprite('deposit_green',115,555);sprite('deposit_yellow',145,555);text(748,310,'FUNDST\xdcCK',8,'#ddcda9');}
 function drawWallSouvenir(){const b=MEETING.bra,w=b.h*64/208;ctx.drawImage(imgs.bra,b.x-w/2,b.y,w,b.h);}

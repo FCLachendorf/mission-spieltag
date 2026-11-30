@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.25
+# GUI und Containerdetails - Stand 0.26
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -27,3 +27,7 @@ Bank um 10 % verkleinert und an die rechte Wand geschoben. Figur nur im Innenrau
 ## Laufwege 0.25
 
 Tisch samt Heft nach unten versetzt. Moebelkollisionen umfassen die sichtbaren Fussbereiche und beruecksichtigen eine elliptische Standflaeche. Gang hinter dem Tisch, beide Seitenwege und alle Innenraumaktionen mit Wegsuche und Bewegungsregression geprueft.
+
+## Bankdetails 0.26
+
+Hintere Bankfuesse und Boxen gehoeren zur hinteren Zeichenebene; nur die beiden Seitenarme verdecken die Figur im Gang. Tisch 10 % groesser, Heft und Kollision passend nachgefuehrt, rechter Laufweg bleibt frei.
