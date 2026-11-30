@@ -1,3 +1,13 @@
+## Test 0.34 - Feste Fensterplaetze und laengeres Hauptfeld
+
+Kioskkunden erhalten beim Ankommen einen festen von drei Plaetzen. Nach Bedienung oder Weggehen bleibt dieser Platz frei, bis ein neuer Gast kommt; andere Gaeste ruecken nicht nach. Bestellungen und Trefferflaechen folgen der Platznummer statt dem Array-Index. Die drei Figuren stehen enger innerhalb des tatsaechlichen transparenten Fensters (x=88..217) und werden hinter kiosk_inside / kiosk_inside_trash gezeichnet. Sprechblasen und Geduldsbalken bleiben bedienbar davor.
+
+Hauptplatz bei gleicher Breite von 450 jetzt 560 statt 420 Welteinheiten lang, nach unten erweitert. Nur der Spieltagsbereich hat dafuer 864 statt 704 Einheiten Hoehe. Vier Flutlichtfuesse sitzen exakt auf den vier Feldecken, vor dem Ausbau aus und danach eingeschaltet. Spielfeldlinien, Mittelkreis, unterer Strafraum, Finale-Interaktionspunkt, Kamera, Minimap und Erkundung passen zur verlaengerten Karte. Vollstaendig gekreidete alte Spielstaende bleiben vollstaendig; Teilfortschritt wird auf die entsprechenden Linien des neuen Layouts uebertragen.
+
+Neue stand_worn / stand_restored rechts des Platzes, Auswechselbank getrennt links. Die vorhandene Ausbau-Aufgabe restauriert die Tribuene, stellt die Bank bereit und schaltet vier Lampen ein. Horizontale/vertikale Zauntexturen ersetzen die provisorischen Balken an den Kartenraendern; gemeinsame Pfosten ueberlappen beim Kacheln. Alle Bereichsuebergaenge bleiben offen. Tribuene, Bank, Lichtfuesse und Zaun haben passende Kollisionen.
+
+Pruefung: feste Kundenplaetze bei Bedienung und abgelaufenen Bestellungen, zielgenaue Bedienung rechts, vier korrekte Lampenfuesse, neue Texturen/Zustaende, Erreichbarkeit aller Aufgaben sowie jeder Kreidelinienprobe, laengere Erkundung und Laden alter Kreidespielstaende. Bestehende Regressionen bestehen. Chrome-Pruefung mit nativen Maus-/Touch-Eingaben bei 1280x720, 844x390 und 1933x938; Kioskschichtung, feste Plaetze und Stadion-Screenshots kontrolliert. Kein physischer Handytest. Alle lokalen PNGs abgeglichen, vier neue Dateien uebernommen; Asset-Version 34 laedt sie frisch.
+
 ## Test 0.33 - Drei verlorene Kunden und verlaessliches Ablegen
 
 Ziel der Kiosk-Schicht: zehn Kunden innerhalb von drei Minuten bedienen. Drei X oben in der Bildschirmmitte markieren verlorene Kunden; beim dritten roten X endet die Runde sofort ohne Erfolg. Ein Neustart setzt alle drei Markierungen zurueck. Gleichzeitiges Ablaufen mehrerer Bestellungen wird ebenfalls gezaehlt. Der normale Zeitablauf und der Erfolg bei zehn Kunden bleiben erhalten.

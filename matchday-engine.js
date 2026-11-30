@@ -6,7 +6,7 @@
   constructor(random=Math.random){this.random=random;this.reset();}
   reset(){this.elapsed=0;this.served=0;this.lost=0;this.serial=0;this.spawnIn=0;this.customers=[];this.stock={sausage:0,fries:0,beer:0};this.stations=Object.fromEntries(FOOD.map(k=>[k,{phase:'idle',time:0}]));this.started=false;this.ended=false;this.won=false;}
   start(){if(!this.ended)this.started=true;}
-  spawn(){const recipes=[['sausage'],['fries'],['beer'],['sausage','beer'],['fries','beer'],['sausage','fries'],['sausage','fries','beer']];const items=recipes[Math.min(6,Math.floor(this.random()*recipes.length))];this.customers.push({id:++this.serial,items:[...items],delivered:[],patience:60,maxPatience:60});}
+  spawn(){const slot=[0,1,2].find(i=>!this.customers.some(c=>c.slot===i));if(slot===undefined)return false;const recipes=[['sausage'],['fries'],['beer'],['sausage','beer'],['fries','beer'],['sausage','fries'],['sausage','fries','beer']];const items=recipes[Math.min(6,Math.floor(this.random()*recipes.length))];this.customers.push({id:++this.serial,slot,items:[...items],delivered:[],patience:60,maxPatience:60});}
   tick(dt){if(!this.started||this.ended||!Number.isFinite(dt)||dt<=0)return;dt=Math.min(dt,180-this.elapsed);this.elapsed+=dt;
    this.tickStations(dt);
    for(const c of this.customers)c.patience-=dt;const before=this.customers.length;this.customers=this.customers.filter(c=>c.patience>0);this.lost+=before-this.customers.length;
