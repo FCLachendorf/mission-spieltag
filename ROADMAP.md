@@ -1,9 +1,8 @@
-# Reihenfolge ab 0.23
+# Reihenfolge ab 0.28
 
-Erledigt in 0.23: eigene Innenmoebel, Heftpapier mit Titelbox, vorab geladene Heftbilder, entfernter Sticker-Zoom, passende Regalhoehen und automatische visuelle Hilfen nach vier Sekunden ohne Eingabe. Naechster Schritt bleibt der praktische Handytest dieser Details und der Trainingsbedienung; danach Verkaufsstand und Stadionausbau.
+1. Funktionale Hauptgeschichte bis zum Finale ist umgesetzt: Sammeln, Container herrichten, Material sortieren, Training, Pfand/Rasenheizung, Kiosk, Zuschauer/Flutlicht, Kreiden, Elfmeterschiessen mit Torwart und Abschluss.
+2. Jetzt den vollstaendigen Ablauf auf dem Handy testen, einschliesslich alter Spielstaende, Gesamtspielzeit und Schwierigkeit. Neue Kiosk-/Ausbauaufgaben verwenden zunaechst Halteaktionen und Kreide-Wegpunkte.
+3. Danach ein gemeinsamer Art-Durchgang fuer alle Minispiele und GUI-Elemente. Vorhandene eigene Texturen konsequent verwenden, Platzhalter ersetzen. Eigene Torwartfigur, passende Kraftleiste, Zielpfeile, Spielfeldoberflaeche und gemeinsame Rahmen abstimmen. Keine weiteren unabhaengigen Spielsysteme davor anfangen.
+4. Abschliessend Intro, Ton, Abschluss/Advent-Hinweis und geraeteuebergreifender Feinschliff. Der konkrete Advent-Hinweis ist noch nicht vorgegeben und wird nicht erfunden.
 
-1. Erledigt: Containeraufgaben, optionale Dekoration, Materialtransport, Aufbau und tatsächlich spielbarer Dribbelparcours mit anschließendem Timing-/Kraftschießen.
-2. Jetzt: Schwierigkeit und Bedienung dieses Trainings auf dem Handy abstimmen. Keine neue Trainings-Zeichenrunde erforderlich.
-3. Heft und BH sind in 0.21 umgesetzt. Pixelrahmen, Buttons und Interaktionsmarkierungen sind vereinheitlicht. Als Nächstes die neue Darstellung und HUD-Abstände auf dem Handy prüfen; keine fehlenden Pflichttexturen für die Containerdetails.
-4. Erst anschließend: Verkaufsstand und Stadionausbau mit Tribüne, Flutlicht, Großtor und Bank. Hauptplatz, Rasenheizung und Kreidewagen in die Spieltagsvorbereitung einbauen.
-5. Finale: dieselbe Schussbedienung mit gegnerischem Torwart und Advent-Hinweis. Hauptgeschichte auf 15–20 Minuten abstimmen.
+Optionales Schmuecken und Sammelheft bleiben unabhaengig vom Finale. Tribuenen sind aktuell ein kleiner Sitzbereich mit eigener Banktextur; ein groesserer Ausbau und eigene Stadiondekoration bleiben Art-/Detailarbeit.

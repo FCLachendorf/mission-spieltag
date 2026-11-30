@@ -1,3 +1,11 @@
+## Test 0.28 - Spielablauf bis zum Finale
+
+Nach dem Training folgen Pfand/Rasenheizung, Kiosk herrichten (25 Taler), Essen und Getraenke bereitstellen, Sitzbaenke/Flutlicht vorbereiten (20 Taler), Kreidewagen aufnehmen und fuenf Platzmarkierungen abarbeiten. Danach ist das Finale am Hauptplatz freigeschaltet. Neue eigene Kiosk-, Essens-, Getraenke-, Bank-, Gross tor-, Kreidewagen- und Flutlichtgrafiken eingebaut. Training zahlt einmalig 40 Taler ueber den gespeicherten Drei-Tore-Fortschritt; das Budget reicht ohne Muellbonus auch bei gekaufter optionaler Dekoration.
+
+Finale: bekannte X/Y/Kraftsteuerung, jetzt mit beweglichem Torwart. Trefferwertung unterscheidet Tor, vorbei, schwache Kraft und gehalten. Drei Finaltore schliessen die Mission ab, beliebig viele Versuche. Trainings- und Finalzaehler bleiben getrennt, Wiederholen erzeugt keine zusaetzlichen Trainingspraemien. Nach dem Finale bleibt Erkunden und Dekorieren moeglich. Der Torwart verwendet vorerst die vorhandene Spielertextur; eigener Torwart und Minispielgrafiken gehoeren zum anschliessenden Art-Durchgang.
+
+Bestehende Spielstaende werden migriert. Aufgabenfreigaben, Budget, einmalige Kaeufe, volle Kreide-/Finalabfolge, Speichern/Laden nach jedem Kreidepunkt, abgewehrte Schuesse, getrennte Torzaehler und Erreichbarkeit der neuen Aufgabenpunkte sind automatisiert geprueft. Bestehende Spielablauf- und Bedienungstests bestehen. Visueller Handytest und Abstimmung der Gesamtspielzeit stehen aus.
+
 ## Test 0.27
 
 Trainingsdialog mit voller verfuegbarer Feldbreite, kompakter Kopf-/Bedienzeile und adaptiver Canvas-Aufloesung. Feldhintergrund fuellt die Buehne aus; Grafik und Eingabekoordinaten verwenden denselben gleichmaessigen Massstab ohne Sprite-Verzerrung. Breite und schmale Viewports sowie Eingabe-Ruecktransformationen getestet.

@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.27
+# GUI und Containerdetails - Stand 0.28
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -35,3 +35,7 @@ Hintere Bankfuesse und Boxen gehoeren zur hinteren Zeichenebene; nur die beiden 
 ## Mobile Training und Innenraum 0.27
 
 Trainingsfeld nutzt die volle Buehnenbreite. Gleichmaessige Canvas-Transformation mit passender Pointer-Ruecktransformation; kompakte Kopf-/Fusszeilen. Kraftmarker und Wertung haben dieselbe X-Position, unabhaengig von der Fingerhoehe bei aktivem Ziehen. Regale mit Inhalt 50 % groesser an der Rueckwand, Tisch 18 Weltpixel hoeher.
+
+## Spieltagsabschluss 0.28
+
+Vor dem Art-Durchgang ist die funktionale Hauptgeschichte bis zum Torwart-Finale geschlossen. Kiosk und Stadion nutzen die vorhandenen eigenen Texturen. Minispiel-Hintergruende, Kraft-/Zielanzeigen und Torwartfigur werden gemeinsam ueberarbeitet. Derzeit vorhandene Spielertextur als Torwart; keine Behauptung einer fertigen Torwartanimation.

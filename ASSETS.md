@@ -105,3 +105,12 @@ Alle drei Dateien sind integriert. Keine weiteren Pflichttexturen fuer diese Aen
 - [ ] `props/meeting_bench.png` – 256×128, transparent. Ganze L-förmige Holzbank mit roten/schwarzen Kissen, gleiche Blickrichtung wie der bisherige Innenraum. Abweichende Zeichenfläche ist möglich; große transparente Ränder bitte vermeiden.
 
 Nur eine fertige Variante je Möbelstück nötig. Kein neues GUI- oder Partikelpaket erforderlich. Ein Rückseitentext wird nach Auswahl im Code über die freie Coverbox gesetzt.
+
+## Eingebaut in 0.28
+
+- buildings/kiosk_worn.png und kiosk_restored.png: 204x156.
+- props/sausage_plate.png: 96x64; cup_full.png/cup_empty.png: 32x96.
+- props/bench.png: 176x96; goal_large.png: 224x128; line_marker.png: 96x96.
+- environment/floodlight_off.png und floodlight_on.png: 64x192.
+
+Eigene Torwartfigur und einheitliche Minispiel-Oberflaechen folgen nach dem vollstaendigen Handytest. Keine weiteren Pflichtdateien fuer den jetzt eingebauten Ablauf.
