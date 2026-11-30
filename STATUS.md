@@ -1,3 +1,17 @@
+## Test 0.29 - neue Spielmechaniken, noch kein fertiger Grafikstand
+
+Kiosk: echte Bedienrunde mit 180 Sekunden, Ziel zehn vollstaendig bediente Kunden. Drei Stationen (Bratwurst, Pommes, Bier) mit Zubereitungs-/Kuehlzeit, Abholen, Vorrat, individuellen Bestellungen und Geduld. Essen kann verbrennen und muss entsorgt werden. Pause stoppt die Runde; abgeschlossene Schicht wird gespeichert. Die alten zwei Bestueckungs-Halteaktionen sind ersetzt.
+
+Kreiden: Wagen aufnehmen und alle transparenten Hilfslinien wirklich abfahren. Umriss, Mittellinie, Mittelkreis und Strafraeume haben dieselbe Geometrie fuer Vorschau und fertige Farbe. Fortschritt entsteht nur durch Bewegung, wird gespeichert und toleriert kleine Restluecken. Rasen wird exakt an der Platzbegrenzung zugeschnitten.
+
+Pokalfinale: FC Lachendorf gegen TuS Lachendorf. Gegner spielt unabhaengig; keine Anpassung an Tore oder Fehlschuesse des Spielers. Abwechselnd schiessen und selbst im Tor reagieren. Fuenf Versuche je Team, vorzeitige Entscheidung bei uneinholbarem Vorsprung; bei Gleichstand Sudden Death mit vollstaendigen Versuchspaaren. Unsichtbare 5x3-Zielzonen. Torwart steht beim Zielen in der Mitte und springt erst beim Schuss. Sein Abwehrbereich und der gegnerische Schuss werden vor der jeweiligen Spielerentscheidung festgelegt. Sieg, Niederlage, Wiederholung und Zwischenstaende werden korrekt getrennt. Das groessere Finaltor hat touchfreundlichere Reaktionsbereiche. Fanreihe zunaechst aus vorhandenen eigenen Figuren, Torwartanimation zunaechst aus der vorhandenen Figur.
+
+Platzkorrekturen: Auswechselbank seitlich am Feld statt als Tribuene. Keine separate Tribuene erfunden. Freistehende Pommes/Bier vor dem Kiosk entfernt. Tor zur Torlinie ausgerichtet; Flutlicht aus Baumgruppen herausgesetzt und nach Tiefe gezeichnet. Rueckseitiges Gegentor folgt erst mit passender Textur.
+
+Vorhandener Aufbau, Training und Taler bleiben erhalten. Fruehere Kreide-Haltepunkte und drei Trainings-Finaltore gelten nicht als absolvierte neue Kreide-/Kiosk-/Pokalaufgaben. Kein Zuruecksetzen des gesamten Spielstands erforderlich.
+
+Validiert: komplette Bestellungen, falsche Ausgaben, Vorrat, Verbrennen, Geduld, Sieg/Timeout im Kiosk; keine Kreidefarbe im Stillstand/bei Teleport, gespeicherte Abdeckung, Erreichbarkeit der Linien; Pokalsieg/-niederlage, Sudden Death, vorher festgelegte Botziele, Rollenwechsel, Reaktion und gespeicherte Cupresultate; bisherige Steuerungs-/Heft-/Ablauftests. Kein vollstaendiger visueller Browser-/Handytest moeglich. Art- und Layoutabnahme sind weiterhin offen, siehe TEXTURE-CHECKLIST.md.
+
 ## Test 0.28 - Spielablauf bis zum Finale
 
 Nach dem Training folgen Pfand/Rasenheizung, Kiosk herrichten (25 Taler), Essen und Getraenke bereitstellen, Sitzbaenke/Flutlicht vorbereiten (20 Taler), Kreidewagen aufnehmen und fuenf Platzmarkierungen abarbeiten. Danach ist das Finale am Hauptplatz freigeschaltet. Neue eigene Kiosk-, Essens-, Getraenke-, Bank-, Gross tor-, Kreidewagen- und Flutlichtgrafiken eingebaut. Training zahlt einmalig 40 Taler ueber den gespeicherten Drei-Tore-Fortschritt; das Budget reicht ohne Muellbonus auch bei gekaufter optionaler Dekoration.

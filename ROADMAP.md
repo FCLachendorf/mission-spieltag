@@ -1,8 +1,8 @@
-# Reihenfolge ab 0.28
+# Naechste Schritte ab 0.29
 
-1. Funktionale Hauptgeschichte bis zum Finale ist umgesetzt: Sammeln, Container herrichten, Material sortieren, Training, Pfand/Rasenheizung, Kiosk, Zuschauer/Flutlicht, Kreiden, Elfmeterschiessen mit Torwart und Abschluss.
-2. Jetzt den vollstaendigen Ablauf auf dem Handy testen, einschliesslich alter Spielstaende, Gesamtspielzeit und Schwierigkeit. Neue Kiosk-/Ausbauaufgaben verwenden zunaechst Halteaktionen und Kreide-Wegpunkte.
-3. Danach ein gemeinsamer Art-Durchgang fuer alle Minispiele und GUI-Elemente. Vorhandene eigene Texturen konsequent verwenden, Platzhalter ersetzen. Eigene Torwartfigur, passende Kraftleiste, Zielpfeile, Spielfeldoberflaeche und gemeinsame Rahmen abstimmen. Keine weiteren unabhaengigen Spielsysteme davor anfangen.
-4. Abschliessend Intro, Ton, Abschluss/Advent-Hinweis und geraeteuebergreifender Feinschliff. Der konkrete Advent-Hinweis ist noch nicht vorgegeben und wird nicht erfunden.
+Die Spielmechaniken sind eine ueberarbeitete Testfassung, kein abgenommener Gesamtstand.
 
-Optionales Schmuecken und Sammelheft bleiben unabhaengig vom Finale. Tribuenen sind aktuell ein kleiner Sitzbereich mit eigener Banktextur; ein groesserer Ausbau und eigene Stadiondekoration bleiben Art-/Detailarbeit.
+1. Praktisch testen: Linien mit dem Wagen nachfahren, 10 Kioskkunden in 180 Sekunden bedienen, Pokalfinale gegen TuS Lachendorf mit beiden Rollen spielen. Alte Grundaufgaben bleiben erledigt; die drei neuen Mechaniken sind separat zu absolvieren.
+2. Grafik: Wagenrichtungen, Torrueckseite, eigene Torwartposen und getrennte Kochgrafiken zuerst. Echte Tribuene und Fans separat, Auswechselbank bleibt Auswechselbank. Checkliste: TEXTURE-CHECKLIST.md.
+3. Danach je Minispiel Mechanik und Grafik zusammen abnehmen. Kamerabild, Objektanker, GUI und Touchziele praktisch kontrollieren, nicht nur Aufgaben als vorhanden markieren.
+4. Erst nach diesem Durchgang: Intro/Abschluss, Audio und konkreter Advent-Hinweis. Kein Advent-Loesungswort ohne Vorgabe einsetzen.

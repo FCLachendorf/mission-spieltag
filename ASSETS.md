@@ -114,3 +114,7 @@ Nur eine fertige Variante je Möbelstück nötig. Kein neues GUI- oder Partikelp
 - environment/floodlight_off.png und floodlight_on.png: 64x192.
 
 Eigene Torwartfigur und einheitliche Minispiel-Oberflaechen folgen nach dem vollstaendigen Handytest. Keine weiteren Pflichtdateien fuer den jetzt eingebauten Ablauf.
+
+## Ergaenzung 0.29
+
+Naechste Grafikrunde ist in TEXTURE-CHECKLIST.md konkretisiert. bench.png ist ausschliesslich Auswechselbank. Noch keine Tribuenentextur vorhanden. Kochstationen brauchen getrennte Roh-/Fertig-/Verbrannt-Zustaende; bisherige Teller-/Flaschenbilder bleiben vorlaeufige UI-Bilder.

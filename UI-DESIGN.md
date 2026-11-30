@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.28
+# GUI und Containerdetails - Stand 0.29
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -39,3 +39,7 @@ Trainingsfeld nutzt die volle Buehnenbreite. Gleichmaessige Canvas-Transformatio
 ## Spieltagsabschluss 0.28
 
 Vor dem Art-Durchgang ist die funktionale Hauptgeschichte bis zum Torwart-Finale geschlossen. Kiosk und Stadion nutzen die vorhandenen eigenen Texturen. Minispiel-Hintergruende, Kraft-/Zielanzeigen und Torwartfigur werden gemeinsam ueberarbeitet. Derzeit vorhandene Spielertextur als Torwart; keine Behauptung einer fertigen Torwartanimation.
+
+## Neuaufbau der Spieltagsmechaniken 0.29
+
+Kiosk mit drei Stationen und Kundenauswahl statt zweier Halteaufgaben. Kreidewagen mit bewegungsabhaengiger Abdeckung derselben Linien, die schwach angezeigt werden. Pokalfinale mit unsichtbaren 5x3-Zonen, abwechselnden Rollen, TuS Lachendorf und unabhaengigem Bot. Torwart startet zentriert; Gegnerziele werden nicht nach dem Spielerklick veraendert. Vorhandene Figur-/Essensbilder sind weiterhin Platzhalter fuer die noch benoetigten eigenen Minispieltexturen. Keine fertige visuelle Abnahme behauptet.
