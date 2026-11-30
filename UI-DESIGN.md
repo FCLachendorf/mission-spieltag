@@ -1,4 +1,4 @@
-# GUI und Containerdetails - Stand 0.29
+# GUI und Containerdetails - Stand 0.30
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.
 
@@ -43,3 +43,7 @@ Vor dem Art-Durchgang ist die funktionale Hauptgeschichte bis zum Torwart-Finale
 ## Neuaufbau der Spieltagsmechaniken 0.29
 
 Kiosk mit drei Stationen und Kundenauswahl statt zweier Halteaufgaben. Kreidewagen mit bewegungsabhaengiger Abdeckung derselben Linien, die schwach angezeigt werden. Pokalfinale mit unsichtbaren 5x3-Zonen, abwechselnden Rollen, TuS Lachendorf und unabhaengigem Bot. Torwart startet zentriert; Gegnerziele werden nicht nach dem Spielerklick veraendert. Vorhandene Figur-/Essensbilder sind weiterhin Platzhalter fuer die noch benoetigten eigenen Minispieltexturen. Keine fertige visuelle Abnahme behauptet.
+
+## Kiosk-Szene 0.30
+
+Alle Scene-Hotspots beziehen sich auf die unveraenderte Zeichenflaeche 320x180. Die Overlays nutzen denselben Rahmen in 16:9. Kundenkarten liegen im schwarzen Fenster; Bierkuehlung links, Tellerablage links vom Grill, Rueckgabeflaschen daneben, volle/leere Kiste unten, Muelleimer unten links. Maus/Touch haben dieselben Koordinaten; Tastaturaktivierung der Hotspots ist ebenfalls moeglich. Menue-Vorschau hat eigene Rundendaten ohne Aufgabenbelohnung.

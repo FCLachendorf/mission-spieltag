@@ -1,3 +1,13 @@
+## Test 0.30 - eigener Kiosk-Innenraum
+
+Eigene 320x180-Szene mit deckungsgleichen Lebensmittel-Overlays, ohne einzelne Maschinenbilder neu zu positionieren. Grill-/Fritteusen-Overlays und verbrannte Varianten liegen ueber dem gesamten Originalhintergrund. Hintergrund mit offenem Muelleimer beim Ziehen zur Entsorgung. Eigene Teller fuer Wurst, Pommes und gemischte Bestellung. Neue Aussenvarianten des Kiosks ebenfalls aktualisiert.
+
+Bedienung durch Ziehen oder Aufnehmen und Ziel antippen: volle Flasche aus gruener Kiste, in den Kuehlschrank stellen, Kuehlfortschritt abwarten, cup_full_cold ausgeben. Leere Flaschen kommen an die Rueckgabestelle und werden in die leere Kiste zurueckgestellt. Essen am Geraet zubereiten/abholen, links neben dem Grill auf dem Teller zusammenstellen, erst den passenden Teller zum Kunden bringen. Verbranntes Essen muss aufgenommen und im Muelleimer entsorgt werden. Falsche Ablagen und Bestellungen verbrauchen nichts. Ein Gegenstand gleichzeitig in der Hand.
+
+Menue: Kiosk ausprobieren oeffnet die Szene auch vor dem Aufbau. Test- und echte Spieltagsrunde sind getrennt; Vorschau erfuellt keine Aufgaben und ueberschreibt keine pausierte echte Runde. Erfolgreiche echte Schichten bleiben wie bisher gespeichert.
+
+Geprueft: passende Original-/Overlay-Zeichenflaechen, Bildregistrierung als statische Komposition; Bierkuehlung und Leergutbilanz, Tellerrezepte, falsche Abgaben, Entsorgung, Pointer-Zuordnung, Ziehen/Tippen/Abbruch, pausierte Runden und isolierte Vorschau. Zehn Bestellungen ueber den vollstaendigen neuen Ablauf automatisiert erreichbar. Alle bisherigen Spielablauf-, Heft-, Kreide- und Pokaltests bestehen. Kein echter visueller Browser-/Handytest durchgefuehrt.
+
 ## Test 0.29 - neue Spielmechaniken, noch kein fertiger Grafikstand
 
 Kiosk: echte Bedienrunde mit 180 Sekunden, Ziel zehn vollstaendig bediente Kunden. Drei Stationen (Bratwurst, Pommes, Bier) mit Zubereitungs-/Kuehlzeit, Abholen, Vorrat, individuellen Bestellungen und Geduld. Essen kann verbrennen und muss entsorgt werden. Pause stoppt die Runde; abgeschlossene Schicht wird gespeichert. Die alten zwei Bestueckungs-Halteaktionen sind ersetzt.

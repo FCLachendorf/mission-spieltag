@@ -1,3 +1,11 @@
+## Kiosk-Update 0.30
+
+Der eigene gesamte Innenraum und alle bisher hochgeladenen Prozess-/Teller-/Flaschenbilder sind integriert. Separate Grill-, Fritteusen- und Kuehlschrankbilder aus der urspruenglichen Liste werden fuer diesen Ansatz nicht mehr benoetigt. Die Geraete sind Teil des 320x180-Hintergrunds. Die Lebensmittel-Overlays bleiben ebenfalls 320x180 und behalten ihre Originalposition.
+
+Aktuelle Kiosk-Dateien: kiosk_inside.png, kiosk_inside_trash.png, kiosk_sausage.png, kiosk_sausage_overcooked.png, kiosk_fries.png, kiosk_fries_overcooked.png, cup_full.png, cup_full_cold.png, cup_empty.png, sausage_plate.png, fries_plate.png und sausage_fries_plate.png unter minigames/kiosk/. Diese Namen sind unterstuetzt, kein Umbenennen notwendig.
+
+Weitere Kiosk-Art ist fuer diesen Test nicht erforderlich. Roh-/Zwischenzustaende oder Kundenbilder koennen nach dem Bedienungstest folgen. Die aeltere Liste darunter beschreibt die vorherige Planung.
+
 # Grafikbedarf fuer die neue Spielmechanik
 
 Nicht alles auf einmal zeichnen: zuerst Wagen und Torrueckseite, danach Torwart und Kiosk. Alle PNGs transparent, gleicher Stil und Blickwinkel wie die vorhandenen Assets. Vorhandene fertige Bilder bleiben nutzbar.

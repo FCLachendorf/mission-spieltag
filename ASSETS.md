@@ -118,3 +118,7 @@ Eigene Torwartfigur und einheitliche Minispiel-Oberflaechen folgen nach dem voll
 ## Ergaenzung 0.29
 
 Naechste Grafikrunde ist in TEXTURE-CHECKLIST.md konkretisiert. bench.png ist ausschliesslich Auswechselbank. Noch keine Tribuenentextur vorhanden. Kochstationen brauchen getrennte Roh-/Fertig-/Verbrannt-Zustaende; bisherige Teller-/Flaschenbilder bleiben vorlaeufige UI-Bilder.
+
+## Eingebaut in 0.30
+
+minigames/kiosk/: kiosk_inside.png, kiosk_inside_trash.png, kiosk_sausage.png, kiosk_sausage_overcooked.png, kiosk_fries.png, kiosk_fries_overcooked.png (alle 320x180); cup_full.png, cup_full_cold.png, cup_empty.png (32x96); sausage_plate.png, fries_plate.png, sausage_fries_plate.png (96x64). Kisten bleiben props/deposit_crate_green_filled.png und deposit_crate_green.png. Aktualisierte buildings/kiosk_worn.png und kiosk_restored.png (204x156) uebernommen.
