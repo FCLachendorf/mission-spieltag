@@ -1,3 +1,15 @@
+## Test 0.37 - Drei-Spuren-Training, Pierre und kurze Wege
+
+Dribbeln als laengere Drei-Spuren-Runde: 27 Hindernisreihen mit Aufstellfiguren, Stangen und Huetchen; immer mindestens eine freie Spur. Vorwaertsbewegung beschleunigt moderat; eine fehlerfreie Runde dauert im Test ca. 40,2 Sekunden. Spurwechsel per horizontalem Wischen, Antippen einer Spur, A/D, Pfeiltasten oder den Bildschirmtasten. Spieler und Ball laufen Richtung Tor, Hindernisse naehern sich perspektivisch. Bei einer Kollision wird nur der aktuelle kurze Abschnitt wiederholt. Nach Ankunft folgen beliebig viele Torschuesse bis drei Treffer erreicht sind. Alte Trainingsfortschritte bleiben erhalten; bereits abgeschlossene Runden koennen ueber Parcours wiederholen erneut getestet werden.
+
+Auf ausdruecklichen Wunsch bleiben die drei Schussphasen erhalten: X stoppen, Y stoppen, dann 1,5 Sekunden den gruenen Kraftbereich verfolgen. Pixelanzeigen markieren die gueltige Toroeffnung. Eigene vorhandene Gras-/Schneetexturen und eine gemeinsame bildschirmfuellende Fussballoberflaeche ersetzen die unterschiedlichen vereinfachten Hintergruende. football-scene.css verwendet kompakte Kopf-/Fussleisten und passende Touchflaechen. Die verdeckte Welt bleibt waehrenddessen pausiert; Texturmuster werden wiederverwendet.
+
+Toransichten goal_large_front/back integriert; am Hauptplatz stehen unterschiedliche Vorder-/Rueckansichten an den beiden Enden. Pierre liegt unveraendert unter characters/penalty/fc/ mit zwei Stand- und vier Paradenbildern. Unterschiedliche Zeichenflaechen und Seitenverhaeltnisse werden ueber Pose-Metadaten ausgeglichen. Der Heimkeeper nutzt Pierre, fuer den gegnerischen Keeper bleibt die bisherige Platzhalterfigur. Pierre wartet vor dem gegnerischen Schuss mittig. Das Datenmodell laesst weitere FCL-Spieler zu. Keine Zuschauertextur erforderlich; die alten vervielfachten Platzhalter-Zuschauer entfallen vorerst.
+
+Schaufel direkt links am Container (510/322), Aufnahme, Ablage und Hinweise angepasst; kein zweites Schaufelbild im Innenraum. Garage um 13 Prozent verkleinert (334,08 x 167,04 statt 384 x 192), unten mittig verankert und mit passender Kollisionsflaeche.
+
+Pruefung: ca. 40 Sekunden Kursdauer, alle Spuren/Hindernisse loesbar, Abschnittswiederholung, Touch-Besitz und Wischsteuerung, X-/Y-Stopps und Kraftkontrolle, beide Toransichten, alle Pierre-Posen ohne Verzerrung, Heim-/Gastrolle, neue Garage-/Schaufelpositionen und bestehende Regressionen. Chrome mit nativen Tastatur-/Touch-Eingaben bei 1280x720, 844x390, 640x360 und 1933x938; Runner-, Ziel-, Kraft-, Pierre- und Hof-Screenshots kontrolliert. Kein physischer Handytest. Acht neue PNGs integriert; keine Autorendateien geloescht. Versionsparameter 37.
+
 ## Test 0.36 - Zaeune entfernt und Tribuene vollstaendig gesperrt
 
 Zaeune komplett aus der Laufzeit entfernt: keine Bildladeeintraege, keine Zeichenobjekte, keine Planung/Caches und keine Zaunkollision. Die aeusseren Kartengrenzen und Bereichsuebergaenge bleiben erhalten. Die Boden-Zwischenspeicherung aus 0.35 bleibt aktiv.

@@ -1,3 +1,7 @@
+## Stand 0.37 - Gemeinsame Fussballoberflaeche
+
+football-scene.css gibt Dribbeln, Trainingstorschuss und Finale eine gemeinsame volle Buehne mit kompakten Pixelanzeigen. Zielphasen bleiben X, Y und gruener Kraftbereich. Nicht eingefuehrt: direktes Zielen im Tor; Nutzer hat die bisherigen Stopps ausdruecklich gewaehlt. Hintergrund nutzt vorhandene eigene Gras-/Schneebilder. Drei sichtbare Laufspuren, perspektivische Hindernisse, Spielfigur von hinten mit Ball und Tor am Ende. Pierre nur als Heimkeeper, Gegenpart weiterhin Platzhalter bis weitere Spieler folgen. Keine neue Zuschauertextur angefordert.
+
 # GUI und Containerdetails - Stand 0.32
 
 Aktuell: Sticker-Zoom auf Wunsch entfernt. Eigene Seitentextur mit Titeln in der oberen schwarzen Box. Vorladen aller Heftdateien beim Betreten; Seitenwechsel erst nach fertigem Laden und Decoding. Die neue U-Bank steht hinten rechts, Tisch und Wandfundstueck sind eingebaut. Geisterhinweise nach vier Sekunden ohne Eingabe zeigen nur die Bedienung, ohne Fortschritt zu erzeugen. Die folgenden aelteren Abschnitte dokumentieren vorherige Versionen.

@@ -1,3 +1,11 @@
+## Stand 0.37 - Neue Fussballgrafiken eingebaut
+
+- Erhalten: props/goal_large_front.png und props/goal_large_back.png.
+- Erhalten: characters/penalty/fc/pierre_idle_1.png, pierre_idle_2.png, pierre_dive_left.png, pierre_dive_right.png, pierre_save_high.png und pierre_save_low.png. Dateinamen und Zeichenflaechen bleiben unveraendert.
+- Pierre ist der FCL-Heimkeeper. Weitere Spieler koennen spaeter unter derselben Struktur folgen.
+- Die Zuschauer werden auf Wunsch erst nach Fertigstellung des Minispiels bearbeitet. Aktuell keine neue Pflichtgrafik.
+- Prioritaet ist der praktische Test der langen Drei-Spuren-Runde und der bestehenden X-/Y-/Kraftfolge. Kiosk bleibt unveraendert.
+
 ## Erhalten und eingebaut in 0.32
 
 Wurst-Zweierpackung, Pommesbeutel, einzelne fertige Wurst/Pommes, leere Papierschale, sechs Leergut-Kistenvarianten, Fensterlandschaft sowie je vier Dampf-/Rauchbilder sind eingebaut. Die vorhandenen Dateinamen werden verwendet; nichts umbenennen oder nochmals zeichnen. Alle 151 Quell-PNGs wurden auf Aktualisierungen geprueft.
