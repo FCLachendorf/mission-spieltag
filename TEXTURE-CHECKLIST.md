@@ -1,3 +1,12 @@
+## Stand 0.38 - Boden- und Schneerandpaket eingebaut
+
+- Erhalten: tiles/paving_01.png, container_floor_storage.png, container_floor_meeting.png (je 32x32), container_wall.png (32x64).
+- Erhalten: snow_border_top/bottom/left/right.png und snow_border_tl/tr/bl/br_corner.png (je 32x32).
+- grass-worn.png ist fuer abgenutzte Trainingsstellen integriert; snow.png aktualisiert.
+- Alle Dateinamen bleiben unveraendert. t/b/l/r stehen fuer top/bottom/left/right.
+- Fuer diesen Stand keine weiteren Pflichtgrafiken. Zuerst Vorplatz, Platzkanten und Innenraum im Handytest beurteilen.
+- Innenecken sind in diesem Paket nicht enthalten. Die vorhandenen Aussenkanten reichen fuer die rechteckigen Flaechen; Wege bleiben an ihren Anschluessen offen. Fuer spaetere stark verwinkelte Bodenformen koennen vier Innenecken folgen.
+
 ## Stand 0.37 - Neue Fussballgrafiken eingebaut
 
 - Erhalten: props/goal_large_front.png und props/goal_large_back.png.

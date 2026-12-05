@@ -1,3 +1,13 @@
+## Test 0.38 - Eigene Bodenflaechen und Schnee-Uebergaenge
+
+Containerhof mit zusammenhaengendem Pflaster und Wegen zu Training und Spieltag. Trainingsrasen mit festen abgenutzten Stellen. Hauptplatz nach Einschalten der Heizung mit Rasenrand ausserhalb der Kreidelinien sowie befestigten Bereichen an Kiosk, Auswechselbank und Tribuene. Die vorhandenen acht 32x32-Schneerandbilder werden anhand der Nachbarfelder ausgewaehlt; an verbundenen Wegen bleibt der Zugang offen. Die aeussere Transparenz der Schneekontur zeigt den Schneegrund, die innere Transparenz den Boden. So bleiben an den runden Ecken keine eckigen Pflaster- oder Grasreste stehen. Dateinamen mit tl/tr/bl/br werden unveraendert verwendet.
+
+Innenraum: eigener Boden fuer Material/Pfand und Treffpunkt sowie container_wall.png. Die obere Wand endet an der bisherigen begehbaren Bodenlinie. Durchgang, Ausgaenge und die bestehenden Kollisionsflaechen von Bank, Tisch und Regalen bleiben erhalten. Die Minimap verwendet dieselben Aussengrundrisse und unterscheidet die beiden Innenboeden.
+
+13 neue oder aktualisierte PNG-Dateien aus dem tiles-Ordner uebernommen, einschliesslich des verbesserten snow.png. Rohgrafiken bleiben unveraendert. Aussengelaende und Innenboden werden zwischengespeichert: ein wiederverwendeter Welt-Canvas, ein Innenraum-Canvas und kleine 32x32-Randkombinationen. Keine erneute Pixelanalyse oder komplette Tile-Zeichnung waehrend normaler Laufbilder. Keine Zaeune.
+
+Pruefung: bestehende Regressionen fuer Laufwege, Gebaeude-/Moebelkollisionen, Spielfortschritt und Minispiele; offene Weganschluesse, gefrorener Platz vor der Heizung, Cache-Wiederverwendung und unterschiedliche Innenraumtexturen. Chrome-Sichtpruefung in Desktop- und Handy-Querformat; Pixelpruefung der runden Ecken und der freien Kreidelinien. Kein Test auf einem physischen Handy.
+
 ## Test 0.37 - Drei-Spuren-Training, Pierre und kurze Wege
 
 Dribbeln als laengere Drei-Spuren-Runde: 27 Hindernisreihen mit Aufstellfiguren, Stangen und Huetchen; immer mindestens eine freie Spur. Vorwaertsbewegung beschleunigt moderat; eine fehlerfreie Runde dauert im Test ca. 40,2 Sekunden. Spurwechsel per horizontalem Wischen, Antippen einer Spur, A/D, Pfeiltasten oder den Bildschirmtasten. Spieler und Ball laufen Richtung Tor, Hindernisse naehern sich perspektivisch. Bei einer Kollision wird nur der aktuelle kurze Abschnitt wiederholt. Nach Ankunft folgen beliebig viele Torschuesse bis drei Treffer erreicht sind. Alte Trainingsfortschritte bleiben erhalten; bereits abgeschlossene Runden koennen ueber Parcours wiederholen erneut getestet werden.
