@@ -1,3 +1,13 @@
+## Test 0.39 - Innenecken, feinere Pflasterung und Gebaeudeanschluesse
+
+Alle zwoelf Schneerand-PNGs aus der Quelle aktualisiert: acht ueberarbeitete Aussenraender/-ecken mit erhaltener Teiltransparenz und vier neue Innenecken. Innenecken erscheinen, wenn nur das diagonale Nachbarfeld Schnee enthaelt; die beiden direkten Nachbarn bleiben als offene Bodenverbindung erhalten. Die gelieferten i-Eckbilder tragen den Schneebogen in der dem Bodenecknamen gegenueberliegenden Bildecke und werden entsprechend zugeordnet. Keine Bilddateien veraendert.
+
+Pflastermuster auf 24 statt 32 Weltpixel verkleinert (25 Prozent). Das 32er-Kartenraster bleibt bestehen; auch die Randbilder behalten ihre Groesse. Eine kleine wiederholbare Pflasterflaeche und phasenabhaengige Randkombinationen halten das Muster ueber alle Tilegrenzen durchgaengig. Der Containerhof reicht nun ab y224 statt y288 unter beide Gebaeude. Dadurch endet kein oberer Schneerand mehr an der sichtbaren Gebaeudefront. Schneehaeufen vor den Tueren bleiben als eigene Aufgaben bestehen.
+
+Trainingsstangen und transportiertes Stangenbuendel etwa 20 Prozent groesser, auch die Stangen im Dribbelspiel. Ihre Bodenanker und die bestehende Steuerung bleiben erhalten.
+
+Pruefung: Regressionen fuer Laufwege, Kollisionen, Spielfortschritt und Minispiele bestanden. Alle vier Inneneck-Zuordnungen und der Bodenanker der groesseren Stange geprueft. Chrome in Desktop- und Handy-Querformat: durchgehendes 24er-Pflaster pixelweise geprueft; Pflaster unter den Fundamenten, schneefreie Kreidelinien und Boden-Caches ohne Neuaufbau in 120 aufeinanderfolgenden Bildern geprueft. Kein physischer Handytest.
+
 ## Test 0.38 - Eigene Bodenflaechen und Schnee-Uebergaenge
 
 Containerhof mit zusammenhaengendem Pflaster und Wegen zu Training und Spieltag. Trainingsrasen mit festen abgenutzten Stellen. Hauptplatz nach Einschalten der Heizung mit Rasenrand ausserhalb der Kreidelinien sowie befestigten Bereichen an Kiosk, Auswechselbank und Tribuene. Die vorhandenen acht 32x32-Schneerandbilder werden anhand der Nachbarfelder ausgewaehlt; an verbundenen Wegen bleibt der Zugang offen. Die aeussere Transparenz der Schneekontur zeigt den Schneegrund, die innere Transparenz den Boden. So bleiben an den runden Ecken keine eckigen Pflaster- oder Grasreste stehen. Dateinamen mit tl/tr/bl/br werden unveraendert verwendet.

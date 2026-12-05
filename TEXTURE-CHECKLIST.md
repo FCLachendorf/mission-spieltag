@@ -1,3 +1,11 @@
+## Stand 0.39 - Alle Schnee-Innenecken erhalten
+
+- Alle zwoelf border-Dateien aus tiles aktualisiert; ihre Transparenz wird beibehalten.
+- Neu integriert: snow_border_itl_corner.png, snow_border_itr_corner.png, snow_border_ibl_corner.png und snow_border_ibr_corner.png (je 32x32).
+- Pflastergrafik unveraendert, im Spiel mit 24x24 statt 32x32 dargestellt.
+- Vorhandene Stangenbilder im Spiel ca. 20 Prozent groesser dargestellt; kein neues Zeichnen noetig.
+- Fuer diesen Stand keine weiteren Pflichtgrafiken.
+
 ## Stand 0.38 - Boden- und Schneerandpaket eingebaut
 
 - Erhalten: tiles/paving_01.png, container_floor_storage.png, container_floor_meeting.png (je 32x32), container_wall.png (32x64).
