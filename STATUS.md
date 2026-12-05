@@ -1,3 +1,13 @@
+## Test 0.40 - Seitliche Auswechselbank und mehr Wandtiefe
+
+Neue props/bench_side.png am westlichen Spielfeldrand eingebaut, ohne Spiegelung oeffnet die Bank nach Osten zum Platz. Zeichenflaeche 96x128 wird unverzerrt als 72x96 dargestellt. Kollision folgt dem unteren Sitz-/Bodenbereich, die transparente Umgebung und der Durchgang Richtung Spielfeld bleiben offen. Die Bank bleibt an den Stadionausbau gekoppelt. Ein befestigter Stellbereich verbindet ihre Bodenflaeche mit dem seitlichen Zugangsweg. props/bench_front.png liegt fuer spaetere andere Perspektiven bereit, wird hier nicht zusaetzlich geladen.
+
+Alle 17 neuen/veraenderten Quell-PNGs uebernommen: beide Bankansichten, drei Schneehaeufen und zwoelf Schneerandbilder. Versionierte URLs laden den neuen Stand. Die vorhandenen Schnee-Kollisionsflaechen und Aufgaben bleiben erhalten.
+
+Die vorhandene Innenwand erhaelt im statischen Bodencache eine obere Abdeckung, Sockelkanten, dunklere Seitenflaechen und abgestufte pixelige Kontaktschatten. Der Durchgang in der Zwischenwand und beide Ausgaenge bleiben frei; Moebel und Laufwege bleiben an ihren vorhandenen Positionen. Das ist die erste Raeumlichkeitskorrektur, keine fertige neue Wandgrafik. Das konkrete Sechs-Dateien-Paket fuer neue Wandteile und endgueltige Pflasterabschluesse steht am Anfang von TEXTURE-CHECKLIST.md. Drei neutrale Pflasterkanten-Grundmotive werden in die vier Richtungen gedreht; keine zwoelf Einzelzeichnungen erforderlich.
+
+Pruefung: bestehende Regressionen einschliesslich Wegsuche, Moebelkollisionen, Kiosk, Training, Pokalfinale und Spielstand-Wiederherstellung bestanden. Seitenverhaeltnis, Boden-Fussabdruck, freier Platzdurchgang und Texturauswahl der Bank geprueft. Sichttest in Chrome fuer Desktop und Handy-Querformat; statische Boden-/Wandflaechen bleiben zwischengespeichert. Kein physischer Handytest.
+
 ## Test 0.39 - Innenecken, feinere Pflasterung und Gebaeudeanschluesse
 
 Alle zwoelf Schneerand-PNGs aus der Quelle aktualisiert: acht ueberarbeitete Aussenraender/-ecken mit erhaltener Teiltransparenz und vier neue Innenecken. Innenecken erscheinen, wenn nur das diagonale Nachbarfeld Schnee enthaelt; die beiden direkten Nachbarn bleiben als offene Bodenverbindung erhalten. Die gelieferten i-Eckbilder tragen den Schneebogen in der dem Bodenecknamen gegenueberliegenden Bildecke und werden entsprechend zugeordnet. Keine Bilddateien veraendert.

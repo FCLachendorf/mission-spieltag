@@ -1,3 +1,20 @@
+## Stand 0.40 - Naechstes Zeichenpaket: Wandtiefe und Pflasterabschluss
+
+Die neuen Bankansichten und alle 17 geaenderten/neuen PNGs sind uebernommen. Die Seitenbank steht links am Hauptplatz mit der Oeffnung zum Rasen. Der Container hat zunaechst eine sichtbare Wandoberkante, unterschiedliche Seitenhelligkeit, Sockelkante und schmale pixelige Bodenschatten. Fuer den endgueltigen Abschluss brauchen wir folgende sechs Dateien unter assets/tiles/:
+
+| Datei | Zeichenflaeche | Motiv und Ausrichtung |
+| --- | --- | --- |
+| container_wall.png | 32 x 64 | Vorhandene Rueckwand ueberarbeiten: oben 8 px sichtbare Oberkante, darunter 48 px helle Containerpaneele, unten 8 px dunklere Sockelleiste. Links/rechts nahtlos wiederholbar. Keine fest eingezeichneten Moebel oder Bodenschatten. |
+| container_wall_side.png | 16 x 32 | Seitenwand als schmaler Wandsteg, vertikal wiederholbar. Leicht sichtbare Wanddicke; wird fuer rechts gespiegelt und passend abgedunkelt. |
+| container_wall_corner.png | 32 x 64 | Hintere linke Verbindung zwischen Rueckwand und Seitensteg. Gleiche Hoehen wie container_wall.png; fuer rechts gespiegelt. |
+| paving_border_top.png | 32 x 32 | Gerade obere Pflasterkante, Pflasterseite unten. Nur 4-6 px breite Abschluss-/Bordsteinkante zeichnen; Umfeld und Innenflaeche transparent. |
+| paving_border_tl_corner.png | 32 x 32 | Passende aeussere Ecke oben links, Pflaster auf der unteren/rechten Seite. |
+| paving_border_itl_corner.png | 32 x 32 | Passende innere Ecke in derselben Ausrichtung wie snow_border_itl_corner.png. |
+
+Die drei Pflastermotive werden im Spiel gedreht, sodass du keine zwoelf Einzelvarianten zeichnen musst. Dafuer neutrale Beleuchtung verwenden; gerichtete Bodenschatten kommen im Spiel dazu. Kein Schnee, Rasen oder Weg fest in die Pflasterkante zeichnen. Es sind transparente Auflagen, keine gefuellten Bodentiles. Das eigentliche Pflaster bleibt mit 24 Weltpixeln kleiner als das 32er-Kartenraster; Abschlusskanten bleiben im 32er-Raster, damit sie an Ecken und Weganschluessen passen. Der Abschluss ist flach/begehbar und erzeugt keine neuen Barrieren.
+
+Danach: Terrainanbindungen im Handytest abnehmen, dann den laengeren Trainingsparcours und den Schussbereich mit demselben Boden-/Randstil fertig gestalten. Die bestehende X-/Y-/Kraftfolge bleibt erhalten. Aktuell keine weiteren Trainingsgrafiken zeichnen, bevor diese Bodenbausteine im Spiel geprueft sind.
+
 ## Stand 0.39 - Alle Schnee-Innenecken erhalten
 
 - Alle zwoelf border-Dateien aus tiles aktualisiert; ihre Transparenz wird beibehalten.
