@@ -1,3 +1,9 @@
+## Veroeffentlichung 0.44
+
+Die bisher als Entwurf vorbereiteten Container- und Sortierspielaenderungen werden auf GitHub Pages veroeffentlicht. Computertextur (64x48), Kuehlschrank und Heizung unveraendert aus dem freigegebenen Desktop-Quellordner uebernommen. Der Computer sitzt mit gleicher Zeichenbreite auf dem Kuehlschrank und teilt dessen Verdeckungstiefe. Syntax- und Sortierlogiktests nach Integration bestanden. Ein vollstaendiger Browser-Sichttest steht weiter aus.
+
+Arbeitsweise: Der Nutzer hat ausdruecklich autorisiert, neue Versionen kuenftig direkt fuer den Browsertest auf GitHub Pages zu veroeffentlichen. Texturen weiterhin aus C:\Users\strik\Desktop\1x\Advent 2026 FC Lachendorf\4. Advent - Minispiel Browser lesen.
+
 ## Test 0.44 - Container-Anordnung und begrenztes Sortierpuzzle
 
 Entwurf auf Basis 0.43: Regale, Sitzbank und Wandsouvenir hoeher angeordnet; hintere Wand bis y45 erhoeht, Bodenanschluss unveraendert. Heizung in beiden Abmessungen halbiert, Kuehlschrank um 25 Prozent verkleinert, Fenster hoeher. Dekostapel links neben der Bank; Schatten und Kollisionskoordinaten verwenden dieselben Layoutdaten.
