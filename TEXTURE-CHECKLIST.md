@@ -1,3 +1,15 @@
+## Stand 0.41 - Gelieferte Randsteine vollstaendig integriert
+
+- Erhalten und verwendet: paving_border_top.png, paving_border_bottom.png, paving_border_left.png, paving_border_right.png.
+- Erhalten und verwendet: paving_border_topleft.png, paving_border_topright.png, paving_border_bottomleft.png, paving_border_bottomright.png.
+- Innenecken verwenden das jeweils diagonal gegenueberliegende Eckbild. Keine weiteren i-Eckbilder und keine Umbenennung erforderlich.
+- Aktualisiert: paving_01.png, container_floor_meeting.png und props/bench_side.png.
+- Die bestehende container_wall.png reicht fuer den aktuellen Innenraum mit schmalen Seitenstegen und niedriger Vorderkante. Die spaeter im Verlauf konkretisierte Acht-Teile-Wand ist eine moegliche eigene grafische Verfeinerung, kein Pflichtpaket fuer diesen Stand.
+- Objekt-Schatten und der echte Dekokisten-Stapel werden aus den vorhandenen Grafiken dargestellt. Dafuer keine neuen Texturen notwendig.
+- Naechster Schritt: die konkreten neuen Minispielentwuerfe und das zusaetzliche Container-Feature beschreiben, bevor weitere Grafiken angefordert werden.
+
+Die folgenden Zeichenanfragen dokumentieren vorherige Planungsstaende. Die oben als vorhanden/in Arbeit genannten Teile bitte nicht nochmals zeichnen.
+
 ## Stand 0.40 - Naechstes Zeichenpaket: Wandtiefe und Pflasterabschluss
 
 Die neuen Bankansichten und alle 17 geaenderten/neuen PNGs sind uebernommen. Die Seitenbank steht links am Hauptplatz mit der Oeffnung zum Rasen. Der Container hat zunaechst eine sichtbare Wandoberkante, unterschiedliche Seitenhelligkeit, Sockelkante und schmale pixelige Bodenschatten. Fuer den endgueltigen Abschluss brauchen wir folgende sechs Dateien unter assets/tiles/:

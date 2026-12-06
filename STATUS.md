@@ -1,3 +1,19 @@
+## Test 0.41 - Eigene Randsteine, handlicher Innenraum und Dekostapel
+
+Alle acht gelieferten paving_border-Dateien unveraendert eingebaut: top/bottom/left/right sowie topleft/topright/bottomleft/bottomright. Die 3x3-Eckstuecke verbinden die geraden 3-Pixel-Raender. Fuer Innenecken wird das jeweils gegenueberliegende Bild verwendet (tl->br, tr->bl, br->tl, bl->tr); dessen sichtbarer 3x3-Ausschnitt wird am richtigen inneren Verbindungspunkt platziert. An Pflasterflaechen ersetzt der eigene Steinabschluss die bisherige Schneeumrandung. Schneegrund bleibt aussen, Schneeumrandungen bleiben an Rasen und unbefestigten Wegen. Der Weg zwischen Kiosk und Auswechselbank ist zusammenhaengend gepflastert. Alle Abschlusskanten sind begehbare Grafik und erzeugen keine zusaetzlichen Barrieren.
+
+11 neue/veraenderte PNGs uebernommen: acht Randsteine sowie aktualisierte paving_01.png, container_floor_meeting.png und bench_side.png. Namen und Zeichenflaechen bleiben erhalten. Die Figur im Container verwendet jetzt Faktor 1,08 gegenueber draussen. Fussanker und Bodenschatten folgen der neuen Groesse.
+
+Die vorhandene container_wall.png wird als hohe Rueckwand, schmale gedrehte Seitenabdeckung und niedrige Vorderkante verwendet. Ecken und Sockel schliessen durchgaengig an. Partition und beide Ausgaenge bleiben frei. Neue separat gezeichnete Wandteile liegen noch nicht vor und werden fuer diesen Stand nicht vorausgesetzt.
+
+Kleine pixelige Schlagschatten an Sitzbank, Tisch, Regalen, Bodenitems, Pfandkisten, Dekokisten und Wandsouvenir. Transparente Objekt-Silhouetten werden einmal eingefaerbt und wiederverwendet; feste Moebelschatten sind Bestandteil des Innenboden-Caches. Keine Schatten auf getragenen Gegenstaenden und keine neuen Canvas-Filter pro Bild.
+
+Die drei Dekokisten stehen als Stapel neben der Sitzecke bei 492/286. Alle teilen denselben Boden-Fussabdruck und dieselbe Verdeckungstiefe; die Bilder werden von unten nach oben mit 11 Pixeln Hoehenversatz gezeichnet. Nur die oberste verbleibende Kiste ist als Aktion verfuegbar. Auch ein alter oder manipuliert uebergebener unterer Aktionsindex wird abgewiesen. Zuruecklegen baut den Stapel wieder auf; gelieferte IDs bleiben erhalten. Jede Kiste darf weiterhin an jeden freien Aussenplatz. Bestehende Spielstaende mit beliebiger Lieferreihenfolge oder bereits getragener Kiste bleiben kompatibel.
+
+Pruefung: Regressionen fuer Laufwege, Kollisionen, Spielfortschritt und Minispiele bestanden. Alle vier ueberkreuzten Innen-Eckausschnitte sowie die vollstaendigen Aussenraender geprueft. 1,08-Figurmass mit gleichem Fussanker, Sperre unterer Kisten, Zuruecklegen, Kisten-/Schatten-Caches und freie Aussenplatzwahl geprueft. Chrome auf Desktop und im Handy-Querformat: Pixelpruefung der Randanschluesse, 24-Pixel-Pflasterphase und schneefreier Kreidelinien; native Touch-Halteaktionen fuer alle drei Kisten und freie Ablage in den Slots 2/0/1 erfolgreich. 120 normale Bilder ohne erneuten Aufbau der Boden-/Wandflaechen. Kein physischer Handytest.
+
+Die vom Nutzer neu entworfenen Container-Minispiele und das neue Feature werden nach deren konkreter Beschreibung umgesetzt; sie sind nicht Teil dieses Grafik-/Stapelupdates.
+
 ## Test 0.40 - Seitliche Auswechselbank und mehr Wandtiefe
 
 Neue props/bench_side.png am westlichen Spielfeldrand eingebaut, ohne Spiegelung oeffnet die Bank nach Osten zum Platz. Zeichenflaeche 96x128 wird unverzerrt als 72x96 dargestellt. Kollision folgt dem unteren Sitz-/Bodenbereich, die transparente Umgebung und der Durchgang Richtung Spielfeld bleiben offen. Die Bank bleibt an den Stadionausbau gekoppelt. Ein befestigter Stellbereich verbindet ihre Bodenflaeche mit dem seitlichen Zugangsweg. props/bench_front.png liegt fuer spaetere andere Perspektiven bereit, wird hier nicht zusaetzlich geladen.
