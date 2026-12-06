@@ -1,3 +1,15 @@
+## Test 0.44 - Container-Anordnung und begrenztes Sortierpuzzle
+
+Entwurf auf Basis 0.43: Regale, Sitzbank und Wandsouvenir hoeher angeordnet; hintere Wand bis y45 erhoeht, Bodenanschluss unveraendert. Heizung in beiden Abmessungen halbiert, Kuehlschrank um 25 Prozent verkleinert, Fenster hoeher. Dekostapel links neben der Bank; Schatten und Kollisionskoordinaten verwenden dieselben Layoutdaten.
+
+Ein gemeinsamer Sortierpunkt vor den Regalen. Drei Regale mit je fuenf Dreierfaechern, weiterhin 30 Gegenstaende / zehn aufloesbare Dreiergruppen. Fuenf leere Pufferfaecher. Eigene CSS-Regalboeden entsprechen allen fuenf Ebenen. Ziehbild uebernimmt die gemessenen Abmessungen des angezeigten Gegenstands; das Ursprungsbild ist beim Ziehen verborgen. Aufgeloeste Faecher zeigen einen kurzen Haken/Lichtimpuls. Das Zugbudget entspricht einer berechneten gueltigen Loesung plus zehn Reservezügen. Nach Verbrauch sind weitere Zuege gesperrt; Rueckgaengig und Neustart bleiben moeglich. Gespeicherte 0.43-Runden werden um leere Faecher erweitert. Budget und verbleibende Zuege bleiben gespeichert.
+
+Explizit gewuenschtes Ruckeln beim Nagelziehen wird auch bei systemweit reduzierter Bewegung aktiviert; die bisherige Abfrage konnte es auf dem Desktop abschalten.
+
+Pruefung: Syntaxpruefung game.js und goods-sort-ui.js; 150 deterministische Startaufstellungen mit Mengenbilanz, Loesbarkeit, ungueltigen Zuegen, Rueckgaengig und Speicherung bestanden. Weitere 150 Budget-Loesungen, Zuglimit/Erschoepfung, Speichern eines verlorenen Spiels, Rueckgaengig nach Verlust und Migration alter Runden bestanden. Kein Browser-Sichttest oder vollstaendiger Integrationstest in dieser Umgebung; daher als Entwurf bereitgestellt.
+
+Offen: Die neue separate Computertextur liegt noch nicht im Repository. Vorhanden ist nur assets/props/computer_table.png; diese wird nicht als Ersatz eingebaut. Computer-Aufstellung und finale optische Abnahme folgen mit der richtigen Datei.
+
 ## Test 0.43 - Material-Sortierpuzzle und neue Container-Einrichtung
 
 Das einzelne Aufheben und Einsortieren der sechs Gegenstaende wird durch ein eigenes Goods-Sort-artiges Regalspiel ersetzt. Vier eigene Regaltexturen bilden zwoelf Dreierfaecher. Fuenf Materialarten sind je sechsmal vorhanden; zwei Faecher beginnen leer. Drei gleiche Gegenstaende in einem Fach werden einsortiert und geben dessen Plaetze frei. Bedienung per Ziehen oder Antippen von Gegenstand und freiem Platz; Tastaturfokus/Enter bleiben moeglich. Ungueltige oder abgebrochene Zuege veraendern keine Gegenstaende. Rueckgaengig, neue Runde, manueller Hinweis und ein Hinweis nach vier Sekunden Inaktivitaet helfen ohne automatisch zu spielen. Fuer diese kurze Story-Aufgabe gibt es keinen Zeitdruck.
