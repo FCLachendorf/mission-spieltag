@@ -1,3 +1,12 @@
+## Stand 0.43 - Goods-Sort-Variante und Raum-Props eingebaut
+
+- Erhalten: tiles/container_floor_storage_1.png und container_floor_storage_2.png; feste Mischung mit der bisherigen Grundtextur. _1.png ist aktuell pixelgleich zur Grunddatei; fuer eine dritte Optik spaeter nur diese Datei aendern. _2.png unterscheidet sich an 168 Pixeln.
+- Erhalten/eingebaut: props/fridge.png, heating.png und window.png. Kuehlschrank dient als Platz fuer den spaeteren PC, die Heizung steht dazwischen unter dem Fenster.
+- computer_table.png ist uebernommen, wird auf Wunsch zugunsten des vorhandenen Kuehlschranks nicht aufgestellt.
+- Materialpuzzle nutzt vorhandene shelf_empty.png, ball.png, kit.png, cone_red.png, cone_yellow.png und box.png. Keine neuen Zeichnungen dafuer erforderlich.
+- Materialboden nochmals +22 Prozent; Treffpunktboden nochmals +15 Prozent; Treffpunktbreite -5 Prozent; Pfandkisten am Containerboden +30 Prozent.
+- Naechster Entwurf: das vom Nutzer geplante Pfand-Minispiel. Die PC-Funktion ist ein optionaler spaeterer Insider und hat keine Story-Sperre.
+
 ## Stand 0.42 - Innenraum-Masse angepasst
 
 - Materialraum schmaler und gesamter Innenraum weniger tief.
