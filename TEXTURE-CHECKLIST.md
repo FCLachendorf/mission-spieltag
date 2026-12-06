@@ -1,3 +1,11 @@
+## Stand 0.42 - Innenraum-Masse angepasst
+
+- Materialraum schmaler und gesamter Innenraum weniger tief.
+- Materialboden im Spiel +22 Prozent, Treffpunktboden +11 Prozent; Originaldateien bleiben erhalten.
+- Sitzbank -15 Prozent; Dekokisten inklusive getragener Ansicht +20 Prozent.
+- Halbtransparente Wandfortsetzung am Durchgang aus vorhandener Wandgrafik; keine weitere Textur erforderlich.
+- Fuer dieses Update keine neuen PNGs noetig. Die konkreten ueberarbeiteten Minispielentwuerfe und das neue Container-Feature sind der naechste Arbeitsschritt.
+
 ## Stand 0.41 - Gelieferte Randsteine vollstaendig integriert
 
 - Erhalten und verwendet: paving_border_top.png, paving_border_bottom.png, paving_border_left.png, paving_border_right.png.
