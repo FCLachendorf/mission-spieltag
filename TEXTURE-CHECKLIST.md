@@ -1,3 +1,9 @@
+## Stand 0.45 - Naechstes Zeichenpaket fuer das Materialspiel
+
+Die konkrete Liste mit Dateinamen, Pixelgroessen und dem Raster fuer fuenf Regalboeden steht in [SORTING-TEXTURES.md](SORTING-TEXTURES.md). Zuerst Hintergrund und ein leeres Regal zeichnen, dann die fuenf Material-Icons. Texte und Effekte werden im Spiel erzeugt. Die Grafikdateien muessen fuer den aktuellen Teststand noch nicht vorliegen.
+
+Computer, Kuehlschrank und Heizung aus dem Desktop-Quellordner sind seit 0.44 eingebaut. Die folgenden Abschnitte dokumentieren aeltere Staende.
+
 ## Stand 0.43 - Goods-Sort-Variante und Raum-Props eingebaut
 
 - Erhalten: tiles/container_floor_storage_1.png und container_floor_storage_2.png; feste Mischung mit der bisherigen Grundtextur. _1.png ist aktuell pixelgleich zur Grunddatei; fuer eine dritte Optik spaeter nur diese Datei aendern. _2.png unterscheidet sich an 168 Pixeln.

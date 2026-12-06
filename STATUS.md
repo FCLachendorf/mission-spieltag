@@ -1,3 +1,13 @@
+## Test 0.45 - Dichteres Sortierpuzzle und Container-Massstab
+
+Figur im Container gegenueber 0.44 um weitere 4 Prozent groesser (1,1232 gegenueber draussen). Beide Bodenmuster gegenueber 0.44 um 50 Prozent vergroessert; Weltmasse und Laufwege bleiben gleich. Regale, Sitzbank, Tisch mit Album, Wandsouvenir, Fenster und Dekostapel jeweils acht Weltpixel weiter nach oben. Kuehlschrank nochmals zehn Prozent kleiner; Computer gleich breit, drei Weltpixel tiefer relativ zur bisherigen Auflageformel. Schatten und Kollisionen nutzen weiterhin dieselben Layoutdaten.
+
+Neue Sortierrunden: 42 Gegenstaende auf 45 Plaetzen. Nur drei freie Einzelplaetze, in drei unterschiedlichen Faechern; kein ganzes Fach startet leer und keine fertige Dreiergruppe wird vorgegeben. Bälle/Trikots/rote und gelbe Huetchen je neun, Materialkisten sechs: insgesamt 14 Dreiergruppen. Startaufstellungen werden ueber alle Regale gemischt. Zugbudget: berechnete gueltige Loesung plus drei Reservezuege. Keine automatischen Vier-Sekunden-Hinweise mehr; Hinweis bleibt manuell verfuegbar. Unfertige alte v1-Puzzles starten beim Oeffnen mit einer neuen dichten Runde. Bereits erledigte Story-Aufgaben und ihre einmalige Belohnung bleiben erhalten; alte abgeschlossene Runden sind weiterhin lesbar.
+
+Pruefung: 1000 deterministische neue Aufstellungen mit genau drei verteilten Luecken, exakten Mengen, ohne fertige Dreiergruppe und ohne leere Faecher. Alle innerhalb ihres Budgets geloest (berechnete Loesungen 23 bis 36 Zuege; Budget 26 bis 39). Ungueltige Zuege, Undo, Save/Restore, Zugverbrauch/Verlust, Rueckgaengig nach Verlust, alte gewonnene Spielstaende sowie konstante Zufallsquellen bestanden. Syntax von game.js, goods-sort-engine.js und goods-sort-ui.js geprueft. Kein vollstaendiger Browser-Sichttest.
+
+Zeichenauftrag fuer ein einheitliches Materialspiel: SORTING-TEXTURES.md mit Hintergrund, leerem Fuenf-Ebenen-Regal, fuenf Gegenstandssprites und optionalem Auswahlrahmen. Vorhandene Grafiken bleiben bis zur Lieferung verwendbar.
+
 ## Veroeffentlichung 0.44
 
 Die bisher als Entwurf vorbereiteten Container- und Sortierspielaenderungen werden auf GitHub Pages veroeffentlicht. Computertextur (64x48), Kuehlschrank und Heizung unveraendert aus dem freigegebenen Desktop-Quellordner uebernommen. Der Computer sitzt mit gleicher Zeichenbreite auf dem Kuehlschrank und teilt dessen Verdeckungstiefe. Syntax- und Sortierlogiktests nach Integration bestanden. Ein vollstaendiger Browser-Sichttest steht weiter aus.
