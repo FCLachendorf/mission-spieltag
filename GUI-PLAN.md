@@ -1,3 +1,7 @@
+## Aktueller Schritt: GUI-Zeichenpaket
+
+Die konkrete Dateiliste mit Groessen, Randbreiten und Zeichenreihenfolge steht in [GUI-TEXTURES.md](GUI-TEXTURES.md). Elf wiederverwendbare Bauteile, vorhandener Auswahlrahmen und vorhandene Schriften. Zuerst drei stilbestimmende Dateien erstellen; darauf die Pfandspiel-Referenz aufbauen und anschliessend alle Oberflaechen vereinheitlichen. In diesem Schritt wird die bestehende Spiellogik nicht geaendert.
+
 # Gemeinsames GUI – naechster Arbeitsschritt
 
 Nach Fertigstellung des Pfandspiels soll das gesamte GUI eine verbindliche gestalterische Basis erhalten. Diese Vorgabe ist fuer Hauptspiel und kuenftige Minispiele gedacht.
