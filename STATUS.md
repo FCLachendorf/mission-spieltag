@@ -1,3 +1,17 @@
+## Test 0.59 – Pfand-Balance, einheitliche Buttons und Schlüssel auf der Bank
+
+Pfand auf 90 Sekunden, automatische Ladung 1.900 ms, 75 % Level-2-Chance, weiterhin vier Klicks pro zusätzlicher voller Ladung und sechs Flaschen je Kiste. Ohne manuelle Beschleunigung reicht selbst die maximal mögliche automatische Level-2-Menge nicht. 500 Modelle mit einer Sortieraktion je 650 ms und vier Klicks etwa alle vier Sekunden: 71–86 Sekunden, Median rund 78 Sekunden. Menschliche Nachprüfung bleibt offen. Snapshot v4 bewahrt neue Restzeit; v3 übernimmt den Fortschritt mit 30 zusätzlichen Sekunden, ohne verlorene Runden wiederzubeleben.
+
+Material und Pfand verwenden identische Verlassen-/Hinweis-Buttons unten links mit denselben sicheren Abständen, Maßen und Schriftgrößen. Pfand-Hinweis markiert passende Paare, Level-4-Flasche plus Kiste oder den Beschleuniger. Der Timer läuft dabei weiter. Neuer gelieferter Pfand-Hintergrund eingebaut; grünes Häkchen auf fertigen Schneebahnen. Deko bleibt bei transparenten Karton-Vorschauen, keine Ablagematte nötig.
+
+Roter Schlüssel liegt auf dem dunklen Kissen hinten rechts auf der bestehenden Bank. Eigene Trefferfläche folgt der Grafik; von einer freien Standposition erreichbar. Der Bereich um den späteren Computer wird nicht mehr von der Schlüsselaktion berührt. Botschaft bleibt NESEL TOR RUN.
+
+Fehlender Schnee und ausbleibendes Wackeln bei prefers-reduced-motion sind im Code beabsichtigt. Das Menü zeigt den aktuell gemeldeten Bewegungsmodus an. Die Einstellung wird respektiert; Warnfarbe, Zifferngröße und !!! bleiben nutzbar.
+
+CONTAINER-CHECKLIST.md ersetzt offene Sammelnotizen durch eine Reihenfolge: Pfand-Balance, gemeinsame Bedienung, Treffpunkt/Album, zusammenhängender Ablauf, später Computer, zuletzt Tutorials. Bereits bestätigte Größen, Kollisionen, Laufwege, Joystick, Uwe, Schnee und Kistenlager bleiben Grundlage.
+
+Geprüft: Syntax, Pfand-Mengen/90-Sekunden-Ziel/Altdaten/Pause/Belohnungen, 500 Balance-Modelle, Schlüssel-Erreichbarkeit, beide Bewegungsmodi einschließlich Schnee, gemeinsame Buttons und drei Pfand-Hinweisfälle im nativen Browser bei 844×390, 956×440 und 1280×720. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.58 – Container-Test, Spielabschlüsse und sichere mobile Bedienung
 
 Container-Test im Menü bereitet den restaurierten Bereich mit offenen Spielen vor. Der bisherige Spielstand wird einmal separat gesichert und über das Menü exakt wiederhergestellt. Wiederholungen von Fenster, Schnee, Material und Pfand gibt es im Test und nach dem Pokalfinale. Im normalen Verlauf sind erfolgreiche Material-/Pfandaufgaben gesperrt; Belohnungen bleiben einmalig.

@@ -1,3 +1,16 @@
+# Texturen – Stand 0.59
+
+Aktuell fehlen für den Container-Durchgang keine der zuletzt angefragten Grafiken:
+
+- minigames/deposit/background.png ist im Pfandspiel eingebaut.
+- gui/status_success.png markiert fertige Schneebahnen.
+- Die transparenten Dekokarton-Vorschauen bleiben. decor_drop_zone.png wird nicht benötigt.
+- Vorhandene Album-Pfeile, Schlüssel, Kisten, Flaschen und GUI-Rahmen bleiben im Einsatz.
+
+Nächster Schritt ist die Kontrollliste in CONTAINER-CHECKLIST.md. Computer-Grafiken und Tutorial-Bedarf erst nach Abnahme der Spiele konkret festlegen.
+
+## Bisheriger Texturstand (historisch)
+
 # Nächste Texturen – Version 0.58
 
 Neue Album-Pfeile und props/red_key.png sind eingebaut. Bestehende Flaschen, Kisten, GUI-Rahmen und Räume werden direkt referenziert.

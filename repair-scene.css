@@ -9,10 +9,10 @@ html body #repair.snow-repair .repair-layout{display:block;flex:1;min-height:0}
 html body #repair.snow-repair #repair-scene{height:100%;display:flex;align-items:center;justify-content:center;transform:none!important}
 html body #repair.snow-repair #snow-lanes{height:100%;max-height:420px;width:min(1200px,100%);display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}
 html body #repair.snow-repair #snow-lanes[hidden]{display:none}
-html body #repair.snow-repair .snow-lane{position:relative;display:block;width:100%;height:100%;min-height:0;margin:0;padding:0;overflow:hidden;isolation:isolate;border:4px solid transparent;border-image:var(--gui-inset) 8 stretch;border-radius:0;background:url('assets/tiles/paving_01.png?v=58') left top/64px 64px repeat;box-shadow:none;text-shadow:none;cursor:grab;touch-action:none;image-rendering:pixelated;translate:none}
+html body #repair.snow-repair .snow-lane{position:relative;display:block;width:100%;height:100%;min-height:0;margin:0;padding:0;overflow:hidden;isolation:isolate;border:4px solid transparent;border-image:var(--gui-inset) 8 stretch;border-radius:0;background:url('assets/tiles/paving_01.png?v=59') left top/64px 64px repeat;box-shadow:none;text-shadow:none;cursor:grab;touch-action:none;image-rendering:pixelated;translate:none}
 html body #repair.snow-repair .snow-lane:active{translate:none}
 html body #repair.snow-repair .snow-lane:disabled{opacity:1;cursor:default}
-.snow-cover{position:absolute;inset:0;background:url('assets/tiles/snow.png?v=58') left top/64px 64px repeat;clip-path:inset(0 0 0 var(--cleared,0%));pointer-events:none}
+.snow-cover{position:absolute;inset:0;background:url('assets/tiles/snow.png?v=59') left top/64px 64px repeat;clip-path:inset(0 0 0 var(--cleared,0%));pointer-events:none}
 .snow-cover img{position:absolute;left:var(--pile-left);bottom:var(--pile-bottom,-12px);width:var(--pile-size,86px);height:var(--pile-size,86px);object-fit:contain;image-rendering:pixelated}
 .snow-bank{position:absolute;left:var(--cleared,0%);top:50%;width:68px;height:64px;transform:translate(-14px,-50%);object-fit:contain;pointer-events:none;opacity:0}
 .snow-started:not(.snow-done) .snow-bank{opacity:1}

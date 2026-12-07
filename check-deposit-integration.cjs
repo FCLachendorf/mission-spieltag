@@ -5,8 +5,8 @@ const sandbox={document:doc,localStorage:{getItem:k=>saved[k],setItem:(k,v)=>sav
 (async()=>{
  const b=setup({items:[0,1,2,3,4,5],container:true,sorted:[0,1,2,3,4,5],uweSeen:['intro','materials','ready','container','heating']});await new Promise(r=>setImmediate(r));const t=b.sandbox.test;t.state.room='material';t.state.x=222;t.state.y=390;assert(t.openDeposit());assert(!t.canPlay());assert(b.nodes['deposit-game'].open);
  let round=b.sandbox.FCLDepositUI.round;const base=t.coins();const ui=b.sandbox.FCLDepositUI;
- t.frame(0);for(let n=1;n<=16;n++)t.frame(n*250);assert(round.board.filter(Boolean).length>=5);assert(round.timeLeft<60000);b.nodes['deposit-reset'].onclick();round=ui.round;
- ui.step(5000);b.sandbox.document.hidden=true;ui.step(9000);assert.equal(round.charge,0);b.sandbox.document.hidden=false;ui.step(12000);ui.step(12250);assert(Math.abs(round.charge-250/600)<1e-8);b.nodes['deposit-reset'].onclick();round=ui.round;
+ t.frame(0);for(let n=1;n<=16;n++)t.frame(n*250);assert(round.board.filter(Boolean).length>=1);assert(round.timeLeft<90000);b.nodes['deposit-reset'].onclick();round=ui.round;
+ ui.step(5000);b.sandbox.document.hidden=true;ui.step(9000);assert.equal(round.charge,0);b.sandbox.document.hidden=false;ui.step(12000);ui.step(12250);assert(Math.abs(round.charge-250/1900)<1e-8);b.nodes['deposit-reset'].onclick();round=ui.round;
  assert(t.DEPOSIT_STACKS.every(p=>p.y===420||p.y===466));assert.equal(t.DEPOSIT_STACKS.filter(x=>x.kind===0).length,6);assert.equal(t.DEPOSIT_STACKS.filter(x=>x.kind===1).length,5);assert(t.DEPOSIT_STACKS.some(x=>x.count===4));
  const cell=i=>b.nodes['deposit-board'].events.click({detail:0,target:{closest:()=>b.nodes['deposit-board'].children[i]}});
  const checkArt=(i,k,l)=>{const src=b.nodes['deposit-board'].children[i].children[0].children[0].src;assert(src.includes('minigames/deposit/'+(k?'soft':'beer')+'_'+l+'.png'));};const make=(k,l)=>{if(l===1){const i=round.board.indexOf(null);round.nextKind=k;round.nextLevel=1;for(let click=0;click<4;click++)b.nodes['deposit-generate'].onclick();checkArt(i,k,l);return i;}const a=make(k,l-1),c=make(k,l-1);cell(a);cell(c);checkArt(c,k,l);return c;};
