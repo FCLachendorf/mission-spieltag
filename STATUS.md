@@ -1,3 +1,13 @@
+## Test 0.47 - Handschuhe, Leibchen, Auswahlrahmen und untere Zuganzeige
+
+Drei neue Dateien aus dem Desktop-Quellordner unveraendert uebernommen: minigames/material-sort/goalkeeper_gloves.png und camisole.png (je 64x64), slot_selected.png (16x16). Die bestehenden vier Materialien bleiben Referenzen auf props. Die Auswahlgrafik wird fuer gewaehlte Gegenstaende und den Hinweis-Zielplatz verwendet.
+
+Sechs Sorten statt vier; Mengen 9 Baelle, 9 Trikots, je 6 rote/gelbe Huetchen, Handschuhpaare und rote Leibchen. Weiterhin 42 Gegenstaende, 14 Dreiergruppen, drei freie Einzelplaetze, berechnete Loesung plus drei Reservezuege. Snapshotversion v4. Offene aeltere Runden werden beim Oeffnen ersetzt, abgeschlossene v1/v2/v3-Storyaufgaben bleiben erhalten.
+
+Im Minispiel: Regalgruppe am oberen Rand des Inhalts ausgerichtet. Eigenes unteres Feld fuer die groessere Restzuganzeige; Fortschritt bleibt oben. Regalhoehe passt sich an den zusaetzlichen Platzbedarf der unteren Anzeige an, Seitenverhaeltnis bleibt erhalten. Slotflaechen mitsamt ihren Items in den ersten vier Ebenen um drei, in der untersten Ebene um vier Quellpixel abgesenkt, um die Auflage an der Vorderseite der Regalboeden zu treffen. Ziehbilder behalten ihre bisherige gemessene Groesse. Auswahl und Droppositionen verwenden dieselben abgesenkten Slotflaechen.
+
+Pruefung: 1000 dichte Startaufstellungen mit sechs Sorten, exakten Mengen, drei verteilten Luecken und 14 Gruppen innerhalb ihres Budgets geloest (24 bis 37 berechnete Loesungszuege plus drei Reserve). Undo, Verlust, Speicherung, alte v1/v2/v3-Abschluesse sowie konstante Zufallsquellen bestanden. Syntax von game.js, goods-sort-engine.js und goods-sort-ui.js geprueft. Neue PNGs visuell inspiziert; kein vollstaendiger Browser-Sichttest.
+
 ## Test 0.46 - Gelieferte Sortiergrafiken und gemeinsame Props
 
 Hintergrund (320x180) und leeres Fuenf-Ebenen-Regal (64x128) aus dem Desktop-Quellordner unveraendert uebernommen. Hintergrund fuellt die Spielansicht ohne Kachelung. Drei proportionale Regalgrafiken ersetzen die provisorischen CSS-Regale; Slotflaechen auf die realen Boeden der Grafik ausgerichtet. Container nutzt dieselbe Regalgrafik mit fuenf Ebenen, unverzerrt als 58x116 bei y77 (Unterkante y193 statt y205 in 0.45); Ueberschrift und Beschriftung dazu versetzt. Ball, Trikot und Huetchen referenzieren dieselben props-Dateien wie die Welt, keine doppelten Minispiel-Itemdateien.

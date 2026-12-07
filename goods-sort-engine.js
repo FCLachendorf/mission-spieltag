@@ -1,13 +1,13 @@
 'use strict';
 (() => {
- const KINDS=['ball','kit','red','yellow'],ROWS=15,SLOTS=3,TOTALS=[12,12,9,9];
+ const KINDS=['ball','kit','red','yellow','gloves','bib'],ROWS=15,SLOTS=3,TOTALS=[9,9,6,6,6,6];
  const clone=rows=>rows.map(row=>row.slice());
- function valid(s){if(!s||![1,2,3].includes(s.v)||!Array.isArray(s.rows)||![12,ROWS].includes(s.rows.length)||!Array.isArray(s.cleared)||s.cleared.length!==(s.v===3?4:5)||!Number.isInteger(s.moves)||s.moves<0||s.moves>100000)return false;const counts=Array(s.v===3?4:5).fill(0);for(const row of s.rows){if(!Array.isArray(row)||row.length!==SLOTS)return false;for(const k of row){if(k===null)continue;if(!Number.isInteger(k)||k<0||k>=(s.v===3?4:5))return false;counts[k]++;}if(row[0]!==null&&row.every(k=>k===row[0]))return false;}return s.cleared.every((n,k)=>Number.isInteger(n)&&n>=0&&counts[k]+n*3===(s.v===3?TOTALS[k]:s.v===2?[9,9,9,9,6][k]:6));}
+ function valid(s){if(!s||![1,2,3,4].includes(s.v)||!Array.isArray(s.rows)||![12,ROWS].includes(s.rows.length)||!Array.isArray(s.cleared)||s.cleared.length!==(s.v===4?6:s.v===3?4:5)||!Number.isInteger(s.moves)||s.moves<0||s.moves>100000)return false;const counts=Array(s.v===4?6:s.v===3?4:5).fill(0);for(const row of s.rows){if(!Array.isArray(row)||row.length!==SLOTS)return false;for(const k of row){if(k===null)continue;if(!Number.isInteger(k)||k<0||k>=(s.v===4?6:s.v===3?4:5))return false;counts[k]++;}if(row[0]!==null&&row.every(k=>k===row[0]))return false;}return s.cleared.every((n,k)=>Number.isInteger(n)&&n>=0&&counts[k]+n*3===(s.v===4?TOTALS[k]:s.v===3?[12,12,9,9][k]:s.v===2?[9,9,9,9,6][k]:6));}
  class GoodsRound {
   constructor(random=Math.random){
    let rows;const shuffle=rng=>{const items=TOTALS.flatMap((n,k)=>Array(n).fill(k)).concat([null,null,null]);for(let i=items.length-1;i>0;i--){const j=Math.min(i,Math.max(0,Math.floor(rng()*(i+1))));[items[i],items[j]]=[items[j],items[i]];}return Array.from({length:ROWS},(_,i)=>items.slice(i*3,i*3+3));};
    let seed=451;for(let attempt=0;;attempt++){rows=shuffle(attempt<500?random:()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296));if(rows.every(row=>row.filter(k=>k===null).length<=1&&!row.every(k=>k===row[0])))break;}
-   this.v=3;this.rows=rows;this.cleared=Array(4).fill(0);this.moves=0;this.history=[];this.limit=100000;this.limit=this.plan().length+3;
+   this.v=4;this.rows=rows;this.cleared=Array(6).fill(0);this.moves=0;this.history=[];this.limit=100000;this.limit=this.plan().length+3;
   }
   get won(){return this.rows.every(r=>r.every(k=>k===null));}
   get lost(){return !this.won&&this.moves>=this.limit;}

@@ -1,3 +1,9 @@
+## Stand 0.47 - Neue Grafiken eingebaut
+
+Erhalten und eingebaut: minigames/material-sort/goalkeeper_gloves.png, camisole.png und slot_selected.png. Keine Umbenennung oder erneute Zeichnung noetig. Die beiden neuen Items bleiben an ihrem gelieferten Ort; Ball, Trikot und Huetchen werden aus props gemeinsam genutzt. Das Minispiel hat jetzt sechs Materialsorten. Hintergrund und Fuenf-Ebenen-Regal bleiben unveraendert.
+
+Die folgenden Angaben dokumentieren vorherige Zeichenauftraege; die Handschuhe sind jetzt vorhanden.
+
 ## Stand 0.46: eingebaute Grafiken und gemeinsame Props
 
 Eingebaut: assets/minigames/material-sort/background.png (320 x 180) und shelf_empty.png (64 x 128). Das Regal wird im Container UND im Minispiel aus derselben Datei geladen. Die Slotpositionen folgen den gelieferten fuenf Ebenen; die Grafik muss nicht auf 96 x 192 umgezeichnet werden.
