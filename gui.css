@@ -1,0 +1,54 @@
+/* Shared skin. Loaded after scene styles; geometry of gameplay targets stays local. */
+:root{--gui-main:url('assets/gui/panel_main.png?v=51');--gui-inset:url('assets/gui/panel_inset.png?v=51');--gui-primary:url('assets/gui/button_primary.png?v=51');--gui-primary-down:url('assets/gui/button_primary_pressed.png?v=51');--gui-secondary:url('assets/gui/button_secondary.png?v=51');--gui-secondary-down:url('assets/gui/button_secondary_pressed.png?v=51');--gui-slot:url('assets/gui/slot_empty.png?v=51');--gui-track:url('assets/gui/progress_track.png?v=51');--gui-fill:url('assets/gui/progress_fill.png?v=51');--gui-base:url('assets/gui/joystick_base.png?v=51');--gui-knob:url('assets/gui/joystick_knob.png?v=51');--gui-selection:url('assets/minigames/material-sort/slot_selected.png?v=51');--gui-text:#fff0ce;--gui-muted:#dfcaa9;--gui-shadow:#100b09;--gui-bg:#20100c}
+html body{color:var(--gui-text)}
+html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])){appearance:none;background:none!important;border:6px solid transparent!important;border-image:var(--gui-secondary) 6 fill stretch!important;border-radius:0!important;box-shadow:none!important;color:var(--gui-text)!important;font:400 12px/1.5 Minecraftia,monospace!important;min-height:44px;padding:4px 10px;image-rendering:pixelated;cursor:pointer}
+html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])):active:not(:disabled),html body .gui-force-pressed{border-image-source:var(--gui-secondary-down)!important}
+html body :is(#interact,#resume,#uwe-next,#uwe-accept,#kitchen-start,#shot-fire,#cup-start,#goods-done,#deposit-done,#deposit-generate,.gui-primary){border-image-source:var(--gui-primary)!important}
+html body :is(#interact,#resume,#uwe-next,#uwe-accept,#kitchen-start,#shot-fire,#cup-start,#goods-done,#deposit-done,#deposit-generate,.gui-primary):active:not(:disabled),html body .gui-primary.gui-force-pressed{border-image-source:var(--gui-primary-down)!important}
+html body button:disabled{opacity:.45;cursor:default}
+html body button:focus-visible{outline:2px solid #f6d689;outline-offset:2px}
+html body button:not(:disabled):hover{filter:brightness(1.08)}
+html body :is(#settings,#album,#souvenir,#uwe-dialog,#gui-preview,#quest,#map-panel,#toast,#uwe-call,#cup-setup,header>div:first-child,header #stats,.gui-panel){background:none!important;border:8px solid transparent!important;border-image:var(--gui-main) 8 fill stretch!important;border-radius:0!important;box-shadow:3px 4px 0 #100b0955!important;image-rendering:pixelated;color:var(--gui-text)}
+html body :is(.gui-inset,#storage,#gui-preview .gui-demo-card,.goods-header,.goods-footer,.deposit-top,.deposit-generate){background:none!important;border:8px solid transparent!important;border-image:var(--gui-inset) 8 fill stretch!important;border-radius:0!important;image-rendering:pixelated;color:var(--gui-text)}
+html body :is(.goods-header,.goods-footer,.deposit-top){border-width:4px!important;border-image-width:4px!important}
+html body :is(#goods-sort,#deposit-game){color:var(--gui-text);background-color:var(--gui-bg)}
+html body :is(dialog h2,header strong){color:var(--gui-text);font-family:RasterForge,monospace;font-weight:400}
+html body :is(dialog p,#detail,#storage){color:var(--gui-muted)}
+html body #storage{padding:10px;font-size:12px}
+html body #settings{max-width:620px}
+html body :is(#settings,#album,#souvenir,#uwe-dialog,#gui-preview)::backdrop{background:#100b09d9}
+html body :is(#deposit-board .deposit-cell,#goods-board .goods-slot.goods-empty,.gui-demo-slot){position:relative;background:none!important;border:4px solid transparent!important;border-image:var(--gui-slot) 4 fill stretch!important;border-radius:0!important;box-shadow:none!important;image-rendering:pixelated}
+html body :is(.goods-slot.goods-selected,.goods-slot.goods-hint-target,.deposit-cell.selected,.gui-demo-slot.selected)::after{content:'';position:absolute;inset:0;background:var(--gui-selection) center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none;z-index:2}
+html body :is(#repair-track,#deposit-generator-progress,.gui-progress){height:16px;border:4px solid transparent!important;border-image:var(--gui-track) 4 fill stretch!important;background:none!important;border-radius:0;overflow:hidden;padding:0;image-rendering:pixelated}
+html body :is(#repair-fill,#deposit-generator-fill,.gui-progress>span){display:block;height:100%;background:var(--gui-fill) left center/auto 100% repeat-x!important;border:0;border-radius:0;image-rendering:pixelated}
+html body #stick{width:128px;height:128px;border:0;background:var(--gui-base) center/100% 100% no-repeat;image-rendering:pixelated}
+html body #knob{left:40px;top:40px;width:48px;height:48px;border:0;background:var(--gui-knob) center/100% 100% no-repeat;image-rendering:pixelated}
+html body #repair-stick{border:0;background:var(--gui-base) center/100% 100% no-repeat;image-rendering:pixelated}
+html body #repair-knob{border:0;background:var(--gui-knob) center/100% 100% no-repeat;image-rendering:pixelated}
+html body #interact{position:absolute;isolation:isolate}
+html body #interact::before{content:'';position:absolute;inset:3px;background:var(--gui-fill) left center/auto 100% repeat-x;clip-path:inset(0 calc(100% - var(--progress,0%)) 0 0);opacity:.28;pointer-events:none;z-index:-1}
+html body #interact>b{border-radius:0}
+html body #kitchen .kitchen-top,html body #shoot .shot-top{height:50px;background:#20100ce8;border-bottom:2px solid #a68b58;padding:3px 8px}
+html body #kitchen .kitchen-top button,html body #shoot .shot-top button{min-height:40px;padding:1px 5px}
+html body #shoot #shot-score,html body #shoot #shot-stage{top:54px;background:#20100ce8;color:var(--gui-text)}
+html body #shoot .shot-controls{bottom:42px}
+html body #shoot #shot-status,html body #kitchen #kitchen-status{background:#20100ce8;color:var(--gui-text);height:auto;min-height:26px}
+html body #gui-preview{width:min(980px,96vw);max-width:980px;max-height:94dvh;padding:14px;touch-action:pan-y}
+.gui-preview-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gui-preview-top h2{margin:0;font:24px RasterForge}
+.gui-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}
+.gui-demo-card{padding:10px;min-width:0}
+.gui-demo-card h3{font:18px RasterForge;margin:0 0 8px}
+.gui-demo-card p,.gui-preview-caption{font:11px/1.8 Minecraftia;margin:8px 0}
+.gui-demo-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.gui-demo-slots{display:flex;gap:12px}
+html body #gui-preview .gui-demo-slot{width:64px;height:64px;min-height:64px;padding:0}
+.gui-progress{width:100%;margin:12px 0}.gui-progress>span{width:50%}
+#gui-demo-range{width:100%;accent-color:#e4c66b;touch-action:pan-x}
+.gui-demo-stick{position:relative;width:128px;height:128px;background:var(--gui-base) center/100% 100% no-repeat;image-rendering:pixelated;touch-action:none}
+.gui-demo-knob{position:absolute;left:40px;top:40px;width:48px;height:48px;background:var(--gui-knob) center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
+.gui-native-swatch{display:flex;gap:12px;flex-wrap:wrap;align-items:flex-end}.gui-native-swatch figure{margin:0}.gui-native-swatch img{max-width:100%;image-rendering:pixelated}.gui-native-swatch figcaption{font-size:10px}
+@media(max-width:620px){.gui-preview-grid{grid-template-columns:1fr}.gui-preview-top h2{font-size:18px}}
+@media(max-height:450px){html body #gui-preview{padding:8px}.gui-demo-card{padding:6px}html body #quest{max-width:280px;padding:6px 10px}.gui-preview-grid{gap:8px}}
+
+html body :is(#interact,#resume,#uwe-next,#uwe-accept,#kitchen-start,#shot-fire,#cup-start,#goods-done,#deposit-done,#deposit-generate,.gui-primary).gui-force-pressed{border-image-source:var(--gui-primary-down)!important}

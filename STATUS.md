@@ -1,3 +1,13 @@
+## Test 0.51 - Gemeinsames GUI und Pruefansicht
+
+Elf gelieferte GUI-PNGs aus assets/gui/ unveraendert uebernommen. Alle Sollgroessen passen; progress_fill.png ist 16x10 statt 16x8 und wird proportional dargestellt. Gemeinsame nachgelagerte gui.css verwendet feste Randabschnitte fuer Haupt-/Innenfelder, rote und dunkle Buttons samt gedrueckten Varianten, Slotfelder und Fortschrittsbalken. Originalfarben erhalten; Fokus, Hover und deaktivierte Zustaende im Code. Vorhandener Auswahlrahmen wiederverwendet.
+
+Haupt-HUD, Pausenmenue, Uwe/Album/Fundstueck, normale Aktionen und wiederkehrende Minispiel-Controls verwenden den gemeinsamen Stil. Spielbezogene Kiosk-Klickzonen, Naegel und grafische Szenen bleiben geometrisch eigenstaendig. Texturierte Slotfelder im Pfandraster und auf freien Regalplaetzen; gefuellte Regalflaechen bleiben ohne zusaetzliche Slotkaesten. Balken bei Reparatur und Generator. Touch-Joystick auf 128 Pixel mit mittigem 48-Pixel-Knopf angepasst; Steuerungsanker von 56 auf 64 korrigiert, Bewegungslogik erhalten. Reparaturjoystick ebenfalls mit beiden gelieferten Grafiken.
+
+Neuer Menuepunkt GUI ansehen: gross/klein skalierte Rahmen, normale/gedrueckte/deaktivierte Buttons, Auswahlfelder, Balkenregler 0..100 und ziehbarer Joystick auch am PC. ESC/Zurueck fuehrt ins Pausenmenue. Kein Einfluss auf den Storyfortschritt. Fundstellen pro Datei in GUI-TEST.md.
+
+Pruefung: Syntax von game.js und gui.js; Galerie-Interaktionen fuer Oeffnen, Schliessen/ESC, Balkenwerte, Auswahl und Joystick-Drag/Reset. Pfandengine, Generator und kompletter Pfand-UI-Ablauf inklusive einmaliger Belohnung, Save/Restore, Pausieren und Wegsuche bestanden. 1000 Regalsortier-Aufstellungen bestanden. PNGs visuell inspiziert. CSS-Skalierung und reale Ansichten muessen zusaetzlich im Browser geprueft werden.
+
 ## Test 0.50 - Echte Flaschentexturen und Kisten naeher an der Tuer
 
 Alle acht beer_1..4.png und soft_1..4.png aus dem Desktop-Quellordner minigames/deposit/ uebernommen. Tatsachenpruefung: Biergrafiken 48x96, Softdrinks 32x96. Originalgrafiken unveraendert; Darstellung proportional per contain. UI waehlt pro Material und Level den passenden Sprite, einschliesslich Drag-Bild. Bisherige Platzhalterflasche und kuenstliche Sepia-Einfaerbung fuer Softdrinks entfernt. Vorhandene Staende referenzieren weiterhin Farbe/Level, daher keine Spielstandaenderung.
