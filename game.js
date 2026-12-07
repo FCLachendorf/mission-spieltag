@@ -271,7 +271,7 @@ if(state.zone==='training'){field(360,165,300,450,'TRAINING',false);sign(trainDr
 if(state.zone==='stadium')drawStadium();
 objects.forEach((o,i)=>{if(o.zone!==state.zone||state.items.includes(i))return;ctx.strokeStyle='#c99d45';ctx.beginPath();ctx.ellipse(o.x,o.y+2,17,6,0,0,7);ctx.stroke();sprite(o.k,o.x,o.y);});TRASH.forEach((o,i)=>{if(o.zone===state.zone&&!state.trash.includes(i))sprite('trash',o.x,o.y);});for(const g of GATES[state.zone]){ctx.strokeStyle='#e5c58d';ctx.lineWidth=3;ctx.strokeRect(g.x-20,g.y-17,40,25);text(g.x<100?85:g.x>800?g.x-120:g.x-55,g.y<150?g.y+22:g.y-42,g.to==='base'?'CONTAINER':g.to==='training'?'TRAINING':'SPIELTAG',10,'#435f50');}}
 
-function indoor(){drawInteriorFloor();text(112,69,'MATERIAL & PFAND',17,'#35493e');text(ROOM.right-238,91,'TREFFPUNKT',17,'#35493e');for(const r of SHELVES){ctx.drawImage(imgs.shelf,r.x-SHELF_LAYOUT.w/2,SHELF_LAYOUT.top,SHELF_LAYOUT.w,SHELF_LAYOUT.h);text(r.x-28,204,r.name.toUpperCase(),9,'#f7edcc');}
+function indoor(){drawInteriorFloor();text(112,55,'MATERIAL & PFAND',17,'#35493e');text(ROOM.right-238,91,'TREFFPUNKT',17,'#35493e');for(const r of SHELVES){ctx.drawImage(imgs.shelf,r.x-SHELF_LAYOUT.w/2,SHELF_LAYOUT.top,SHELF_LAYOUT.w,SHELF_LAYOUT.h);text(r.x-28,204,r.name.toUpperCase(),9,'#f7edcc');}
 if(state.container&&interiorTidy())for(const r of SHELVES)for(const item of shelfContents(r))drawShelfItem(item.k,item.x,item.y);
 
 if(state.items.length===6&&!interiorTidy())for(const o of SORT_ITEMS)drawFloorProp(o.k,o.x,o.y);
