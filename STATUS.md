@@ -1,3 +1,15 @@
+## Test 0.48 - Schnee im Containerhof und erstes Pfand-Merge-Spiel
+
+Containerhof anhand der roten Markierungen reduziert: Garage 48 Weltpixel nach rechts, Trainingsmaterial und Ballsack ebenfalls mitversetzt. Pflaster konzentriert sich auf den Garagenvorplatz, einen verbindenden Weg vor dem Container und die beiden Tuerschwellen. Zwischenraum zwischen den Gebaeuden, Flaeche mittig vor dem Container, unterer linker Hof und rechter Rand wieder Schnee. Rechts Richtung Training und mittig Richtung Stadion bleiben die Wege angeschlossen; Gebaeudekollisionen folgen GARAGE.
+
+Vier gruene/gelbe Kistenstapel mit insgesamt zehn Kisten stehen im Materialraum. Sie verwenden die vorhandenen 0- bis 6-Flaschen-Bilder fuer leere Rueckgabeflaschen. Untere Kisten sind vor Abschluss leer, obere zeigen den jeweiligen Fortschritt; nach Abschluss volle Stapel. Fussabdruckkollisionen und Tiefensortierung verhindern Durchlaufen und falsche Ueberdeckung. Beide Ausgaenge und der zentrale Weg zu den Materialregalen bleiben erreichbar.
+
+Pfandspiel ersetzt das bisherige direkte Einlagern per Halteaktion. 5x5-Raster, zwei Generatoren fuer Bier (gruen) und Softdrinks (gelb), je Level 1 bis 5. Nur gleiche Farbe und gleiche Stufe verschmelzen. Leere Rasterplaetze erlauben Verschieben, Level 5 laesst sich in die passende Sechserkiste ziehen oder per Antippen einlagern. Ziel: sechs Flaschen pro Farbe; Fortschritt wird bei jeder Aktion gespeichert, Welt und Uwe pausieren. Rueckgaengig und Neustart verfuegbar. Abschluss setzt das bisherige garage-Flag und damit einmalig die bisherigen 40 Taler, Wiederholungen zahlen nicht erneut. Alte abgeschlossene Pfandaufgaben bleiben erledigt.
+
+Noch grafischer Prototyp: vorhandene leere Flaschengrafik mit farbiger Level-Plakette. Zehn eigene Flaschenbilder sind in PFAND-TEXTURES.md mit Motiven und Groessen angefragt. Level 5 erfordert insgesamt 192 Erzeugungen, 180 Verschmelzungen und zwoelf Einlagerungen; Level 4 wird als kuerzere Alternative dokumentiert, aber nicht eigenmaechtig eingesetzt.
+
+Pruefung: Syntax von game.js, deposit-engine.js und deposit-ui.js. Enginepruefung von Level 1 bis 5, getrennter Farben, Mengenbilanz, vollem Raster, falscher Kiste, Undo, Save/Restore und allen zwoelf Einlagerungen. Integration im DOM-/Canvas-Testgeruest: vollstaendiger UI-Ablauf, Pause/Fortsetzen, +40-Taler-Abschluss, Wiederholung ohne Aberkennung, Speicherung und wiederhergestellter Abschluss, Stapelkollisionen, Wegsuche zu beiden Ausgaengen und Materialregalen, erwartete Schnee-/Pflasterzellen und Garageposition. Bestehende 1000 Sortierpuzzle-Aufstellungen bestanden. Kein nativer Browser-Sichttest oder physischer Handytest.
+
 ## Test 0.47 - Handschuhe, Leibchen, Auswahlrahmen und untere Zuganzeige
 
 Drei neue Dateien aus dem Desktop-Quellordner unveraendert uebernommen: minigames/material-sort/goalkeeper_gloves.png und camisole.png (je 64x64), slot_selected.png (16x16). Die bestehenden vier Materialien bleiben Referenzen auf props. Die Auswahlgrafik wird fuer gewaehlte Gegenstaende und den Hinweis-Zielplatz verwendet.
