@@ -1,3 +1,13 @@
+## Test 0.53 - Uwe-CSS-Ursache beseitigt und Stadion-Geometrie nach Skizze
+
+Uwe aus den gemeinsamen Hauptpanel- und Backdrop-Selektoren entfernt. Die vorherige Ausnahme verlor durch die hoehere Spezifitaet des gemeinsamen :is()-Selektors mit header #stats. Der offene Dialog setzt Hintergrund, Hintergrundbild, Rahmenbild und Schatten jetzt explizit auf transparent/keine; nur der kleine Textkasten unten behaelt vorerst den vorhandenen Panelrahmen. Gezeichneter CSS-Zipfel entfernt. Kein neuer provisorischer Dreiecks-Suchpfeil; Minimap-Fundhinweise bleiben. Konkrete fehlende Grafiken in NEXT-TEXTURES.md statt weitere Ersatzformen.
+
+Unteres Tor um 23 Weltpixel nach oben (rund 50 sichtbare Pixel bei Desktop-Skalierung). Hintere Netzkollision passend auf y777 verschoben; Torvorderseite bleibt an der Endlinie begehbar. Vier Flutlichter stehen seitlich ausserhalb des Spielfeldes bei 175/350, 730/350, 175/630 und 730/630. Spielfeldecken fuer gelieferte Eckfahnen freigehalten.
+
+Stadionzugang vollstaendig auf x640 abgestimmt: Weg x608..671 von y0 bis159, Eintritt 640/144, Rueckwegmarker 640/105 und obere automatische Rueckkehr prueft x640. Der Weg endet vor der weissen Spielfeldlinie und laeuft nicht mehr durch das obere Tor. Alter mittiger Weg entfernt. Bestehende alte Eintrittspositionen werden einmalig uebernommen; Revision 53 gespeichert.
+
+Pruefung: Syntax, World-Integration mit Geld-/Spielstandserhalt, zufaelligen erreichbaren Fundorten, durchgaengigem neuen Hin-/Rueckweg, Schnee am alten Weg, Lampen ausserhalb der Spielfeldseiten, Torwanden, Kreide-Erreichbarkeit und Wagen-Tiefe. Regression verhindert Uwe im gemeinsamen Panel-Selektor. Pfand-/Generator-/Galerietests und 1000 Regalsortier-Aufstellungen bestanden. Kein nativer Browser-Sichttest oder physischer Handytest.
+
 ## Test 0.52 - Kompaktes HUD, neue Fundorte, Geldbalance und Stadion-Korrekturen
 
 HUD: Spielname/Version aus dem Spielfeld entfernt (Version im Menue). Taler oben zentriert mit vorlaeufigem Muenzsymbol. Aufgaben standardmaessig eingeklappt, per Aufgabe aufrufbar. Kleine Minimap mit kontrastreichen Fundmarkierungen ausschliesslich in erkundeten Zellen. Dezenter Pfeil von der tatsaechlichen Spielerposition zum naechsten Fund des aktuellen Gebiets. Aufsammeln als eigener Klick-/Touchbutton und E; Sammelaktionen auch bei direktem Antippen ohne Haltezeit. Aktionsbuttons ohne erreichbares Ziel verborgen. Uwe-Dialoghintergrund wieder transparent: Rahmen nur an der Sprechblase, kleinere Figur und untere Anordnung.

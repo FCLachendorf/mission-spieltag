@@ -8,7 +8,7 @@ html body :is(#interact,#resume,#uwe-next,#uwe-accept,#kitchen-start,#shot-fire,
 html body button:disabled{opacity:.45;cursor:default}
 html body button:focus-visible{outline:2px solid #f6d689;outline-offset:2px}
 html body button:not(:disabled):hover{filter:brightness(1.08)}
-html body :is(#settings,#album,#souvenir,#uwe-dialog,#gui-preview,#quest,#map-panel,#toast,#uwe-call,#cup-setup,header>div:first-child,header #stats,.gui-panel){background:none!important;border:8px solid transparent!important;border-image:var(--gui-main) 8 fill stretch!important;border-radius:0!important;box-shadow:3px 4px 0 #100b0955!important;image-rendering:pixelated;color:var(--gui-text)}
+html body :is(#settings,#album,#souvenir,#gui-preview,#quest,#map-panel,#toast,#uwe-call,#cup-setup,header>div:first-child,header #stats,.gui-panel){background:none!important;border:8px solid transparent!important;border-image:var(--gui-main) 8 fill stretch!important;border-radius:0!important;box-shadow:3px 4px 0 #100b0955!important;image-rendering:pixelated;color:var(--gui-text)}
 html body :is(.gui-inset,#storage,#gui-preview .gui-demo-card,.goods-header,.goods-footer,.deposit-top,.deposit-generate){background:none!important;border:8px solid transparent!important;border-image:var(--gui-inset) 8 fill stretch!important;border-radius:0!important;image-rendering:pixelated;color:var(--gui-text)}
 html body :is(.goods-header,.goods-footer,.deposit-top){border-width:4px!important;border-image-width:4px!important}
 html body :is(#goods-sort,#deposit-game){color:var(--gui-text);background-color:var(--gui-bg)}
@@ -16,7 +16,7 @@ html body :is(dialog h2,header strong){color:var(--gui-text);font-family:RasterF
 html body :is(dialog p,#detail,#storage){color:var(--gui-muted)}
 html body #storage{padding:10px;font-size:12px}
 html body #settings{max-width:620px}
-html body :is(#settings,#album,#souvenir,#uwe-dialog,#gui-preview)::backdrop{background:#100b09d9}
+html body :is(#settings,#album,#souvenir,#gui-preview)::backdrop{background:#100b09d9}
 html body :is(#deposit-board .deposit-cell,#goods-board .goods-slot.goods-empty,.gui-demo-slot){position:relative;background:none!important;border:4px solid transparent!important;border-image:var(--gui-slot) 4 fill stretch!important;border-radius:0!important;box-shadow:none!important;image-rendering:pixelated}
 html body :is(.goods-slot.goods-selected,.goods-slot.goods-hint-target,.deposit-cell.selected,.gui-demo-slot.selected)::after{content:'';position:absolute;inset:0;background:var(--gui-selection) center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none;z-index:2}
 html body :is(#repair-track,#deposit-generator-progress,.gui-progress){height:16px;border:4px solid transparent!important;border-image:var(--gui-track) 4 fill stretch!important;background:none!important;border-radius:0;overflow:hidden;padding:0;image-rendering:pixelated}
@@ -67,7 +67,7 @@ html body #minimap{width:96px;height:70px}html body #area-name{font-size:9px}
 html body #pickup{position:absolute;right:14px;bottom:80px;max-width:230px;min-height:48px;pointer-events:auto;z-index:3}
 html body #interact{right:14px;bottom:20px;min-width:140px;max-width:230px;min-height:48px}
 @media(pointer:coarse){html body #interact{display:flex!important}html body #touch-tip{display:none!important}}
-html body #uwe-dialog{background:transparent!important;border:0!important;border-image:none!important;box-shadow:none!important}
+html body dialog#uwe-dialog[open]{background:transparent!important;background-image:none!important;border:0!important;border-image:none!important;border-image-source:none!important;box-shadow:none!important}
 html body #uwe-dialog::backdrop{background:#00000024!important}
 html body #uwe-bubble{background:none;border:8px solid transparent;border-image:var(--gui-main) 8 fill stretch;box-shadow:3px 4px #100b0955;color:var(--gui-text);min-height:110px;padding:10px 14px}
 html body #uwe-text{color:var(--gui-text);min-height:3.2em;line-height:1.6;font-size:12px;margin:8px 0 0}
@@ -95,3 +95,5 @@ html body #deposit-store-0{border-color:#609b66!important}html body #deposit-sto
 #interact[hidden]{display:none!important}
 
 @media(max-width:600px){html body header #uwe-help{display:none}html body #goods-moves{font-size:20px}}
+
+html body #uwe-bubble:before{display:none!important}
