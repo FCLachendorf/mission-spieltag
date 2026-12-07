@@ -1,29 +1,29 @@
 # Container fertigstellen
 
-Diese Liste ist ab Version 0.57 die gemeinsame Arbeitsgrundlage für den Container. Neue Rückmeldungen zu diesem Bereich kommen hier hinein, damit aus Einzelkorrekturen ein abgeschlossener Durchgang wird.
+Stand: Version 0.58. Die gemeinsame Grundlage bleibt der Container; Tutorials kommen erst nach der Abnahme der fertigen Spiele.
 
-## Feste Reihenfolge
-
-| Schritt | Fertig, wenn … | Stand |
+| Bereich | Stand | Noch zu prüfen |
 | --- | --- | --- |
-| 1. Gemeinsame Bedienung | Joystickbasis und Knopf zusammenpassen; Uwes Blase sauber anschließt; keine versehentliche Auswahl entsteht; Fenster und Schnee dieselbe GUI-Sprache sprechen. | In 0.57 umgesetzt, technisch und im Browser geprüft. Sichtprüfung auf dem echten iPhone folgt. |
-| 2. Beide Innenräume | Regale, Kisten, Kühlschrank/Computer, Heizung, Bank, Tisch und Dekokartons in Größe und Position stimmig sind; beide Türen und der Durchgang frei bleiben. | Bestehende Kollisions-/Wegetests bestanden. Nächster gemeinsamer visueller Durchgang: zuerst Materialraum, danach Treffpunkt. |
-| 3. Material und Pfand | Einsteigen, bedienen, verlassen, fortsetzen und wiederholen funktionieren; Material hat einen Weg aus einer verlorenen Runde; Belohnungen werden einmal vergeben. | Ablaufprüfungen bestanden; Sackgasse nach verlorener Materialrunde in 0.57 behoben. Kurze überspringbare Einführungen stehen noch aus. |
-| 4. Treffpunkt und Dekoration | Das Heft auf der Tischfläche liegt und sich korrekt blättern lässt; drei Dekokartons durch die Türen nach draußen getragen werden können; Schmücken optional bleibt. | Album-Unterlage in 0.57 eingebaut. Transport-/Speicherlogik geprüft. Gemeinsame Sichtabnahme gehört zum Abschluss. |
-| 5. Abschlussrunde | Ein kompletter Durchgang auf dem iPhone ohne Layoutfehler, blockierte Aktionen, verlorenen Fortschritt oder doppelte Belohnungen gelingt. | Noch offen. Erst danach gilt der Container als abgeschlossen. |
+| Joystick, Uwe, Schneeschaufeln | Vom Nutzer auf Mobilgerät und PC bestätigt. | Optionales grünes Häkchen für fertige Schneebahnen. |
+| Räume, Größen, Kollisionen, Laufwege, Kistenlager | Vom Nutzer bestätigt. | Keine erneute Umgestaltung geplant. |
+| Materialspiel | Begrenzte Züge, Warnung ab fünf/drei Zügen, zentrale Gewinn-/Verlustanzeige und Wiederholung nach Niederlage. | Warnung, Ergebnisfenster und sichere Abstände auf dem echten iPhone abnehmen. |
+| Pfandspiel | Sechs Level-4-Flaschen je Kiste, schneller Generator mit zufälligen Level-2-Flaschen, 60 aktive Sekunden, zentrale Ergebnisse. | Menschliche Spielzeit und Schwierigkeit testen; eigener Raumhintergrund als nächste Textur. |
+| Album | Neue Pfeile, sichere Ränder, scharfe Schatten, einheitliche Mannschaftstitel, Bund rechts auf der Rückseite, optionaler Rückseitentext. | Neue Darstellung auf dem iPhone abnehmen. |
+| Dekoration und Fundstücke | Transport bestätigt; Ablagehinweise nur mit getragenem Karton. BH ohne Weltmarker/rote Box. Roter Schlüssel mit rückwärts geschriebener Notiz. | Eigene dezente Deko-Ablagetextur; Schlüsselposition und Notiz ansehen. |
+| Abschluss | Einmalige Belohnungen, Story-Sperre nach Erfolg und Freispiel nach Pokalfinale geprüft. | Gesamtdurchgang, danach kurze überspringbare Tutorials. |
 
-## Konkrete nächste Runde
+## Testen ohne erneutes Training
 
-1. Materialraum von der Eingangstür bis zu den drei Regalen und dem Durchgang ansehen. Größen, Wandabstände, Übersicht und Laufwege gemeinsam festziehen.
-2. Materialspiel einmal abschließen; Verlassen/Fortsetzen und verlorene Runde prüfen. Die kurze Einführung dafür fertigstellen.
-3. Pfandspiel einschließlich Fortschritt, Zielkisten und Belohnung durchgehen; die kurze Einführung dafür fertigstellen.
-4. Treffpunkt mit Kühlschrank/Computer, Heizung, Bank, Tisch, Album und Dekokisten abnehmen.
-5. Beide Eingänge, Raumwechsel, Dekotransport und Speichern als zusammenhängenden Durchgang prüfen.
+Menü → Container-Test starten bereitet einen restaurierten Container mit offenen Material-/Pfandaufgaben vor. Der bisherige Spielstand wird einmal separat gesichert. Erneutes Starten des Tests überschreibt diese Sicherung nicht. Menü → Ursprünglichen Spielstand laden stellt ihn wieder her.
 
-## Grenzen dieses Durchgangs
+Im Test und nach dem Pokalfinale bietet das Menü Wiederholungen von Fenster, Schnee, Material und Pfand. Im normalen Storyverlauf sind abgeschlossene Material-/Pfandspiele gesperrt; Belohnungen werden nicht doppelt vergeben. Den Entwicklungs-Testzugang vor der öffentlichen Adventsveröffentlichung entfernen.
 
-Die bestehende Reihenfolge und Wirtschaft bleiben Grundlage: alle Fundstücke vor dem Trainingsaufbau; der Ausbau benötigt die erste Trainingsrunde, das fertige Fenster und beide freien Eingänge. Das spätere Computer-Easter-Egg bleibt ein eigener geplanter Schritt. Andere Kartenbereiche werden während des Container-Abschlusses nicht weiter umgestaltet.
+## Pfand-Balance
 
-## Neue Feststellungen
+Automatische Erzeugung alle 600 ms, 65 % Chance auf Level 2, ansonsten Level 1. Vier manuelle Berührungen beschleunigen eine Erzeugung; mehrere Finger werden unabhängig angenommen. Beide Kisten behalten sechs Flaschen. Eine einzelne Sorte erzeugt höchstens den tatsächlich benötigten Flaschenwert.
 
-Hier werden konkrete verbleibende Punkte mit Raum, Auslöser und gewünschtem Ergebnis ergänzt. Bereits erledigte Korrekturen stehen in STATUS.md.
+500 modellierte Runden ohne manuelles Beschleunigen, mit einer Verschmelzung oder Abgabe alle 650 ms, dauerten 37–47 Sekunden. Das prüft die technische Erreichbarkeit des 60-Sekunden-Ziels, ersetzt aber keine echte Mobil-Spielrunde. Bei geschlossenem Spiel oder verstecktem Browser pausieren Uhr und Generator. Aktive Runden werden mit Restzeit gespeichert.
+
+## Grenzen
+
+Die Wirtschaft und Aufgabenreihenfolge bleiben Grundlage. Das Computer-Easter-Egg folgt separat. Andere Kartenbereiche bleiben während dieses Container-Durchgangs unverändert. Der Container gilt erst nach dem gemeinsamen Mobil-Durchgang und den abschließenden Tutorials als fertig.

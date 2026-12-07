@@ -1,3 +1,17 @@
+# Nächste Texturen – Version 0.58
+
+Neue Album-Pfeile und props/red_key.png sind eingebaut. Bestehende Flaschen, Kisten, GUI-Rahmen und Räume werden direkt referenziert.
+
+| Datei unter assets/ | Größe | Zeichenvorgabe und Einsatz |
+| --- | --- | --- |
+| minigames/deposit/background.png | 320×180 | Eigener ruhiger Lagerraum, ohne UI, Texte, Flaschen oder Kisten. Mitte frei für das darüberliegende Raster. Bis dahin wird der Materialraum-Hintergrund wiederverwendet. |
+| props/decor_drop_zone.png | 64×32, transparent | Dezente weihnachtliche Bodenmatte oder kleine Palette, leere Mitte, ohne Schrift. Soll als Ablageziel für Dekokartons erkennbar sein. |
+| gui/status_success.png | 32×32, transparent | Grünes Häkchen mit klarer Pixelkontur und zwei Pixeln Rand. Kann auf eine fertige Schneebahn gelegt und für weitere Bestätigungen wiederverwendet werden. Optional; Schnee funktioniert bereits ohne zusätzliche Grafik. |
+
+Keine neuen Gewinn-/Verlustpanels nötig: vorhandener GUI-Rahmen mit grüner beziehungsweise roter Fläche. Keine zusätzlichen Tutorial-Texturen jetzt; Tutorials folgen erst nach der Spielabnahme.
+
+## Bereits eingebaute Grafiken
+
 # Eingebaute Texturen – Version 0.57
 
 ## Neues in 0.57

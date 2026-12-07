@@ -1,3 +1,21 @@
+## Test 0.58 – Container-Test, Spielabschlüsse und sichere mobile Bedienung
+
+Container-Test im Menü bereitet den restaurierten Bereich mit offenen Spielen vor. Der bisherige Spielstand wird einmal separat gesichert und über das Menü exakt wiederhergestellt. Wiederholungen von Fenster, Schnee, Material und Pfand gibt es im Test und nach dem Pokalfinale. Im normalen Verlauf sind erfolgreiche Material-/Pfandaufgaben gesperrt; Belohnungen bleiben einmalig.
+
+Gemeinsame zentrale Ergebnisfenster: grün bei Erfolg, rot bei Niederlage; nach Niederlage wiederholen oder verlassen. Material-Zähler wird ab fünf Zügen auffälliger und ab drei Zügen größer mit !!!, leichtem Wackeln und dezenter roter Vignette. Reduzierte Animationen werden berücksichtigt.
+
+Pfand behält sechs Level-4-Flaschen je Kiste. Generator 600 ms, 65 % Level-2-Chance, manuelle Viertelladung auch mit mehreren Fingern. 60 Sekunden aktive Zeit; bei geschlossenem Dialog oder verstecktem Tab pausieren Uhr und Generator. Restbedarf je Sorte begrenzt die Erzeugung. Aktive Restzeit wird gespeichert; alte aktive Runden erhalten beim Umstieg die volle Minute. 500 modellierte Runden ohne Beschleunigen lagen bei 37–47 Sekunden; menschliche Mobil-Balance bleibt zur Abnahme offen.
+
+Mobile Bedienelemente respektieren Displayränder, im Querformat auf beiden Seiten mindestens 60 Pixel. Pfandkisten und größerer Generator direkt am Raster; keine abgeschnittene Abschlussaktion unten. Material, Album, Schnee, Fenster und weitere Dialoge nutzen sichere Abstände. Visuelle Minispieltitel entfallen; zugängliche Überschriften bleiben.
+
+Album-Pfeile aus den neuen Dateien, Überschrift entfernt, scharfe Pixelschatten, einheitlich Die Mannschaft nach Unser FC. Rückseitenbund rechts, optionaler Text: Andere sammeln Titel. Wir sammeln Geschichten. Die besten stehen nicht im Spielbericht. Dieser Text ist kein notwendiger Rätselhinweis.
+
+BH ohne gelben Weltmarker und ohne roten Panelcontainer, mit gewünschtem Osterfeuergott-Text. Direkte Haltefläche folgt der tatsächlichen Grafik. Roter Schlüssel an der Treffpunktwand neben dem Kühlschrank; Halten öffnet NESEL TOR RUN. Keine zusätzliche Entschlüsselungserklärung. Dekokarton-Ziele erscheinen nur während des Tragens, vorerst als transparente Vorschau des passenden Kartons.
+
+Neue Zeichenaufträge in NEXT-TEXTURES.md: eigener Pfandraum, dezente Deko-Ablagematte, optionales universelles grünes Häkchen. Tutorials ausdrücklich erst nach der gemeinsamen Spielabnahme. Bereits bestätigte Größen, Laufwege, Kollisionen, Kistenlager, Joystick, Uwe und Schneeschaufeln bleiben Grundlage.
+
+Prüfungen: Syntax, Spielstand-Sicherung/Wiederherstellung, Story-Sperren und Freispiel, Schlüssel/BH, Fenster-/Schnee-Wiederholungen, Material-Engine mit 1000 Aufstellungen, Pfand-Mengen/Generator/Altdaten/Zeitablauf und 500 Zeitmodelle, Welt-/GUI-/Reparaturintegration. Native Browserprüfung mit 956×440 und 844×390 inklusive simulierten sicheren Seitenrändern, Mehrfinger-Beschleunigung, Warnung, Gewinn, Verlust, Wiederholung, Album und Easter Eggs. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.57 – Gezielte Container-Korrekturen und Album-Tisch
 
 Joystickbasis und Knopf gemeinsam im ursprünglichen Verhältnis vergrößert: 22 bzw. 16 sichtbare Quellpixel mit identischer sechsfacher Skalierung ergeben 132 bzw. 96 sichtbare Pixel. Knopfbewegung 18 Pixel innerhalb der Basis. Lauf-Eingaberadius bleibt unverändert bei 34 Pixeln; Fenster und GUI-Vorschau verwenden dieselben Größen und Grenzen. Die vorherige alleinige Vergrößerung der Basis ist damit korrigiert.

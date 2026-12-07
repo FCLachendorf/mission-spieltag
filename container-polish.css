@@ -1,0 +1,73 @@
+:root{--edge-top:max(12px,env(safe-area-inset-top,0px));--edge-bottom:max(16px,env(safe-area-inset-bottom,0px));--edge-left:max(20px,env(safe-area-inset-left,0px));--edge-right:max(20px,env(safe-area-inset-right,0px))}
+#container-test-note[hidden],#container-test-restore[hidden],#container-replays[hidden]{display:none!important}
+@media(pointer:coarse) and (orientation:landscape){:root{--edge-left:max(60px,env(safe-area-inset-left,0px));--edge-right:max(60px,env(safe-area-inset-right,0px));--edge-top:max(14px,env(safe-area-inset-top,0px));--edge-bottom:max(18px,env(safe-area-inset-bottom,0px))}}
+html body header{inset:var(--edge-top) var(--edge-right) auto var(--edge-left)}
+html body #quest{left:var(--edge-left);top:calc(var(--edge-top) + 48px)}
+html body #map-panel{right:var(--edge-right);top:calc(var(--edge-top) + 48px)}
+html body #interact{right:var(--edge-right);bottom:var(--edge-bottom)}
+html body #pickup{right:var(--edge-right);bottom:calc(var(--edge-bottom) + 60px)}
+html body #drop-held{bottom:var(--edge-bottom)}
+html body :is(#settings,#gui-preview){max-width:calc(100vw - var(--edge-left) - var(--edge-right));max-height:calc(100dvh - var(--edge-top) - var(--edge-bottom));overflow-y:auto}
+html body #repair .repair-top{left:var(--edge-left);right:var(--edge-right);top:var(--edge-top);justify-content:flex-end}
+html body #repair.snow-repair{padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left)}
+html body #repair.window-repair #repair-help{left:var(--edge-left);right:calc(var(--edge-right) + 110px);top:var(--edge-top);text-align:left}
+html body #repair.window-repair .repair-layout{left:var(--edge-left);right:var(--edge-right)}
+html body #repair.window-repair #repair-status{bottom:var(--edge-bottom)}
+html body #repair.window-repair #repair-track{bottom:calc(var(--edge-bottom) + 23px)}
+html body .uwe-layout{left:var(--edge-left);right:var(--edge-right);bottom:var(--edge-bottom)}
+html body #album{--album-height:min(calc(100dvh - var(--edge-top) - var(--edge-bottom) - 96px),calc((100vw - var(--edge-left) - var(--edge-right) - 116px)/1.5),800px);padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left)}
+html body #album .album-top{justify-content:flex-end;min-height:44px}
+html body #album :is(#album-prev,#album-next){width:52px;height:52px;min-height:52px;padding:4px}
+html body #album-prev{left:0}html body #album-next{right:0}
+.album-page-arrow img{display:block;width:32px;height:32px;object-fit:contain;image-rendering:pixelated;margin:auto;pointer-events:none}
+html body #album-cards{max-width:calc(100vw - var(--edge-left) - var(--edge-right) - 116px)}
+html body #album-cards .album-cover{border:0;border-left:4px solid #6f292a;box-shadow:5px 7px 0 #1b101066}
+html body #album-cards .album-cover.album-back{border-left:0;border-right:4px solid #6f292a}
+html body #album-cards .album-sheet{box-shadow:4px 6px 0 #1b101066}
+html body #album-cards .album-sticker{box-shadow:1px 2px 0 #4a3e3866}
+.album-back-note{position:absolute;left:35%;top:49%;width:58%;height:35%;display:flex;align-items:center;justify-content:center;padding:5%;font:clamp(7px,1.8dvh,13px)/1.8 Minecraftia,monospace;text-align:center;color:#392a22;white-space:pre-line}
+html body #album .album-cover{position:relative}
+html body #souvenir{position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);border:0!important;border-image:none!important;box-shadow:none!important;background:transparent!important}
+html body #souvenir::backdrop{background:#08120de6}
+html body #souvenir .album-top{justify-content:space-between}
+html body #souvenir-image{height:min(55dvh,320px);filter:drop-shadow(4px 5px 0 #0005)}
+html body #souvenir p{max-width:660px;margin:12px auto;font-size:12px;line-height:1.9;color:var(--gui-text)}
+html body #souvenir[data-kind="key"] #souvenir-image{height:80px;width:160px;margin:55px auto 30px}
+html body #souvenir[data-kind="key"] #souvenir-description{font:clamp(28px,5vw,44px) RasterForge,monospace;letter-spacing:3px}
+html body #kitchen .kitchen-top,html body #shoot .shot-top{padding-left:var(--edge-left);padding-right:var(--edge-right);justify-content:flex-end}
+html body #shoot .shot-controls{left:var(--edge-left);right:var(--edge-right);bottom:calc(var(--edge-bottom) + 32px)}
+html body #goods-sort{padding:var(--edge-top) var(--edge-right) calc(var(--edge-bottom) + 52px) var(--edge-left)}
+html body #goods-board{--rack-height:min(calc(100dvh - var(--edge-top) - var(--edge-bottom) - 58px),calc((100vw - var(--edge-left) - var(--edge-right) - 24px)/1.5))}
+html body #goods-sort .goods-footer{left:var(--edge-left);right:var(--edge-right);width:auto;bottom:var(--edge-bottom);height:44px;padding:0}
+html body #goods-sort .goods-controls{left:0;bottom:0}
+html body #goods-moves{transition:color .15s;font-size:25px}
+html body .goods-low #goods-moves{color:#ffb36b;font-size:29px}
+html body .goods-critical #goods-moves{color:#ff7770;font-size:33px;animation:moves-shake .45s ease-in-out infinite}
+#goods-sort::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;background:radial-gradient(ellipse at center,transparent 58%,#a9000045 100%)}
+#goods-sort.goods-low::after{opacity:.55}#goods-sort.goods-critical::after{opacity:1}
+@keyframes moves-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
+html body #deposit-game{overflow:hidden;padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);background-image:linear-gradient(#130c0733,#130c0733),url('assets/minigames/material-sort/background.png?v=58');background-position:center;background-size:cover}
+html body #deposit-game[open]{display:flex;flex-direction:column}
+html body .deposit-top{position:relative;display:flex;justify-content:flex-end;align-items:center;border:0!important;border-image:none!important;background:none!important;min-height:42px;padding:0;flex:none}
+#deposit-clock{position:absolute;left:50%;transform:translateX(-50%);font:26px RasterForge,monospace;color:#fff0ce;text-shadow:2px 2px 0 #22170f}
+#deposit-clock.time-low{color:#ffaaa0}
+html body #deposit-game .deposit-layout{--board:min(calc(100dvh - var(--edge-top) - var(--edge-bottom) - 73px),calc(100vw - var(--edge-left) - var(--edge-right) - 330px));display:grid;grid-template-columns:145px var(--board) 170px;grid-template-rows:1fr;justify-content:center;align-items:center;gap:12px;margin:0 auto;width:100%;max-width:none;flex:1;min-height:0}
+html body #deposit-board{width:var(--board);height:var(--board);min-height:0;grid-column:auto}
+html body .deposit-crates{grid-column:auto;display:flex;flex-direction:column;gap:8px}
+html body .deposit-crates button{min-height:112px;padding:4px;font-size:10px!important;line-height:1.4}
+html body .deposit-crates img{width:76px;height:76px}
+html body .deposit-generate{grid-column:auto;display:flex;flex-direction:column;gap:8px;border:0!important;border-image:none!important;background:none!important;padding:0}
+html body #deposit-game :is(.deposit-top,.deposit-generate){border:0!important;border-image:none!important;background:none!important;box-shadow:none!important}
+html body #deposit-game #deposit-generate{width:100%;min-height:180px;padding:12px;touch-action:manipulation;user-select:none}
+html body #deposit-next{font-size:10px;color:#fff0ce;text-shadow:1px 2px 0 #22170f}
+html body #deposit-notice{margin:2px auto 0;min-height:18px;font-size:10px;flex:none;color:#fff0ce;text-shadow:1px 2px 0 #22170f}
+#deposit-next-icon{width:28px;height:42px;object-fit:contain;image-rendering:pixelated;vertical-align:middle;margin-left:6px}
+html body .deposit-actions{display:none}
+.game-result{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);background:#100b09aa}
+.result-card{width:min(580px,100%);padding:22px;border:8px solid transparent;border-image:var(--gui-main) 8 stretch;background:#203d2c;color:#fff0ce;text-align:center;box-shadow:5px 6px 0 #0005}
+.result-lost .result-card{background:#501f23}.result-card h2{font:32px RasterForge,monospace!important;color:#abec9e!important;margin:0 0 16px}.result-lost .result-card h2{color:#ffb1a3!important}
+.result-card p{font:12px/1.9 Minecraftia,monospace;color:#fff0ce!important;margin:0 0 20px}.result-controls{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.has-game-result::after{display:none}
+@media(max-height:420px){html body #goods-sort .goods-controls button{font-size:9px!important;min-height:36px}html body #goods-moves{font-size:22px}html body .goods-critical #goods-moves{font-size:28px}html body #deposit-game #deposit-generate{min-height:150px}html body .deposit-crates button{min-height:98px}html body .deposit-crates img{width:62px;height:62px}.result-card{padding:16px}.result-card h2{font-size:27px!important;margin-bottom:10px}.result-card p{margin-bottom:14px}}
+@media(orientation:portrait){html body #deposit-game .deposit-layout{--board:min(calc(100vw - var(--edge-left) - var(--edge-right) - 180px),calc(100dvh - 200px));grid-template-columns:76px var(--board) 92px;gap:5px}html body .deposit-crates button{padding:1px;font-size:8px!important;min-height:90px}html body .deposit-crates img{width:48px;height:48px}html body #deposit-generate{font-size:9px!important;min-height:130px}html body #deposit-next{font-size:8px}}
+@media(prefers-reduced-motion:reduce){html body .goods-critical #goods-moves{animation:none}}
