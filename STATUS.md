@@ -1,3 +1,17 @@
+## Test 0.52 - Kompaktes HUD, neue Fundorte, Geldbalance und Stadion-Korrekturen
+
+HUD: Spielname/Version aus dem Spielfeld entfernt (Version im Menue). Taler oben zentriert mit vorlaeufigem Muenzsymbol. Aufgaben standardmaessig eingeklappt, per Aufgabe aufrufbar. Kleine Minimap mit kontrastreichen Fundmarkierungen ausschliesslich in erkundeten Zellen. Dezenter Pfeil von der tatsaechlichen Spielerposition zum naechsten Fund des aktuellen Gebiets. Aufsammeln als eigener Klick-/Touchbutton und E; Sammelaktionen auch bei direktem Antippen ohne Haltezeit. Aktionsbuttons ohne erreichbares Ziel verborgen. Uwe-Dialoghintergrund wieder transparent: Rahmen nur an der Sprechblase, kleinere Figur und untere Anordnung.
+
+Materialsortieren: obere Titel-/Fortschrittsleiste entfernt, Regale nutzen fast die gesamte Hoehe, Restzuege bleiben unten. Nur Verlassen und Hinweis sichtbar; Undo/Neustart nicht mehr angeboten. Pfandspiel ebenfalls ohne sichtbares Undo/Neustart, Zielkisten und Abgabehinweise vergroessert. Ueberspringbare Minispiel-Tutorials als naechsten Schritt festgehalten.
+
+Neue Partien: zwei bis vier zufaellig gewaehlte Gegenstaende pro Gebiet. Auswahl aus begehbaren, vom Eingang erreichbaren Positionen; getrennte Fundorte; Torbereiche aus der Fundauswahl ausgenommen. Layout im Spielstand gespeichert, Neuladen verteilt nichts neu. Alte laufende Partien behalten ihre Fundorte/IDs. Alle Sammel-/Restaurierungsgates auf variable Gesamtzahl umgestellt.
+
+Geld / Reihenfolge: Training bereits draussen nach erstem Fund verfuegbar; erste drei Treffer +60 Taler, weitere Dreier-Runden +15. Container-Restaurierung erfordert Trainingsabschluss und 70 Taler. Sammelbelohnung insgesamt 20, Sortieren 15, Pfand 25; Heizung 35, Kiosk 20, Tribuene/Flutlicht 25, optionale Deko 10. Uwe und Aufgabenhinweise angepasst. Neue Pflicht-Story benoetigt normalerweise ein bis zwei weitere Trainingsrunden. Bestehende Kasse beim Migrieren exakt uebernommen; fertige Ausbauten bleiben erhalten. Details und spaetere Computerstation-Abgrenzung in ECONOMY.md.
+
+Stadion: Einstieg rechts neben dem oberen Tor bei 640/144. Beide Tore mit seitlichen Pfosten-/Netz- und Rueckwandkollisionen, Vorderseite begehbar. Unteres Tor auf der aeusseren Seite der Endlinie angeordnet. Kreidewagen als eigener Tiefenakteur mit Richtungsversatz; bei Fahrt nach oben hinter der Figur, nach unten davor.
+
+Pruefung: Syntax von game.js/world-items.js. Neue World-Integration: zufaellige und sichere 2–4 Fundorte je Gebiet, zusaetzlich 12 deterministische Layouts; Neuladen erhaelt Positionen. Vollstaendige Geldbilanz bis zu den letzten Pflichtausbauten mit zwei Trainingswiederholungen, alte Talerbestaende, Button-Aufnahme ohne Hold, Aufgabenumschaltung, sicherer Stadion-Einstieg, Torwande und Kreidewagen-Zeichenreihenfolge. Alle Kreide-Stuetzpunkte haben trotz Tor-Kollision einen begehbaren Punkt innerhalb Malreichweite. Pfand-, Generator-, Galerie- und die 1000 Regalsortier-Tests bestanden. Kein nativer Browser-Sichttest oder physischer iPhone-Test.
+
 ## Test 0.51 - Gemeinsames GUI und Pruefansicht
 
 Elf gelieferte GUI-PNGs aus assets/gui/ unveraendert uebernommen. Alle Sollgroessen passen; progress_fill.png ist 16x10 statt 16x8 und wird proportional dargestellt. Gemeinsame nachgelagerte gui.css verwendet feste Randabschnitte fuer Haupt-/Innenfelder, rote und dunkle Buttons samt gedrueckten Varianten, Slotfelder und Fortschrittsbalken. Originalfarben erhalten; Fokus, Hover und deaktivierte Zustaende im Code. Vorhandener Auswahlrahmen wiederverwendet.

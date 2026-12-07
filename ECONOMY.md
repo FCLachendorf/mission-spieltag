@@ -1,0 +1,42 @@
+# Geld und Reihenfolge – Stand 0.52
+
+Ziel bleibt eine Advents-Story von etwa 15–20 Minuten. Die Taler sind eine Spielwaehrung; die Zahlen sind auf die Spieldauer abgestimmte Materialbeitraege, keine realen Bauangebote.
+
+## Einnahmen
+| Quelle | Taler |
+| --- | ---: |
+| Alle Fundstuecke zusammen | 20 |
+| Erste Trainingsrunde mit drei Treffern | 60 |
+| Jede weitere Dreier-Runde im Training | 15 |
+| Materialsortieren, einmalig | 15 |
+| Pfandspiel, einmalig | 25 |
+| Je Muellbeutel | 5 |
+
+Die Sammelbelohnung bleibt zusammen 20 Taler, auch wenn eine Partie statt sechs bis zu zwoelf Gegenstaende hat. Minispiele vergeben ihre Story-Belohnung einmalig. Wiederholbare Einnahmequelle ist vorerst das Training.
+
+## Ausgaben
+| Ausbau | Taler |
+| --- | ---: |
+| Container mit Material herrichten | 70 |
+| Optionale Weihnachtsdekoration | 10 |
+| Rasenheizung anschliessen | 35 |
+| Kiosk herrichten | 20 |
+| Tribuene und Flutlicht herrichten | 25 |
+
+## Ablauf
+Fundstuecke suchen und schon draussen Trainingsmaterial liefern / Parcours aufbauen. Training ist nach dem ersten Fund moeglich. Drei Treffer geben die erste Trainingsbelohnung. Fenster und Eingaenge herrichten, dann den Container fuer 70 Taler restaurieren. Der eigentliche Ausbau erfordert jetzt die abgeschlossene erste Trainingsrunde.
+
+Danach Regalsortieren, Pfand, Heizung, Kiosk, Tribuene / Flutlicht und Kreiden / Finale. Ueber alle Pflichtausgaben sind 150 Taler noetig. Die einmaligen Pflichtbelohnungen ergeben 120 Taler; mit drei Muellbeuteln kommen 15 dazu. Damit braucht eine neue Partie normalerweise eine bis zwei weitere Dreier-Runden im Training. Optionales Schmuecken konkurriert mit dem Budget und kann eine weitere Runde erfordern.
+
+## Spielstaende
+Bestehende Talerbestaende werden beim ersten Laden dieser Version exakt uebernommen. Bereits erledigte Ausbauten bleiben erledigt. Neue Einnahmen und Ausgaben verwenden anschliessend die neue Tabelle. Alte Fundorte und bereits eingesammelte IDs bleiben erhalten; neue Partien erhalten jeweils zwei bis vier zufaellige, erreichbare Fundorte pro Gebiet, die bei Neuladen gleich bleiben.
+
+## Spaetere Computerstation
+Noch nicht umgesetzt. Sie wird separat nach dem konkreten Konzept geplant. Wiederholbares Training bleibt als Weg zum erneuten Verdienen verfuegbar. Kassenstand und Storyfortschritt werden getrennt gespeichert, damit optionale Geldverluste bereits erledigte Aufgaben nicht rueckgaengig machen.
+
+## Naechste GUI-Texturen
+Optional assets/gui/coin.png: 32x32, transparent, einzelne Taler-Muenze ohne Zahl oder Text; gemeinsame HUD-Auflage mittig.
+Optional assets/gui/uwe_bubble.png: 96x64, gefuellter Sprechblasenkoerper ohne Schrift und ohne Figur. Fester Rand 8 Pixel; ruhige Mitte fuer variablen Text. Den linken Sprechblasen-Zipfel vorerst im Code lassen, damit er beim Vergroessern nicht gestreckt wird.
+
+## Noch offen
+Kurze, ueberspringbare Einfuehrung vor jedem Minispiel, spaeter erneut aufrufbar. Die Anleitungstexte werden erst nach dem Layout-Feinschliff finalisiert.
