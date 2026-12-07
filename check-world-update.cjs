@@ -7,9 +7,10 @@ const sandbox={document:doc,localStorage:{getItem:k=>saved[k],setItem:(k,v)=>sav
  const baseline={items:[0,1,2,3,4,5],container:true,sorted:[0,1,2,3,4,5],uweSeen:['intro','materials','ready','container','training','training-ready','practice-done','heating']};
  let b=setup(baseline);await new Promise(r=>setImmediate(r));let t=b.sandbox.test;
  assert.equal(t.coins(),40);assert.equal(t.objects.length,6);assert.deepEqual(Array.from(t.state.items),[0,1,2,3,4,5]);
- assert(t.goalBlocked(388,180));assert(t.goalBlocked(450,158));assert(!t.goalBlocked(450,180));assert(t.goalBlocked(450,764));assert(!t.goalBlocked(450,740));
+ assert(t.goalBlocked(388,180));assert(t.goalBlocked(450,168));assert(!t.goalBlocked(450,180));assert(t.goalBlocked(450,800));assert(!t.goalBlocked(450,740));
  t.state.room=false;t.state.zone='base';assert(t.travel(t.GATES.base[1]));assert.equal(t.state.x,640);assert.equal(t.state.y,144);assert(!t.outdoorBlocked(t.state.x,t.state.y,'stadium'));
  assert(t.GOALS[1].y>710);
+ const entry=setup({...baseline,zone:'stadium',layoutVersion:2,x:480,y:145});await new Promise(r=>setImmediate(r));assert.equal(entry.sandbox.test.state.x,640);assert.equal(entry.sandbox.test.state.y,144);
  b=setup({items:[],economyVersion:2,economyCredit:0,uweSeen:['intro','materials','ready','container','training','training-ready','practice-done','heating']});await new Promise(r=>setImmediate(r));t=b.sandbox.test;
  for(const z of ['base','training','stadium']){const list=t.objects.filter(o=>o.zone===z);assert(list.length>=2&&list.length<=4);assert(list.every(o=>!t.outdoorBlocked(o.x,o.y,z)));}
  const layout=JSON.stringify(t.objects),raw=JSON.parse(b.saved['fcl-mission-spieltag-v2']);
