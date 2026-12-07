@@ -1,3 +1,17 @@
+## Test 0.55 – Fahnen, Flutlicht, Sprechblase, sichtbare Fundorte und Umlaute
+
+Eckfahnen um ein Drittel gegenüber 0.54 verkleinert (16 × 42,67 Weltpixel), ohne Spiegelung. Alle zeigen in dieselbe Richtung. Flutlichter stehen seitlich hinter den oberen bzw. unteren Spielfeldecken bei 155/150, 745/150, 155/818 und 745/818. Ein Baum rechts oben wurde versetzt, damit er den Mast nicht verdeckt. Torposition unverändert.
+
+Uwes Zipfel wird mit 16 × 16 unvergrößert gezeichnet. Seine untere Pixelreihe schließt an die untere Sprechblasenlinie an; der Rahmen behält seine ursprüngliche Pixelgröße. Sichtprüfung in einer gerenderten Queransicht mit 956 × 440 Pixeln.
+
+Fundorte prüfen zusätzlich zur Erreichbarkeit vollständige Grafikrechtecke mit Abstand, einschließlich Baumkronen, Gebäuden, Schneehaufen, Tribüne, Toren und Flutlichtern. Vorhandene verdeckte, noch nicht eingesammelte Gegenstände werden beim Laden innerhalb ihres Gebiets zum nächsten geeigneten erreichbaren Fundort versetzt. Reihenfolge/IDs, eingesammelte Gegenstände, Guthaben und sichere Standorte bleiben erhalten. Gespeicherte Namen werden auf korrekte Umlaute aktualisiert.
+
+Regalsortieren verwendet keinen animierten Helligkeitsfilter für das gesamte Regal mehr. Die kurze Bestätigung liegt nur im abgeschlossenen Fach und wird nach Animationsende oder spätestens nach 750 ms entfernt. Bei neuer Darstellung oder Schließen wird ebenfalls aufgeräumt. Bei reduzierten Animationen erscheint ein kurzer statischer Haken. Native DOM-Browsertests mit Maus- und Touch-Pointer-Ereignissen sowie reduzierten Animationen bestätigen die automatische Entfernung ohne weiteren Zug.
+
+Sichtbare Texte in Hauptspiel, Menüs, Hinweisen, Kiosk, Pfandspiel, Galerie und Fundstücknamen auf ä/ö/ü/ß korrigiert. Beide WOFF2-Dateien enthalten alle sieben deutschen Sonderzeichen; keine neue Schriftdatei nötig. Zwölf neuere Schneerand-PNGs aus dem Desktop-Quellordner übernommen und im vollständigen Stadion gerendert geprüft. Sechs bisher fehlende gelbe Kistenvarianten mit gefüllten Getränkeflaschen als vorhandene Quellgrafiken ergänzt; Pfandlogik bleibt bei leeren Pfandflaschen.
+
+Prüfungen: Syntax, 60 zufällige sichtbare und erreichbare Sammellayouts, Migration verdeckter Alt-Fundorte mit Guthaben-/ID-Erhalt und stabiler Speicherung, Trainingssperre, Eckfahnen, Lampen, Torwände, Kreide-Erreichbarkeit, GUI-Interaktionen, Pfand-Engine/-Integration, 1000 Regalsortier-Aufstellungen und Font-Glyphen bestanden. Vollständiges Stadion im Browser als Gesamtansicht geprüft. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.54 - Neue GUI-Texturen, Eckfahnen und vollstaendige Sammelphase
 
 Alle fuenf gelieferten PNGs unveraendert eingebunden: helle Uwe-Sprechblase mit dunkler Schrift und separatem linkem Zipfel; Goldmuenze im zentralen Geldstand; 16x16-Pfeil (Vorlage zeigt nach oben) zum naechsten Fundstueck des aktuellen Gebiets; vier 48x128-Eckfahnen mit Stangenfuss als Anker in halber Groesse an den Spielfeldecken. Pfeil nur beim freien Spielen, draussen und mit Abstand zum Fund. Neue Vorschau unter Menue > GUI ansehen. Asset-/Seitenversion 0.54.

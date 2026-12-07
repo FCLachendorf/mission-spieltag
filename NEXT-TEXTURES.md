@@ -1,21 +1,26 @@
-# Eingebaute neue Texturen – Version 0.54
+# Eingebaute Texturen – Version 0.55
 
-Alle fuenf gelieferten PNGs sind eingebaut und werden unveraendert verwendet.
+Für die aktuellen Korrekturen sind keine neuen Zeichnungen nötig. Beide Fonts enthalten Ä, Ö, Ü, ä, ö, ü und ß. Sichtbare Spieltexte und die Namen gespeicherter Fundstücke verwenden die richtigen Umlaute.
 
-| Datei unter assets/ | Gelieferte Groesse | Verwendung |
+| Datei unter assets/ | Originalgröße | Darstellung |
 | --- | --- | --- |
-| gui/uwe_bubble.png | 96 x 64 | Uwes Textfeld, 8-Pixel-Rahmen, dunkle Schrift |
-| gui/uwe_bubble_tail.png | 16 x 16 | Linker Anschluss zu Uwe, zweifach dargestellt |
-| gui/direction_arrow.png | 16 x 16 | Original zeigt nach oben; dreht sich zum naechsten Fundstueck im aktuellen Bereich |
-| gui/coin.png | 32 x 32 | Geldanzeige oben mittig |
-| props/corner_flag.png | 48 x 128 | Vier Spielfeldecken am Spieltagsfeld, halbe Groesse, Stangenfuss als Anker |
+| gui/uwe_bubble.png | 96 × 64 | Flexibles Textfeld mit unvergrößertem 8-Pixel-Rahmen und dunkler Schrift |
+| gui/uwe_bubble_tail.png | 16 × 16 | Originalgröße, an der unteren Rahmenlinie links angeschlossen |
+| gui/direction_arrow.png | 16 × 16 | Dreht sich zum nächsten Fundstück im aktuellen Gebiet |
+| gui/coin.png | 32 × 32 | Geldanzeige oben mittig |
+| props/corner_flag.png | 48 × 128 | Ein Drittel der Originalgröße; alle vier Fahnen zeigen nach rechts |
 
-## Pruefen
+## Prüfen
 
-- Uwe-Button: komplette Sprechblase, Zipfel und dunkler Text; Spielwelt bleibt sichtbar.
+- Uwe-Button: kleine Sprechblase mit Zipfel auf der unteren Linie. Die Spielwelt bleibt dahinter sichtbar.
 - Oben mittig: Taler-Icon neben dem Geldbetrag.
-- Vor dem Einsammeln aller Items: Pfeil beim Spieler. Er verschwindet in unmittelbarer Naehe eines Fundstuecks, in Innenraeumen und bei offenen Dialogen.
-- Spieltagsfeld: vier Eckfahnen auf den Linien-Ecken, unabhaengig vom Ausbau.
-- Menue > GUI ansehen: neue Texturen im direkten Vergleich.
+- Beim Sammeln: Pfeil beim Spieler. Er verschwindet nahe am Fundstück, in Innenräumen und bei geöffneten Dialogen.
+- Spieltagsfeld: kleinere Eckfahnen und Flutlichter außerhalb der vier Spielfeldecken.
+- Menü → GUI ansehen: Texturen im direkten Vergleich.
+- Materialsortieren: drei gleiche Gegenstände in einem Fach ergeben eine kurze Fach-Bestätigung. Sie verschwindet ohne nächsten Zug. Bei reduzierten Animationen erscheint der Haken kurz statisch.
 
-Training und Materialtransport werden erst nach dem Einsammeln aller Fundstuecke aus Containerhof, Trainingsfeld und Spieltagsfeld freigeschaltet. Bestehende Trainingsaufbauten bleiben gespeichert, sind bei unvollstaendiger Sammlung bis dahin gesperrt.
+Die zwölf Schneerand-Dateien aus dem Desktop-Quellordner sind aktualisiert. Die sechs zusätzlich gefundenen gelben Kistenvarianten mit gefüllten Getränkeflaschen sind ebenfalls im Repository verfügbar; das Pfandspiel verwendet weiterhin Kisten mit leeren Pfandflaschen.
+
+Fundorte berücksichtigen jetzt die vollständige Ausdehnung von Baumkronen, Gebäuden, Schneehaufen und anderen großen Requisiten. Verdeckte, noch nicht eingesammelte Fundstücke alter Spielstände werden innerhalb desselben Gebiets versetzt. Bereits eingesammelte Gegenstände und Guthaben bleiben erhalten.
+
+Training und Materialtransport werden weiterhin erst nach allen Fundstücken aus den drei Außenbereichen freigeschaltet.
