@@ -1,3 +1,13 @@
+## Test 0.49 - Vier Pfandlevel, automatischer Ladegenerator und dichteres Kistenlager
+
+Pfand-Maximallevel auf 4 reduziert, Ziel bleibt sechs Flaschen pro Kistenfarbe. Snapshotversion v2 mit gespeicherter Ladung und naechster Farbe. v1-Spielstaende werden ohne Zuruecksetzen der Kistenzaehler uebernommen; Level-5-Flaschen werden auf Level 4 gesetzt und die Materialbilanz neu berechnet. Gewonnene Altstaende bleiben erledigt.
+
+Ein gemeinsamer Generator ersetzt die zwei direkten Spawnbuttons: vier Sekunden pro Ladung, jeder Klick plus 25 Prozent. Naechste Farbe zufaellig aus den noch benoetigten Reihen, Vorschau am Button. Volle Ladung bleibt bei vollem Raster erhalten und wird nach Freimachen eines Platzes genutzt. Erzeugung pausiert ausserhalb des offenen Dialogs, bei verborgenem Tab, Fensterfokusverlust und waehrend Drag. Engine vermeidet ueberfluessige Produktion oberhalb von 48 Grundflaschen je Farbe. Rueckgaengig einer Erzeugung setzt die Ladung nicht auf sofort erneut ausloesende 100 Prozent.
+
+Kistenlager: sechs gruene und fuenf gelbe Stapel in den unteren linken/rechten Ecken; gemischte Stapelhoehen mit sieben Viererstapeln, insgesamt 37 Kisten. Vorhandene Texturen, Kollision und Tiefensortierung werden weiterverwendet. Der mittige Weg zwischen Eingang, Interaktionspunkt und Regalen sowie beide Ausgaenge bleiben erreichbar.
+
+Pruefung: Syntax; komplette Engine- und UI-Runde mit vier Leveln und zwoelf Einlagerungen; 96 benoetigte Grundflaschen, Mengenbilanz, Undo, Save/Restore, falsche Kiste und volles Raster. Generator nach vier Klicks und vier Sekunden, automatische Erzeugung ueber den echten Spielframe, kein Fortschritt bei verstecktem Tab/geschlossenem Dialog, Ladehaltung bei vollem Feld, Wiederherstellung und Migration alter Level-5-/Gewinnstaende getestet. Wegsuche um elf Stapel zu beiden Ausgaengen und Regalen bestanden. Bestehende 1000 Sortierpuzzles bestanden. Kein nativer Browser-Sichttest oder physischer Handytest.
+
 ## Test 0.48 - Schnee im Containerhof und erstes Pfand-Merge-Spiel
 
 Containerhof anhand der roten Markierungen reduziert: Garage 48 Weltpixel nach rechts, Trainingsmaterial und Ballsack ebenfalls mitversetzt. Pflaster konzentriert sich auf den Garagenvorplatz, einen verbindenden Weg vor dem Container und die beiden Tuerschwellen. Zwischenraum zwischen den Gebaeuden, Flaeche mittig vor dem Container, unterer linker Hof und rechter Rand wieder Schnee. Rechts Richtung Training und mittig Richtung Stadion bleiben die Wege angeschlossen; Gebaeudekollisionen folgen GARAGE.

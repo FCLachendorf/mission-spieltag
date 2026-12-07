@@ -4,13 +4,16 @@ const sandbox={document:doc,localStorage:{getItem:k=>saved[k],setItem:(k,v)=>sav
 
 (async()=>{
  const b=setup({items:[0,1,2,3,4,5],container:true,sorted:[0,1,2,3,4,5],uweSeen:['intro','materials','ready','container','heating']});await new Promise(r=>setImmediate(r));const t=b.sandbox.test;t.state.room='material';t.state.x=222;t.state.y=390;assert(t.openDeposit());assert(!t.canPlay());assert(b.nodes['deposit-game'].open);
- const round=b.sandbox.FCLDepositUI.round,base=t.coins();
+ let round=b.sandbox.FCLDepositUI.round;const base=t.coins();const ui=b.sandbox.FCLDepositUI;
+ t.frame(0);for(let n=1;n<=16;n++)t.frame(n*250);assert.equal(round.board.filter(Boolean).length,1);assert.equal(round.charge,0);b.nodes['deposit-reset'].onclick();round=ui.round;
+ ui.step(5000);b.sandbox.document.hidden=true;ui.step(9000);assert.equal(round.charge,0);b.sandbox.document.hidden=false;ui.step(12000);ui.step(12250);assert.equal(round.charge,.0625);b.nodes['deposit-reset'].onclick();round=ui.round;
+ assert.equal(t.DEPOSIT_STACKS.filter(x=>x.kind===0).length,6);assert.equal(t.DEPOSIT_STACKS.filter(x=>x.kind===1).length,5);assert(t.DEPOSIT_STACKS.some(x=>x.count===4));
  const cell=i=>b.nodes['deposit-board'].events.click({detail:0,target:{closest:()=>b.nodes['deposit-board'].children[i]}});
- const make=(k,l)=>{if(l===1){const i=round.board.indexOf(null);b.nodes['deposit-spawn-'+k].onclick();return i;}const a=make(k,l-1),c=make(k,l-1);cell(a);cell(c);return c;};
- for(let k=0;k<2;k++)for(let i=0;i<6;i++){const pos=make(k,5);cell(pos);b.nodes['deposit-store-'+k].onclick();}
- assert(t.state.garage);assert.equal(t.coins(),base+40);assert(round.won);b.nodes['deposit-close'].onclick();assert(!b.nodes['deposit-game'].open);assert(t.canPlay());
+ const make=(k,l)=>{if(l===1){const i=round.board.indexOf(null);round.nextKind=k;for(let click=0;click<4;click++)b.nodes['deposit-generate'].onclick();return i;}const a=make(k,l-1),c=make(k,l-1);cell(a);cell(c);return c;};
+ for(let k=0;k<2;k++)for(let i=0;i<6;i++){const pos=make(k,4);cell(pos);b.nodes['deposit-store-'+k].onclick();}
+ assert(t.state.garage);assert.equal(t.coins(),base+40);assert(round.won);b.nodes['deposit-close'].onclick();assert(!b.nodes['deposit-game'].open);const stopped=round.snapshot();ui.step(90000);assert.deepEqual(round.snapshot(),stopped);assert(t.canPlay());
  assert(t.openDeposit());const replay=b.sandbox.FCLDepositUI.round;assert(!replay.won);assert(t.state.garage);b.nodes['deposit-close'].onclick();assert.equal(t.coins(),base+40);
- assert.equal(t.DEPOSIT_STACKS.length,4);assert(t.depositBlocked(125,350));assert(!t.depositBlocked(222,350));
+ assert.equal(t.DEPOSIT_STACKS.length,11);assert(t.depositBlocked(115,438));assert(!t.depositBlocked(222,350));
  // Both exits and the central path to sorting remain reachable around the stacks.
  const route=(end)=>{const todo=[[222,430]],seen=new Set();while(todo.length){const [x,y]=todo.shift(),key=x+','+y;if(seen.has(key)||t.blocked(x,y))continue;seen.add(key);if(Math.hypot(x-end[0],y-end[1])<10)return true;for(const [dx,dy]of [[8,0],[-8,0],[0,8],[0,-8]])if(x+dx>90&&x+dx<800&&y+dy>150&&y+dy<480)todo.push([x+dx,y+dy]);}return false;};
  assert(route([222,260]));assert(route([628,450]));
