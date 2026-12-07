@@ -1,4 +1,14 @@
-# Eingebaute Texturen – Version 0.56
+# Eingebaute Texturen – Version 0.57
+
+## Neues in 0.57
+
+Der aktuelle Container-Durchgang wird in [CONTAINER-CHECKLIST.md](CONTAINER-CHECKLIST.md) gesammelt. Für die aktuellen Korrekturen fehlen keine Texturen.
+
+- Joystickbasis und Knopf verwenden jetzt denselben sechsfachen Pixelmaßstab. Sichtbare Größen: Basis 132 × 132, Knopf 96 × 96. Eingabeempfindlichkeit des Lauf-Joysticks bleibt erhalten; der große Knopf bewegt sich innerhalb der Basis.
+- Sprechblasen-Zipfel bleibt 16 × 16. Sein weißer rechter Anschluss überlappt den weißen Blaseninhalt; die beiden unteren Konturen liegen auf derselben Linie.
+- Schneeschaufeln ist bildschirmfüllend ohne äußere Panelbox. Neun unterschiedlich große Haufen pro Bahn verwenden vorhandene Grafiken.
+- album/background.png ist als bildschirmfüllende Tischoberfläche hinter dem Heft eingebaut. Cover und Seiten behalten ihre Proportionen. Die bisherige gemeinsame Panel-Füllung ist für das Album entfernt.
+- Nach einer verlorenen Materialrunde kann man das Spiel verlassen und am Regal frisch starten. Es gibt keinen zusätzlichen Neustart-Button während einer laufenden Runde.
 
 ## Neues in 0.56
 

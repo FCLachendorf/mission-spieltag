@@ -8,7 +8,7 @@ vm.runInNewContext(fs.readFileSync('gui.js','utf8'),{document,window});
 nodes['gui-open'].onclick();assert(nodes['gui-preview'].open);
 for(const value of [0,37,100]){nodes['gui-demo-range'].oninput({target:{value}});assert.equal(nodes['gui-demo-fill'].style.width,value+'%');assert.equal(nodes['gui-demo-track'].attrs['aria-valuenow'],String(value));}
 nodes['gui-slot-a'].onclick();assert(nodes['gui-slot-a'].classes.has('selected'));nodes['gui-slot-a'].onclick();assert(!nodes['gui-slot-a'].classes.has('selected'));
-nodes['gui-demo-stick'].events.pointerdown({pointerId:1,isPrimary:true,clientX:128,clientY:64});assert(nodes['gui-demo-knob'].style.transform.includes('34px'));nodes['gui-demo-stick'].events.pointerup();assert.equal(nodes['gui-demo-knob'].style.transform,'');
+nodes['gui-demo-stick'].events.pointerdown({pointerId:1,isPrimary:true,clientX:128,clientY:64});assert(nodes['gui-demo-knob'].style.transform.includes('18px'));nodes['gui-demo-stick'].events.pointerup();assert.equal(nodes['gui-demo-knob'].style.transform,'');
 nodes['gui-close'].onclick();assert(!nodes['gui-preview'].open);
 nodes['gui-open'].onclick();let prevented=false;nodes['gui-preview'].events.cancel({preventDefault(){prevented=true}});assert(prevented&&!nodes['gui-preview'].open);
 const css=fs.readFileSync('gui.css','utf8');assert(html.lastIndexOf('gui.css')>html.lastIndexOf('deposit.css'));assert(css.includes('border-image:var(--gui-main) 8 fill stretch'));assert(css.includes('border-image:var(--gui-slot) 4 fill stretch'));assert(css.includes('.gui-primary).gui-force-pressed'));

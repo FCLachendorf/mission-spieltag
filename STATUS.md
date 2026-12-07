@@ -1,3 +1,19 @@
+## Test 0.57 – Gezielte Container-Korrekturen und Album-Tisch
+
+Joystickbasis und Knopf gemeinsam im ursprünglichen Verhältnis vergrößert: 22 bzw. 16 sichtbare Quellpixel mit identischer sechsfacher Skalierung ergeben 132 bzw. 96 sichtbare Pixel. Knopfbewegung 18 Pixel innerhalb der Basis. Lauf-Eingaberadius bleibt unverändert bei 34 Pixeln; Fenster und GUI-Vorschau verwenden dieselben Größen und Grenzen. Die vorherige alleinige Vergrößerung der Basis ist damit korrigiert.
+
+Sprechblasen-Zipfel unvergrößert, um neun Pixel nach rechts versetzt. Der zusätzliche weiße Anschlussbereich überlappt jetzt den Blaseninhalt; die vertikale und untere Kontur sind anhand der gelieferten Pixelreihen ausgerichtet.
+
+Schneeszene bildschirmfüllend ohne äußeren Rahmen oder Panel-Füllung. Bestehende drei Bahnen und Steuerung bleiben erhalten. Je neun abwechslungsreiche kleine/mittlere/große Haufen, insgesamt 27 statt neun. Freie Bahnen, Schaufel und vorgeschobener Haufen bleiben unverändert bedienbar.
+
+Neue album/background.png als Tischoberfläche hinter dem Sammelheft eingebaut und in die Album-Vorladung aufgenommen. Album aus der gemeinsamen GUI-Panel-Regel entfernt; dunkle Überschrift und Seitenanzeige auf der hellen Unterlage. Cover-/Seitenformat, Blättern und Speichern bleiben erhalten.
+
+Container-Blocker behoben: Eine verlorene Materialrunde verwies auf nicht sichtbare Rückgängig-/Neustart-Buttons. Der Hinweis führt jetzt zum Verlassen und erneuten Start am Regal; dort wird nur nach einer Niederlage frisch gemischt. Aktive Runden bleiben erhalten; Belohnungen werden nicht erneut vergeben. Neuer Container-Prüftest sichert dieses Verhalten.
+
+Ab jetzt hält CONTAINER-CHECKLIST.md die feste Reihenfolge und offenen Punkte fest: Materialraum, Materialspiel, Pfandspiel, Treffpunkt/Album/Deko, Abschlussrunde auf dem iPhone. Einführungen und gemeinsame Sichtabnahme stehen noch aus; der Container wird noch nicht als vollständig abgeschlossen bezeichnet.
+
+Prüfungen: Syntax, Joystick-/GUI- und Fenster-/Schnee-Gesten, Container-Neustart nach Niederlage, unveränderte Belohnung und aktive Runden, neue Album-Vorladung, neun Haufen je Bahn, World-/Pfand-Integration sowie Sortier-Engine. Gerenderte Ansichten von Fenster, Uwe, Schnee, Album und beiden Innenräumen kontrolliert. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.56 – Aktualisierte Joysticks, keine Textauswahl und neues Schneeschaufeln
 
 Vier aktualisierte Quellgrafiken übernommen: Joystickbasis, Joystickknopf, Sprechblasen-Zipfel und Richtungspfeil. Die Sprechblasenfläche ist unverändert. Basis hat 22 × 22 sichtbare Pixel in einer 64 × 64-Datei; transparenter Rand in Hauptspiel, Fenster und GUI-Vorschau ausgeglichen. Der Fenster-Joystick verlor bisher durch die höhere Spezifität einer alten .window-repair-Regel sein Hintergrundbild. Eigene späte repair-scene.css behebt dies; 128-Pixel-Basis mit zentriertem 48-Pixel-Knopf, Bewegung auf dem Kreis innerhalb der Basis. Veraltetes Drehsymbol entfernt.

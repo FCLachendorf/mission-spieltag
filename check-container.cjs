@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),fs=require('node:fs'),setup=require('./check-world-update.cjs');
+(async()=>{
+ const b=setup({items:[0,1,2,3,4,5],container:true});await new Promise(r=>setImmediate(r));const t=b.sandbox.test;b.sandbox.document.querySelectorAll=()=>[];t.state.room='material';
+ const Engine=b.sandbox.FCLGoodsEngine,failed=new Engine.GoodsRound();failed.move(...failed.plan()[0]);failed.limit=failed.moves;assert(failed.lost);t.state.goodsSort=failed.snapshot();const balance=t.coins();assert(t.openGoods());const round=b.sandbox.FCLGoodsUI.round;assert(!round.lost&&!round.won);assert.equal(round.moves,0);assert(round.limit>0);assert.equal(t.coins(),balance);assert.equal(t.state.sorted.length,0);assert(b.nodes['goods-notice'].textContent.startsWith('Neue Runde:'));
+ b.sandbox.FCLGoodsUI.close();assert(t.openGoods());assert.equal(b.sandbox.FCLGoodsUI.round.moves,0);const active=b.sandbox.FCLGoodsUI.round;active.move(...active.plan()[0]);const layout=JSON.stringify(active.rows);b.sandbox.FCLGoodsUI.close();assert(t.openGoods());assert.equal(b.sandbox.FCLGoodsUI.round.moves,1);assert.equal(JSON.stringify(b.sandbox.FCLGoodsUI.round.rows),layout);assert.equal(t.coins(),balance);b.sandbox.FCLGoodsUI.close();
+ assert(t.albumViewPaths(0).includes('album/background.png'));assert(t.albumViewPaths(1).includes('album/background.png'));
+ const html=fs.readFileSync('index.html','utf8'),css=fs.readFileSync('gui.css','utf8'),repair=fs.readFileSync('repair-scene.css','utf8');for(let i=0;i<3;i++){const lane=html.split('id="snow-'+i+'"')[1].split('</button>')[0];assert.equal((lane.match(/--pile-left:/g)||[]).length,9);}
+ const shared=css.split('\n').filter(l=>l.includes('border-image:var(--gui-main)'));for(const rule of shared)assert(!rule.includes('#album'));
+ assert(repair.includes('border-image:none!important'));assert(repair.includes('width:132px'));assert(repair.includes('width:96px'));assert(css.includes('left:-13px;bottom:-8px;width:16px;height:16px'));
+ console.log('PASS: lost sorting round can restart at shelf, rewards unchanged, active round preserved, album table preloaded, nine piles per lane, no outer snow panel, shared stick proportions and native-size bubble tail.');
+})().catch(e=>{console.error(e);process.exitCode=1;});
