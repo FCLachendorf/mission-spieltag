@@ -1,3 +1,13 @@
+## Test 0.50 - Echte Flaschentexturen und Kisten naeher an der Tuer
+
+Alle acht beer_1..4.png und soft_1..4.png aus dem Desktop-Quellordner minigames/deposit/ uebernommen. Tatsachenpruefung: Biergrafiken 48x96, Softdrinks 32x96. Originalgrafiken unveraendert; Darstellung proportional per contain. UI waehlt pro Material und Level den passenden Sprite, einschliesslich Drag-Bild. Bisherige Platzhalterflasche und kuenstliche Sepia-Einfaerbung fuer Softdrinks entfernt. Vorhandene Staende referenzieren weiterhin Farbe/Level, daher keine Spielstandaenderung.
+
+Alle elf Weltstapel 28 Weltpixel weiter nach unten: hintere Reihe y420, vordere y466 nahe an der vorderen Wand/Tuer. Hoehen und Anzahl bleiben erhalten. Kollision und Tiefensortierung folgen denselben Koordinaten.
+
+Pruefung: Syntax von game.js und deposit-ui.js. Bestehende Engine-/Generatortests bestanden. Vollstaendiger UI-Abschluss prueft fuer beide Reihen bei jedem erzeugten Level den richtigen Bildpfad. Speicherstaende, Pause/Fortsetzen und einmalige Belohnung weiterhin geprueft. Wegsuche um die verschobenen Stapel zu beiden Ausgaengen und den Materialregalen bestanden. Acht PNGs visuell inspiziert. Kein nativer Browser-Sichttest oder physischer Handytest.
+
+GUI-Wunsch vorgemerkt: Nach Abschluss des Pfandspiels gesamtes GUI vereinheitlichen und eine Referenz fuer neue Minispiele festlegen. Arbeitsumfang in GUI-PLAN.md beschrieben; in diesem Update keine unabgestimmte Neugestaltung aller Oberflaechen.
+
 ## Test 0.49 - Vier Pfandlevel, automatischer Ladegenerator und dichteres Kistenlager
 
 Pfand-Maximallevel auf 4 reduziert, Ziel bleibt sechs Flaschen pro Kistenfarbe. Snapshotversion v2 mit gespeicherter Ladung und naechster Farbe. v1-Spielstaende werden ohne Zuruecksetzen der Kistenzaehler uebernommen; Level-5-Flaschen werden auf Level 4 gesetzt und die Materialbilanz neu berechnet. Gewonnene Altstaende bleiben erledigt.

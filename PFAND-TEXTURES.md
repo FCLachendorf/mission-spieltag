@@ -1,3 +1,9 @@
+## Stand 0.50 - Alle Flaschentexturen eingebaut
+
+Die acht gelieferten PNGs beer_1.png bis beer_4.png (48x96) sowie soft_1.png bis soft_4.png (32x96) sind unveraendert unter assets/minigames/deposit/ eingebaut. Jede Farbe und Stufe hat ihre eigene Grafik, auch beim Ziehen. Keine Umzeichnung auf die frueher angefragten 32x64 notwendig. Die bisherige einheitliche Platzhalterflasche und der Sepiafilter fuer Softdrinks entfallen. Kein weiterer Flaschen-Zeichenauftrag offen.
+
+Die folgenden Angaben dokumentieren den bisherigen Entwurf; gelieferte Grafiken haben Vorrang. Naechster gestalterischer Schritt nach dem Pfandspiel: gemeinsame GUI-Grundlage gemaess GUI-PLAN.md.
+
 # Pfandspiel: Zeichenpaket und Ablauf
 Stand 0.49. Gruen = Bierflaschen, Gelb = Softdrinkflaschen.
 
