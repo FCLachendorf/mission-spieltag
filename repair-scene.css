@@ -1,0 +1,35 @@
+/* Three snow-covered strips share the real terrain and prop art. */
+html body #repair.snow-repair{width:min(900px,calc(100vw - 24px));max-width:900px;height:min(520px,calc(100dvh - 24px));max-height:calc(100dvh - 24px);margin:auto;padding:14px 18px;overflow:hidden;background:none;border:8px solid transparent!important;border-image:var(--gui-main) 8 fill stretch!important;color:var(--gui-text);box-shadow:none}
+html body #repair.snow-repair[open]{display:flex;flex-direction:column}
+html body #repair.snow-repair::backdrop{background:#100b0999}
+html body #repair.snow-repair .repair-top{position:static;gap:12px}
+html body #repair.snow-repair h2{font:22px/1.3 RasterForge,monospace}
+html body #repair.snow-repair #repair-help{font:11px/1.7 Minecraftia,monospace;color:var(--gui-muted);margin:8px 0 12px}
+html body #repair.snow-repair .repair-layout{display:block;flex:1;min-height:0}
+html body #repair.snow-repair #repair-scene{height:100%;transform:none!important}
+html body #repair.snow-repair #snow-lanes{height:100%;display:grid;grid-template-rows:repeat(3,minmax(0,1fr));gap:10px}
+html body #repair.snow-repair #snow-lanes[hidden]{display:none}
+html body #repair.snow-repair .snow-lane{position:relative;display:block;width:100%;height:100%;min-height:0;margin:0;padding:0;overflow:hidden;isolation:isolate;border:4px solid transparent;border-image:var(--gui-inset) 8 stretch;border-radius:0;background:url('assets/tiles/paving_01.png?v=56') left top/64px 64px repeat;box-shadow:none;text-shadow:none;cursor:grab;touch-action:none;image-rendering:pixelated;translate:none}
+html body #repair.snow-repair .snow-lane:active{translate:none}
+html body #repair.snow-repair .snow-lane:disabled{opacity:1;cursor:default}
+.snow-cover{position:absolute;inset:0;background:url('assets/tiles/snow.png?v=56') left top/64px 64px repeat;clip-path:inset(0 0 0 var(--cleared,0%));pointer-events:none}
+.snow-cover img{position:absolute;bottom:-12px;width:86px;height:86px;object-fit:contain;image-rendering:pixelated}
+.snow-cover img:nth-child(1){left:16%}.snow-cover img:nth-child(2){left:45%;width:104px;height:94px}.snow-cover img:nth-child(3){left:75%}
+.snow-bank{position:absolute;left:var(--cleared,0%);top:50%;width:68px;height:64px;transform:translate(-14px,-50%);object-fit:contain;pointer-events:none;opacity:0}
+.snow-started:not(.snow-done) .snow-bank{opacity:1}
+.snow-tool{position:absolute;left:clamp(24px,var(--cleared,0%),calc(100% - 24px));top:50%;width:64px;height:64px;object-fit:contain;transform:translate(calc(-50% - 19px),calc(-50% - 14px)) rotate(-55deg);pointer-events:none;filter:drop-shadow(2px 3px #14211d55);z-index:2}
+.snow-lane.snow-active{cursor:grabbing}
+.snow-active .snow-tool{filter:drop-shadow(2px 3px #14211d88)}
+.snow-lane-number{position:absolute;left:7px;top:3px;font:10px Minecraftia,monospace;color:#24304d;pointer-events:none}
+.snow-result{display:none;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);border:4px solid transparent;border-image:var(--gui-inset) 8 fill stretch;padding:1px 12px;font:12px Minecraftia,monospace;color:var(--gui-text);pointer-events:none}
+.snow-done .snow-result{display:block}.snow-done .snow-tool,.snow-done .snow-cover{visibility:hidden}
+html body #repair.snow-repair #repair-track{display:none}
+html body #repair.snow-repair #repair-status{flex:none;font:12px/1.6 Minecraftia,monospace;text-align:center;margin:10px 0 0;color:var(--gui-text)}
+body.repairing-snow :is(header,#quest,#map-panel,#toast,#interact,#pickup,#stick,#desktop,#touch-tip){visibility:hidden}
+/* More-specific than the legacy .window-repair background override. */
+html body #repair.window-repair #repair-stick{width:128px;height:128px;border:0;border-radius:0;background:var(--gui-base) center/290.9091% 290.9091% no-repeat;image-rendering:pixelated}
+html body #repair.window-repair #repair-knob{left:40px;top:40px;width:48px;height:48px;border:0;border-radius:0;background:var(--gui-knob) center/100% 100% no-repeat;image-rendering:pixelated}
+html body #repair.window-repair .rotate-arrow{display:none}
+html body #stick,.gui-demo-stick{background-size:290.9091% 290.9091%}
+@media(max-height:500px){html body #repair.snow-repair{padding:8px 12px}html body #repair.snow-repair h2{font-size:19px}html body #repair.snow-repair #repair-help{margin:4px 0 8px;font-size:10px}html body #repair.snow-repair #snow-lanes{gap:7px}html body #repair.snow-repair #repair-status{font-size:11px;margin-top:6px}}
+@media(max-width:600px){html body #repair.snow-repair h2{font-size:17px}html body #repair.snow-repair .repair-top button{font-size:10px!important;padding:2px 6px}}

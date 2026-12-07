@@ -1,6 +1,9 @@
 /* Shared skin. Loaded after scene styles; geometry of gameplay targets stays local. */
-:root{--gui-main:url('assets/gui/panel_main.png?v=55');--gui-inset:url('assets/gui/panel_inset.png?v=55');--gui-primary:url('assets/gui/button_primary.png?v=55');--gui-primary-down:url('assets/gui/button_primary_pressed.png?v=55');--gui-secondary:url('assets/gui/button_secondary.png?v=55');--gui-secondary-down:url('assets/gui/button_secondary_pressed.png?v=55');--gui-slot:url('assets/gui/slot_empty.png?v=55');--gui-track:url('assets/gui/progress_track.png?v=55');--gui-fill:url('assets/gui/progress_fill.png?v=55');--gui-base:url('assets/gui/joystick_base.png?v=55');--gui-knob:url('assets/gui/joystick_knob.png?v=55');--gui-selection:url('assets/minigames/material-sort/slot_selected.png?v=55');--gui-text:#fff0ce;--gui-muted:#dfcaa9;--gui-shadow:#100b09;--gui-bg:#20100c}
+:root{--gui-main:url('assets/gui/panel_main.png?v=56');--gui-inset:url('assets/gui/panel_inset.png?v=56');--gui-primary:url('assets/gui/button_primary.png?v=56');--gui-primary-down:url('assets/gui/button_primary_pressed.png?v=56');--gui-secondary:url('assets/gui/button_secondary.png?v=56');--gui-secondary-down:url('assets/gui/button_secondary_pressed.png?v=56');--gui-slot:url('assets/gui/slot_empty.png?v=56');--gui-track:url('assets/gui/progress_track.png?v=56');--gui-fill:url('assets/gui/progress_fill.png?v=56');--gui-base:url('assets/gui/joystick_base.png?v=56');--gui-knob:url('assets/gui/joystick_knob.png?v=56');--gui-selection:url('assets/minigames/material-sort/slot_selected.png?v=56');--gui-text:#fff0ce;--gui-muted:#dfcaa9;--gui-shadow:#100b09;--gui-bg:#20100c}
 html body{color:var(--gui-text)}
+html body,html body *{-webkit-user-select:none!important;user-select:none!important;-webkit-touch-callout:none}
+html body :is(input,textarea,[contenteditable="true"]){-webkit-user-select:text!important;user-select:text!important}
+html body :is(img,canvas){-webkit-user-drag:none}
 html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])){appearance:none;background:none!important;border:6px solid transparent!important;border-image:var(--gui-secondary) 6 fill stretch!important;border-radius:0!important;box-shadow:none!important;color:var(--gui-text)!important;font:400 12px/1.5 Minecraftia,monospace!important;min-height:44px;padding:4px 10px;image-rendering:pixelated;cursor:pointer}
 html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])):active:not(:disabled),html body .gui-force-pressed{border-image-source:var(--gui-secondary-down)!important}
 html body :is(#interact,#resume,#uwe-next,#uwe-accept,#kitchen-start,#shot-fire,#cup-start,#goods-done,#deposit-done,#deposit-generate,.gui-primary){border-image-source:var(--gui-primary)!important}
@@ -58,7 +61,7 @@ html body header{inset:8px 10px auto;display:flex;justify-content:space-between;
 html body #game-hud>.hud-left{background:none!important;border:0!important;border-image:none!important;box-shadow:none!important;padding:0;pointer-events:auto}
 html body header>.hud-right{display:flex;gap:6px;pointer-events:auto}
 html body header #stats{position:absolute;left:50%;top:0;transform:translateX(-50%);margin:0;padding:4px 10px;border-width:4px!important;border-image-width:4px!important;display:flex;align-items:center;gap:7px;min-height:40px;font:22px RasterForge}
-#coin-symbol{display:inline-block;flex:none;width:32px;height:32px;background:url('assets/gui/coin.png?v=55') center/32px 32px no-repeat;image-rendering:pixelated}
+#coin-symbol{display:inline-block;flex:none;width:32px;height:32px;background:url('assets/gui/coin.png?v=56') center/32px 32px no-repeat;image-rendering:pixelated}
 html body #quest{position:absolute;top:58px;left:10px;width:min(310px,86vw);max-height:calc(100dvh - 130px);overflow:auto;pointer-events:auto;padding:12px}
 #quest[hidden],#pickup[hidden]{display:none!important}
 #quest-close{float:right;min-width:40px;padding:0!important}
@@ -69,10 +72,10 @@ html body #interact{right:14px;bottom:20px;min-width:140px;max-width:230px;min-h
 @media(pointer:coarse){html body #interact{display:flex!important}html body #touch-tip{display:none!important}}
 html body dialog#uwe-dialog[open]{background:transparent!important;background-image:none!important;border:0!important;border-image:none!important;border-image-source:none!important;box-shadow:none!important}
 html body #uwe-dialog::backdrop{background:#00000024!important}
-html body #uwe-bubble,html body .gui-speech-sample{background:none;border:8px solid transparent;border-image:url('assets/gui/uwe_bubble.png?v=55') 8 fill stretch;box-shadow:none;color:#24304d;min-height:110px;padding:10px 14px}
+html body #uwe-bubble,html body .gui-speech-sample{background:none;border:8px solid transparent;border-image:url('assets/gui/uwe_bubble.png?v=56') 8 fill stretch;box-shadow:none;color:#24304d;min-height:110px;padding:10px 14px}
 html body #uwe-text{color:#24304d;min-height:3.2em;line-height:1.6;font-size:12px;margin:8px 0 0}
 html body #uwe-name{color:#18223c;font-size:20px}html body #uwe-bubble small{color:#55617a}
-html body #uwe-bubble:before{content:'';display:block!important;position:absolute;left:-22px;bottom:-8px;width:16px;height:16px;background:url('assets/gui/uwe_bubble_tail.png?v=55') center/16px 16px no-repeat;border:0;transform:none;pointer-events:none}
+html body #uwe-bubble:before{content:'';display:block!important;position:absolute;left:-22px;bottom:-8px;width:16px;height:16px;background:url('assets/gui/uwe_bubble_tail.png?v=56') center/16px 16px no-repeat;border:0;transform:none;pointer-events:none}
 html body .uwe-layout{grid-template-columns:min(18vw,140px) minmax(0,600px);gap:20px;bottom:max(12px,env(safe-area-inset-bottom))}
 html body #uwe-figure{height:min(42dvh,220px)}
 .uwe-speaking #pickup{visibility:hidden}

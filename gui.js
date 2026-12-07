@@ -1,6 +1,8 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id);let pointer=null;
+ const editable=target=>(target?.nodeType===3?target.parentElement:target)?.closest?.('input,textarea,[contenteditable="true"]');
+ for(const name of ['selectstart','dragstart'])document.addEventListener(name,e=>{if(!editable(e.target))e.preventDefault();});
  const open=()=>{$('gui-preview').showModal();},close=()=>{pointer=null;$('gui-demo-knob').style.transform='';$('gui-preview').close();};
  $('gui-open').onclick=open;$('gui-close').onclick=close;
  $('gui-preview').addEventListener('cancel',e=>{e.preventDefault();close();});

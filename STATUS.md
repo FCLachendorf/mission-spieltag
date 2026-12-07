@@ -1,3 +1,13 @@
+## Test 0.56 – Aktualisierte Joysticks, keine Textauswahl und neues Schneeschaufeln
+
+Vier aktualisierte Quellgrafiken übernommen: Joystickbasis, Joystickknopf, Sprechblasen-Zipfel und Richtungspfeil. Die Sprechblasenfläche ist unverändert. Basis hat 22 × 22 sichtbare Pixel in einer 64 × 64-Datei; transparenter Rand in Hauptspiel, Fenster und GUI-Vorschau ausgeglichen. Der Fenster-Joystick verlor bisher durch die höhere Spezifität einer alten .window-repair-Regel sein Hintergrundbild. Eigene späte repair-scene.css behebt dies; 128-Pixel-Basis mit zentriertem 48-Pixel-Knopf, Bewegung auf dem Kreis innerhalb der Basis. Veraltetes Drehsymbol entfernt.
+
+Textauswahl auf allen Spielelementen einschließlich Dialogen gesperrt, zusätzlich selectstart und natives dragstart abgefangen. Eingabefelder und editierbare Inhalte sind ausgenommen. Eigene Pointer-Gesten bleiben nutzbar.
+
+Schneeschaufeln: drei echte verschneite Pflasterbahnen mit vorhandenen Terrain- und Schaufelgrafiken, beweglicher Schaufel und vorgeschobenem Haufen. Rahmen, Buttons und Schrift entsprechen dem gemeinsamen GUI. Pro Bahn an der Schaufel beginnen und bis rechts ziehen. Absolute Vorwärtsposition verhindert Zusatzfortschritt durch Zurückziehen; nur ein Pointer aktiv. Abbruch, Fokusverlust und Fortsetzen werden korrekt behandelt. Tastatur-Alternative bleibt erhalten. Beide Eingänge werden weiterhin getrennt gespeichert. Flexibles Layout passt die drei Bahnen an die verfügbare Höhe an.
+
+Prüfungen: neue check-repair.cjs für Startpunkt, Pointer-Zuordnung, Vorwärtsfortschritt, Rückwärtsbewegung, Verlassen der Bahn, Abbruch/Fokusverlust/Fortsetzen, beide Türen, Tastatur und Fenster-Joystick. GUI-Gesten und Auswahl-/Drag-Sperren, World-Integration, Pfand-Integration und 1000 Sortier-Aufstellungen bestanden. Gerenderte Ansichten für Schnee, Fenster und Uwe geprüft; Layoutprüfung bei 844 × 390, 956 × 440 und 1280 × 720. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.55 – Fahnen, Flutlicht, Sprechblase, sichtbare Fundorte und Umlaute
 
 Eckfahnen um ein Drittel gegenüber 0.54 verkleinert (16 × 42,67 Weltpixel), ohne Spiegelung. Alle zeigen in dieselbe Richtung. Flutlichter stehen seitlich hinter den oberen bzw. unteren Spielfeldecken bei 155/150, 745/150, 155/818 und 745/818. Ein Baum rechts oben wurde versetzt, damit er den Mast nicht verdeckt. Torposition unverändert.

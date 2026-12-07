@@ -1,4 +1,14 @@
-# Eingebaute Texturen – Version 0.55
+# Eingebaute Texturen – Version 0.56
+
+## Neues in 0.56
+
+Aktualisiert sind joystick_base.png, joystick_knob.png, uwe_bubble_tail.png und direction_arrow.png. Die Sprechblasenfläche selbst ist pixelgleich zur zuletzt eingebauten Datei. Der Zipfel bleibt in Originalgröße an der unteren Rahmenlinie.
+
+Die Joystickbasis hat 64 × 64 Pixel, der sichtbare Kreis liegt darin auf 22 × 22 Pixeln. Die Darstellung gleicht den transparenten Rand aus; Hauptspiel, Fenster und GUI-Vorschau verwenden dieselbe Grafik. Im Fensterspiel überschreibt keine alte Hintergrundfarbe mehr die Basis.
+
+Das Schneeschaufeln verwendet vorhandene tiles/snow.png, tiles/paving_01.png, environment/snow_pile_big.png, environment/snow_pile_mid.png und props/snow_shovel.png. Drei Bahnen bleiben erhalten. Die Schaufel schiebt beim Ziehen Schnee nach rechts und legt Pflaster frei. Ein unterbrochener Zug kann an der aktuellen Schaufelposition fortgesetzt werden. Rückwärtsbewegung schafft keinen zusätzlichen Fortschritt. Alternativ lässt sich jede Bahn mit drei Enter-/Leertasten-Aktivierungen freiräumen.
+
+Prüfen: Fensterbretter → Nagel auswählen → Joystick; beide Containereingänge → Schneeschaufeln; Uwe → Zipfel; Menü → GUI ansehen → Joystick. Für diese Änderungen sind keine neuen Zeichnungen nötig.
 
 Für die aktuellen Korrekturen sind keine neuen Zeichnungen nötig. Beide Fonts enthalten Ä, Ö, Ü, ä, ö, ü und ß. Sichtbare Spieltexte und die Namen gespeicherter Fundstücke verwenden die richtigen Umlaute.
 
