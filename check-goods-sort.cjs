@@ -4,11 +4,11 @@ const seeded=s=>()=>((s=Math.imul(s,1664525)+1013904223>>>0)/4294967296);
 let min=Infinity,max=0;
 for(let seed=1;seed<=1000;seed++){
  const r=new GoodsRound(seeded(seed)),start=r.snapshot();
- assert.equal(r.v,2);assert.equal(r.rows.length,15);
+ assert.equal(r.v,3);assert.equal(r.rows.length,15);
  assert.equal(r.rows.flat().filter(k=>k===null).length,3);
  assert(r.rows.every(row=>row.filter(k=>k===null).length<=1));
  assert(r.rows.every(row=>!row.every(k=>k===row[0])));
- assert.deepEqual([0,1,2,3,4].map(k=>r.rows.flat().filter(n=>n===k).length),[9,9,9,9,6]);
+ assert.deepEqual([0,1,2,3].map(k=>r.rows.flat().filter(n=>n===k).length),[12,12,9,9]);
  assert.equal(r.targetMatches,14);
  const plan=r.plan();assert(plan);min=Math.min(min,plan.length);max=Math.max(max,plan.length);
  assert.equal(r.limit,plan.length+3);
@@ -27,3 +27,9 @@ const legacy=GoodsRound.restore(old);assert(legacy);assert.equal(legacy.v,1);ass
 const oldWon={...old,rows:Array.from({length:12},()=>[null,null,null]),cleared:Array(5).fill(2)};assert(GoodsRound.restore(oldWon).won);
 for(const rng of [()=>0,()=>.999999]){r=new GoodsRound(rng);assert(r.plan());assert.equal(r.rows.flat().filter(k=>k===null).length,3);}
 console.log('PASS: 1000 dense starts, three scattered vacancies, exact quantities, 14 matches, budgets, solutions ('+min+'–'+max+' moves), undo, failure, saves, legacy completion and fallback RNG.');
+
+const v2={v:2,rows:Array.from({length:15},(_,i)=>i<14?Array.from({length:3},(_,j)=>(i*3+j)%4):[null,null,null]),cleared:[0,0,0,0,2],moves:0,limit:80,history:[]};
+// A real v2 start includes five kinds, then returns all 14 completed groups.
+v2.rows=Array.from({length:15},()=>[null,null,null]);v2.cleared=[3,3,3,3,2];assert(GoodsRound.restore(v2).won);
+for(const seed of [0,5,50]){const r=new GoodsRound(seeded(seed));assert(!r.rows.flat().includes(4));assert.equal(r.cleared.length,4);}
+console.log('PASS: no crate in new rounds, four shared prop kinds; old v2 story completion preserved.');

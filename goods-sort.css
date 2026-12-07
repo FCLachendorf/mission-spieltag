@@ -2,5 +2,15 @@
 
 @media(orientation:portrait){#goods-board{--rack-height:min(calc((100dvh - 160px)/2),calc((100vw - 24px)/1.5));width:calc(var(--rack-height)*1.5 + 4px);height:calc(var(--rack-height)*2 + 4px);grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(2,minmax(0,1fr))}#goods-sort h2{font-size:13px}#goods-sort .goods-stats{font-size:9px;gap:6px}#goods-sort .goods-header{gap:6px}#goods-sort .goods-rack{height:var(--rack-height)}}
 
-/* Three racks, five compartments per rack; shelf dividers follow actual slots. */
-#goods-board{--rack-height:min(calc(100dvh - 146px),calc((100vw - 24px)/1.8));width:calc(var(--rack-height)*1.8);grid-template-columns:repeat(3,minmax(0,1fr))}.goods-rack-art{display:none}.goods-rack{border:6px solid #383a36;background:#51463b;box-shadow:inset 4px 0 #92938c,inset -4px 0 #222924}.goods-compartment{height:18%;border-bottom:5px solid #969a91;background:linear-gradient(#24282188,#47372d22);box-sizing:border-box}.goods-drag-source .goods-item{visibility:hidden}.goods-cleared:after{content:'\2713';position:absolute;inset:0;text-align:center;color:#fff0a0;font-size:28px;pointer-events:none;animation:goods-row-clear .7s ease-out forwards}@keyframes goods-row-clear{0%{opacity:1;background:#ffe69a88;transform:scale(.8)}100%{opacity:0;transform:translateY(-20px) scale(1.1)}}@media(orientation:portrait){#goods-board{--rack-height:min(calc(100dvh - 190px),calc((100vw - 20px)/1.8));height:var(--rack-height);grid-template-rows:1fr;width:calc(var(--rack-height)*1.8)}#goods-sort .goods-rack{height:100%}}@media(prefers-reduced-motion:reduce){.goods-cleared:after{animation:none;opacity:0}}
+
+/* Supplied 64x128 rack, five compartments aligned to its real shelf boards. */
+#goods-sort{background-size:cover;background-position:center bottom;background-repeat:no-repeat}
+#goods-board{--rack-height:min(calc(100dvh - 146px),calc((100vw - 48px)/1.5));height:var(--rack-height);width:calc(var(--rack-height)*1.5 + 24px);grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.goods-rack{border:0;background:none;box-shadow:none}
+.goods-rack-art{display:block}
+#goods-sort .goods-compartment{left:10.9375%;width:78.125%;border:0;background:none;box-sizing:border-box}
+.goods-drag-source .goods-item{visibility:hidden}
+.goods-cleared:after{content:'✓';position:absolute;inset:0;text-align:center;color:#fff0a0;font-size:28px;pointer-events:none;animation:goods-row-clear .7s ease-out forwards}
+@keyframes goods-row-clear{0%{opacity:1;background:#ffe69a88;transform:scale(.8)}100%{opacity:0;transform:translateY(-20px) scale(1.1)}}
+@media(orientation:portrait){#goods-board{--rack-height:min(calc(100dvh - 190px),calc((100vw - 48px)/1.5));height:var(--rack-height);width:calc(var(--rack-height)*1.5 + 24px);grid-template-rows:1fr}#goods-sort .goods-rack{height:100%}}
+@media(prefers-reduced-motion:reduce){.goods-cleared:after{animation:none;opacity:0}}

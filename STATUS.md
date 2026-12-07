@@ -1,3 +1,11 @@
+## Test 0.46 - Gelieferte Sortiergrafiken und gemeinsame Props
+
+Hintergrund (320x180) und leeres Fuenf-Ebenen-Regal (64x128) aus dem Desktop-Quellordner unveraendert uebernommen. Hintergrund fuellt die Spielansicht ohne Kachelung. Drei proportionale Regalgrafiken ersetzen die provisorischen CSS-Regale; Slotflaechen auf die realen Boeden der Grafik ausgerichtet. Container nutzt dieselbe Regalgrafik mit fuenf Ebenen, unverzerrt als 58x116 bei y77 (Unterkante y193 statt y205 in 0.45); Ueberschrift und Beschriftung dazu versetzt. Ball, Trikot und Huetchen referenzieren dieselben props-Dateien wie die Welt, keine doppelten Minispiel-Itemdateien.
+
+Die grosse Material-Gitterkiste wird aus dem Sortierpuzzle entfernt. Vorerst vier Sorten mit Mengen 12/12/9/9, weiterhin 42 Gegenstaende, 14 Dreiergruppen und drei freie Plaetze. Neue Snapshotversion v3; unfertige alte v1/v2-Puzzles werden beim Oeffnen durch eine neue Runde ersetzt. Gewonnene Altstaende und Story-Abschluss bleiben lesbar. Die neue 96x96-Gitterkiste in der Welt wird unverzerrt als 44x44 mit passendem Fussanker dargestellt. Optionale fuenfte Sorte: ein Paar Torwarthandschuhe; Zeichenauftrag und Ablage in SORTING-TEXTURES.md aktualisiert.
+
+Pruefung: 1000 dichte Startaufstellungen mit exakten Mengen, drei verteilten Luecken und 14 Gruppen innerhalb ihres Budgets geloest (20 bis 35 berechnete Loesungszuege plus drei Reserve). Undo, Verlust, Speicherung, alte v1- und v2-Abschluesse sowie konstante Zufallsquellen bestanden. Neue Runden enthalten keinen Kistenindex. Syntax von game.js, goods-sort-engine.js und goods-sort-ui.js geprueft. Die gelieferten Texturen visuell inspiziert; kein vollstaendiger Browser-Sichttest.
+
 ## Test 0.45 - Dichteres Sortierpuzzle und Container-Massstab
 
 Figur im Container gegenueber 0.44 um weitere 4 Prozent groesser (1,1232 gegenueber draussen). Beide Bodenmuster gegenueber 0.44 um 50 Prozent vergroessert; Weltmasse und Laufwege bleiben gleich. Regale, Sitzbank, Tisch mit Album, Wandsouvenir, Fenster und Dekostapel jeweils acht Weltpixel weiter nach oben. Kuehlschrank nochmals zehn Prozent kleiner; Computer gleich breit, drei Weltpixel tiefer relativ zur bisherigen Auflageformel. Schatten und Kollisionen nutzen weiterhin dieselben Layoutdaten.

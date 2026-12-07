@@ -1,3 +1,23 @@
+## Stand 0.46: eingebaute Grafiken und gemeinsame Props
+
+Eingebaut: assets/minigames/material-sort/background.png (320 x 180) und shelf_empty.png (64 x 128). Das Regal wird im Container UND im Minispiel aus derselben Datei geladen. Die Slotpositionen folgen den gelieferten fuenf Ebenen; die Grafik muss nicht auf 96 x 192 umgezeichnet werden.
+
+Ball, Trikot, rote und gelbe Huetchen werden direkt aus assets/props/ball.png, kit.png, cone_red.png und cone_yellow.png verwendet. Bitte dort belassen. Keine item_ball.png-, item_kit.png- oder item_cone_*.png-Kopien im Minispielordner anlegen.
+
+Die grosse Gitterkiste (assets/props/box.png) ist ein Weltgegenstand und keine Sorte im Regalspiel. Sie wird mit quadratischem Seitenverhaeltnis und groesserer sichtbarer Hoehe dargestellt. Das Sortierpuzzle verwendet vorerst vier Sorten, insgesamt 42 Gegenstaende auf 45 Plaetzen.
+
+## Sinnvolle naechste Sorte: Torwarthandschuhe
+
+Optional assets/props/goalkeeper_gloves.png anfertigen: 64 x 64 Pixel, transparenter Hintergrund, ein Paar rot-weiss-schwarze Handschuhe leicht ueberlappend. Licht von links oben, dieselben Pixelkonturen wie Ball und Trikot. Das sichtbare Paar sollte moeglichst innerhalb x8–55 und y8–55 liegen, unterer Auflagepunkt y55. Keine Texte oder feste Regalschatten einzeichnen. Eine eigene kleine Regaltextur, keine grosse Handschuhtasche. Wird erst eingebaut, wenn die Datei vorliegt.
+
+Weitere passende Ideen waeren gerollte Stutzen oder gefaltete Trainingsleibchen; Handschuhe unterscheiden sich optisch deutlicher von den vorhandenen Trikots.
+
+Texte, Auswahl, Hinweise, Ziehgroesse und Erfolgsanimation werden weiterhin im Spiel erzeugt.
+
+---
+
+Die folgende Liste ist der urspruengliche Zeichenauftrag aus 0.45. Die obigen Angaben ersetzen die dortigen doppelten Itemdateien und das alte Regalraster.
+
 # Zeichenpaket: Material sortieren
 Stand 0.45. Dies ist der Auftrag fuer die naechsten Grafiken; aktuell funktioniert das Spiel weiterhin mit vorhandenen Gegenstaenden und gezeichneten Regalboeden.
 
