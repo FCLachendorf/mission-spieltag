@@ -1,3 +1,11 @@
+## Test 0.54 - Neue GUI-Texturen, Eckfahnen und vollstaendige Sammelphase
+
+Alle fuenf gelieferten PNGs unveraendert eingebunden: helle Uwe-Sprechblase mit dunkler Schrift und separatem linkem Zipfel; Goldmuenze im zentralen Geldstand; 16x16-Pfeil (Vorlage zeigt nach oben) zum naechsten Fundstueck des aktuellen Gebiets; vier 48x128-Eckfahnen mit Stangenfuss als Anker in halber Groesse an den Spielfeldecken. Pfeil nur beim freien Spielen, draussen und mit Abstand zum Fund. Neue Vorschau unter Menue > GUI ansehen. Asset-/Seitenversion 0.54.
+
+Training erst nach allen Sammelgegenstaenden in allen drei Aussenbereichen: Materialaufnahme, Ablage, Aufbau und Trainingsstart verwenden dieselbe Vollstaendigkeitspruefung. Der bisherige Ausdruck items.length>0 war die Ursache der zu fruehen Freischaltung. Bestehende Lieferungen und Aufbauten werden beim Laden erhalten, bleiben bis zur vollstaendigen Sammlung gesperrt.
+
+Pruefung: Syntax, World-Integration mit allen unvollstaendigen Sammelstaenden, direkten gesperrten Trainingsaktionen, erhaltenem fruehem Aufbau, Pfeilrichtung und Dialogsperre, vier gezeichneten Eckfahnen; Galerieinteraktionen, Pfand-Engine/-Integration und 1000 Regalsortier-Aufstellungen bestanden. Gerenderte Uwe-/HUD-Pruefansicht in Edge Headless bei 956x440: Welt ausserhalb der kompakten Sprechblase sichtbar, dunkler Text lesbar, Zipfel angeschlossen und echte Muenze sichtbar. Kein physischer iPhone-Test.
+
 ## Test 0.53 - Uwe-CSS-Ursache beseitigt und Stadion-Geometrie nach Skizze
 
 Uwe aus den gemeinsamen Hauptpanel- und Backdrop-Selektoren entfernt. Die vorherige Ausnahme verlor durch die hoehere Spezifitaet des gemeinsamen :is()-Selektors mit header #stats. Der offene Dialog setzt Hintergrund, Hintergrundbild, Rahmenbild und Schatten jetzt explizit auf transparent/keine; nur der kleine Textkasten unten behaelt vorerst den vorhandenen Panelrahmen. Gezeichneter CSS-Zipfel entfernt. Kein neuer provisorischer Dreiecks-Suchpfeil; Minimap-Fundhinweise bleiben. Konkrete fehlende Grafiken in NEXT-TEXTURES.md statt weitere Ersatzformen.
@@ -497,3 +505,4 @@ BrowserprÃƒÂ¼fung bei 844Ãƒâ€”390: Laden aller Grafiken, Bewegung, Ge
 ## Offen
 
 Eigentliche Platzpflege-Minispiele und ElfmeterschieÃƒÅ¸en, Finale, Abschlusskarte, Audio, individuell angepasste Figur. GebÃƒÂ¤ude sind weiterhin gezeichnete Platzhalter nach den Referenzfotos. Rasenheizung ist ein spielerisch vereinfachtes Upgrade. Noch kein vollstÃƒÂ¤ndiges 10Ã¢â‚¬â€œ20-Minuten-Spiel.
+

@@ -1,5 +1,5 @@
 /* Shared skin. Loaded after scene styles; geometry of gameplay targets stays local. */
-:root{--gui-main:url('assets/gui/panel_main.png?v=52');--gui-inset:url('assets/gui/panel_inset.png?v=52');--gui-primary:url('assets/gui/button_primary.png?v=52');--gui-primary-down:url('assets/gui/button_primary_pressed.png?v=52');--gui-secondary:url('assets/gui/button_secondary.png?v=52');--gui-secondary-down:url('assets/gui/button_secondary_pressed.png?v=52');--gui-slot:url('assets/gui/slot_empty.png?v=52');--gui-track:url('assets/gui/progress_track.png?v=52');--gui-fill:url('assets/gui/progress_fill.png?v=52');--gui-base:url('assets/gui/joystick_base.png?v=52');--gui-knob:url('assets/gui/joystick_knob.png?v=52');--gui-selection:url('assets/minigames/material-sort/slot_selected.png?v=52');--gui-text:#fff0ce;--gui-muted:#dfcaa9;--gui-shadow:#100b09;--gui-bg:#20100c}
+:root{--gui-main:url('assets/gui/panel_main.png?v=54');--gui-inset:url('assets/gui/panel_inset.png?v=54');--gui-primary:url('assets/gui/button_primary.png?v=54');--gui-primary-down:url('assets/gui/button_primary_pressed.png?v=54');--gui-secondary:url('assets/gui/button_secondary.png?v=54');--gui-secondary-down:url('assets/gui/button_secondary_pressed.png?v=54');--gui-slot:url('assets/gui/slot_empty.png?v=54');--gui-track:url('assets/gui/progress_track.png?v=54');--gui-fill:url('assets/gui/progress_fill.png?v=54');--gui-base:url('assets/gui/joystick_base.png?v=54');--gui-knob:url('assets/gui/joystick_knob.png?v=54');--gui-selection:url('assets/minigames/material-sort/slot_selected.png?v=54');--gui-text:#fff0ce;--gui-muted:#dfcaa9;--gui-shadow:#100b09;--gui-bg:#20100c}
 html body{color:var(--gui-text)}
 html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])){appearance:none;background:none!important;border:6px solid transparent!important;border-image:var(--gui-secondary) 6 fill stretch!important;border-radius:0!important;box-shadow:none!important;color:var(--gui-text)!important;font:400 12px/1.5 Minecraftia,monospace!important;min-height:44px;padding:4px 10px;image-rendering:pixelated;cursor:pointer}
 html body button:not(:where(.goods-slot,.deposit-cell,.kitchen-hotspot,.kitchen-customer,[id^="nail-"],#repair-cloth,[id^="snow-"])):active:not(:disabled),html body .gui-force-pressed{border-image-source:var(--gui-secondary-down)!important}
@@ -58,7 +58,7 @@ html body header{inset:8px 10px auto;display:flex;justify-content:space-between;
 html body #game-hud>.hud-left{background:none!important;border:0!important;border-image:none!important;box-shadow:none!important;padding:0;pointer-events:auto}
 html body header>.hud-right{display:flex;gap:6px;pointer-events:auto}
 html body header #stats{position:absolute;left:50%;top:0;transform:translateX(-50%);margin:0;padding:4px 10px;border-width:4px!important;border-image-width:4px!important;display:flex;align-items:center;gap:7px;min-height:40px;font:22px RasterForge}
-#coin-symbol{display:inline-block;width:17px;height:17px;border:2px solid #6c4614;background:#e8c35f;box-shadow:inset 2px 2px #ffe699,inset -2px -2px #ad7924;clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%)}
+#coin-symbol{display:inline-block;flex:none;width:32px;height:32px;background:url('assets/gui/coin.png?v=54') center/32px 32px no-repeat;image-rendering:pixelated}
 html body #quest{position:absolute;top:58px;left:10px;width:min(310px,86vw);max-height:calc(100dvh - 130px);overflow:auto;pointer-events:auto;padding:12px}
 #quest[hidden],#pickup[hidden]{display:none!important}
 #quest-close{float:right;min-width:40px;padding:0!important}
@@ -69,11 +69,11 @@ html body #interact{right:14px;bottom:20px;min-width:140px;max-width:230px;min-h
 @media(pointer:coarse){html body #interact{display:flex!important}html body #touch-tip{display:none!important}}
 html body dialog#uwe-dialog[open]{background:transparent!important;background-image:none!important;border:0!important;border-image:none!important;border-image-source:none!important;box-shadow:none!important}
 html body #uwe-dialog::backdrop{background:#00000024!important}
-html body #uwe-bubble{background:none;border:8px solid transparent;border-image:var(--gui-main) 8 fill stretch;box-shadow:3px 4px #100b0955;color:var(--gui-text);min-height:110px;padding:10px 14px}
-html body #uwe-text{color:var(--gui-text);min-height:3.2em;line-height:1.6;font-size:12px;margin:8px 0 0}
-html body #uwe-name{color:var(--gui-text);font-size:20px}html body #uwe-bubble small{color:var(--gui-muted)}
-html body #uwe-bubble:before{background:#20100c;border-color:#a88e59}
-html body .uwe-layout{grid-template-columns:min(18vw,140px) minmax(0,600px);gap:10px;bottom:12px}
+html body #uwe-bubble,html body .gui-speech-sample{background:none;border:8px solid transparent;border-image:url('assets/gui/uwe_bubble.png?v=54') 8 fill stretch;box-shadow:none;color:#24304d;min-height:110px;padding:10px 14px}
+html body #uwe-text{color:#24304d;min-height:3.2em;line-height:1.6;font-size:12px;margin:8px 0 0}
+html body #uwe-name{color:#18223c;font-size:20px}html body #uwe-bubble small{color:#55617a}
+html body #uwe-bubble:before{content:'';display:block!important;position:absolute;left:-32px;bottom:28px;width:32px;height:32px;background:url('assets/gui/uwe_bubble_tail.png?v=54') center/contain no-repeat;border:0;transform:none;pointer-events:none}
+html body .uwe-layout{grid-template-columns:min(18vw,140px) minmax(0,600px);gap:20px;bottom:max(12px,env(safe-area-inset-bottom))}
 html body #uwe-figure{height:min(42dvh,220px)}
 .uwe-speaking #pickup{visibility:hidden}
 html body #goods-sort{padding:4px 8px}
@@ -96,4 +96,3 @@ html body #deposit-store-0{border-color:#609b66!important}html body #deposit-sto
 
 @media(max-width:600px){html body header #uwe-help{display:none}html body #goods-moves{font-size:20px}}
 
-html body #uwe-bubble:before{display:none!important}
