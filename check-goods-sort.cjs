@@ -11,7 +11,7 @@ for(let seed=1;seed<=1000;seed++){
  assert.deepEqual([0,1,2,3,4,5].map(k=>r.rows.flat().filter(n=>n===k).length),[9,9,6,6,6,6]);
  assert.equal(r.targetMatches,14);
  const plan=r.plan();assert(plan);min=Math.min(min,plan.length);max=Math.max(max,plan.length);
- assert.equal(r.limit,plan.length+3);
+ assert.equal(r.limit,plan.length);
  assert.equal(r.move(-1,0,1,0),null);assert.deepEqual(r.snapshot(),start);
  assert(r.move(...plan[0]));assert(r.undo());assert.deepEqual(r.snapshot(),start);
  for(const move of plan)assert(r.move(...move));
@@ -36,3 +36,4 @@ console.log('PASS: six item kinds including gloves and bibs; old v2 story comple
 
 const v3={v:3,rows:Array.from({length:15},()=>[null,null,null]),cleared:[4,4,3,3],moves:30,limit:33,history:[]};assert(GoodsRound.restore(v3).won);
 console.log('PASS: completed v3 round remains complete.');
+

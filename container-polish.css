@@ -46,7 +46,7 @@ html body .goods-critical #goods-moves{color:#ff7770;font-size:33px;animation:mo
 #goods-sort::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;background:radial-gradient(ellipse at center,transparent 58%,#a9000045 100%)}
 #goods-sort.goods-low::after{opacity:.55}#goods-sort.goods-critical::after{opacity:1}
 @keyframes moves-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
-html body #deposit-game{overflow:hidden;padding:var(--edge-top) var(--edge-right) calc(var(--edge-bottom) + 52px) var(--edge-left);background-image:linear-gradient(#130c0733,#130c0733),url('assets/minigames/deposit/background.png?v=59');background-position:center;background-size:cover}
+html body #deposit-game{overflow:hidden;padding:var(--edge-top) var(--edge-right) calc(var(--edge-bottom) + 52px) var(--edge-left);background-image:linear-gradient(#130c0733,#130c0733),url('assets/minigames/deposit/background.png?v=60');background-position:center;background-size:cover}
 html body #deposit-game[open]{display:flex;flex-direction:column}
 html body .deposit-top{position:relative;display:flex;justify-content:flex-end;align-items:center;border:0!important;border-image:none!important;background:none!important;min-height:30px;padding:0;flex:none}
 #deposit-clock{position:absolute;left:50%;transform:translateX(-50%);font:26px RasterForge,monospace;color:#fff0ce;text-shadow:2px 2px 0 #22170f}
@@ -76,5 +76,25 @@ html body :is(#goods-sort,#deposit-game) .sort-footer{position:fixed;left:var(--
 html body :is(#goods-sort,#deposit-game) .sort-controls{position:absolute;left:0;bottom:0;display:flex;gap:6px;z-index:5}
 html body :is(#goods-sort,#deposit-game) .sort-controls button{min-height:38px;padding:5px 12px;font-size:10px!important;margin:0}
 html body #deposit-game .deposit-hint{outline:3px solid #ffe195!important;outline-offset:-3px;box-shadow:inset 0 0 0 2px #654c1c!important}
-html body #repair.snow-repair .snow-result{width:64px;height:64px;font-size:0;border:0;border-image:none;padding:0;background:url('assets/gui/status_success.png?v=59') center/64px 64px no-repeat;image-rendering:pixelated}
+html body #repair.snow-repair .snow-result{width:64px;height:64px;font-size:0;border:0;border-image:none;padding:0;background:url('assets/gui/status_success.png?v=60') center/64px 64px no-repeat;image-rendering:pixelated}
 @media(max-height:420px){html body :is(#goods-sort,#deposit-game) .sort-controls button{min-height:36px;font-size:9px!important}}
+
+/* Shared object presentation: title, artwork and regular-font description. */
+html body #souvenir .album-top{position:relative;justify-content:flex-end;min-height:44px;width:100%}
+html body #souvenir-title{position:absolute;left:120px;right:120px;margin:0;text-align:center;font-size:clamp(16px,2.4vw,25px)}
+html body #souvenir .souvenir-art{height:min(54dvh,320px);display:flex;align-items:center;justify-content:center;margin:8px auto 0}
+html body #souvenir-image{display:block;max-height:100%;height:100%;width:auto;object-fit:contain;margin:0}
+html body #souvenir[data-kind="key"] #souvenir-image{height:80px;width:160px;margin:0}
+html body #souvenir #souvenir-description,html body #souvenir[data-kind="key"] #souvenir-description{font:12px/1.9 Minecraftia,monospace;letter-spacing:0;text-align:center;margin:12px auto;max-width:660px}
+html body #album-cards .album-sheet{background-image:linear-gradient(90deg,#10000033,transparent 12%,transparent 94%,#0004),var(--album-paper)}
+html body #album-cards .album-sheet:nth-child(2){background-image:linear-gradient(90deg,#0005,transparent 10%,transparent 94%,#0002),var(--album-paper)}
+.sort-guide{position:fixed;inset:0;z-index:65;outline:none;cursor:pointer;background:#08120d12}
+.sort-guide-object{position:absolute;transform:translate(-50%,-50%);opacity:.6;pointer-events:none;filter:drop-shadow(2px 3px 0 #0008)}
+.sort-guide-object>img{width:100%;height:100%;object-fit:contain;image-rendering:pixelated}
+.sort-guide-object>.deposit-bottle{width:100%;height:100%}
+.sort-guide-hand{position:absolute;width:32px;height:40px;transform:translate(-8px,-2px);opacity:.7;pointer-events:none;filter:drop-shadow(2px 2px 0 #102419)}
+.sort-guide-hand svg{width:100%;height:100%;display:block}
+.sort-guide-caption{position:absolute;left:50%;bottom:calc(var(--edge-bottom) + 44px);transform:translateX(-50%);max-width:calc(100vw - var(--edge-left) - var(--edge-right));width:max-content;margin:0;padding:6px 10px;background:#172e24ed;border:2px solid #e4c47c;font:10px/1.6 Minecraftia,monospace;text-align:center;color:#fff3d5;pointer-events:none}
+.sort-confirm{position:fixed;inset:0;z-index:85;display:flex;align-items:center;justify-content:center;padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);background:#100b09aa}
+.sort-confirm-card{width:min(540px,100%);padding:20px;border:8px solid transparent;border-image:var(--gui-main) 8 stretch;background:#242a23;box-shadow:4px 5px 0 #0005;text-align:center;color:#fff0ce}
+.sort-confirm-card h2{font:27px RasterForge,monospace!important;margin:0 0 16px}.sort-confirm-card p{font:12px/1.9 Minecraftia,monospace;margin:0 0 18px}

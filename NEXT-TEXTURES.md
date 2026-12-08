@@ -1,3 +1,11 @@
+# Texturen – Stand 0.60
+
+Für die aktuellen Änderungen fehlen keine Zeichnungen. Geister-Hinweise verwenden vorhandene Material-/Flaschengrafiken und die bereits vorhandene Zeigefingerform. Fundstücke nutzen ihre bestehenden Grafiken. Der Album-Tisch wird aus derselben geladenen Datei angezeigt, die bereits vorab dekodiert wurde.
+
+Tutorials folgen nach dem Computer. Ihr Aufbau steht in TUTORIAL-PLAN.md; konkreten neuen Grafikbedarf erst mit diesem Schritt festlegen. Die transparente Dekokarton-Vorschau bleibt.
+
+## Vorheriger Stand
+
 # Texturen – Stand 0.59
 
 Aktuell fehlen für den Container-Durchgang keine der zuletzt angefragten Grafiken:

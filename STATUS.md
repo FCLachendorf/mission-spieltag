@@ -1,3 +1,19 @@
+## Test 0.60 – Gestaffelte Hilfe, Geister-Hinweise, Verlassen-Abfrage und Album ohne Nachladen
+
+Neue Pfandrunden starten mit 60 Sekunden. Nach echten Niederlagen 70, 80 und höchstens 90 Sekunden; je sechs Flaschen, 1.900-ms-Ladung und Level-2-Wahrscheinlichkeit bleiben Grundlage. Material startet ohne zusätzliche Pufferzüge auf Basis einer kürzeren berechneten Lösung, nach Niederlagen +2 bis maximal +8. Eine von 24 berechneten Lösungen bestimmt das engere Startlimit. Hinweise behalten ihre noch gültige Lösungsfolge, auch nach Speichern/Neuladen; sie führen innerhalb des Zuglimits ans Ziel. Keine Behauptung eines mathematisch optimalen Lösers.
+
+Fehlversuche stehen im jeweiligen gespeicherten Spiel. Wiederholtes Öffnen eines verlorenen Spielstands zählt nicht mehrfach; ein aktives Verlassen zählt nicht als Niederlage. Alte aktive Zugzahlen und Restzeiten bleiben erhalten. Pfand-Snapshot v5 hält Rundendauer, Fehlversuche und Restzeit fest.
+
+Gemeinsame Verlassen-Abfrage mit Weiterspielen/Verlassen für laufende Sortierrunden. Beide Wege erhalten den Fortschritt; während der Entscheidung pausiert die Pfanduhr. Tastaturfokus bleibt im Dialog, Escape kehrt zur laufenden Runde zurück.
+
+Geister-Hinweise ersetzen die reinen Rahmenmarkierungen: halbtransparenter Gegenstand wird zum freien Platz beziehungsweise zur passenden Flasche/Kiste vorgeführt; beim Generator zeigt der Zeigefinger wiederholtes Tippen. Echte Runde bleibt unverändert, Pfandzeit/Generator pausieren. Tippen oder Enter beendet die Vorführung, andernfalls endet sie nach zwei Durchläufen. Bei reduzierter Bewegung statische Quell-/Zielbilder. Keine zusätzlichen Texturen nötig.
+
+BH und Schlüssel nutzen zentrierte Titel, gemeinsame Grafikfläche und Minecraftia-Beschreibung. Rückwärtige Schlüsselbotschaft bleibt NESEL TOR RUN. Rückseitentext des Hefts bleibt zunächst bestehen. Schwarzes Album-Flackern hatte eine konkrete Ursache: CSS nutzte eine andere Versionsadresse als die vorab geladene Tischgrafik. Hintergrund/Cover/Seitenpapier werden jetzt beim Start dekodiert, CSS und Vorladung referenzieren dieselben Bildadressen.
+
+Container-Kontrollliste auf bestätigte Ergebnisse und nächste Schritte reduziert. Tutorials bleiben nach dem Computer; TUTORIAL-PLAN.md hält dunkleres pausiertes Spiel, linke Vorführung, rechten Kurztext sowie Vorführung wiederholen/Spielen im eigenen Pixelstil fest. Konzept ist nicht als fertige Umsetzung markiert.
+
+Geprüft: Staffelung und Speichern, 1.200 eng budgetierte Materialaufstellungen, 1.000 allgemeine Materialaufstellungen, 100 komplette Hinweisfolgen mit Neuladen nach jedem Zug, Pfand-Mengen/Legacy-Speicher/Pause/Belohnungen. Native Browserprüfung bei 844×390, 956×440 und 1280×720: Verlassen/Weiterspielen, pausierte und unverändernde Geister-Hinweise, bewegte/statische Modi, Fehlversuchsstufen, einheitliche Fundstücke sowie vier Albumöffnungen ohne neuen Tisch-Bildabruf. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.59 – Pfand-Balance, einheitliche Buttons und Schlüssel auf der Bank
 
 Pfand auf 90 Sekunden, automatische Ladung 1.900 ms, 75 % Level-2-Chance, weiterhin vier Klicks pro zusätzlicher voller Ladung und sechs Flaschen je Kiste. Ohne manuelle Beschleunigung reicht selbst die maximal mögliche automatische Level-2-Menge nicht. 500 Modelle mit einer Sortieraktion je 650 ms und vier Klicks etwa alle vier Sekunden: 71–86 Sekunden, Median rund 78 Sekunden. Menschliche Nachprüfung bleibt offen. Snapshot v4 bewahrt neue Restzeit; v3 übernimmt den Fortschritt mit 30 zusätzlichen Sekunden, ohne verlorene Runden wiederzubeleben.

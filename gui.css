@@ -101,6 +101,6 @@ html body #deposit-store-0{border-color:#609b66!important}html body #deposit-sto
 
 
 /* The album lies on the supplied table surface, without a shared panel fill. */
-html body dialog#album{background:url('assets/album/background.png?v=58-container') center/cover no-repeat!important;border:0!important;border-image:none!important;box-shadow:none!important}
+html body dialog#album{background-color:#c9c2bd!important;background-image:var(--album-background,none)!important;background-position:center;background-size:cover;background-repeat:no-repeat;border:0!important;border-image:none!important;box-shadow:none!important}
 html body #album::backdrop{background:#100b0999}
 html body #album :is(h2,#album-page,#album-status,.album-nav small){color:#24304d;text-shadow:1px 1px #fff9}
