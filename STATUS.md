@@ -1,3 +1,15 @@
+## Test 0.62 – Rechteckiger Monitor, klassischer Windows-Stil und neue Vereinsnamen
+
+Aktualisierte rechteckige Overlay-Textur aus dem Desktop-Quellordner übernommen. Künstliche Rundung der Desktopfläche entfernt. Hintergrund folgt weiterhin der erkannten transparenten Öffnung; eine zusätzliche Suche nach dem größten vollständig transparenten inneren Rechteck gibt den Bedienflächen ihren sicheren Bereich. Teilweise deckende Randpixel liegen dadurch außerhalb von Fensterknöpfen, Startleiste und ihren Beschriftungen.
+
+Neue Nutzerreferenz umgesetzt: Windows-95/98-artige graue erhabene/versenkte Kanten, flache dunkelblaue Titelleisten, graue Taskleiste mit klassischem Startknopf, Pixelschrift und eckige Fenster. Winalachs-Vergleichsfelder sind hellgrau, Sterne und ATT/MIT/DEF bleiben in den kleinen Ansichten ohne Scrollen sichtbar. Desktop-Iconzellen verbreitert, damit längere Beschriftungen nicht überlappen. Die bereitgestellten Icongrafiken bleiben unverändert.
+
+Die sechs Nutzerbeispiele sind enthalten und direkt auswählbar: FC Bayern Müsli gegen Bierussia Dosenmund, SC Freibad gegen Bayer 04 Leverkuchen, Hangover 96 gegen Energie Kopfnuss. Weitere Begegnungen Real Matratze gegen Paris Sauf-Germain und FC Leberpool gegen Inter Maulhalten. Paris Saint-Gurken entfernt, weitere Namen in derselben Verdrehungsrichtung angepasst. Kassenstand, Sterneberechnung und Teamwerte bleiben in dieser Oberflächenrunde unverändert.
+
+Keine Wettschein-/Simulationsfunktionen in dieser Stufe ergänzt. Desktopfenster, Minimieren/Wiederherstellen und gespeicherte Auswahl bleiben nutzbar. Neue COMPUTER-PLAN-/Textur-/Container-Notizen halten den Stil und die nächsten Schritte fest.
+
+Geprüft: größtes transparentes Rechteck schließt deckende Ecken aus; neue Vereinsnamen; PC-Zugang, gesperrte Weltsteuerung und unveränderte Taler. Nativer Browser bei 844×390, 956×440 und 1280×720: alle vier geprüften Ecken der Fenster-Schließen-/Start-/Taskleisten-Beschriftung vollständig transparent, sichtbare Teamwerte, passende Desktop-Iconbeschriftungen, flache Windows-Leisten, beide Monitoransichten, Archiv/Dateien, Taskleiste und gespeicherte Begegnung nach Neuladen. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.61 – Zweilagiger Vereinscomputer, neue Overlay-Fassung und Winalachs-Teamvergleich
 
 Sechs neue Computer-Texturen übernommen. Die vom Nutzer während der Umsetzung vergrößerte Rahmenöffnung ist enthalten. Ein Alpha-Scan sucht die größte innen liegende transparente Fläche und richtet die Desktopfläche danach aus. Beide Grafiken bleiben getrennt und proportional. Gesamtansicht mit Tastatur und Nahansicht mit sichtbarem Monitorrand; niedrige Displays starten in Nahansicht. Rahmenöffnung aktuell ca. 172×117, noch nicht exakt 4:3.

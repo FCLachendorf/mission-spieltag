@@ -1,3 +1,13 @@
+# Texturen – Stand 0.62
+
+Die neu hochgeladene rechteckige desktop_overlay.png ist übernommen. Hintergrund und Monitorrahmen bleiben getrennte unverzerrte Bilder. Die Bedienfläche wird zusätzlich aus der größten vollständig transparenten rechteckigen Fläche ermittelt; Randpixel können dadurch keine Fensterknöpfe oder Taskleistenbeschriftung überdecken.
+
+Die Oberfläche verwendet den neuen klassischen Windows-Stil mit grauen Kanten, flachen Titelleisten und Pixelschrift. Alle vorhandenen Icons bleiben eingebaut. Für diesen Stand fehlen keine neuen Grafiken.
+
+Prüfen: Menü → Container-Test starten → Menü → Vereins-PC öffnen. Gesamtansicht/Nahansicht wechseln; Archiv und Winalachs öffnen. Desktopbeschriftungen, rechte obere Fensterknöpfe und die Startleiste kontrollieren. Die sechs vorgeschlagenen Vereinsnamen stehen in der Begegnungsauswahl.
+
+## Bisheriger Texturstand
+
 # Texturen – Stand 0.61
 
 Die sechs neuen Computer-PNGs sind eingebaut, einschließlich des während der Arbeit aktualisierten desktop_overlay.png. Bildschirmöffnung wird automatisch aus der Transparenz erkannt. Monitor und Hintergrund bleiben zwei getrennte Ebenen.
