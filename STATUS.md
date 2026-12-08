@@ -1,3 +1,15 @@
+## Test 0.61 – Zweilagiger Vereinscomputer, neue Overlay-Fassung und Winalachs-Teamvergleich
+
+Sechs neue Computer-Texturen übernommen. Die vom Nutzer während der Umsetzung vergrößerte Rahmenöffnung ist enthalten. Ein Alpha-Scan sucht die größte innen liegende transparente Fläche und richtet die Desktopfläche danach aus. Beide Grafiken bleiben getrennt und proportional. Gesamtansicht mit Tastatur und Nahansicht mit sichtbarem Monitorrand; niedrige Displays starten in Nahansicht. Rahmenöffnung aktuell ca. 172×117, noch nicht exakt 4:3.
+
+Eigene XP-artige Oberfläche mit Arbeitsplatz, Vereinsarchiv, Papierkorb und Winalachs. Startmenü, lesbare fiktive Textdateien, Fenster schließen/minimieren/wiederherstellen/vergrößern. Gespeichert werden Fenster, Ansicht und ausgewählte Begegnung. Eigene gekapselte Oberfläche verhindert Überschreibungen durch die allgemeine GUI. Weltaktionen, Bewegung und Uwe-Anrufe bleiben während des PCs gesperrt.
+
+Neue Winalachs-Daten und Teamvergleich aus eigener Implementierung: fünf Begegnungen, erkennbare Parodienamen, Wettbewerbseinfärbung, Gesamtsterne einschließlich halber Sterne und drei Werte ATT/MIT/DEF. Die Werte sind fiktive Spielwerte. Teamvergleich ist lesbar, ohne auf Mobilgeräten zu den Attributen scrollen zu müssen. Die tatsächliche Vereinskasse wird nur angezeigt; es gibt in dieser ersten Stufe noch keine Einsätze, Quotenabrechnung oder Simulation.
+
+Computeraktion auf dem Gerät am Kühlschrank im restaurierten Container; eigene Trefferfläche und sichere Standposition. Im Container-Test zusätzlich Menüeintrag Vereins-PC öffnen. Neues COMPUTER-PLAN.md hält Desktop-Abnahme, anschließenden Kombischein, 53-Sekunden-Simulation, Geld-/Speicherregeln und zuletzt Tutorials fest. Früherer KICKBET-Versuch wird nicht verwendet.
+
+Prüfungen: neue PC-Interaktion, Restaurierungssperre, blockierte Weltaktionen, unveränderte Taler, gespeicherte PC-Auswahl, Teamwerte, bisherige Welt-/Reparatur-/GUI-/Pfandprüfungen. Nativer Browser bei 844×390, 956×440 und 1280×720: beide Bildlagen, Archiv/Dateien, Taskleiste, Fenster, fünf Begegnungen, sichtbare Sterne/Attribute, sichere äußere Buttons, Fenster-Schließen innerhalb der tatsächlichen transparenten Öffnung und Wiederherstellung nach Neuladen. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.60 – Gestaffelte Hilfe, Geister-Hinweise, Verlassen-Abfrage und Album ohne Nachladen
 
 Neue Pfandrunden starten mit 60 Sekunden. Nach echten Niederlagen 70, 80 und höchstens 90 Sekunden; je sechs Flaschen, 1.900-ms-Ladung und Level-2-Wahrscheinlichkeit bleiben Grundlage. Material startet ohne zusätzliche Pufferzüge auf Basis einer kürzeren berechneten Lösung, nach Niederlagen +2 bis maximal +8. Eine von 24 berechneten Lösungen bestimmt das engere Startlimit. Hinweise behalten ihre noch gültige Lösungsfolge, auch nach Speichern/Neuladen; sie führen innerhalb des Zuglimits ans Ziel. Keine Behauptung eines mathematisch optimalen Lösers.

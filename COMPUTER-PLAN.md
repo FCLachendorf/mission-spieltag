@@ -1,0 +1,45 @@
+# Vereins-PC und Winalachs
+
+## Festgelegt
+
+- Eigenständige neue Umsetzung. Der frühere KICKBET-Versuch ist keine Grundlage.
+- Einstieg über den Computer auf dem Kühlschrank im restaurierten Container. Roter Schlüssel liegt getrennt auf der hinteren rechten Bank.
+- Alte Monitoransicht mit zwei echten Bildebenen: blaue Desktopgrafik hinter der transparenten Öffnung des physischen Monitorrahmens.
+- XP-artiger Desktop mit Arbeitsplatz, Vereinsarchiv, Papierkorb und Winalachs. Dateien enthalten fiktive Vereinsnotizen, keine echten Systemdateien.
+- Vereinsstärke wird über Sterne und ATT/MIT/DEF dargestellt. Spielinterne Werte, keine Übernahme echter FIFA-Daten. Wettbewerb und Risiko bleiben getrennt.
+- Lila/blau für Champions League, orange für Europa League, grün für Liga.
+- Fünf Begegnungen zur Auswahl; Mannschaften erhalten erkennbare Parodienamen aus einem größeren Pool der fünf großen Fußballländer.
+- Später ein gemeinsamer Kombischein pro gewähltem Spiel mit einem Einsatz. Alle gewählten Bedingungen müssen eintreten. Quote für die gemeinsame Wahrscheinlichkeit, keine naive Multiplikation abhängiger Einzelquoten.
+- Simulation später 25 Sekunden erste Halbzeit, drei Sekunden Pause, 25 Sekunden zweite Halbzeit. Spielfeld, Ticker, Tore und Statistiken gehören zu demselben Spielablauf.
+- Optionales Taler-Spiel. Gewinne können Ausbauten erleichtern, Verluste können zusätzliche Trainingsrunden nötig machen. Drei weitere Trainingstreffer bringen 15 Taler; dieser Rückweg bleibt kostenlos zugänglich.
+
+## Stand 0.61: erste abnehmbare Stufe
+
+Sechs gelieferte PNGs unverändert kopiert. Die während der Arbeit aktualisierte Overlay-Datei ist übernommen. Ihre transparente Öffnung wird aus dem größten innen liegenden Alpha-Bereich erkannt, einschließlich späterer Form-/Größenänderungen. Desktopfläche und Monitorbild werden gemeinsam proportional positioniert; der Hintergrund behält sein Seitenverhältnis und wird bei Bedarf beschnitten.
+
+Gesamtansicht zeigt Monitor und Tastatur; Nahansicht zeigt den Bildschirm mit sichtbarem Rand. Auf niedrigen Mobilansichten startet die Nahansicht. Die Schaltfläche wechselt beide Ansichten. Bedienelemente bleiben innerhalb sicherer Displayränder.
+
+Desktop: einfacher Klick/Touch öffnet, Startmenü, Vereinsordner und lesbare Textdateien. Fenster schließen, minimieren, über die Taskleiste wiederherstellen und vergrößern. Fenster, Ansicht und gewählte Begegnung bleiben gespeichert. PC-Oberfläche ist gegen die globale Spiel-GUI gekapselt; Weltsteuerung und Uwe-Anrufe sind währenddessen gesperrt.
+
+Winalachs öffnet zunächst den Teamvergleich: fünf auswählbare Begegnungen, Sterne mit halben Sternen, ATT/MIT/DEF und Wettbewerbsfarben. Werte und Teamliste sind der neue eigene Datenbestand. In dieser Stufe gibt es noch keinen Wettschein, keine Simulation und keine Geldbuchung. Die angezeigte Kasse stammt aus dem eigentlichen Spiel.
+
+## Nächste Stufen
+
+1. Monitor/Icons/Fenster und Teamvergleich auf Mobilgerät und PC abnehmen.
+2. Schein mit Spielausgang, Toranzahl und beide treffen, zunächst bis zu drei kompatiblen Bedingungen. Einsatz, Gesamtquote und mögliche Auszahlung klar anzeigen, Einsatz erst beim Bestätigen buchen.
+3. Neue Simulationslogik mit zusammenhängenden Szenen, plausiblen Zahlen und Live-Ticker. Feste Spielereignisse bei Bestätigung speichern; Schließen/Neuladen darf weder Verlust umgehen noch Auszahlung doppeln. Timer bei geschlossenem PC/verstecktem Tab pausieren und dieselbe Begegnung fortsetzen.
+4. Geldbalance und ganze Story prüfen. Weitere Apps wie Plinko, Mines oder Coinflip erst danach.
+5. Container-Tutorials nach Fertigstellung des Computers, nach TUTORIAL-PLAN.md.
+
+## Texturen
+
+| Datei unter assets/minigames/computer | Originalgröße | Einsatz |
+| --- | --- | --- |
+| desktop_background.png | 240×180 | Unverzerrter blauer Desktop hinter dem Rahmen |
+| desktop_overlay.png | 320×180 | Physischer Monitor mit transparenter Öffnung; aktualisierte Fassung |
+| icon_folder.png | 64×64 | Vereinsarchiv und Ordner |
+| icon_pc.png | 64×64 | Arbeitsplatz |
+| icon_recycle_bin.png | 64×64 | Papierkorb |
+| icon_winalachs.png | 67×64 | Rotes W für Desktop, Fenster und App |
+
+Aktuelle Alpha-Öffnung: etwa 172×117 Pixel, Verhältnis ca. 1,47:1. Sie ist höher als die ursprüngliche Fassung, aber noch breiter als echtes 4:3. Für exaktes 4:3 müsste die Grafiköffnung entsprechend angepasst werden. Keine automatische Verzerrung des Rahmens. Für diese Desktop-Stufe fehlen keine weiteren Grafiken. Spätere Vereinswappen/Spielansicht erst mit dem nächsten Schritt konkret abstimmen.

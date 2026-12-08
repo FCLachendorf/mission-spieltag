@@ -1,0 +1,4 @@
+html body dialog#computer{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0!important;border-image:none!important;box-shadow:none!important;background:#101414!important;overflow:hidden}
+html body dialog#computer::backdrop{background:#101414}
+#computer-host{display:block;width:100%;height:100%}
+body.computing :is(header,#quest,#map-panel,#toast,#interact,#pickup,#stick,#desktop,#touch-tip,#drop-held){visibility:hidden}

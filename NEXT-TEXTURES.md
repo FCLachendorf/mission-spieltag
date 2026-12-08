@@ -1,3 +1,15 @@
+# Texturen – Stand 0.61
+
+Die sechs neuen Computer-PNGs sind eingebaut, einschließlich des während der Arbeit aktualisierten desktop_overlay.png. Bildschirmöffnung wird automatisch aus der Transparenz erkannt. Monitor und Hintergrund bleiben zwei getrennte Ebenen.
+
+Prüfen: Menü → Container-Test starten → Menü → Vereins-PC öffnen. Gesamtansicht/Nahansicht wechseln; Arbeitsplatz, Archiv, Papierkorb und Winalachs öffnen. In Winalachs fünf Begegnungen sowie Sterne und ATT/MIT/DEF ansehen.
+
+Der Hintergrund ist 240×180 (4:3), die aktuelle Rahmenöffnung ungefähr 172×117 (1,47:1). Der Hintergrund wird proportional gefüllt, nicht verzerrt. Für echtes 4:3 ist eine weitere Formkorrektur der Rahmenöffnung nötig; der aktuelle Stand kann zunächst ingame beurteilt werden. Für den Desktop fehlen keine Dateien.
+
+Alle Details und nächste Stufen in COMPUTER-PLAN.md. Winalachs ist aktuell der Teamvergleich; Schein und Simulation folgen.
+
+## Bisheriger Texturstand
+
 # Texturen – Stand 0.60
 
 Für die aktuellen Änderungen fehlen keine Zeichnungen. Geister-Hinweise verwenden vorhandene Material-/Flaschengrafiken und die bereits vorhandene Zeigefingerform. Fundstücke nutzen ihre bestehenden Grafiken. Der Album-Tisch wird aus derselben geladenen Datei angezeigt, die bereits vorab dekodiert wurde.
