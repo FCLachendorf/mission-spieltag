@@ -1,3 +1,15 @@
+## Test 0.63 – Mehrere Desktopfenster, fünf Spielkarten und Hymnen-CD
+
+Klassische graue Fenster können gleichzeitig geöffnet, verschoben, minimiert und per reiner Icon-Taskleiste wiederhergestellt werden. Kleinere Standardfenster, verstreute verschiebbare Desktop-Icons, neue TXT-/CD-Grafiken. Positionen und Fenster bleiben gespeichert; bisheriger PC-Spielstand wird migriert.
+
+Winalachs verwendet #DE0F08 und fünf sichtbare Begegnungskarten statt Dropdown: drei Ligaspiele plus Champions League und Europa League. Rotierende Spielpläne decken sechs nationale Ligen ab, ohne doppelt angesetzte Vereine. Karten öffnen Sterne und ATT/MIT/DEF. Favoritenlage bewertet relative Teamstärke; Scheinrisiko, Einsätze und Simulation sind noch nicht umgesetzt.
+
+CD-Player nutzt die gelieferte Hymne, webkomprimiert und erst bei Playeröffnung geladen. Manuelle Wiedergabe, Pause, Stop, Zeitposition und Lautstärke. Minimieren lässt Musik laufen; Player/PC schließen pausiert; nach Neuladen kein Autostart.
+
+Abschlussabgleich von 271 Quelltexturen nach SHA-256: Monitorrahmen und Pfandhintergrund aktualisiert, keine weiteren neuen Bilder. ASSET-WORKFLOW.md hält diesen Schritt für künftige Uploads fest.
+
+Prüfungen: Zustandsmigration, mehrere Fenster, Begrenzung auf Bildschirmfläche, Iconpositionen, 14 Spielpläne und alle Ligen; PC-Interaktion und unveränderte Taler. Nativer Browser bei 844×390, 956×440 und 1280×720: Fenster verschieben/minimieren, Icon-Taskleiste, fünf sichtbare Karten, Detailwerte, echte manuelle Audiowiedergabe, gespeicherte Fenster/Lautstärke/Zeitposition und Neuladen. Kein physischer iPhone-/Safari-Test. Im bestehenden Weltcheck war das Ziel der Pfeilprüfung zufallsabhängig: andere zufällig nähere Fundstücke konnten gewählt werden. Test isoliert jetzt das eine geprüfte Fundstück; Produktionslogik unverändert.
+
 ## Test 0.62 – Rechteckiger Monitor, klassischer Windows-Stil und neue Vereinsnamen
 
 Aktualisierte rechteckige Overlay-Textur aus dem Desktop-Quellordner übernommen. Künstliche Rundung der Desktopfläche entfernt. Hintergrund folgt weiterhin der erkannten transparenten Öffnung; eine zusätzliche Suche nach dem größten vollständig transparenten inneren Rechteck gibt den Bedienflächen ihren sicheren Bereich. Teilweise deckende Randpixel liegen dadurch außerhalb von Fensterknöpfen, Startleiste und ihren Beschriftungen.

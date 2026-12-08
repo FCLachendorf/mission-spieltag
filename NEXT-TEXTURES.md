@@ -1,3 +1,13 @@
+# Texturen – Stand 0.63
+
+icon_text.png und icon_song.png sind eingebaut: TXT-Dateien auf dem Desktop, in Ordnern, Fenstertiteln und Taskleiste; CD im Desktop und Hymnen-Player. Die gelieferte Vereinshymne wird erst im Player geladen. Für diese Desktop-Stufe fehlen keine weiteren Grafiken. Ein Bilddatei-Icon und ausgewählte Vereinsbilder können als spätere Easter Eggs hinzukommen.
+
+Abschlussprüfung: 271 Quelltexturen mit dem Desktop-Ordner nach Dateiinhalt verglichen. desktop_overlay.png und minigames/deposit/background.png hatten neue Inhalte und sind übernommen; keine weiteren neuen Bilddateien. Monitoröffnung und Pfandansicht danach im Browser prüfen. Vor jedem weiteren Upload nach ASSET-WORKFLOW.md vorgehen.
+
+Ansehen: Menü → Container-Test starten → Menü → Vereins-PC öffnen. Mehrere Ordner und TXT-Dateien öffnen, Fenster verschieben und minimieren. CD öffnen und die Hymne manuell starten. Winalachs zeigt fünf Karten; Antippen öffnet Sterne und ATT/MIT/DEF. Pfandhintergrund im Pfandspiel ansehen.
+
+## Vorherige Stände
+
 # Texturen – Stand 0.62
 
 Die neu hochgeladene rechteckige desktop_overlay.png ist übernommen. Hintergrund und Monitorrahmen bleiben getrennte unverzerrte Bilder. Die Bedienfläche wird zusätzlich aus der größten vollständig transparenten rechteckigen Fläche ermittelt; Randpixel können dadurch keine Fensterknöpfe oder Taskleistenbeschriftung überdecken.

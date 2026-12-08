@@ -13,6 +13,18 @@
 - Simulation später 25 Sekunden erste Halbzeit, drei Sekunden Pause, 25 Sekunden zweite Halbzeit. Spielfeld, Ticker, Tore und Statistiken gehören zu demselben Spielablauf.
 - Optionales Taler-Spiel. Gewinne können Ausbauten erleichtern, Verluste können zusätzliche Trainingsrunden nötig machen. Drei weitere Trainingstreffer bringen 15 Taler; dieser Rückweg bleibt kostenlos zugänglich.
 
+## Stand 0.63: mehrere Fenster und Hymnen-CD
+
+Stabile, verstreute Desktop-Icons lassen sich verschieben. Mehrere Fenster können offen bleiben, über ihre Titelleisten verschoben, einzeln minimiert und wiederhergestellt werden. Arbeitsplatz, Archiv und Dokumente starten kleiner; Winalachs nutzt zunächst die ganze Bildschirmfläche. Die Taskleiste zeigt ausschließlich App-Icons. Fenster, Iconpositionen und aktive Auswahl bleiben gespeichert; alte Einzel-Fenster-Spielstände werden migriert.
+
+Fünf direkt sichtbare Karten ersetzen die Auswahlliste: drei nationale Ligaspiele, eine Champions-League- und eine Europa-League-Begegnung. Andere Spiele wechselt den Spielplan durch sechs nationale Ligen. Kein Verein wird auf demselben Spielplan doppelt angesetzt. Jede Karte öffnet den Vergleich mit Sternen und ATT/MIT/DEF. Die Kennzeichnung Offen/Tendenz/Favorit beschreibt die relative Mannschaftsstärke, nicht die Gewinnchance eines späteren Wettscheins. Markenfarbe #DE0F08.
+
+Die CD öffnet die bereitgestellte Vereinshymne. Manuelles Starten, Pause, Stop, Zeitposition und Lautstärke; minimiert läuft die Musik weiter, beim Schließen des Players oder Verlassen des PCs pausiert sie. Nach Neuladen bleibt sie pausiert. Die MP3-Quelle wurde für das Web in eine kleinere Ogg/Opus-Datei umgewandelt; Laden erst beim Öffnen des Players. TXT- und CD-Icons sind eingebaut.
+
+Vor dem Upload wurden 271 Quelltexturen nach Inhalt geprüft: Monitorrahmen und Pfandhintergrund waren erneut verändert und sind übernommen. Das Verfahren ist in ASSET-WORKFLOW.md festgehalten.
+
+Diese Stufe bleibt die Desktop-/Teamvergleichsabnahme. Einsätze, Kombischein und Simulation folgen.
+
 ## Stand 0.62: klassischer Windows-Look und rechteckige Öffnung
 
 Neue rechteckige desktop_overlay.png übernommen. Der Desktop-Hintergrund füllt die erkannte transparente Monitoröffnung. Die eigentliche Bedienfläche liegt im größten vollständig transparenten inneren Rechteck, sodass teilweise deckende Randpixel keine Buttons oder Beschriftungen verdecken. Schrift und Oberfläche haben keine künstliche Eckenrundung mehr.

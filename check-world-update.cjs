@@ -27,10 +27,10 @@ if(require.main===module)(async()=>{
  for(let n=0;n<t.objects.length;n++){t.state.items=Array.from({length:n},(_,i)=>i);assert(!t.trainingUnlocked());t.state.zone='base';assert.equal(t.trainingActions().length,0);const gear=t.TRAIN_GEAR[0];t.state.x=gear.x;t.state.y=gear.y;assert(!t.perform({...gear,type:'train-pick',i:0}));}
  t.state.zone='training';t.state.trainingCarry=0;t.state.x=t.trainDrop.x;t.state.y=t.trainDrop.y;assert(!t.perform({...t.trainDrop,type:'train-drop'}));t.state.trainingCarry=null;t.state.items=[];
  // Native arrow points up: a target directly east needs a clockwise quarter turn.
- t.state.zone='base';const target=t.objects.find(o=>o.zone==='base');t.state.x=target.x-100;t.state.y=target.y;t.camera();const guide=t.itemGuide();assert(guide);assert(Math.abs(guide.rotation-Math.PI/2)<.001);b.imageCalls.length=0;t.drawItemGuide();assert(b.imageCalls.some(c=>c.src.includes('gui/direction_arrow.png')));
+ t.state.zone='base';const target=t.objects.find(o=>o.zone==='base');t.state.items=t.objects.map((o,i)=>o===target?-1:i).filter(i=>i>=0);t.state.x=target.x-100;t.state.y=target.y;t.camera();const guide=t.itemGuide();assert(guide);assert(Math.abs(guide.rotation-Math.PI/2)<.001);b.imageCalls.length=0;t.drawItemGuide();assert(b.imageCalls.some(c=>c.src.includes('gui/direction_arrow.png')));
  b.nodes.settings.open=true;assert.equal(t.itemGuide(),null);b.nodes.settings.open=false;t.state.x=target.x;t.state.y=target.y;assert.equal(t.itemGuide(),null);
  t.state.zone='stadium';b.imageCalls.length=0;const flags=t.cornerFlagActors();assert.equal(flags.length,4);for(const flag of flags)flag.draw();assert.equal(b.imageCalls.filter(c=>c.src.includes('props/corner_flag.png')).length,4);assert(b.imageCalls.every(c=>c.args[2]===16&&Math.abs(c.args[3]-128/3)<.001));for(const light of t.STADIUM_LAYOUT.lights)assert(light.y<t.pitch.y||light.y>t.pitch.y+t.pitch.h);
- t.state.zone='base';
+ t.state.zone='base';t.state.items=[];
  assert.equal(t.coins(),0);
  for(let i=0;i<t.objects.length;i++){const o=t.objects[i];t.state.zone=o.zone;t.state.x=o.x;t.state.y=o.y;assert(t.perform(t.actions().find(a=>a.id==='item'+i)));}
  assert.equal(t.coins(),20);assert(t.trainingUnlocked());assert(!t.state.container);

@@ -46,7 +46,7 @@ html body .goods-critical #goods-moves{color:#ff7770;font-size:33px;animation:mo
 #goods-sort::after{content:'';position:fixed;inset:0;pointer-events:none;z-index:3;opacity:0;background:radial-gradient(ellipse at center,transparent 58%,#a9000045 100%)}
 #goods-sort.goods-low::after{opacity:.55}#goods-sort.goods-critical::after{opacity:1}
 @keyframes moves-shake{0%,100%{transform:translateX(0)}25%{transform:translateX(-2px)}75%{transform:translateX(2px)}}
-html body #deposit-game{overflow:hidden;padding:var(--edge-top) var(--edge-right) calc(var(--edge-bottom) + 52px) var(--edge-left);background-image:linear-gradient(#130c0733,#130c0733),url('assets/minigames/deposit/background.png?v=60');background-position:center;background-size:cover}
+html body #deposit-game{overflow:hidden;padding:var(--edge-top) var(--edge-right) calc(var(--edge-bottom) + 52px) var(--edge-left);background-image:linear-gradient(#130c0733,#130c0733),url('assets/minigames/deposit/background.png?v=63');background-position:center;background-size:cover}
 html body #deposit-game[open]{display:flex;flex-direction:column}
 html body .deposit-top{position:relative;display:flex;justify-content:flex-end;align-items:center;border:0!important;border-image:none!important;background:none!important;min-height:30px;padding:0;flex:none}
 #deposit-clock{position:absolute;left:50%;transform:translateX(-50%);font:26px RasterForge,monospace;color:#fff0ce;text-shadow:2px 2px 0 #22170f}
