@@ -1,3 +1,13 @@
+# Texturen – Stand 0.64
+
+Für die Winalachs-Übersicht sind keine neuen Texturen nötig. Farbige Rahmen, transparente dunkle Füllungen, Liga-Banner und kleine Europapokalmotive entstehen direkt in der Oberfläche; die vorhandenen Winalachs-/Monitorgrafiken bleiben eingebaut. Vereinsfarbfelder dienen als vorläufige Erkennung, ohne neue Wappen zu erfinden.
+
+Ansehen: Menü → Container-Test starten → Menü → Vereins-PC öffnen → Winalachs. Große Ansicht: drei Wettbewerbsspalten. Kleine Monitorfläche: drei Reiter. Andere Spiele zeigt weitere nationale Ligafarben. Karten und Favoritenfeld öffnen den Vergleich.
+
+Vor Veröffentlichung erneut 271 Quellbilder verglichen: keine Änderungen oder neuen Bilder gegenüber 0.63.
+
+## Vorherige Stände
+
 # Texturen – Stand 0.63
 
 icon_text.png und icon_song.png sind eingebaut: TXT-Dateien auf dem Desktop, in Ordnern, Fenstertiteln und Taskleiste; CD im Desktop und Hymnen-Player. Die gelieferte Vereinshymne wird erst im Player geladen. Für diese Desktop-Stufe fehlen keine weiteren Grafiken. Ein Bilddatei-Icon und ausgewählte Vereinsbilder können als spätere Easter Eggs hinzukommen.

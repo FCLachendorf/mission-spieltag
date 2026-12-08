@@ -1,3 +1,11 @@
+## Test 0.64 – Winalachs nach der Wettbewerbsskizze
+
+Übersicht in Top-Ligen, Europa League und Champions League gegliedert. Kräftige Ligafarben am Rahmen; dunkle halbtransparente Innenflächen. Separates Favoritenfeld und Vereinsfarbfelder. Premier League lila, La Liga korallrot, Bundesliga rot; weitere Ligen blau beziehungsweise gelbgrün. Europapokal-Banner mit Verlauf und eigenen kleinen Linienmotiven. Fünf Begegnungen bleiben erhalten, Sterne/ATT/MIT/DEF im Detailvergleich unverändert.
+
+Auf schmalen Monitorflächen bis 600 CSS-Pixel: drei Wettbewerbsreiter, breite Ligaspielzeilen und große Europapokalkarte. Die gewählte Kategorie wird gespeichert. Größere Fenster zeigen drei Spalten wie in der Skizze. Kein Einsatz und keine Simulation in dieser visuellen Stufe.
+
+Prüfungen: PC-Interaktion und Geldschutz, Fenstermodell, transparente Monitoröffnung, Teamdaten und Begegnungsverteilung. Nativer Browser bei 844×390, 956×440 und 1280×720: sichtbare Karten und Beschriftungen ohne Überlauf, Kategorieumschaltung, Europapokalansichten, Favoritenfeld öffnet Vergleich, sieben wechselnde Spielpläne ohne überlaufende Karten. 271 Quelltexturen nach Inhalt geprüft, keine weiteren Änderungen. Kein physischer Safari-/iPhone-Test.
+
 ## Test 0.63 – Mehrere Desktopfenster, fünf Spielkarten und Hymnen-CD
 
 Klassische graue Fenster können gleichzeitig geöffnet, verschoben, minimiert und per reiner Icon-Taskleiste wiederhergestellt werden. Kleinere Standardfenster, verstreute verschiebbare Desktop-Icons, neue TXT-/CD-Grafiken. Positionen und Fenster bleiben gespeichert; bisheriger PC-Spielstand wird migriert.

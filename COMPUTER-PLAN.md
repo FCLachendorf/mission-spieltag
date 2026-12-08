@@ -7,11 +7,21 @@
 - Alte Monitoransicht mit zwei echten Bildebenen: blaue Desktopgrafik hinter der transparenten Öffnung des physischen Monitorrahmens.
 - Klassischer Windows-Desktop mit Arbeitsplatz, Vereinsarchiv, Papierkorb und Winalachs. Dateien enthalten fiktive Vereinsnotizen, keine echten Systemdateien.
 - Vereinsstärke wird über Sterne und ATT/MIT/DEF dargestellt. Spielinterne Werte, keine Übernahme echter FIFA-Daten. Wettbewerb und Risiko bleiben getrennt.
-- Lila/blau für Champions League, orange für Europa League, grün für Liga.
+- Blauviolett für Champions League, orange für Europa League; nationale Ligen bekommen eigene Farbtöne.
 - Fünf Begegnungen zur Auswahl; Mannschaften erhalten erkennbare Parodienamen aus einem größeren Pool der fünf großen Fußballländer.
 - Später ein gemeinsamer Kombischein pro gewähltem Spiel mit einem Einsatz. Alle gewählten Bedingungen müssen eintreten. Quote für die gemeinsame Wahrscheinlichkeit, keine naive Multiplikation abhängiger Einzelquoten.
 - Simulation später 25 Sekunden erste Halbzeit, drei Sekunden Pause, 25 Sekunden zweite Halbzeit. Spielfeld, Ticker, Tore und Statistiken gehören zu demselben Spielablauf.
 - Optionales Taler-Spiel. Gewinne können Ausbauten erleichtern, Verluste können zusätzliche Trainingsrunden nötig machen. Drei weitere Trainingstreffer bringen 15 Taler; dieser Rückweg bleibt kostenlos zugänglich.
+
+## Stand 0.64: Wettbewerbsspalten und farbige Rahmen
+
+Die Nutzerskizze bestimmt die Übersicht: Top-Ligen links, Europa League mittig, Champions League rechts. Es bleiben fünf Begegnungen (3+1+1). Jede Karte und das separate Favoritenfeld haben einen kräftigen farbigen Rahmen sowie eine dunklere, halbtransparente Innenfläche desselben Farbtons. Kleine Vereinsfarbfelder ergänzen die Mannschaftsnamen. Karten und Favoritenfeld öffnen denselben Teamvergleich.
+
+Ligafarben für dieses Spiel: Premier League lila (#9541c2), La Liga korallrot (#ff625c), Bundesliga und 2. Bundesliga rot (#e22936), Ligue 1 gelbgrün (#c6de3b), Serie A blau (#4588ec). Europa League orange (#f68a16), Champions League blauviolett (#8760ff). Das sind unsere UI-Farben; keine Aussage über verbindliche offizielle Markenwerte. Europapokal-Banner haben einen dunklen Verlauf und kleine eigene Linienmotive.
+
+Bei einer Fensterbreite bis 600 CSS-Pixel ersetzen drei Wettbewerbsreiter die nebeneinanderliegenden Spalten. Die drei Ligaspiele erscheinen dann als breite, kompakte Zeilen; Europapokalspiele bekommen eine größere Karte. Alle Vereinsnamen bleiben ausgeschrieben. Gewählter Reiter wird gespeichert. Größere Fenster zeigen alle drei Spalten gleichzeitig. Diese Anpassung verhindert abgeschnittene Karten und zu kleine Namen innerhalb des physischen Monitors.
+
+Geprüft im nativen Browser bei 844×390, 956×440 und 1280×720: keine überlaufenden sichtbaren Karten, Reiter und Europapokalansichten, Wechsel durch alle sieben nationalen Paarungen, Zugang zum unveränderten Detailvergleich. Kein physischer iPhone-Test. 271 Quellbilder abschließend verglichen; keine Änderungen gegenüber 0.63.
 
 ## Stand 0.63: mehrere Fenster und Hymnen-CD
 
