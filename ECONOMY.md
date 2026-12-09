@@ -40,3 +40,8 @@ Optional assets/gui/uwe_bubble.png: 96x64, gefuellter Sprechblasenkoerper ohne S
 
 ## Noch offen
 Kurze, ueberspringbare Einfuehrung vor jedem Minispiel, spaeter erneut aufrufbar. Die Anleitungstexte werden erst nach dem Layout-Feinschliff finalisiert.
+
+
+## Optionaler PC ab 0.65
+
+Vereinstaler werden durch pcCasino.net um Einsätze und Auszahlungen ergänzt; Aufgaben/Training unverändert. Eine bezahlte Runde gleichzeitig, 1–1.000 ganze Taler und höchstens Guthaben. Auszahlung inklusive Einsatz, ganzzahlig abgerundet, genau einmal. Ergebnis beim Einsatz festgelegt, nach Neuladen erhalten. Speicherfehler verhindern neue Buchung. Drei zusätzliche Trainingstreffer geben weiterhin 15 Taler.

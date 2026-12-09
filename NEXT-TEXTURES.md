@@ -1,3 +1,15 @@
+# Texturen – Stand 0.65
+
+Eingebaut: assets/minigames/computer/cursor.png, pointer.png und loading.png als normaler PC-Zeiger, anklickbarer Zeiger und Wartezustand. Außerdem assets/gui/cursor.png und cursor_click.png als goldener Zeigefinger mit Klickzustand in Tutorials, Sortierhinweisen und Geister-Hilfen. Originaldateien unverändert übernommen.
+
+Für die funktionale Container-Abnahme fehlen keine weiteren Texturen. Tutorials verwenden vorhandene Fenster-, Schnee-, Material-, Pfand- und PC-Grafiken. Weitere Designkorrekturen am Easter Egg können später gesammelt folgen.
+
+Ansehen: Menü → Container-Test starten → PC öffnen → Winalachs. Anleitung erstmals automatisch, später über ?. Fenster/Schnee/Material/Pfand haben Anleitung neben den bisherigen Buttons. COMPUTER-PLAN.md beschreibt den PC; CONTAINER-CHECKLIST.md den letzten Durchgang.
+
+276 Quellbilder vor Veröffentlichung geprüft; nach Übernahme der fünf Cursorbilder keine offenen Änderungen oder neuen Bilder.
+
+## Vorherige Stände
+
 # Texturen – Stand 0.64
 
 Für die Winalachs-Übersicht sind keine neuen Texturen nötig. Farbige Rahmen, transparente dunkle Füllungen, Liga-Banner und kleine Europapokalmotive entstehen direkt in der Oberfläche; die vorhandenen Winalachs-/Monitorgrafiken bleiben eingebaut. Vereinsfarbfelder dienen als vorläufige Erkennung, ohne neue Wappen zu erfinden.

@@ -1,24 +1,17 @@
-# Container-Tutorials – Konzept, noch nicht umgesetzt
+# Container-Tutorials – umgesetzt in 0.65
 
-Reihenfolge: aktuelle Container-Korrekturen abnehmen, Computer einbauen, dann Tutorials erstellen. Ein beschriebenes Konzept wird nicht als fertiges Tutorial abgehakt.
+Erste Öffnung von Fenster, Schnee, Material, Pfand und Computer zeigt die Erklärung. Das echte Spiel liegt abgedunkelt und inert dahinter. Pfandzeit, Generator und PC-Simulation pausieren. Vorführung ändert weder Gegenstände, Züge, Geld noch Ergebnis.
 
-## Gemeinsamer Aufbau
+Links unabhängige geskriptete Vorschau mit vorhandenen Texturen, rechts kurze Anleitung. Vier Phasen wechseln im Zwei-Sekunden-Takt. Vorführung wiederholen startet neu, Spielen beendet/überspringt sofort. Bei reduzierter Bewegung steht ein Schlüsselbild; Regeln bleiben lesbar. Keine Videodateien erforderlich.
 
-- Das jeweilige echte Spiel liegt bereits abgedunkelt und pausiert hinter der Erklärung. Timer, Generator, Züge und Belohnungen bleiben stehen.
-- In einem eckigen Rahmen links läuft eine kurze Vorführung der wichtigsten Bedienung. Vorhandene Spielgrafiken werden in einer getrennten, geskripteten Vorschau animiert; keine Eingriffe in die echte Runde und keine Video-Datei erforderlich.
-- Rechts stehen zwei bis drei kurze Sätze: Ziel, Bedienung und Verlustbedingung. Die Erklärung bleibt auch ohne Animation verständlich.
-- Unten: Vorführung wiederholen und Spielen. Spielen beendet beziehungsweise überspringt die Vorführung und startet die tatsächliche Runde.
-- Vorhandene Pixelrahmen, RasterForge-Titel, Minecraftia-Text, scharfe Schatten und sichere mobile Abstände. Vorlage liefert die Anordnung; Farben und Formensprache bleiben die unseres Spiels.
-- Bei reduzierter Bewegung statische Schlüsselbilder und Text statt dauernder Bewegung.
-
-## Vorführungen
-
-| Spiel | Was muss zu sehen sein? |
+| Tutorial | Inhalt |
 | --- | --- |
-| Fenster | Nagel wählen, Joystick im Kreis bewegen, anschließend mit dem Lappen reinigen. |
-| Schnee | An der Schaufel beginnen und eine Bahn vollständig nach rechts freiziehen. |
-| Material | Gegenstand auf freien Platz bewegen, Dreiergruppe vervollständigen, Zugzahl beachten. |
-| Pfand | Generator beschleunigen, gleiche Flaschen kombinieren, Level 4 in die richtige Kiste legen, Zeit beachten. |
-| Computer | Nach Fertigstellung des Computers festlegen. |
+| Fenster | Nagel auswählen, Joystick im Kreis, Bretter entfernen, Lappen bewegen. PC-Alternative Weiterdrehen. |
+| Schnee | Links an Schaufel beginnen, vollständig nach rechts räumen, drei Bahnen. Unterbrechen und an Schaufel fortsetzen. |
+| Material | Auf freien Platz ziehen/antippen, drei gleiche sammeln, Zuglimit und Hinweis. |
+| Pfand | Beschleunigen, gleiche Farbe/Stufe kombinieren, Level 4 in passende Kiste, je sechs Flaschen vor Zeitablauf. |
+| Computer | Desktop/Fenster, Kombischein, Auszahlung, Extras und Training als finanzieller Rückweg. |
 
-Die bereits eingebauten Geister-Hinweise in den Sortierspielen sind eine Grundlage für Bewegungen und Zeigefinger. Sie ersetzen die vollständigen Tutorials nicht. Für die spätere Tutorial-Vorführung werden unabhängige Beispieldaten verwendet, damit keine Lösung der echten Runde vorweggenommen wird.
+Gesehen-Status im Spielstand gespeichert. Material/Pfand/Fenster/Schnee: Anleitung neben den bestehenden Buttons. Computer: Fragezeichen in Winalachs. Wiederholen und Spielen per Tastatur/Touch erreichbar; Escape beendet die Erklärung. Alte asynchrone Schließereignisse schließen keine erneut geöffnete Anleitung.
+
+Neue goldene Zeigefinger unter assets/gui/cursor.png und cursor_click.png in Vorführungen, Sortierhinweisen und Geister-Hilfen. Die drei anderen Cursor unter minigames/computer bleiben PC-Mauszeiger.

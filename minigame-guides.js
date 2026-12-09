@@ -9,7 +9,7 @@
  function show(dialog,{source,target,content,caption,tap=false}){
   stop(dialog);if(confirmations.has(dialog)||!source||!target)return;
   const layer=document.createElement('section'),hand=document.createElement('span'),label=document.createElement('p'),from=source.getBoundingClientRect(),to=target.getBoundingClientRect(),focus=document.activeElement,animations=[];
-  layer.className='sort-guide';layer.tabIndex=0;layer.setAttribute('role','button');layer.setAttribute('aria-label','Hinweis ansehen. Tippen oder Enter zum Weiterspielen.');hand.className='sort-guide-hand';const shape=document.querySelector('#shot-ghost-pointer svg');if(shape)hand.append(shape.cloneNode(true));label.className='sort-guide-caption';label.textContent=caption+' · Runde pausiert · Tippen zum Weiterspielen';layer.append(hand,label);
+  layer.className='sort-guide';layer.tabIndex=0;layer.setAttribute('role','button');layer.setAttribute('aria-label','Hinweis ansehen. Tippen oder Enter zum Weiterspielen.');hand.className='sort-guide-hand';for(const [file,cls]of [['cursor','guide-finger'],['cursor_click','guide-finger-click']]){const art=document.createElement('img');art.src='assets/gui/'+file+'.png?v=65';art.alt='';art.className=cls;hand.append(art);}if(tap)hand.classList.add('guide-tapping');label.className='sort-guide-caption';label.textContent=caption+' · Runde pausiert · Tippen zum Weiterspielen';layer.append(hand,label);
   const x=from.left+from.width/2,y=from.top+from.height/2,tx=to.left+to.width/2,ty=to.top+to.height/2;
   hand.style.left=x+'px';hand.style.top=y+'px';
   const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -19,5 +19,5 @@
  }
  function dispose(dialog){stop(dialog);dismissConfirm(dialog);}
  window.addEventListener('resize',()=>{for(const dialog of guides.keys())stop(dialog);});
- globalThis.FCLGuide={show,stop,dispose,confirmLeave,dismissConfirm,active:dialog=>guides.has(dialog),confirming:dialog=>confirmations.has(dialog),busy:dialog=>guides.has(dialog)||confirmations.has(dialog)};
+ globalThis.FCLGuide={show,stop,dispose,confirmLeave,dismissConfirm,active:dialog=>guides.has(dialog),confirming:dialog=>confirmations.has(dialog),busy:dialog=>guides.has(dialog)||confirmations.has(dialog)||!!globalThis.FCLTutorial?.busy(dialog)};
 })();

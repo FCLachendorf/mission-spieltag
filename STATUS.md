@@ -1,3 +1,17 @@
+## Test 0.65 – Vereins-PC spielbar, Spielplanwechsel und Container-Tutorials
+
+Winalachs mit Kombischeinen für Spielausgang/Doppelte Chance, Tore, beide treffen, Halbzeit. Ein Einsatz, alle Bedingungen nötig, gemeinsame Wahrscheinlichkeit statt multiplizierter abhängiger Einzelquoten. 53-Sekunden-Simulation (25/3/25) mit Feld, Ergebnis, Ticker, Statistiken und einzeln bewerteten Scheinbedingungen. Abrechnung nutzt dieselben fest gespeicherten Ereignisse. Verlauf für zwölf Runden.
+
+Kopf oder Zahl, Plinko und Mines als optionale Extras. Eine bezahlte Runde gleichzeitig, feste Ergebnisse/Minen, gespeicherter Fortschritt, Einsatzabzug und einmalige Auszahlung zur tatsächlichen Vereinskasse. Gemeinsame pcCasino-Transaktion; fehlgeschlagene Speicherung bucht zurück. Kostenloses Training bleibt Rückweg bei leerer Kasse.
+
+Andere Spiele entfernt. Erstes Öffnen des PCs startet 03:00 aktive Spielzeit. Teamvergleich, Schein, laufende Fußballwette und versteckte Seite pausieren. Nach Ablauf beziehungsweise Abrechnung neuer Spielplan und drei Minuten. Schließen/Neuladen verändert Ergebnis oder Paarungen nicht eigenständig.
+
+Fünf Container-Tutorials: Fenster, Schnee, Material, Pfand, Computer. Echte Runde abgedunkelt/pausiert, links unabhängige animierte Vorschau, rechts Regeln, Wiederholen/Spielen. Einmalig mit gespeichertem Gesehen-Status, Anleitung jederzeit erneut. Reduzierte Bewegung erhält statische Ansicht. Beide neuen goldenen GUI-Zeigefinger und drei PC-Cursor eingebunden; Rechteckhände aus Geister-Hilfen ersetzt.
+
+Geprüft: abhängige/unmögliche Tipps, 180 konsistente Simulationen, feste Wiederherstellung, Einsatzgrenzen, einzelne Auszahlung, Coinflip/Plinko und 50 Mines-Speicherfälle. Bestehende Welt-, adaptive Sortier-, Fenster-, Schnee-, Container-, GUI- und PC-Prüfungen. Nativer Browser 844×390, 956×440, 1280×720: Geldabzug, identisches Ergebnis nach Neuladen, Auszahlung nur einmal, Spielplanwechsel nach Ergebnis und Timerablauf, Mines, tatsächlicher zeitlicher Ablauf von Coinflip/Plinko, fünf Tutorials und pausierte Pfandzeit. Letzte Finger-/Ergebnisansicht nochmals bei 844×390 geprüft. Kein physischer iPhone-/Safari-Test.
+
+276 Quellbilder abschließend nach Inhalt verglichen: fünf neue Cursorbilder übernommen, keine weiteren veränderten bestehenden Texturen.
+
 ## Test 0.64 – Winalachs nach der Wettbewerbsskizze
 
 Übersicht in Top-Ligen, Europa League und Champions League gegliedert. Kräftige Ligafarben am Rahmen; dunkle halbtransparente Innenflächen. Separates Favoritenfeld und Vereinsfarbfelder. Premier League lila, La Liga korallrot, Bundesliga rot; weitere Ligen blau beziehungsweise gelbgrün. Europapokal-Banner mit Verlauf und eigenen kleinen Linienmotiven. Fünf Begegnungen bleiben erhalten, Sterne/ATT/MIT/DEF im Detailvergleich unverändert.
