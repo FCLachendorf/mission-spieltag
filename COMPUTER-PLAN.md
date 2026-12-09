@@ -1,4 +1,16 @@
-# Vereins-PC – Stand 0.65
+# Vereins-PC – Stand 0.66
+
+## Abschlusskorrekturen
+
+- CD-Player nach Windows 98, kompakte feste Größe, Künstler/Titel/Track, Original-Hymne und House Mix. Gelieferte Tasten inklusive Transport, Einlegen/Auswerfen, Lautstärke und Wiederholung; Zeitposition/Track bleiben gespeichert. Keine Audiodatei wird mit dem Weltstart geladen.
+- Papierkorb leert ausschließlich seine fiktive Textdatei, Zustand gespeichert.
+- Drei eigenständige Desktop-Apps: Kopf oder Zahl, Plinko, Mines. Szene und Einsatz stehen im selben Fenster; Ergebnis zeigt Nettogewinn/-verlust als Popup. Abgerechnete Runden blockieren nicht. Gemeinsamer Verlauf bleibt in allen Apps erreichbar. Neue Icons sind einfache Pixel-/Vektormotive.
+- Winalachs verbindet Teamvergleich und Tipps. Verständliche Fragen statt ausschließlich fachlicher Marktbezeichnungen; Torgrenzen in ganzen Zahlen, Rückzahlung und Gewinn klar getrennt. Größerer Fußball und vergleichende Statistikbalken.
+- Kein automatisches PC-Tutorial. Freiwillige Anleitung pro Spiel über ?. Geld- und Drei-Minuten-Spielplanlogik aus 0.65 bleiben erhalten.
+
+## Bestehende Spielregeln und Speicherung
+
+
 
 Optionaler Vereins-PC im restaurierten Container: physischer Monitor, blauer Desktop, mehrere verschiebbare Fenster, Icon-Taskleiste, fiktive Vereinsdateien und Hymnen-CD. Minimierte Musik läuft weiter, PC verlassen pausiert. Getrennter roter Schlüssel bleibt auf der hinteren rechten Bank. Neue Computer-Cursor: cursor.png, pointer.png, loading.png unter assets/minigames/computer.
 

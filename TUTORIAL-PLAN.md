@@ -1,17 +1,11 @@
-# Container-Tutorials – umgesetzt in 0.65
+# Container-Tutorials – Stand 0.66
 
-Erste Öffnung von Fenster, Schnee, Material, Pfand und Computer zeigt die Erklärung. Das echte Spiel liegt abgedunkelt und inert dahinter. Pfandzeit, Generator und PC-Simulation pausieren. Vorführung ändert weder Gegenstände, Züge, Geld noch Ergebnis.
+Echtes Spiel liegt abgedunkelt und pausiert hinter einer roten Erklärung. Links unabhängige Canvas-Vorschau mit den echten Spielgrafiken, rechts drei kurze Stichpunkte. Wiederholen startet den Ablauf neu, Spielen überspringt ihn. Reduzierte Bewegung erhält ein Schlüsselbild. Vorlage verändert keine echte Runde.
 
-Links unabhängige geskriptete Vorschau mit vorhandenen Texturen, rechts kurze Anleitung. Vier Phasen wechseln im Zwei-Sekunden-Takt. Vorführung wiederholen startet neu, Spielen beendet/überspringt sofort. Bei reduzierter Bewegung steht ein Schlüsselbild; Regeln bleiben lesbar. Keine Videodateien erforderlich.
+Material verwendet zwei echte, passend abgeschnittene Regale. Ein Ball kommt aus einem anderen Fach, wird vom Zeigefinger zum freien Platz neben zwei Bällen geführt, danach leuchtet die Reihe kurz auf und die drei Bälle verschwinden. Züge sinken 8 → 7.
 
-| Tutorial | Inhalt |
-| --- | --- |
-| Fenster | Nagel auswählen, Joystick im Kreis, Bretter entfernen, Lappen bewegen. PC-Alternative Weiterdrehen. |
-| Schnee | Links an Schaufel beginnen, vollständig nach rechts räumen, drei Bahnen. Unterbrechen und an Schaufel fortsetzen. |
-| Material | Auf freien Platz ziehen/antippen, drei gleiche sammeln, Zuglimit und Hinweis. |
-| Pfand | Beschleunigen, gleiche Farbe/Stufe kombinieren, Level 4 in passende Kiste, je sechs Flaschen vor Zeitablauf. |
-| Computer | Desktop/Fenster, Kombischein, Auszahlung, Extras und Training als finanzieller Rückweg. |
+Pfand verwendet echten Hintergrund, Slotgrafiken, Flaschen und Kisten. Finger tippt den Generator und folgt bei jedem Drag der Flasche. Erst 1+1=2, dann 2+2=3, dann 3+3=4. Level 4 wird in die Kiste gezogen, deren Bild von leer zu einer Flasche wechselt (1/6). Vorschau ist ein geskriptetes Beispiel, keine Lösung der echten Runde.
 
-Gesehen-Status im Spielstand gespeichert. Material/Pfand/Fenster/Schnee: Anleitung neben den bestehenden Buttons. Computer: Fragezeichen in Winalachs. Wiederholen und Spielen per Tastatur/Touch erreichbar; Escape beendet die Erklärung. Alte asynchrone Schließereignisse schließen keine erneut geöffnete Anleitung.
+Fenster und Schnee zeigen ebenfalls mitgeführte Finger-/Werkzeugbewegungen. Für Winalachs, Mines, Plinko und Münzwurf gibt es kurze freiwillige Hilfen. Öffnen des PCs startet keine Erklärung automatisch. Andere erste Container-Minispielöffnungen zeigen ihre Anleitung einmalig; Anleitung wiederholt sie später.
 
-Neue goldene Zeigefinger unter assets/gui/cursor.png und cursor_click.png in Vorführungen, Sortierhinweisen und Geister-Hilfen. Die drei anderen Cursor unter minigames/computer bleiben PC-Mauszeiger.
+Escape wird vor den Spielhandlern abgefangen, schließt nur die Erklärung und stellt Fokus und ursprüngliche Inert-Werte wieder her. Ein nachfolgender nativer Cancel desselben Tastendrucks wird unterdrückt. Tastatur und Touch können sofort weiterspielen.

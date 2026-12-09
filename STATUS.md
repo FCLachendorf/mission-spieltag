@@ -1,3 +1,17 @@
+## Test 0.66 – Abschlusskorrekturen an PC und Tutorials
+
+CD-Player im kompakten Windows-98-Aufbau: Künstler, Titel, zwei Tracks (Original und House Mix), Trackwechsel, Play/Pause/Stop, Vor-/Rücklauf, Auswerfen/Einlegen, Lautstärke und Wiederholen. Gelieferte komplette Buttontexturen in nativer Anordnung, feste erforderliche Fenstergröße statt prozentualer Desktopfüllung. Neue House-Version als webkomprimiertes Ogg/Opus, Quelle unverändert. Papierkorb leert seine fiktive Datei mit gespeicherter Bestätigung.
+
+Kopf oder Zahl, Plinko und Mines haben eigene Desktop-/Startmenü-Symbole und eigene Fenster. Einsatz, Auswahl und Szene stehen gleichzeitig bereit, Ergebnis als Popup mit tatsächlichem Gewinn/Verlust. Abgerechnete Runden sperren keinen neuen Einsatz; letzte Ergebnisse pro App bleiben neben dem gemeinsamen Verlauf erhalten. Namenskonflikt zwischen Münzgrafik und Inhalt entfernt, auch maximierte Ansicht bleibt normal breit. Plinko zeigt ballistische Absprünge an jeder Pinreihe, Impulshervorhebung und gespeicherten Zielfachverlauf.
+
+Winalachs zeigt kompakte Teamwerte und Tipps gemeinsam. Verständliche Marktfragen und Torgrenzen in ganzen Zahlen; Einsatz, Rückzahlung und Nettogewinn im selben Bildschirm. Simulation mit größerem Ball als Fußballtextur, lesbareren Zahlen und rot/blauen Vergleichsbalken; Nullwerte bleiben neutral. Spielplanlogik unverändert.
+
+Tutorials neu als gemeinsame Zeichenfläche mit echten Raum-, Regal-, Slot-, Flaschen- und Kistentexturen. Finger und gezogener Gegenstand nutzen dieselbe Position. Material: echter Quellplatz, freies Zielfach, kurze Reihenaufhellung, verschwundene Dreiergruppe und ein verbrauchter Zug. Pfand: 1+1=2, 2+2=3, 3+3=4, anschließend Einlagern mit Ein-Flaschen-Kistentextur. Drei kurze Stichpunkte und roter Rahmen. Am PC keine automatische Einführung; freiwillige spielbezogene Hilfe über ?. Escape schließt nur die Erklärung, stellt Inert-Zustände/Fokus wieder her und unterdrückt den doppelten Dialogabbruch.
+
+Prüfungen: gemeinsame Quoten, 180 konsistente Simulationen, gespeicherte Ergebnisse/Einmal-Auszahlung, sofortiger Spielwechsel nach Abrechnung, Fenster-/Audio-Migration und bisherige adaptive Sortier-, Reparatur-, Container- und Weltprüfungen. Nativer Browser 844×390, 1280×720, 1920×1080: beide echten Audios mit manueller Wiedergabe/Trackwechsel, kompakte Fenster, gemeinsame Tipps, Statistikbalken, unabhängige Apps, breite maximierte Münzansicht, Papierkorb nach Neuladen, animierte Regal-/Pfandvorschau und Escape. Letzter CD-/PC-Escape-Feinschliff nochmals bei 844×390. Kein physischer iPhone-/Safari-Test.
+
+285 Quellbilder nach Inhalt abgeglichen; neun neue CD-Buttons übernommen, keine weiteren bestehenden Texturänderungen.
+
 ## Test 0.65 – Vereins-PC spielbar, Spielplanwechsel und Container-Tutorials
 
 Winalachs mit Kombischeinen für Spielausgang/Doppelte Chance, Tore, beide treffen, Halbzeit. Ein Einsatz, alle Bedingungen nötig, gemeinsame Wahrscheinlichkeit statt multiplizierter abhängiger Einzelquoten. 53-Sekunden-Simulation (25/3/25) mit Feld, Ergebnis, Ticker, Statistiken und einzeln bewerteten Scheinbedingungen. Abrechnung nutzt dieselben fest gespeicherten Ereignisse. Verlauf für zwölf Runden.

@@ -1,16 +1,15 @@
-# Container – letzte Kontrollrunde ab 0.65
+# Container – letzter Korrekturtest ab 0.66
 
-Bereits bestätigt: Raumgrößen, Kollisionen, Laufwege, Kistenlager, Joystick, Sprechblase, Schnee, Sortier-Grundprinzip, sichere mobile Ränder, Album und gespeicherte Deko. Dafür keine erneute Designrunde nötig, solange nichts Neues auffällt.
+Die bereits bestätigten Räume, Wege, Kollisionen, Dekokartons und Haupt-Minispiele bleiben abgeschlossen.
 
-| Jetzt testen | Kontrollpunkt |
+| Kurz prüfen | Erwartetes Verhalten |
 | --- | --- |
-| Anleitungen | Fenster/Schnee/Material/Pfand öffnen: echte Runde dunkel und pausiert; Vorführung wiederholen oder Spielen. Beim nächsten Öffnen keine automatische Wiederholung; Anleitung zeigt sie erneut. |
-| PC | Desktop erklärt sich beim ersten Besuch. Fenster/Dateien/CD weiter normal nutzbar. Neue PC-Cursor und goldener Finger in Vorführungen. |
-| Spielplan | Neue Spiele 03:00 startet beim ersten PC-Besuch. Kein manuelles Neuwürfeln. Vergleich/Schein/laufende Fußballwette pausieren. Nach Abpfiff neuer Spielplan. |
-| Winalachs | Spiel wählen → Tippschein → Tipps → Einsatz/Quote prüfen → abgeben. 53-Sekunden-Spiel mit Pause/Ticker/Statistiken. Alle Tipps müssen stimmen. Ergebnis zahlt einmal. Schließen/Neuladen setzt dieselbe Runde fort. |
-| Extras | Kopf oder Zahl, Plinko, Mines jeweils starten und beenden. Mines sicher aufdecken und auszahlen oder Mine treffen. Eine bezahlte Runde gleichzeitig. Verlauf und tatsächliche Taler prüfen. |
-| Rückweg | Bei verlorenen Talern bleiben kostenlose Trainingsrunden zugänglich: drei Treffer geben 15 Taler. PC ist keine Storypflicht. |
+| CD | Kleiner Windows-98-Player; Original/House Mix über Track, Play/Pause und Trackwechsel. |
+| Papierkorb | Fiktive Datei leeren, schließen und erneut öffnen: bleibt leer. |
+| Material-Anleitung | Finger zieht aus echtem Regal, Dreiergruppe leuchtet und verschwindet. Escape einmal: Bedienung sofort wieder frei. |
+| Pfand-Anleitung | Finger folgt Flasche; 1+1=2, 2+2=3, 3+3=4. Nach Einlagern Kiste mit einer Flasche. |
+| Winalachs | Kein automatisches PC-Tutorial. Begegnung zeigt Werte und Tipps zusammen; großer Ball und Statistikbalken. |
+| Desktop-Spiele | Drei eigene Symbole. Einsatz und Spielfeld gleichzeitig; Ergebnis über dem Spiel. Abgerechnete Runde blockiert kein anderes Spiel. |
+| Verlauf | Alle Spielarten und Auszahlungen gemeinsam einsehbar. |
 
-Menü → Container-Test starten sichert ursprünglichen Fortschritt separat; Eigenen Spielstand wiederherstellen lädt ihn zurück. Vor dem öffentlichen Adventsstart Entwicklungszugang entfernen. Freie Container-Wiederholungen im Test und nach Pokalsieg, ohne doppelte Aufgabenbelohnungen.
-
-Danach kann der Container als Bereich abgeschlossen werden. Weitere pixelgenaue PC-Gestaltung sammeln und später bearbeiten; nächste Baustelle ist der restliche Weg zum Spieltag.
+Testzugang: Menü → Container-Test starten. Ursprünglichen Fortschritt über Eigenen Spielstand wiederherstellen laden. Entwicklungszugang vor öffentlichem Start entfernen. Weitere optische Ideen sammeln; nach dieser Runde mit dem restlichen Spieltag fortfahren.

@@ -1,3 +1,15 @@
+# Texturen – Stand 0.66
+
+Die neun Grafiken aus assets/minigames/computer/audio player sind übernommen. Komplette Tasten werden als Tasten gerendert, nicht als verkleinerte Symbole. Beide gelieferten MP3-Versionen sind berücksichtigt: Original weiterhin über vereinshymne.ogg, House Mix neu über hymne-house.ogg; Quelldateien unverändert.
+
+Regal-, Raum-, Flaschen-, Slot- und Kistengrafiken werden direkt in den erneuerten Vorschauen verwendet. Keine neuen Zeichnungen für die gemeldeten Korrekturen nötig. Die drei Desktop-Spielsymbole sind vorläufige klare Pixel-/Vektormotive; eigene Icons können später gesammelt ersetzt werden.
+
+Ansehen: CD öffnen und Track 01/02 wechseln. Material/Pfand → Anleitung. Winalachs → Begegnung zeigt Bewertungen und Tipps gemeinsam. Mines/Plinko/Kopf oder Zahl stehen als eigene Symbole auf dem Desktop. Verlauf bleibt gemeinsam.
+
+Abschlussabgleich: 285 Quellbilder geprüft, nach Übernahme der neuen CD-Grafiken keine offenen Unterschiede.
+
+## Vorherige Stände
+
 # Texturen – Stand 0.65
 
 Eingebaut: assets/minigames/computer/cursor.png, pointer.png und loading.png als normaler PC-Zeiger, anklickbarer Zeiger und Wartezustand. Außerdem assets/gui/cursor.png und cursor_click.png als goldener Zeigefinger mit Klickzustand in Tutorials, Sortierhinweisen und Geister-Hilfen. Originaldateien unverändert übernommen.
