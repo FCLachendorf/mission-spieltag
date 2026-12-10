@@ -1,3 +1,19 @@
+## Test 0.73 – Neue Trainingskulisse und Sportanzeigetafel
+
+Gezielt vier Grafikdateien übernommen: aktualisierte training_backdrop.png (1024 × 128) mit der vom Nutzer gezeichneten Landschaft, neue training_scoreboard.png (96 × 73), tree_snow_03.png und tree_snow_04.png (je 96 × 128). Zusätzliche programmatisch zusammengesetzte Waldreihe entfernt. Keine Flutlichter mehr in der Trainingsszene; Außenwelt unverändert.
+
+Größere, verschieden hohe Bäume in mehreren Reihen. Leerraum der PNGs bei der sichtbaren Baumhöhe berücksichtigt. Seitenkulisse bewegt sich mit Faktor 0,72 zur Strecke; Hindernisse, Laufzeit und Kollisionen behalten ihre bisherige Geschwindigkeit. Banner tiefer zwischen zwei kahlen tree_snow_02-Bäumen. Sichtprüfung und vorberechnete Farbstufen bleiben begrenzt; keine Objekte über die gesamte Strecke generieren.
+
+Zauntextur teilt den Endpfosten mit dem nächsten Abschnitt. Vier schmale Projektionsabschnitte statt großer verformter Dreiecke pro Panel; überlappende innere Schnittkanten vermeiden transparente Rasterfugen. Beim letzten Anlaufen schließt sich der Rasen hinter dem Tor. Beim Torschuss endet das Feld bei y=212, die Pfosten und ihre Querlinie stehen auf y=240. Zäune enden ebenfalls an der hinteren Feldkante. Torflug, Zielkoordinaten und bestehende Serien-/Geldlogik unverändert.
+
+Neue Tafel ohne zusätzliche GUI-Fläche: TORE GESAMT aus dem Code, drei Ziffern in den gezeichneten Fenstern, drei kleine eckige Serienlichter unten. Drei Stellen zeigen 000 bis 999; darüber 999+ und der volle Gesamtstand bleibt im Spielstand und für Screenreader erhalten. Keine neue Zeichnung erforderlich.
+
+Validiert: Trainingsdarstellung in Edge bei 844 × 390, 1280 × 720 und 1920 × 1080; sichtbare Tafel, voller Canvas, keine mehrfachen Trainingstipps. Sicherer Parcours ca. 31,3 Sekunden. Automatische Prüfungen für Feldende, Torlinie, neue Bäume, fehlende Flutlichter, Ziffern/Überlauf, begrenzte Zeichenlisten, Kollisionen, Torserien, Speicherung, Belohnungen und gemeinsame Münzrückmeldung.
+
+Container abgeschlossen; Vereins-PC bleibt zurückgestellt. Nächster Schritt: Nutzerabnahme des Trainingsbildes, danach die Trainingsanleitung.
+
+## Vorheriger Stand
+
 ## Test 0.72 – Räumlicheres und kürzeres Training
 
 Parcours von 9000 auf 6750 Streckeneinheiten verkürzt. 20 statt 27 Hindernisgruppen, gleiche Abstände und Geschwindigkeit; sicherer Durchlauf ca. 31,3 statt ca. 40 Sekunden. Rücksetzpunkte, Trefferprüfung, erste Belohnung und wiederholbare Dreierserien bleiben erhalten. Spätes Tor endet weiterhin in der gleichen Torschussposition.

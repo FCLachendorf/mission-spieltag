@@ -1,3 +1,13 @@
+# Texturen – Stand 0.73
+
+Die neue training_scoreboard.png ist eingebaut. Ihre tatsächliche Größe 96 × 73 und die drei vorhandenen Ziffernfelder sind maßgeblich; der frühere Vorschlag 192 × 160 ist überholt. Überschrift, Ziffern und drei farbige Serienfelder ergänzt der Code. Kein Text und keine Zahlen nachzeichnen.
+
+training_backdrop.png mit Landschaft sowie tree_snow_03.png und tree_snow_04.png übernommen. Zusätzliche erzeugte Waldreihe und Trainings-Flutlichter entfernt. Zwei kahle tree_snow_02 tragen die tiefer aufgehängten Banner.
+
+Für diese Runde keine weiteren Pflichtzeichnungen. Erst Trainingsbild abnehmen, dann Anleitung fertigstellen.
+
+## Historische Stände
+
 # Texturen – Anzeigetafel ab 0.72
 
 Für die dichtere Trainingsumgebung sind keine neuen Zeichnungen nötig: vorhandene Bäume, drei Büsche, Schneegrößen, Flutlicht, Zaun und Banner werden wiederverwendet. Neblige Farbstufen, Schatten und Kreidelinien entstehen im Code beziehungsweise in vorberechneten Flächen.

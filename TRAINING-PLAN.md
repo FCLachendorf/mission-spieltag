@@ -1,3 +1,15 @@
+# Trainingsfeld – aktuelle Fassung 0.73
+
+Neue Landschaft direkt aus training_backdrop.png; keine zusätzlich erzeugte Baumreihe. Zwei neue Tannenvarianten, größere verschieden hohe Randbäume, langsamere Seitenbewegung (0,72), keine Flutlichter. Banner tiefer zwischen zwei tree_snow_02. Sichtbare Baumhöhen berücksichtigen die unterschiedlichen transparenten Ränder der PNGs.
+
+Zaunübergänge ohne doppelte Endpfosten und mit überlappenden inneren Projektionskanten. Beim letzten Anlaufen erscheint die endliche hintere Rasenbegrenzung. Torlinie am Fuß der Pfosten, Zäune enden hinter dem Tor. Bestehende Hindernisse, Kollisionen, Schusssteuerung, Länge und Dreierserien bleiben erhalten.
+
+Gelieferte Sportanzeigetafel eingebaut: 96 × 73, nicht auf den alten Zeichnungsvorschlag verzerrt. Drei Ziffern und Überschrift aus dem Code, eckige Serienfelder darunter. Über 999 bleibt der echte Stand gespeichert, die Anzeige zeigt 999+. Konto und erstes Erfolgsfenster unverändert; weitere Serien setzen automatisch fort.
+
+Nächste Abnahme: Nutzer prüft Zaunübergänge in Bewegung, Bannerhöhe, neue Baumgrößen und Panorama. Danach passende Trainingsanleitung und rechte Kartenseite abschließen. Container fertig, PC für später.
+
+## Historische Fassung
+
 # Trainingsfeld – räumliche Gestaltung ab 0.72
 
 Kürzerer Lauf (6750 Einheiten, ca. 31 Sekunden, 20 Hindernisgruppen), dichterer Bewuchs neben der Bahn, kühlere hellere Ferne und gemeinsame Kreidemarkierungen. Vorhandene Environment-Grafiken weiterverwenden. Billboards für Bäume/Schnee mit korrektem Fußpunkt, echte perspektivische Zaunflächen und kleinere Banner zwischen zwei Bäumen. Schatten geben Bodenkontakt. Nur sichtbare Seitenobjekte zeichnen, Ferne vereinfachen, Farbstufen und Horizont vorberechnen.

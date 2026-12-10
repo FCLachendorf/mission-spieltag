@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='72-training';
+const ASSET_VERSION='73-training';
 const KEY='fcl-mission-spieltag-v2',W=960,H=704,T=32;
 const files={grass:'tiles/grass.png',path:'tiles/path.png',snow:'tiles/snow.png',ball:'props/ball.png',box:'props/box.png',red:'props/cone_red.png',yellow:'props/cone_yellow.png',kit:'props/kit.png',deposit_green:'props/deposit_crate_green.png',deposit_yellow:'props/deposit_crate_yellow.png',shelf:'minigames/material-sort/shelf_empty.png',shovel:'props/snow_shovel.png',snow_small:'environment/snow_pile_small.png',snow_mid:'environment/snow_pile_mid.png',snow_big:'environment/snow_pile_big.png',trash:'props/trash_bag.png'};
 for(const name of ['desktop_background','desktop_overlay','icon_folder','icon_pc','icon_recycle_bin','icon_winalachs','icon_text','icon_song','cursor','pointer','loading'])files['pc_'+name]='minigames/computer/'+name+'.png';
@@ -15,7 +15,7 @@ for(const d of ['front','back','left','right'])for(const p of ['s','w'])files[d+
 for(const d of ['front','back','left','right'])for(const p of ['s','w'])files[d+'_shovel_'+p]=`characters/player_${d}_shovel_${p}.png`;
 for(const pose of ['neutral','explain','point','think','happy'])files['uwe_'+pose]='characters/uwe/uwe_'+pose+'.png';
 Object.assign(files,{train_bundle:'props/pole_bundle.png',train_pole:'props/training_pole.png',train_goal:'props/goal_small.png',train_bag:'props/ball_bag_filled.png',train_bag_empty:'props/ball_bag_empty.png',train_dummy:'props/training_dummy.png'});
-Object.assign(files,{training_hurdle:'minigames/training/hurdle_low.png',training_banner:'minigames/training/banner_fcl.png',training_grass:'minigames/training/training_grass.png',training_backdrop:'minigames/training/training_backdrop.png',training_fence:'environment/fence_horizontal.png'});
+Object.assign(files,{training_hurdle:'minigames/training/hurdle_low.png',training_banner:'minigames/training/banner_fcl.png',training_grass:'minigames/training/training_grass.png',training_backdrop:'minigames/training/training_backdrop.png',training_fence:'environment/fence_horizontal.png',training_tree3:'environment/tree_snow_03.png',training_tree4:'environment/tree_snow_04.png'});
 for(let i=1;i<=3;i++)files['decor'+(i-1)]='props/decoration_'+i+'.png';
 Object.assign(files,{kiosk_worn:'buildings/kiosk_worn.png',kiosk_restored:'buildings/kiosk_restored.png',sausage:'props/sausage_plate.png',cup_full:'props/cup_full.png',cup_empty:'props/cup_empty.png',stadium_bench:'props/bench_side.png',goal_large:'props/goal_large_front.png',goal_back:'props/goal_large_back.png',line_marker:'props/line_marker.png',floodlight_on:'environment/floodlight_on.png',floodlight_off:'environment/floodlight_off.png'});
 Object.assign(files,{"kitchen_scene":"minigames/kiosk/kiosk_inside.png","kitchen_scene_trash":"minigames/kiosk/kiosk_inside_trash.png","kitchen_sausage":"minigames/kiosk/kiosk_sausage.png","kitchen_sausage_burnt":"minigames/kiosk/kiosk_sausage_overcooked.png","kitchen_fries":"minigames/kiosk/kiosk_fries.png","kitchen_fries_burnt":"minigames/kiosk/kiosk_fries_overcooked.png","kitchen_bottle":"minigames/kiosk/cup_full.png","kitchen_bottle_cold":"minigames/kiosk/cup_full_cold.png","kitchen_bottle_empty":"minigames/kiosk/cup_empty.png","kitchen_plate_sausage":"minigames/kiosk/sausage_plate.png","kitchen_plate_fries":"minigames/kiosk/fries_plate.png","kitchen_plate_combo":"minigames/kiosk/sausage_fries_plate.png"});
@@ -545,7 +545,7 @@ function finishShot(){
   if(won||!ball.goal)globalThis.FCLFeedback?.outcome(won,{host:$('shoot')});if(firstWin)globalThis.FCLResults?.show($('shoot'),{won:true,title:'TRAINING GESCHAFFT!',text:'Drei Tore in Folge! Die erste Belohnung ist in deiner Vereinskasse. Weitere Dreierserien bringen jeweils 15.',retryLabel:'Weiter Schießen',exitLabel:'Zum Trainingsfeld',onRetry:()=>beginAim(),onExit:()=>closeShot()});
   return true;
 }
-function trainingScoreHUD(){const panel=$('training-score'),visible=shotRun.mode==='training'&&!shotRun.phase.startsWith('runner');panel.hidden=!visible;if(!visible)return;$('training-total').textContent=String(state.trainingTotalGoals);const lost=state.trainingSeries.includes(false),won=state.trainingSeries.length===3&&!lost;panel.dataset.result=lost?'lost':won?'won':'active';for(let i=0;i<3;i++){const dot=$('training-dot-'+i),value=state.trainingSeries[i];dot.className='training-dot'+(value===true?' is-goal':value===false?' is-miss':'');dot.setAttribute('aria-label',value===true?'Treffer':value===false?'Fehlschuss':'Noch offen');}$('training-series-label').textContent=lost?'Serie gerissen':won?'Drei in Folge!':state.trainingSeries.length+' / 3 in Folge';}
+function trainingScoreHUD(){const panel=$('training-score'),visible=shotRun.mode==='training'&&!shotRun.phase.startsWith('runner');panel.hidden=!visible;if(!visible)return;const total=Math.max(0,Math.floor(state.trainingTotalGoals));$('training-total').textContent=String(total);const digits=String(Math.min(999,total)).padStart(3,'0');for(let i=0;i<3;i++)$('training-digit-'+i).textContent=digits[i];$('training-score-overflow').hidden=total<=999;const lost=state.trainingSeries.includes(false),won=state.trainingSeries.length===3&&!lost;panel.dataset.result=lost?'lost':won?'won':'active';for(let i=0;i<3;i++){const dot=$('training-dot-'+i),value=state.trainingSeries[i];dot.className='training-dot'+(value===true?' is-goal':value===false?' is-miss':'');dot.setAttribute('aria-label',value===true?'Treffer':value===false?'Fehlschuss':'Noch offen');}$('training-series-label').textContent=lost?'Serie gerissen':won?'Drei in Folge!':state.trainingSeries.length+' / 3 in Folge';}
 function closeShot(){if(!$('shoot').open)return;finishShot();globalThis.FCLResults?.hide($('shoot'));shotRun.pointer=null;shotRun.trackPoint=null;shotRun.lastTime=null;$('shoot').close();resetGhost();release();save();}
 function shotHUD(){trainingScoreHUD();$('shoot').dataset.mode=shotRun.mode;$('shoot').dataset.phase=shotRun.phase;const stages={x:'1 / 3 \xb7 RICHTUNG',y:'2 / 3 \xb7 H\xd6HE','power-ready':'3 / 3 \xb7 KRAFT',power:'3 / 3 \xb7 KRAFT','keeper-ready':'PIERRE IM TOR','keeper-flight':'PIERRE IM TOR','keeper-result':'PIERRE IM TOR'};$('shot-stage').hidden=!stages[shotRun.phase];$('shot-stage').textContent=stages[shotRun.phase]||'';const final=shotRun.mode==='final',runner=shotRun.phase.startsWith('runner');$('shot-title').textContent=final?'Finale im Lachtestadion':runner?'Dribbelparcours':'Abschluss am Kleintor';$('shot-score').textContent=runner?'3 Spuren \xb7 bis zum Tor':(final?state.finalGoals:state.practiceGoals)+' / 3 '+(final?'Tore':'Treffer');const status=$('shot-status');if(status.textContent!==shotRun.message)status.textContent=shotRun.message;const labels={'runner-ready':'Training starten','runner-retry':'Abschnitt wiederholen',runner:'Dribbeln',x:'1. Richtung stoppen',y:'2. H\xf6he stoppen','power-ready':'3. Kraft starten',power:'Gr\xfcn verfolgen',flight:'Schuss ...',result:final&&state.finalGoals>=3?'Spieltag feiern':'Weiter Schießen'};$('shot-fire').textContent=labels[shotRun.phase]||'Weiter';$('shot-fire').disabled=['runner','power','flight'].includes(shotRun.phase);$('shot-left').hidden=$('shot-right').hidden=!runner;$('shot-replay').hidden=final||!state.dribbleDone||['runner','power','flight'].includes(shotRun.phase);$('cup-setup').hidden=!final||shotRun.phase!=='cup-intro';$('cup-restart').hidden=!final||shotRun.phase!=='cup-ended';if(final){const m=cupRun.match,s=m?.score; $('shot-title').textContent=m&&Math.min(m.home.length,m.away.length)>=5?'Finale - Sudden Death':'Pokalfinale';$('shot-score').textContent=s?'FCL '+s.home+' : '+s.away+' '+state.cupOpponent.slice(0,14):'Nach 90 Minuten: Unentschieden';const labels={'cup-intro':'Finale starten','keeper-ready':'Im Tor bereit','keeper-flight':'Reagiere!','keeper-result':'Weiter',result:'Rollenwechsel','cup-ended':'Zum Vereinsgelände'};if(labels[shotRun.phase])$('shot-fire').textContent=labels[shotRun.phase];$('shot-fire').disabled=['cup-intro','keeper-flight','flight','power'].includes(shotRun.phase);}}
 function powerCursorX(){return shotRun.trackPoint&&Number.isFinite(shotRun.trackPoint.x)?Math.max(140,Math.min(660,shotRun.trackPoint.x)):null;}
@@ -574,12 +574,14 @@ function trainingGroundTexture(){
 function runnerHalf(v,y){return Math.max(0,(y-TRAINING_HORIZON)/(460-TRAINING_HORIZON))*Math.min(1100,v.width*.94)/2;}
 function runnerX(v,x,y){return 400+(x-400)/150*runnerHalf(v,y)*2/3;}
 function runnerDepth(ahead){const progress=Math.max(0,1-ahead/1100),square=progress*progress;return{y:TRAINING_HORIZON+square*TRAINING_DEPTH,scale:square};}
-function trainingBackdrop(c,v){const img=imgs.training_backdrop,iw=img.naturalWidth||1024,ih=img.naturalHeight||128,h=TRAINING_HORIZON-v.top,scale=Math.max(v.width/iw,h/ih),w=iw*scale,dh=ih*scale;c.drawImage(img,400-w/2,TRAINING_HORIZON-dh,w,dh);drawTrainingForest(c,v);}
+function trainingBackdrop(c,v){const img=imgs.training_backdrop,iw=img.naturalWidth||1024,ih=img.naturalHeight||128,h=TRAINING_HORIZON-v.top,scale=Math.max(v.width/iw,h/ih),w=iw*scale,dh=ih*scale;c.drawImage(img,400-w/2,TRAINING_HORIZON-dh,w,dh);}
+// The last approach reveals the finite back edge of the training pitch.
+function trainingFieldEnd(distance){const approach=Math.max(0,Math.min(1,1-(RUN_LENGTH-distance)/650));return TRAINING_HORIZON+100*approach;}
 function drawTrainingGround(c,v,distance){
   trainingBackdrop(c,v);const atlas=trainingGroundTexture(),bottom=Math.max(460,v.top+v.height);
   c.fillStyle='#eaf1f7';c.fillRect(v.left,TRAINING_HORIZON,v.width,bottom-TRAINING_HORIZON);c.save();c.globalAlpha=.06;c.fillStyle=footballPattern(c,'snow');c.fillRect(v.left,TRAINING_HORIZON,v.width,bottom-TRAINING_HORIZON);c.restore();
   c.save();c.imageSmoothingEnabled=true;
-  for(let y=TRAINING_HORIZON;y<bottom;y+=2){
+  for(let y=trainingFieldEnd(distance);y<bottom;y+=2){
     const next=Math.min(bottom,y+2),aheadTop=1100*(1-Math.sqrt(Math.max(0,(y-TRAINING_HORIZON)/TRAINING_DEPTH))),aheadBottom=1100*(1-Math.sqrt((next-TRAINING_HORIZON)/TRAINING_DEPTH)),half=runnerHalf(v,(y+next)/2);
     let remaining=Math.max(.15,(aheadTop-aheadBottom)*.18),sourceY=((distance+aheadBottom)*.18%512+512)%512,screenY=y;const sourceHeight=remaining;
     while(remaining>0){const part=Math.min(remaining,512-sourceY),screenHeight=(next-y)*part/sourceHeight;c.drawImage(atlas,16,sourceY,224,part,400-half,screenY,half*2,screenHeight+.02);screenY+=screenHeight;remaining-=part;sourceY=0;}
@@ -587,21 +589,24 @@ function drawTrainingGround(c,v,distance){
   c.restore();const haze=c.createLinearGradient(0,TRAINING_HORIZON,0,320);haze.addColorStop(0,'rgba(169,195,225,.7)');haze.addColorStop(.5,'rgba(169,195,225,.15)');haze.addColorStop(1,'rgba(169,195,225,0)');c.fillStyle=haze;c.fillRect(v.left,TRAINING_HORIZON,v.width,208);
 }
 
+// Small strips avoid a visible affine kink through the middle of every panel.
+// Expand only internal triangle clips by a fraction of a screen pixel to close AA cracks.
 function trainingQuad(c,image,points){
-  const w=image.naturalWidth||image.width||1,h=image.naturalHeight||image.height||1;
-  for(const [a,b,d,origin] of [[points[0],points[1],points[3],points[0]],[points[2],points[3],points[1],{x:points[1].x+points[3].x-points[2].x,y:points[1].y+points[3].y-points[2].y}]]){
-    c.save();c.beginPath();c.moveTo(a.x,a.y);c.lineTo(b.x,b.y);c.lineTo(d.x,d.y);c.closePath();c.clip();
-    const right=points[1],down=points[3];
-    c.transform((right.x-origin.x)/w,(right.y-origin.y)/w,(down.x-origin.x)/h,(down.y-origin.y)/h,origin.x,origin.y);c.drawImage(image,0,0,w,h);c.restore();
+  // Native panels include a post at both ends. Share one post with the next panel.
+  const nativeW=image.naturalWidth||image.width||40,w=nativeW-8,h=image.naturalHeight||image.height||21,parts=4;
+  const lerp=(a,b,t)=>({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t});
+  for(let n=0;n<parts;n++){
+    const q=[lerp(points[0],points[1],n/parts),lerp(points[0],points[1],(n+1)/parts),lerp(points[3],points[2],(n+1)/parts),lerp(points[3],points[2],n/parts)],sw=w/parts;
+    for(const [a,b,d,origin] of [[q[0],q[1],q[3],q[0]],[q[2],q[3],q[1],{x:q[1].x+q[3].x-q[2].x,y:q[1].y+q[3].y-q[2].y}]]){
+      const centre={x:(a.x+b.x+d.x)/3,y:(a.y+b.y+d.y)/3},pad=.55;
+      const expand=p=>{const dx=p.x-centre.x,dy=p.y-centre.y,len=Math.hypot(dx,dy)||1;return{x:p.x+dx/len*pad,y:p.y+dy/len*pad};},tri=[a,b,d].map(expand);
+      c.save();c.beginPath();c.moveTo(tri[0].x,tri[0].y);c.lineTo(tri[1].x,tri[1].y);c.lineTo(tri[2].x,tri[2].y);c.closePath();c.clip();
+      c.transform((q[1].x-origin.x)/sw,(q[1].y-origin.y)/sw,(q[3].x-origin.x)/h,(q[3].y-origin.y)/h,origin.x,origin.y);c.drawImage(image,0,0,w,h,-n*sw,0,w,h);c.restore();
+    }
   }
 }
 // Reuse a few pre-tinted sprites instead of filtering or allocating canvases each frame.
 const trainingTintCache=new Map();
-let trainingForestCache=null;
-function drawTrainingForest(c,v){
-  if(!trainingForestCache){const tile=document.createElement('canvas');tile.width=1024;tile.height=72;const paint=tile.getContext('2d');paint.imageSmoothingEnabled=false;for(let n=-2;n<88;n++){const h=40+((n*31)%27+27)%27,w=h*.75,x=n*12+((n*7)%9+9)%9-4;paint.drawImage(trainingImage(n%4?'tree1':'tree2',0),x-w/2,72-h,w,h);}trainingForestCache=tile;}
-  const h=v.width*58/1024;c.drawImage(trainingForestCache,0,0,1024,58,v.left,TRAINING_HORIZON-h,v.width,h);
-}
 function trainingFogBucket(scale){return Math.max(0,Math.min(4,Math.round((1-Math.min(1,scale))*4)));}
 function trainingImage(key,scale=1){
   const bucket=trainingFogBucket(scale);if(!bucket)return imgs[key];const id=key+':'+bucket;if(trainingTintCache.has(id))return trainingTintCache.get(id);
@@ -609,17 +614,20 @@ function trainingImage(key,scale=1){
 }
 function trainingBoundsVisible(v,b){return b.x+b.w>=v.left-6&&b.x<=v.left+v.width+6&&b.y+b.h>=v.top-6&&b.y<=v.top+v.height+6;}
 function trainingShadow(c,x,y,w,h,opacity=.16){c.save();c.globalAlpha=opacity;c.fillStyle='#263a49';c.beginPath();c.moveTo(x-w*.42,y);c.lineTo(x+w*.42,y);c.lineTo(x+w*.42+h*.3,y+h*.12);c.lineTo(x-w*.42+h*.3,y+h*.12);c.closePath();c.fill();c.restore();}
+const TRAINING_TREE_ART={tree1:{top:34,foot:125},tree2:{top:28,foot:124},training_tree3:{top:30,foot:125},training_tree4:{top:9,foot:126}};
 function trainingBillboard(v,distance,worldX,z,key,w,h){
-  const ahead=z-distance;if(ahead< -160||ahead>1100)return null;const p=runnerDepth(ahead);if(p.scale<.018)return null;const img=imgs[key],iw=img.naturalWidth||w,ih=img.naturalHeight||h,meta=VEGETATION_ART[key],foot=meta?meta.foot/meta.sh:SNOW_BOUNDS[key]?(SNOW_BOUNDS[key].bottom+1)/64:1;w=h*iw/ih;const x=runnerX(v,400+worldX,p.y),b={x:x-w*p.scale/2,y:p.y-h*p.scale*foot,w:w*p.scale,h:h*p.scale};if(!trainingBoundsVisible(v,b))return null;
+  const ahead=z-distance;if(ahead< -160||ahead>1100)return null;const p=runnerDepth(ahead);if(p.scale<.018)return null;const img=imgs[key],iw=img.naturalWidth||w,ih=img.naturalHeight||h,tree=TRAINING_TREE_ART[key],meta=VEGETATION_ART[key],foot=tree?tree.foot/128:meta?meta.foot/meta.sh:SNOW_BOUNDS[key]?(SNOW_BOUNDS[key].bottom+1)/64:1;if(tree)h*=128/(tree.foot-tree.top);w=h*iw/ih;const x=runnerX(v,400+worldX,p.y),b={x:x-w*p.scale/2,y:p.y-h*p.scale*foot,w:w*p.scale,h:h*p.scale};if(!trainingBoundsVisible(v,b))return null;
   return{kind:key,depth:p.y,bounds:b,draw:c=>{trainingShadow(c,x,p.y,b.w,b.h,.16*Math.min(1,p.scale));c.drawImage(trainingImage(key,p.scale),b.x,b.y,b.w,b.h);}};
 }
-function trainingScenery(v,distance){
+function trainingScenery(v,courseDistance){
+  // Side scenery has a slower parallax speed; obstacle positions and collisions stay in course space.
+  const distance=courseDistance*.72,endY=trainingFieldEnd(courseDistance),fenceFar=1100*(1-Math.sqrt(Math.max(0,(endY-TRAINING_HORIZON)/TRAINING_DEPTH)));
   const actors=[],add=(...args)=>{const a=trainingBillboard(v,distance,...args);if(a)actors.push(a);};
   for(const side of [-1,1]){
     // Short physical fence sections preserve the native panel proportions. Distant ones use rails only.
     const pitch=90;
     for(let n=Math.floor((distance-160)/pitch);n*pitch<distance+1100;n++){
-      const near=Math.max(-140,n*pitch-distance),far=Math.min(1100,(n+1)*pitch-distance);if(far<=near)continue;
+      const near=Math.max(-140,n*pitch-distance),far=Math.min(fenceFar,(n+1)*pitch-distance);if(far<=near)continue;
       const a=runnerDepth(near),b=runnerDepth(far),ax=runnerX(v,400+side*270,a.y),bx=runnerX(v,400+side*270,b.y),bnd={x:Math.min(ax,bx)-2,y:Math.min(a.y-40*a.scale,b.y-40*b.scale),w:Math.abs(ax-bx)+4,h:Math.max(a.y,b.y)-Math.min(a.y-40*a.scale,b.y-40*b.scale)+2};
       if(!trainingBoundsVisible(v,bnd))continue;
       actors.push({kind:'fence',depth:a.y,bounds:bnd,draw:c=>{
@@ -630,23 +638,23 @@ function trainingScenery(v,distance){
     }
     // Staggered rows close the empty sides without adding obstacles to the playable lanes.
     for(let n=Math.floor((distance-160)/240);n*240<distance+1100;n++){
-      const z=n*240+(side>0?105:0),x=side*(340+(n%3)*16);if([1000,2850,4700,6400].some(at=>Math.abs(z-at-(side>0?520:0))<150))continue;add(x,z,n%2?'tree1':'tree2',104,144);
+      const z=n*240+(side>0?105:0),x=side*(340+(n%3)*16);if([1000,2850,4700,6400].some(at=>Math.abs(z-at-(side>0?520:0))<150))continue;add(x,z,['tree1','tree2','training_tree3','training_tree4'][((n%4)+4)%4],168,224+((n%3)+3)%3*20);
     }
     for(let n=Math.floor((distance-160)/320);n*320<distance+1100;n++){
-      const z=n*320+(side>0?190:65);add(side*(510+(n%3)*28),z,n%2?'tree2':'tree1',126,164);
+      const z=n*320+(side>0?190:65);add(side*(550+(n%3)*28),z,['training_tree4','tree2','training_tree3','tree1'][((n%4)+4)%4],186,248+((n%3)+3)%3*18);
     }
     for(let n=Math.floor((distance-160)/150);n*150<distance+1100;n++){
       const z=n*150+(side>0?60:0),key=['bush1','bush2','bush3'][((n%3)+3)%3],h=key==='bush2'?64:44;add(side*(306+(n%3)*15),z,key,key==='bush2'?78:70,h);
     }
     for(let n=Math.floor((distance-160)/280);n*280<distance+1100;n++)add(side*249,n*280+(side>0?100:25),n%3?'snow_mid':'snow_big',n%3?50:64,n%3?30:42);
-    for(const z of [1750,4100,6400])add(side*430,z+(side>0?420:0),'floodlight_off',32,130);
+    
     // Banners hang between two fixed trunks: never a camera-facing sign on oversized posts.
     for(const z of [1000,2850,4700,6400]){
       const pos=z+(side>0?520:0),ahead=pos-distance;if(ahead< -160||ahead>1100)continue;const p=runnerDepth(ahead);if(p.scale<.035)continue;
-      const x1=runnerX(v,400+side*360-40,p.y),x2=runnerX(v,400+side*360+40,p.y),left=Math.min(x1,x2),right=Math.max(x1,x2),w=Math.min(104*p.scale,right-left-8*p.scale),h=w*85/256,bnd={x:(left+right-w)/2,y:p.y-55*p.scale-h,w,h};
-      add(side*360-40,pos,'tree2',104,144);add(side*360+40,pos,'tree1',104,144);
+      const x1=runnerX(v,400+side*360-40,p.y),x2=runnerX(v,400+side*360+40,p.y),left=Math.min(x1,x2),right=Math.max(x1,x2),w=Math.min(104*p.scale,right-left-8*p.scale),h=w*85/256,bnd={x:(left+right-w)/2,y:p.y-37*p.scale-h,w,h};
+      add(side*360-40,pos,'tree2',174,232);add(side*360+40,pos,'tree2',174,232);
       if(w<=0||!trainingBoundsVisible(v,bnd))continue;
-      actors.push({kind:'banner',depth:p.y+.5,bounds:bnd,draw:c=>{c.strokeStyle='#6b6d6c';c.lineWidth=Math.max(.6,p.scale);c.beginPath();c.moveTo(left,p.y-55*p.scale-h*.8);c.lineTo(bnd.x,bnd.y+2*p.scale);c.moveTo(right,p.y-55*p.scale-h*.8);c.lineTo(bnd.x+w,bnd.y+2*p.scale);c.stroke();c.drawImage(trainingImage('training_banner',p.scale),bnd.x,bnd.y,w,h);}});
+      actors.push({kind:'banner',depth:p.y+.5,bounds:bnd,draw:c=>{c.strokeStyle='#6b6d6c';c.lineWidth=Math.max(.6,p.scale);c.beginPath();c.moveTo(left,p.y-37*p.scale-h*.8);c.lineTo(bnd.x,bnd.y+2*p.scale);c.moveTo(right,p.y-37*p.scale-h*.8);c.lineTo(bnd.x+w,bnd.y+2*p.scale);c.stroke();c.drawImage(trainingImage('training_banner',p.scale),bnd.x,bnd.y,w,h);}});
     }
   }
   return actors;
@@ -668,7 +676,7 @@ function drawRunner(c,v){
 
 function drawAimGuide(c){const g=shotRun.mode==='final'?FINAL_GOAL:SHOT_GEOMETRY.goal,marks=aimMarkers(),x=shotRun.phase==='x'?marks.x:shotRun.lockedX,y=shotRun.phase==='y'?marks.y:shotRun.phase==='x'?(g.top+g.bottom)/2:shotRun.lockedY;c.save();if(shotRun.mode==='training'){const scale=TRAINING_GOAL.w/240;c.translate(TRAINING_GOAL.x-280*scale,TRAINING_GOAL.y-40*scale);c.scale(scale,scale);}c.strokeStyle='#ecce82';c.lineWidth=3;if(shotRun.phase==='x'){c.fillStyle='#1b3028';c.fillRect(g.left-65,g.top+20,g.right-g.left+130,8);c.fillStyle='#6ebd82';c.fillRect(g.left,g.top+20,g.right-g.left,8);c.fillStyle='#ffdc78';c.fillRect(x-3,g.top+13,6,22);c.beginPath();c.moveTo(x,g.top+35);c.lineTo(x-7,g.top+27);c.lineTo(x+7,g.top+27);c.closePath();c.fill();}if(shotRun.phase==='y'){c.fillStyle='#1b3028';c.fillRect(g.right+28,g.top-28,8,g.bottom-g.top+56);c.fillStyle='#6ebd82';c.fillRect(g.right+28,g.top,8,g.bottom-g.top);c.fillStyle='#ffdc78';c.fillRect(g.right+21,y-3,22,6);}c.strokeStyle=x>=g.left&&x<=g.right&&y>=g.top&&y<=g.bottom?'#f8dc89':'#f18b74';c.strokeRect(x-7,y-7,14,14);c.beginPath();c.moveTo(x-13,y);c.lineTo(x+13,y);c.moveTo(x,y-13);c.lineTo(x,y+13);c.stroke();c.restore();}
 function drawShot(time){const node=$('shot-canvas'),c=node.getContext('2d'),v=shotLayout(),dpr=Math.min(2,devicePixelRatio||1),width=Math.max(1,Math.round(v.r.width*dpr)),height=Math.max(1,Math.round(v.r.height*dpr));if(node.width!==width||node.height!==height){node.width=width;node.height=height;}c.save();c.setTransform(v.scale*dpr,0,0,v.scale*dpr,-v.left*v.scale*dpr,-v.top*v.scale*dpr);c.imageSmoothingEnabled=false;cupTick(time);const dt=shotRun.lastTime===null||document.hidden?0:Math.max(0,Math.min(.05,(time-shotRun.lastTime)/1000));shotRun.lastTime=time;if(!document.hidden){if(shotRun.mode==='training'&&shotRun.phase==='result'&&shotRun.nextAimAt&&time>=shotRun.nextAimAt&&!$('shoot').classList.contains('has-game-result'))beginAim();if(shotRun.phase==='runner')stepRunner(dt);else if(shotRun.phase==='power')stepPower(dt);else if(shotRun.phase==='x'||shotRun.phase==='y')shotRun.aimTime+=dt*1000;}
- if(shotRun.phase.startsWith('runner')){drawRunner(c,v);c.restore();return;}if(shotRun.mode==='training'){drawTrainingGround(c,v,RUN_LENGTH);const scenery=trainingScenery(v,RUN_LENGTH);scenery.sort((a,b)=>a.depth-b.depth);for(const a of scenery)a.draw(c);}else{c.fillStyle=footballPattern(c,'grass');c.fillRect(v.left,v.top,v.width,v.height);}c.strokeStyle='#d8dfbf';c.lineWidth=3;c.beginPath();const groundY=shotRun.mode==='final'?278:200;c.moveTo(shotRun.mode==='training'?400-runnerHalf(v,groundY):v.left,groundY);c.lineTo(shotRun.mode==='training'?400+runnerHalf(v,groundY):v.left+v.width,groundY);c.stroke();if(shotRun.mode==='final'){drawCupCrowd(c);c.drawImage(imgs.goal_large,200,60,400,400*128/224);drawCupKeeper(c,time);}else{trainingShadow(c,TRAINING_GOAL.x+TRAINING_GOAL.w/2,TRAINING_GOAL.y+TRAINING_GOAL.h,TRAINING_GOAL.w,TRAINING_GOAL.h,.18);c.drawImage(imgs.train_goal,TRAINING_GOAL.x,TRAINING_GOAL.y,TRAINING_GOAL.w,TRAINING_GOAL.h);}const marks=aimMarkers(),aimX=shotRun.phase==='x'?marks.x:shotRun.lockedX,aimY=shotRun.phase==='y'?marks.y:shotRun.lockedY;
+ if(shotRun.phase.startsWith('runner')){drawRunner(c,v);c.restore();return;}if(shotRun.mode==='training'){drawTrainingGround(c,v,RUN_LENGTH);const scenery=trainingScenery(v,RUN_LENGTH);scenery.sort((a,b)=>a.depth-b.depth);for(const a of scenery)a.draw(c);}else{c.fillStyle=footballPattern(c,'grass');c.fillRect(v.left,v.top,v.width,v.height);}c.strokeStyle='#d8dfbf';c.lineWidth=3;c.beginPath();const groundY=shotRun.mode==='final'?278:TRAINING_GOAL.y+TRAINING_GOAL.h;c.moveTo(shotRun.mode==='training'?400-runnerHalf(v,groundY):v.left,groundY);c.lineTo(shotRun.mode==='training'?400+runnerHalf(v,groundY):v.left+v.width,groundY);c.stroke();if(shotRun.mode==='final'){drawCupCrowd(c);c.drawImage(imgs.goal_large,200,60,400,400*128/224);drawCupKeeper(c,time);}else{trainingShadow(c,TRAINING_GOAL.x+TRAINING_GOAL.w/2,TRAINING_GOAL.y+TRAINING_GOAL.h,TRAINING_GOAL.w,TRAINING_GOAL.h,.18);c.drawImage(imgs.train_goal,TRAINING_GOAL.x,TRAINING_GOAL.y,TRAINING_GOAL.w,TRAINING_GOAL.h);}const marks=aimMarkers(),aimX=shotRun.phase==='x'?marks.x:shotRun.lockedX,aimY=shotRun.phase==='y'?marks.y:shotRun.lockedY;
  if(['x','y','power-ready','power'].includes(shotRun.phase))drawAimGuide(c);
  if(['power-ready','power'].includes(shotRun.phase)){const target=powerTarget(shotRun.phase==='power'?shotRun.powerElapsed:0);c.fillStyle='#172c23';c.fillRect(140,278,520,44);c.fillStyle='#72bf71';c.fillRect(target-55,280,110,40);c.fillStyle='#edd27a';const cursor=powerCursorX();if(cursor!==null)c.fillRect(cursor-3,272,6,56);c.fillStyle='#e5d6a3';c.fillRect(140,340,520*shotRun.powerElapsed/1500,6);c.font='12px Minecraftia';c.fillText((Math.max(0,1500-shotRun.powerElapsed)/1000).toFixed(1)+' s',365,370);}
  let x=400,y=395,size=24;if(shotRun.ball){const b=shotRun.ball,t=Math.max(0,Math.min(1,(time-b.start)/650)),target=shotRun.mode==='training'?trainingTarget(b):b;x=400+(target.x-400)*t;y=395+(target.y-395)*t-Math.sin(t*Math.PI)*35;size=24-10*t;if(t>=1)finishShot();}if(shotRun.phase!=='keeper-flight')c.drawImage(imgs.ball,x-size/2,y-size/2,size,size);c.restore();}

@@ -26,24 +26,21 @@ html body #shoot[data-mode="training"][data-phase="runner"] #shot-fire{display:n
 html body #shoot[data-mode="training"] .shot-top{background:transparent;border-bottom:0}
 
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-score{display:none}
-html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);padding:12px;background:#201b16ed;border:2px solid #ad9361;box-shadow:4px 4px 0 #0005;text-align:center;z-index:4;pointer-events:none;color:#fff0c9}
+html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);aspect-ratio:96 / 73;padding:0;background:url('assets/minigames/training/training_scoreboard.png?v=73') center / 100% 100% no-repeat;border:0;box-shadow:none;text-align:center;z-index:4;pointer-events:none;color:#fff0c9;image-rendering:pixelated;container-type:inline-size}
 html body #shoot #training-score[hidden]{display:none}
-#training-score .training-total-label{display:block;font:clamp(10px,1.3vw,16px) RasterForge,sans-serif}
-#training-score #training-total{display:block;font:clamp(26px,4vw,48px) RasterForge,sans-serif;margin:8px 0}
-#training-score .training-series-track{position:relative;display:flex;justify-content:center;gap:12px;padding:10px 6px;margin-bottom:8px;border:2px solid #8e815c;background:#131a17}
-#training-score .training-dot{position:relative;width:20px;height:20px;border:2px solid #a69b7a;background:#3c4038;clip-path:none;border-radius:0}
+#training-score .training-total-label{position:absolute;top:10%;left:5%;width:90%;font:6cqw RasterForge,sans-serif;line-height:1}
+#training-score #training-total{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+#training-score .training-digits{position:absolute;left:20.8%;top:28.8%;width:56.2%;height:38.4%;display:grid;grid-template-columns:repeat(3,1fr);gap:5.5%;align-items:center;font:20cqw RasterForge,sans-serif;line-height:1;color:#ffefb0}
+#training-score #training-score-overflow{position:absolute;left:80%;top:36%;font:12cqw RasterForge,sans-serif}
+#training-score .training-series-track{position:absolute;left:20.8%;top:76.7%;width:56.2%;height:11%;display:flex;justify-content:space-between;padding:0;margin:0;border:0;background:none}
+#training-score .training-dot{position:relative;box-sizing:border-box;width:20%;height:100%;border:1px solid #827a68;background:#30322e;clip-path:none;border-radius:0}
 #training-score .training-dot.is-goal{background:#5dbd68;border-color:#bcf3a5}
 #training-score .training-dot.is-miss{background:#cc423b;border-color:#ffc1a8}
-#training-score[data-result="lost"] .training-series-track{background:#551f1e;border-color:#d94b43}
-#training-score[data-result="lost"] .training-series-track:after{content:'×';position:absolute;right:9px;color:#ff6659;font:bold 34px sans-serif;transform:translateY(-9px)}
-#training-score[data-result="won"] .training-series-track{background:#173d25;border-color:#75ca71}
-#training-score #training-series-label{font-size:clamp(9px,1.1vw,12px);line-height:1.6}
-
-/* Clear the inherited two-row grid: it confined the absolute canvas below a 42px row. */
+#training-score[data-result="lost"] .training-series-track:after{content:'×';position:absolute;right:-25%;top:-55%;color:#ff6659;font:bold 10cqw sans-serif}
+#training-score[data-result="won"] .training-dot{box-shadow:0 0 0 1px #75ca71}
+/* Training fills the viewport; the final penalty stage keeps its own layout. */
 html body #shoot[data-mode="training"][open]{display:block}
 html body #shoot[data-mode="training"] #shot-canvas{grid-area:auto;inset:0;width:100%;height:100%}
-
-/* The active action button already explains shooting; do not stack idle tips over it. */
 html body #shoot[data-mode="training"] #shot-ghost,
 html body #shoot[data-mode="training"] #shot-stage,
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-status{display:none!important}
