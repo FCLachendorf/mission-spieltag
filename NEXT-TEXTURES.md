@@ -1,3 +1,11 @@
+# Texturen – Stand 0.75
+
+Keine neuen Zeichnungen nötig. Die vorhandene props/bench_front.png wird als Spielerbank im Trainingsareal genutzt, dazu box.png, gefüllter/leerer Ballsack, Stangenbündel, Bälle und vorhandene Winterpflanzen. Album-Pfeile weiterverwendet, sichtbare Grafik trotz asymmetrischer PNG-Ränder zentriert.
+
+Training: Materialplatz, Spielerbank und zusätzliche Randgruppen stehen als erste vollständige Arealfassung. Nach Abnahme noch Trainingsanleitung ergänzen. PC bleibt zurückgestellt.
+
+## Historische Stände
+
 # Texturen – Stand 0.74
 
 Übernommen: neuer Himmel mit dezenter Baumreihe (training_backdrop.png), stehende Tafel (training_scoreboard.png, 112 × 138), zugeschnittene vignette.png (1920 × 1080, Spielmitte transparent). Album-Pfeile wiederverwendet. Überschrift, zentrierte dreistellige Zahl und Serienfelder der Tafel kommen aus dem Code.

@@ -1,3 +1,15 @@
+# Trainingsfeld – aktuelle Fassung 0.75
+
+Minispiel inhaltlich fertig. Letzte Bedienkorrektur: deutlich größere Pfeile auf Bildschirmmitte, etwa 15 % / 85 % der Breite, sichtbare PNG-Grafik korrekt zentriert. Trainingszäune bleiben entfernt.
+
+Großer Renderingkostenpunkt behoben: ruhige Rasenprojektion und Panorama je Ansichtsgröße zwischenspeichern, statt etwa 175 Streifen pro Bild neu zu zeichnen. Feine Rasentextur stationär; Umgebung und Hindernisse bewegen sich unverändert. Endliche Rasenbegrenzung bei der Torannäherung bleibt dynamisch. Isolierter Vergleich ohne GPU: Full HD etwa 39 auf 12,5 ms; PC-Abnahme der tatsächlichen Flüssigkeit offen.
+
+Begehbares Areal mit Materialplatz und zwei festen, dezent vorgezeichneten Ablagen am Eingang, Spielerbank an der rechten Seitenlinie und zwei zusätzlichen Pflanzengruppen. Beide Lieferungen leeren den Ballsack in drei dekorative Bälle auf dem Feld; Wagen neben der Bank. Drei bestehende Aufbauaktionen und Belohnungssystem unverändert. Bälle sind keine Hindernisse, Bank hat nur eine kleine Bodenkollision. Fundorte bleiben auffindbar.
+
+Nächster Schritt: Nutzerabnahme des Areals und der Flüssigkeit, danach kurze passende Trainingsanleitung. Container abgeschlossen; Vereins-PC bleibt für später.
+
+## Historische Fassung
+
 # Trainingsfeld – aktuelle Fassung 0.74
 
 Testversion vollständig ohne Trainingszäune. Vergleich der wahrgenommenen Flüssigkeit durch den Nutzer ist ausdrücklich offen. Größere Bäume und Schneehaufen in zusätzlichen Außenreihen füllen die oberen Ecken; kontinuierlicher bläulicher Ferneffekt mit Auslaufkurve, keine diskreten Farbsprünge. Neues Himmelpanorama und eigene Training-Vignette eingebaut.

@@ -1,3 +1,21 @@
+## Test 0.75 – Große zentrierte Pfeile, günstigere Rasenzeichnung und Trainingsareal
+
+Pfeile auf Höhe der Bildschirmmitte und bei etwa 15 % / 85 % der Breite. Touchflächen 76–104 px, Pfeilbilder 48–64 px. Die 16-×-16-PNGs haben asymmetrische transparente Ränder: links x3–10, rechts x5–12, jeweils y2–14. Deshalb die sichtbare Grafik um +1 / −1 und −0,5 Quellpixel ausgleichen. Inaktive Pfeile bleiben beim Wiederholen ausgeblendet.
+
+Renderingvergleich in Chrome ohne GPU-Beschleunigung, DPR 1, feste Laufposition 2600, je zwölf Messbilder nach Aufwärmen: 0.74 zeichnet 312 Bilder pro Frame; neue Fassung 137. Full HD etwa 39 auf 12,5 ms; 1280 × 720 etwa 19,6 auf 6,9 ms. Ohne Rasenzeichnung lag die alte Full-HD-Fassung bei etwa 10,7 ms, ohne Seitenkulisse noch bei 29 ms. Damit ist die perspektivische Rasenprojektion ein nachgewiesener großer Kostenpunkt im isolierten Test. Keine Zusage einer bestimmten Bildrate auf dem PC des Nutzers.
+
+Ruhige Rasenfläche und Panorama werden jetzt einmal je Ansichtsgröße/Auflösung projiziert und wiederverwendet, statt pro bewegtem Bild etwa 175 schmale Streifen neu zu zeichnen. Die feine Rasentextur scrollt dadurch nicht mehr; Vorwärtsbewegung weiterhin durch Hindernisse, Umgebung, Ball und Laufanimation. Hintere Feldkante erscheint bei der Torannäherung weiter korrekt durch Beschnitt zwischen gespeicherter Rasen- und Schneefläche. Größe-/Auflösungswechsel bauen die Flächen neu auf. Keine Trainingszäune.
+
+Außenareal: gepflasterter Materialplatz links am Eingang, zwei feste Ablagepositionen mit dezenten transparenten Ausrüstungsvorschauen. Lieferlogik und drei Aufbauaktionen beibehalten. Nach beiden Lieferungen leerer Ballsack, vorhandener Materialwagen und drei dekorative Bälle auf dem Feld. Bälle blockieren nicht. Überdachte Spielerbank rechts neben dem Platz mit kleiner Bodenkollision und korrekter Tiefenreihenfolge. Zwei weitere Baum-/Busch-/Schneegruppen an den bislang freien Ecken. Neue Kulisse nutzt ausschließlich vorhandene Texturen; bench_front.png als training_bench eingebunden.
+
+Sichere Fundorte berücksichtigen Bank, Materialplatz und Wagen. Noch nicht eingesammelte gespeicherte Gegenstände werden wie bisher bei Bedarf auf auffindbare, erreichbare Stellen umgesetzt. Eingang, Materialabgabe und alle Trainingsstationen bleiben frei. Lieferungen, Stationen und Belohnungen bleiben gespeichert.
+
+Validiert: Chrome auf 844 × 390 mit Touch-Regeln und 1920 × 1080; vergrößerte Pfeile, vollständige Trainingskarte und normale Spielkamera. Automatische Prüfungen für Lieferzustände, Bankkollision, freie Wege/Stationen, nicht blockierende Bälle, Speichern/Laden, wiederverwendete Rasenflächen, endliches Feld, variable Kraftkontrolle, Torserien und Weltfortschritt.
+
+Nächste Abnahme: Nutzer prüft Flüssigkeit auf seinem PC sowie die neue Gestaltung des begehbaren Trainingsareals. Minispiel inhaltlich abgeschlossen; danach noch die Trainingsanleitung. Container abgeschlossen, PC zurückgestellt.
+
+## Vorheriger Stand
+
 ## Test 0.74 – Trainingsvergleich ohne Zäune, weichere Tiefe und neue Tafel
 
 Gezielt drei Grafikdateien übernommen: training_backdrop.png (1024 × 128, Himmel mit dezenter Baumreihe), training_scoreboard.png (112 × 138, schwarze Front und Standfüße), neue vignette.png (1920 × 1080 mit transparentem Spielfeld). Keine Vollprüfung anderer Texturen.

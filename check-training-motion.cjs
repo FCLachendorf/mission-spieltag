@@ -1,7 +1,7 @@
 const assert=require('assert'),setup=require('./check-world-update.cjs');
 (async()=>{
  const b=setup({container:true,dribbleDone:true,trainingStations:[0,1,2]});await new Promise(r=>setImmediate(r));const t=b.sandbox.test;
- t.state.zone='training';t.state.room=false;t.state.items=t.objects.map(o=>o.id);t.state.trainingStations=[0,1,2];t.state.dribbleDone=true;assert(t.openShot());
+ t.state.zone='training';t.state.room=false;t.state.items=t.objects.map((_,i)=>i);t.state.trainingStations=[0,1,2];t.state.dribbleDone=true;assert(t.openShot());
  let seed=127;const math=Object.create(Math);math.random=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);b.sandbox.Math=math;
  const paths=[];
  for(let n=0;n<24;n++){
