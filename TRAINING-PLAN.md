@@ -1,3 +1,15 @@
+# Trainingsfeld – räumliche Gestaltung ab 0.72
+
+Kürzerer Lauf (6750 Einheiten, ca. 31 Sekunden, 20 Hindernisgruppen), dichterer Bewuchs neben der Bahn, kühlere hellere Ferne und gemeinsame Kreidemarkierungen. Vorhandene Environment-Grafiken weiterverwenden. Billboards für Bäume/Schnee mit korrektem Fußpunkt, echte perspektivische Zaunflächen und kleinere Banner zwischen zwei Bäumen. Schatten geben Bodenkontakt. Nur sichtbare Seitenobjekte zeichnen, Ferne vereinfachen, Farbstufen und Horizont vorberechnen.
+
+Beim Schießen nur aktiver Knopf, Gesamtzähler, drei Kästchen und Konto. Keine wiederholten automatischen Tipps nach Wartezeit. Serien-/Auszahlungslogik wie 0.71.
+
+Einziger neuer Grafikbedarf: training_scoreboard.png, 192 × 160 mit dunkler Front und zwei Pfosten. Zahlen, Überschrift und Felder frei lassen. Exakte freien Bereiche in SCOREBOARD-TEXTURE.md. Noch keine neue Datei im Ladeplan; bisherige Anzeige bleibt, bis der Nutzer die Grafik liefert.
+
+Nächste Abnahme: Nutzer prüft Tiefenwirkung, Blickführung, Zaunproportionen, Bannerkombinationen und Leistung auf Desktop/iPhone. Danach Anzeigetafel einbauen und Training mit Anleitung abschließen. Container abgeschlossen, PC zurückgestellt.
+
+## Vorherige Fassung
+
 # Trainingsfeld – aktuelle Fassung 0.71
 
 Neue ruhige Rasenkachel und breites Panorama eingebaut. Tor kleiner mit seitlichem Platz; Anflug, Zielanzeige und Ballziel stimmen mit der neuen Darstellung überein. Alte Rasterzeile oben entfernt, Zeichenfläche füllt den Screen. Quadratische Serienfelder und Konto mittig oben.

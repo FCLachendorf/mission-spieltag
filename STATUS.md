@@ -1,3 +1,15 @@
+## Test 0.72 – Räumlicheres und kürzeres Training
+
+Parcours von 9000 auf 6750 Streckeneinheiten verkürzt. 20 statt 27 Hindernisgruppen, gleiche Abstände und Geschwindigkeit; sicherer Durchlauf ca. 31,3 statt ca. 40 Sekunden. Rücksetzpunkte, Trefferprüfung, erste Belohnung und wiederholbare Dreierserien bleiben erhalten. Spätes Tor endet weiterhin in der gleichen Torschussposition.
+
+Mehrere gestaffelte Reihen aus vorhandenen Winterbäumen, drei Büschen, Schneehaufen und einzelnen Flutlichtmasten. Billboards bleiben aufrecht zur Kamera, natürliche Seitenverhältnisse und echte Fußanker aus Vegetations-/Schnee-Metadaten. Sichtprüfung vor Aufnahme in die Zeichenliste. Maximal etwa 70 sichtbare Seitenakteure in den getesteten Ansichten; keine Iteration über die gesamte Strecke. Ferne wird mit wenigen wiederverwendeten bläulichen Sprites heller; Boden erhält passende atmosphärische Abstufung. Ferne Waldsilhouette einmal als Fläche vorberechnet. Keine Canvas-Blurfilter pro Objekt.
+
+Zaunabschnitt von 260 auf 90 Streckeneinheiten verkürzt, natürliche Proportionen statt langgezogener Textur. Ferne Abschnitte vereinfacht, unsichtbare verworfen. Kleinere Banner zwischen zwei Baumstämmen, Baumkronen größer als Banner. Kontakt-/Wurfschatten für Seitenobjekte, Hindernisse, Zaun und Tor. Zwei schmale unregelmäßige Kreidelinien in die vorberechnete Bodenfläche eingefügt; keine zusätzliche Textur oder separate Bodenzeichnung pro Markierung.
+
+Beim Training keine automatischen Geister-Tipps mehr. Doppelter unterer Hinweis und obere Richtungswiederholung beim Torschuss ausgeblendet; der aktive Knopf reicht. Sichtbares 0/3 in Folge entfernt, Fortschrittsinformation für Vorlesefunktion bleibt. Reparaturhilfen unverändert. Sportanzeigetafel als einzige neue Zeichnung konkret in SCOREBOARD-TEXTURE.md beschrieben, noch nicht als fehlende Datei geladen.
+
+Geprüft: Welt-/Wirtschaftsprogression und bestehende Serien-/Geometrieprüfungen. Neue Prüfung für verkürzten Ablauf, sichtbare begrenzte Szenerie, wiederverwendete Farbcaches sowie keine Trainings-Idle-Hilfe bei weiterhin vorhandener Fensterhilfe. Nativer Browser bei 844 × 390, 1280 × 720 und 1920 × 1080: kompletter sicherer Parcours in 31,3 Sekunden, drei Streckenpositionen, Tor und zwei Minuten simulierte Idle-Zeit beim Schießen. Maximal 70 sichtbare Seitenakteure, Farbcache bei wiederholtem Zeichnen konstant 47. Mittlere Schuss-Zeichenzeit mit erzwungenem Rasterabschluss im Software-Test etwa 6 / 12 / 20 ms. Keine physische iPhone-/Safari-Prüfung oder Bildratengarantie für den Nutzer-PC. Keine Bilder aus dem Quellordner übernommen oder vollständig abgeglichen.
+
 ## Test 0.71 – Neue Trainingsgrafiken, kleineres Tor und gemeinsames Feedback
 
 Nur die zwei gemeldeten Trainingsbilder übernommen: training_grass.png (32 × 32, ruhige Palette) und neuer training_backdrop.png (1024 × 128). Neuer Rasen in der vorbereiteten Bodenfläche; Panorama einmal proportional statt wiederholtem Ausschnitt. Keine Quelle verändert und kein vollständiger Texturabgleich.

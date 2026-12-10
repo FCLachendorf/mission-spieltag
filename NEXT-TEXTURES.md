@@ -1,3 +1,13 @@
+# Texturen – Anzeigetafel ab 0.72
+
+Für die dichtere Trainingsumgebung sind keine neuen Zeichnungen nötig: vorhandene Bäume, drei Büsche, Schneegrößen, Flutlicht, Zaun und Banner werden wiederverwendet. Neblige Farbstufen, Schatten und Kreidelinien entstehen im Code beziehungsweise in vorberechneten Flächen.
+
+Eine neue Zeichnung: assets/minigames/training/training_scoreboard.png, 192 × 160, transparente PNG. Dunkle einfache Sportanzeigetafel auf zwei Pfosten, frontal. Keine Zahlen oder Zustandsfarben einzeichnen. Überschriftbereich x24/y12/144×16, Zahlenfenster x24/y34/144×44, freies Serienfach x40/y88/112×24; Pfosten unterhalb y116. Vollständiger Auftrag in SCOREBOARD-TEXTURE.md. Keine separaten roten/grünen Tafeln erforderlich.
+
+Bis zur Lieferung bleibt die bisherige eckige Anzeige. Sichtbares 0/3 und redundante Tipps sind bereits entfernt.
+
+## Historische Stände
+
 # Texturen – Stand 0.71
 
 Die beiden neuen Fassungen sind eingebaut: training_grass.png (32 × 32) und training_backdrop.png (1024 × 128). Die kleine Rasenkachel ist wegen ihrer ruhigen Palette geeignet; keine Vergrößerung oder neue Zeichnung nötig. Panorama wird einmal proportional gefüllt, nicht gekachelt.

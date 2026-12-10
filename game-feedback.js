@@ -1,7 +1,7 @@
 'use strict';
 (() => {
  const layers=new WeakMap();let previousBalance=null;
- const coinURL='assets/gui/coin.png?v=71';
+ const coinURL='assets/gui/coin.png?v=72';
  function activeHost(){const dialogs=Array.from(document.querySelectorAll('dialog[open]'));return dialogs.at(-1)||document.body;}
  function layerFor(host=activeHost()){
   let record=layers.get(host);if(record?.node.isConnected)return record;
