@@ -1,3 +1,15 @@
+# Texturen – Stand 0.71
+
+Die beiden neuen Fassungen sind eingebaut: training_grass.png (32 × 32) und training_backdrop.png (1024 × 128). Die kleine Rasenkachel ist wegen ihrer ruhigen Palette geeignet; keine Vergrößerung oder neue Zeichnung nötig. Panorama wird einmal proportional gefüllt, nicht gekachelt.
+
+Serienanzeige ist jetzt eckig; keine extra Toranzeigen-Textur erforderlich. Münz-Plopps und Trainingskonto verwenden die vorhandene gui/coin.png. Kurze Ergebnis-Randwirkung entsteht als CSS-Animation ohne teuren Canvas-Filter.
+
+Ansehen: Training/Torschuss – kleineres Tor mit Abstand zum Rasenrand, voller Screen ohne oberen Balken, Gesamt-Tore links, quadratische Serie und Konto oben mittig. Ab zweiter erfolgreicher Serie +15 mit Münze und automatische Fortsetzung. Erster Erfolg allein öffnet das große Fenster. Weitere Rückmeldungen bei Kassenänderungen und den vorhandenen Minispiel-Ergebnissen.
+
+Keine weiteren Pflichtzeichnungen für diese Runde. Nächste Abnahme des Trainings auf PC/iPhone, anschließend Anleitung fertigstellen.
+
+## Historische Stände
+
 # Texturen – gezielter Bedarf ab 0.70
 
 Die Darstellungsfehler werden zuerst im Code korrigiert: weniger kontrastreiche Bodenabtastung, richtiger Fluchtpunkt, ferne statt große wiederholte Bäume. Höhere Auflösung allein beseitigt das Flimmern nicht. In diesem Upload keine Bilder übernommen.

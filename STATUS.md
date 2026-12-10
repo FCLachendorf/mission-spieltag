@@ -1,3 +1,17 @@
+## Test 0.71 – Neue Trainingsgrafiken, kleineres Tor und gemeinsames Feedback
+
+Nur die zwei gemeldeten Trainingsbilder übernommen: training_grass.png (32 × 32, ruhige Palette) und neuer training_backdrop.png (1024 × 128). Neuer Rasen in der vorbereiteten Bodenfläche; Panorama einmal proportional statt wiederholtem Ausschnitt. Keine Quelle verändert und kein vollständiger Texturabgleich.
+
+Trainings-Torgrafik von 240 auf 176 Einheiten Breite verkleinert, mit Fußpunkt bei 240 statt 200. Dadurch klarer Abstand zum Rasenrand. Anflug endet an derselben neuen Schussposition. Zielmarkierungen und Ballziel werden mit derselben Abbildung gezeichnet; die bisherige Trefferprüfung und das Stopptiming bleiben erhalten. Finaltor unverändert.
+
+Grüner oberer Balken war eine geerbte Rasterzeile: absoluter Canvas war auf Zeile zwei begrenzt und begann 42 Pixel zu tief. Training verwendet jetzt vollen Dialog als Zeichenfläche; native Messung top=0, volle 844 × 390 und 1280 × 720. Serienfelder quadratisch, Konto oben mittig mit Münze.
+
+Großes Trainingsfenster nur beim allerersten Erfolg, danach bei Erfolg und Fehlschuss automatische Fortsetzung nach kurzem Feedback. Beschriftung Weiter Schießen. Gespeicherte Einführungsmarke; ältere erfolgreiche Spielstände erhalten keine erneute Einblendung. Geld, Gesamttore, aktive Serie, Storyfreigaben und Einmalauszahlung bleiben korrekt.
+
+Gemeinsame kurze grüne/rote CSS-Randwirkung und Geld-Plopp mit tatsächlicher Münztextur. Welt-Meilensteine, vorhandene Ergebnisfenster und echte Kassenänderungen angeschlossen. Kauf-Ausgaben neutral statt roter Fehlermeldung. Spielstart/Spielstandwechsel still, kein doppelt eingeblendetes Einkommen. Kein zusätzlicher Canvas-Filter. Einzelheiten und API in FEEDBACK-GUIDE.md.
+
+Geprüft: Welt-/Wirtschaftsprogression; Trainingserien mit Speichern, Fehler, Erst-/Wiederholungserfolg und Einmal-Auszahlung; Anflug-/Schussgeometrie und Zielabbildung; neue Feedback-Prüfung für Start/Restore ohne falsche Belohnung, Münztextur, aktiven Dialog und reduzierte Bewegung. Adaptive Sortierspiele und GUI. Nativer Browser 844 × 390 und 1280 × 720: volle Zeichenfläche, neue Grafiken und Tor, erstes Fenster/Weiter Schießen, Wiederholung ohne Fenster mit +15 und Kontoupdate, automatische Fortsetzung und roter Fehlversuch ohne Popup. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.70 – Ruhigeres Training, echte Kollisionen, Dreierserien und Weltleistung
 
 Leistungsursache per Vergleich eingegrenzt: vollständiges Weltbild mit Canvas-Blurfilter war im Test bei 1600 × 900 im Mittel 38,1 ms, ohne Filter 13,9 ms. Neue Variante ohne Canvas-Filter: nur vier schmale Randstreifen, verkleinerte wiederverwendete Puffer, bilineare Weichzeichnung und weiche Randmaske. Die klare Mitte wird nicht kopiert. Abschließender gleicher Test mit erzwungener Rasterisierung: 20,8 ms mit Randwirkung, 14,9 ms ohne. Bei 1280 × 720: 12,1 / 10,0 ms. Headless Edge mit deaktivierter GPU; keine Bildratenmessung am Gerät des Nutzers. Vignette unverändert stärker, Minispiele weiterhin ausgeschlossen. Kein zusätzlicher Zaun in der Welt.

@@ -1,0 +1,16 @@
+.game-feedback-layer{position:absolute;inset:0;pointer-events:none!important;overflow:hidden;z-index:1000;contain:layout style}
+.game-feedback-layer[data-world="true"]{position:fixed}
+.feedback-pulse{position:absolute;inset:0;--feedback-edge:#5ed97b73;background:radial-gradient(ellipse at 50% 52%,transparent 42%,var(--feedback-edge) 100%);animation:game-feedback-pulse .58s ease-out both;pointer-events:none}
+.feedback-pulse[data-tone="lost"]{--feedback-edge:#ed514a80}
+.feedback-pulse.feedback-small{--feedback-edge:#5ed97b38;animation-duration:.36s}
+.feedback-money{position:absolute;left:50%;top:46%;display:flex;align-items:center;gap:8px;transform:translate(-50%,-50%);color:#ffe49a;font:clamp(23px,3.8vw,40px)/1.2 RasterForge,Minecraftia,monospace;text-shadow:3px 3px 0 #21180f;animation:game-feedback-money 1s steps(10,end) both;white-space:nowrap;pointer-events:none}
+.feedback-money img{width:clamp(25px,3.8vw,40px);height:clamp(25px,3.8vw,40px);object-fit:contain;image-rendering:pixelated}
+.feedback-money.feedback-spent{color:#e2d3af}
+.feedback-money.feedback-reduced{animation-name:game-feedback-static}
+.game-wallet{position:absolute;top:max(10px,env(safe-area-inset-top));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:8px;min-width:84px;min-height:38px;padding:4px 10px;background:#201b16eb;color:#fff0c9;border:2px solid #ad9361;box-shadow:3px 3px 0 #0005;font:clamp(14px,1.8vw,22px)/1.2 RasterForge,Minecraftia,monospace;z-index:6;pointer-events:none}
+.game-wallet img{width:28px;height:28px;image-rendering:pixelated}
+#shoot:not([data-mode="training"]) .game-wallet{display:none}
+@keyframes game-feedback-pulse{0%{opacity:0}15%,32%{opacity:1}100%{opacity:0}}
+@keyframes game-feedback-money{0%{opacity:0;transform:translate(-50%,0) scale(.8)}14%,28%{opacity:1;transform:translate(-50%,-12px) scale(1.08)}45%{opacity:1;transform:translate(-50%,-18px) scale(1)}100%{opacity:0;transform:translate(-50%,-54px) scale(1)}}
+@keyframes game-feedback-static{0%,80%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.feedback-pulse{display:none}.feedback-money{animation-name:game-feedback-static}}

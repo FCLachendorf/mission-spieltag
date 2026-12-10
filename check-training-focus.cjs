@@ -12,7 +12,11 @@ const setup=require('./check-world-update.cjs');
     previous=goal.w;
   }
   const finish=t.runnerGoalLayout(9000);
-  assert.deepEqual(JSON.parse(JSON.stringify(finish)),{x:280,y:40,w:240,h:160,alpha:1},'approach must end at the shooting goal position and size');
+  t.shotRun.phase='x';t.shotRun.mode='training';t.shotRun.lastTime=null;b.imageCalls.length=0;t.drawShot(1000);
+  const renderedGoal=b.imageCalls.find(call=>call.src.includes('goal_small'));
+  assert(renderedGoal,'shooting goal missing');assert.deepEqual([finish.x,finish.y,finish.w,finish.h],renderedGoal.args,'approach must end at the shooting goal position and size');assert.equal(finish.alpha,1);
+  assert(finish.w<240,'training goal not reduced');
+  const aim=t.trainingTarget({x:400,y:126});assert(aim.x>finish.x&&aim.x<finish.x+finish.w&&aim.y>finish.y&&aim.y<finish.y+finish.h,'aim guide outside displayed goal');
   t.shotRun.run={x:400,distance:0,next:0};
   b.imageCalls.length=0;t.drawRunner(b.nodes.world.getContext('2d'),t.shotLayout());
   assert(!b.imageCalls.some(call=>call.src.includes('goal_small')),'goal rendered at course start');
@@ -29,5 +33,5 @@ const setup=require('./check-world-update.cjs');
     b.nodes[id].open=true;b.imageCalls.length=0;t.drawWorldVignette();
     assert.equal(b.imageCalls.length,0,'world blur rendered while '+id+' is open');b.nodes[id].open=false;
   }
-  console.log('PASS: late goal, unchanged final geometry, football hurdle, shared material cart, safe course and world-only focus effect.');
+  console.log('PASS: late smaller goal, matching shooting geometry and aim, football props, safe course and world-only focus effect.');
 })().catch(error=>{console.error(error);process.exitCode=1;});

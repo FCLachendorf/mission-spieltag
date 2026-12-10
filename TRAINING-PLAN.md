@@ -1,3 +1,13 @@
+# Trainingsfeld – aktuelle Fassung 0.71
+
+Neue ruhige Rasenkachel und breites Panorama eingebaut. Tor kleiner mit seitlichem Platz; Anflug, Zielanzeige und Ballziel stimmen mit der neuen Darstellung überein. Alte Rasterzeile oben entfernt, Zeichenfläche füllt den Screen. Quadratische Serienfelder und Konto mittig oben.
+
+Großes Ergebnisfenster nur beim allerersten Erfolg, mit Weiter Schießen. Später kein zusätzliches Bestätigen: kurze grüne/rote Randwirkung, echte Münze bei Einnahmen, automatische Fortsetzung. Gemeinsames Feedback auch für andere Ergebnisfenster und Welt-Kassenänderungen. Weitere Einzelheiten in FEEDBACK-GUIDE.md.
+
+Keine weitere GUI-/Toranzeigen-Textur nötig. Nutzer prüft nun Torgröße, neues Panorama/Rasen, Kontostand und flüssige Wiederholungen auf PC und iPhone. Erst nach dieser Abnahme Anleitung und Trainingsfeld endgültig abschließen. Container bleibt abgeschlossen; PC bleibt zurückgestellt.
+
+## Vorherige Fassung
+
 # Trainingsfeld – aktuelle Korrekturen 0.70
 
 Größte neue Baustellen aus Nutzertest: flimmernder Rasen, falscher Hintergrundmaßstab, unsichtbare Kollision, zu große Hürde, unklare wiederholbare Torserie sowie Ruckeln beim Erkunden. In 0.70 gezielt behandelt; Trainingsfeld noch nicht insgesamt abgenommen.
