@@ -18,3 +18,10 @@
 #shoot #shot-stage{position:absolute;top:43px;left:10px;padding:4px 8px;background:#173527e8;color:#f1d393;font-size:clamp(8px,1vw,12px);z-index:4}#shoot #shot-stage[hidden]{display:none}
 
 #shoot[data-phase="runner-ready"] .shot-controls,#shoot[data-phase="runner-retry"] .shot-controls{justify-content:center}
+
+/* Training controls stay inside both safe edges; inherited centring offsets hid an arrow. */
+html body #shoot[data-mode="training"] .shot-controls{left:var(--edge-left);right:var(--edge-right);width:auto;transform:none;justify-content:center}
+html body #shoot[data-mode="training"][data-phase="runner"] .shot-controls{justify-content:space-between}
+html body #shoot[data-mode="training"][data-phase="runner"] #shot-fire{display:none!important}
+html body #shoot[data-mode="training"] .shot-top{background:transparent;border-bottom:0}
+

@@ -1,3 +1,13 @@
+# Texturen – Fußballtraining ab 0.69
+
+Eingebaut: minigames/training/hurdle_low.png, banner_fcl.png und training_backdrop.png. props/box.png bleibt der vorhandene Materialwagen, ohne Dateikopie. Vorhandene Rasen-/Schneekacheln, Zaun, Bäume, Schneehaufen, Hütchen, Stangen und Aufsteller werden genutzt.
+
+Keine weiteren Pflichtzeichnungen für diese Runde. Reifen, Baustellenabsperrung und Distanzschild passen nicht zum gewünschten Fußballtraining und sind gestrichen. Frühere Anfragen nach tire_stack.png, training_barrier.png, distance_board.png, ball_trolley.png, ground_grass.png und ground_worn.png sind aufgehoben.
+
+Ansehen: Training vollständig aufbauen und Dribbeltraining starten. Neue Hürde nach den ersten Gerätegruppen, Materialwagen wiederkehrend, FCL-Banner seitlich. Winterhintergrund und Gelände bleiben bis zum Torschuss erhalten. Danach Aussehen auf PC/iPhone beurteilen, bevor neue Motive angefragt werden. TRAINING-PLAN.md hält die weitere Abnahme fest.
+
+## Historische Stände
+
 # Texturen – Trainingsbahn ab 0.68
 
 Keine neue Rasentextur nötig: tiles/grass.png und grass-worn.png werden wiederverwendet. Frühere Anfragen nach ground_grass.png/ground_worn.png sind aufgehoben. Neuer training_backdrop.png im Quellordner angesehen, Einbau folgt mit der Streckendarstellung.

@@ -1,3 +1,15 @@
+## Test 0.69 – Fußballtrainingsbahn mit vorhandenen und neuen Grafiken
+
+Drei gemeldete Trainingsbilder gezielt übernommen: schwarze Hürde, FCL-Banner und Winterhintergrund. props/box.png ist bereits der Materialwagen und wird direkt wiederverwendet. Reifen, Baustellenabsperrung und Distanzschild gestrichen; kein weiterer Pflicht-Grafikbedarf.
+
+Boden und Hindernisse nutzen dieselbe Tiefenprojektion. Vorbereitete Gras-/Schneefläche mit vorhandenen Kacheln, dezenten abgetretenen Spuren und unregelmäßiger Grasgrenze; keine gestrichelten Fahrspurlinien mehr. Vorhandene Zäune perspektivisch an beiden Seiten, daneben Banner, Winterbäume und Schneehaufen. Ruhiger winterlicher Hintergrund, beim Torschuss dieselbe Umgebung. Spätes Tor und identische Endgeometrie bleiben erhalten. Hürde und Materialwagen ersetzen Wiederholungen in der bisherigen Hindernisfolge; Abstände, freie Spuren, Ballführung und Abschnitts-Rücksetzpunkte unverändert.
+
+Nur beim Training geerbten Zentrierungsversatz der Lenknöpfe korrigiert: beide innerhalb der sicheren Seitenränder. Deaktivierter Mittelknopf beim Dribbeln verborgen. Finale unverändert.
+
+Geprüft: Syntax, bestehende Welt-/Fortschrittsprüfung, fokussierte Trainingsprüfung mit Tor-Endgeometrie, Hürde, wiederverwendetem Materialwagen, freiem Weg an jedem Hindernis und Weltfokus-Ausschluss. Nativer Browser 844 × 390 und 1280 × 720: Start, Hürde, Streckenmitte, Torannäherung und Schussansicht, sichtbare Lenknöpfe, kompletter sicherer Parcours bis dribbleDone/Torschuss. Mittlere Zeichenzeit in der eingefrorenen Schussansicht unter 1 ms im Testbrowser; keine Aussage über physische Handy-Bildrate. Kein physischer iPhone-/Safari-Test. Trainingsfeld noch nicht insgesamt abgenommen: Nutzeransicht und Torschuss-/Anleitungsabschluss folgen.
+
+Kein vollständiger Texturabgleich; Quellen unverändert. Weitere Dateien aus dem Quellordner nicht übernommen.
+
 ## Test 0.68 – Stärkere Weltvignette, Randunschärfe und spätes Parcourstor
 
 Weltvignette auf Wunsch verstärkt: äußerste Deckkraft 40 statt 22 Prozent, klare Mitte bleibt unverändert. Separate wiederverwendete Puffer zeichnen nur außen minimale Unschärfe (0,85 CSS-Pixel), mit weicher Maske. Puffer auf CSS-Auflösung begrenzt statt voller Handy-DPR-Auflösung. Falls Canvas-Filter fehlen, kleine versetzte Bildkopien als Alternative. HUD und Hilfen bleiben darüber klar; canPlay sperrt den gesamten Effekt in Dialogen und Minispielen.

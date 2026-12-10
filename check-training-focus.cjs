@@ -19,10 +19,15 @@ const setup=require('./check-world-update.cjs');
   t.shotRun.run.distance=8999;b.imageCalls.length=0;
   t.drawRunner(b.nodes.world.getContext('2d'),t.shotLayout());
   assert(b.imageCalls.some(call=>call.src.includes('goal_small')),'goal missing during final approach');
+  t.shotRun.run.distance=1400;b.imageCalls.length=0;t.drawRunner(b.nodes.world.getContext('2d'),t.shotLayout());
+  assert(b.imageCalls.some(call=>call.src.includes('hurdle_low.png')),'new football hurdle missing');
+  assert(b.imageCalls.some(call=>call.src.includes('props/box.png')),'existing material cart not reused');
+  assert.equal(t.files.training_banner,'minigames/training/banner_fcl.png');
+  for(const event of t.RUN_EVENTS){assert(event.blocked.length>0&&event.blocked.length<3,'all running lanes blocked');assert(t.RUN_LANES.some(x=>t.runnerPass(event,x)),'no safe route past training equipment');}
   b.imageCalls.length=0;t.drawWorldVignette();assert(b.imageCalls.length>0,'world edge effect missing');
   for(const id of ['shoot','kitchen','repair','goods-sort','deposit-game','computer','album','uwe-dialog','settings']){
     b.nodes[id].open=true;b.imageCalls.length=0;t.drawWorldVignette();
     assert.equal(b.imageCalls.length,0,'world blur rendered while '+id+' is open');b.nodes[id].open=false;
   }
-  console.log('PASS: late goal reveal, unchanged final goal geometry, world-only edge blur and vignette.');
+  console.log('PASS: late goal, unchanged final geometry, football hurdle, shared material cart, safe course and world-only focus effect.');
 })().catch(error=>{console.error(error);process.exitCode=1;});
