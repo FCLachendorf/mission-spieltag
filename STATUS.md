@@ -1,3 +1,17 @@
+## Test 0.70 – Ruhigeres Training, echte Kollisionen, Dreierserien und Weltleistung
+
+Leistungsursache per Vergleich eingegrenzt: vollständiges Weltbild mit Canvas-Blurfilter war im Test bei 1600 × 900 im Mittel 38,1 ms, ohne Filter 13,9 ms. Neue Variante ohne Canvas-Filter: nur vier schmale Randstreifen, verkleinerte wiederverwendete Puffer, bilineare Weichzeichnung und weiche Randmaske. Die klare Mitte wird nicht kopiert. Abschließender gleicher Test mit erzwungener Rasterisierung: 20,8 ms mit Randwirkung, 14,9 ms ohne. Bei 1280 × 720: 12,1 / 10,0 ms. Headless Edge mit deaktivierter GPU; keine Bildratenmessung am Gerät des Nutzers. Vignette unverändert stärker, Minispiele weiterhin ausgeschlossen. Kein zusätzlicher Zaun in der Welt.
+
+Trainingsrasen vorgefiltert und kontrastärmer, lineare Abtastung nur auf dem Boden; Figuren und Gegenstände bleiben scharf. Kleinere wiederverwendete Bodenfläche statt großer Schnee-/Grasfläche. Fluchtpunkt von Boden und Zäunen liegt jetzt auf dem Horizont; Objektgröße folgt der gleichen Projektion. Große wiederholte Vordergrundbäume des Panoramas durch einen fernen Ausschnitt ersetzt. Hürde von 38 auf 28 Einheiten Höhe verkleinert, wie Hütchen; Seitenverhältnis bleibt erhalten.
+
+Unsichtbare Kollisionsursache gefunden: leere Zwischenräume zwischen Spuren waren pauschal gesperrt. Jetzt nur sichtbare Gegenstände mit zur Darstellung passender Breite prüfen, querende Bewegung auf den Kontaktzeitpunkt interpolieren. Bei Treffer auf exakter Kontaktdistanz stehen bleiben, betroffenes Hindernis rot umranden und benennen. Freie Zwischenräume bleiben frei.
+
+Training zählt alle Tore getrennt von der aktiven Serie. Drei grüne Punkte = drei Tore am Stück; Fehlversuch markiert Punkt/Leiste rot und beendet die Serie. Neuer Versuch setzt nur die Serie zurück. Erstmalig 60, weitere Serien 15 Taler, Auszahlung einmalig. Fortschritt und Gesamtzähler gespeichert; bestehende Belohnungen/abgeschlossene Story bleiben erhalten. Gesamt-Tore alter Spielstände aus gespeicherten Werten rekonstruiert. Gemeinsames Ergebnisfenster aus den Container-Spielen mit Trainingsbeschriftungen. Tastatursteuerung greift nicht hinter das Ergebnisfenster. Finalspiel unverändert.
+
+Geprüft: Syntax, Welt-/Wirtschaftsprogression, neue Serienprüfung mit Fehlschuss, Erfolg, Einmalauszahlung, Wiederherstellung und alten Spielständen; reale freie Lücken und interpolierte Kollision. Adaptive Sortierspiele, GUI und bisheriger Schlüssel-/Bewegungscheck. Native Browseransichten 844 × 390, 1280 × 720 und 1600 × 900: kompletter Parcours, Start/Mitte/Tor/Schuss, Serienfehler/-erfolg mit gespeicherten Punkten/Geld und Wiederholen per Leertaste. Kein physischer iPhone-/Safari-Test.
+
+Keine Bilddateien geändert oder vollständig abgeglichen. Optionale gezielte neue Motive in NEXT-TEXTURES.md; vorhandene Dateien werden bis dahin ruhiger gerendert.
+
 ## Test 0.69 – Fußballtrainingsbahn mit vorhandenen und neuen Grafiken
 
 Drei gemeldete Trainingsbilder gezielt übernommen: schwarze Hürde, FCL-Banner und Winterhintergrund. props/box.png ist bereits der Materialwagen und wird direkt wiederverwendet. Reifen, Baustellenabsperrung und Distanzschild gestrichen; kein weiterer Pflicht-Grafikbedarf.

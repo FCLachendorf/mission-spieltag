@@ -1,3 +1,18 @@
+# Texturen – gezielter Bedarf ab 0.70
+
+Die Darstellungsfehler werden zuerst im Code korrigiert: weniger kontrastreiche Bodenabtastung, richtiger Fluchtpunkt, ferne statt große wiederholte Bäume. Höhere Auflösung allein beseitigt das Flimmern nicht. In diesem Upload keine Bilder übernommen.
+
+Wenn neue Fassungen gezeichnet werden, dann ausschließlich unter assets/minigames/training/:
+
+| Datei | Zeichenfläche | Vorgaben |
+| --- | --- | --- |
+| training_grass.png – optional neu | 128 × 128 px | Nahtloser Rasen von oben. Wenige ähnliche Grüntöne, weiche größere Farbflächen. Keine hellgelben Einzelpixel, scharfen Grasbüschel, Schatten, Linien, Spuren oder eingebaute Perspektive. Trainingseigene ruhigere Oberfläche; bestehende Weltkacheln bleiben erhalten. Noch keine fehlende Datei im Ladeplan. |
+| training_backdrop.png – optional ersetzen | 1024 × 128 px | Breite ferne Baumlinie, nur etwa 20–30 px hoch am unteren Bildrand; darüber ruhiger Himmel. Keine nahen großen Bäume, keine Zäune, keine Schneefläche im Vordergrund. Seitliche Gegenstände kommen separat aus den vorhandenen Grafiken. Größere Motive nicht an die Außenkanten, weil unterschiedliche Bildschirmformate beschneiden können. |
+
+Keine weiteren Hürden-/Wagen-/Zaun-/GUI-Zeichnungen nötig. Die Serienanzeige und roten/grünen Ergebnisse verwenden die vorhandene GUI. Erst diese Fassung auf PC und iPhone beurteilen, dann gezielt bereitgestellte Trainingsgrafiken übernehmen.
+
+## Historische Stände
+
 # Texturen – Fußballtraining ab 0.69
 
 Eingebaut: minigames/training/hurdle_low.png, banner_fcl.png und training_backdrop.png. props/box.png bleibt der vorhandene Materialwagen, ohne Dateikopie. Vorhandene Rasen-/Schneekacheln, Zaun, Bäume, Schneehaufen, Hütchen, Stangen und Aufsteller werden genutzt.

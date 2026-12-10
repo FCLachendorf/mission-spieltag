@@ -25,3 +25,17 @@ html body #shoot[data-mode="training"][data-phase="runner"] .shot-controls{justi
 html body #shoot[data-mode="training"][data-phase="runner"] #shot-fire{display:none!important}
 html body #shoot[data-mode="training"] .shot-top{background:transparent;border-bottom:0}
 
+html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-score{display:none}
+html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);padding:12px;background:#201b16ed;border:2px solid #ad9361;box-shadow:4px 4px 0 #0005;text-align:center;z-index:4;pointer-events:none;color:#fff0c9}
+html body #shoot #training-score[hidden]{display:none}
+#training-score .training-total-label{display:block;font:clamp(10px,1.3vw,16px) RasterForge,sans-serif}
+#training-score #training-total{display:block;font:clamp(26px,4vw,48px) RasterForge,sans-serif;margin:8px 0}
+#training-score .training-series-track{position:relative;display:flex;justify-content:center;gap:12px;padding:10px 6px;margin-bottom:8px;border:2px solid #8e815c;background:#131a17}
+#training-score .training-dot{position:relative;width:20px;height:20px;border:2px solid #a69b7a;background:#3c4038;clip-path:polygon(25% 0,75% 0,100% 25%,100% 75%,75% 100%,25% 100%,0 75%,0 25%)}
+#training-score .training-dot.is-goal{background:#5dbd68;border-color:#bcf3a5}
+#training-score .training-dot.is-miss{background:#cc423b;border-color:#ffc1a8}
+#training-score[data-result="lost"] .training-series-track{background:#551f1e;border-color:#d94b43}
+#training-score[data-result="lost"] .training-series-track:after{content:'×';position:absolute;right:9px;color:#ff6659;font:bold 34px sans-serif;transform:translateY(-9px)}
+#training-score[data-result="won"] .training-series-track{background:#173d25;border-color:#75ca71}
+#training-score #training-series-label{font-size:clamp(9px,1.1vw,12px);line-height:1.6}
+

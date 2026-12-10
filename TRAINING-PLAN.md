@@ -1,3 +1,19 @@
+# Trainingsfeld – aktuelle Korrekturen 0.70
+
+Größte neue Baustellen aus Nutzertest: flimmernder Rasen, falscher Hintergrundmaßstab, unsichtbare Kollision, zu große Hürde, unklare wiederholbare Torserie sowie Ruckeln beim Erkunden. In 0.70 gezielt behandelt; Trainingsfeld noch nicht insgesamt abgenommen.
+
+Weltleistung: teurer voller Canvas-Blurfilter entfernt. Nur vier kleine weich maskierte Randbereiche kopieren; Mitte/HUD und Minispiele unverändert klar. Im Vergleichstest deutlich günstiger, reale Desktop-/iPhone-Bildrate muss der Nutzer bestätigen.
+
+Darstellung: Boden vorfiltern und Kontraste reduzieren, Fluchtpunkt an Horizont anpassen, Skala der Hindernisse an diese Projektion binden. Ferner Ausschnitt des Hintergrunds statt großer wiederholter Bäume. Hürde wie Hütchen 28 hoch. Gegenstandsgrafiken bleiben scharf.
+
+Kollision: leere Zwischenräume sind frei. Nur tatsächliche Hindernisse und interpolierte Position beim Passieren prüfen. Kontakt sichtbar markieren. Bestehende Abschnitts-Rücksetzpunkte und späte Torannäherung bleiben.
+
+Torschuss: Gesamt-Tore und aktuelle drei Punkte links vom Tor. Drei Treffer in Folge erforderlich; Fehlschuss beendet die Serie rot mit Kreuz. Neue Serie beginnt bei null, Gesamtzähler und bereits abgeschlossener Story-Fortschritt bleiben. Einmalig 60 und danach 15 Taler pro erfolgreicher Serie. Rote/grüne Ergebnisfenster aus dem vorhandenen Container-GUI mit Wiederholen und Zum Trainingsfeld. Keine zusätzliche GUI-Zeichnung nötig.
+
+Nächste Abnahme: Nutzer prüft Laufgefühl/Bildruhe und Leistung auf seinem PC sowie iPhone, sichere Lücken, Hindernisgrößen und verständliche Serie. Optionale zwei Grafikvorgaben in NEXT-TEXTURES.md. Erst danach Anleitung und Trainingsfeld endgültig abschließen.
+
+## Vorheriger Grafikstand
+
 # Trainingsfeld – Stand 0.69
 
 Container vorerst abgenommen, Computer bis nach dem restlichen Spiel zurückgestellt. Jetzt Trainingsfeld mit Parcours und Torschuss fertigstellen. Pokalfinale nicht nebenbei umgestalten.
