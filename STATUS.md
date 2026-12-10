@@ -1,3 +1,13 @@
+## Test 0.68 – Stärkere Weltvignette, Randunschärfe und spätes Parcourstor
+
+Weltvignette auf Wunsch verstärkt: äußerste Deckkraft 40 statt 22 Prozent, klare Mitte bleibt unverändert. Separate wiederverwendete Puffer zeichnen nur außen minimale Unschärfe (0,85 CSS-Pixel), mit weicher Maske. Puffer auf CSS-Auflösung begrenzt statt voller Handy-DPR-Auflösung. Falls Canvas-Filter fehlen, kleine versetzte Bildkopien als Alternative. HUD und Hilfen bleiben darüber klar; canPlay sperrt den gesamten Effekt in Dialogen und Minispielen.
+
+Parcourstor erst in den letzten 1100 von 9000 Streckeneinheiten sichtbar (ab ungefähr 88 Prozent). Kurze Einblendung, danach vorhandene Größen-/Positionsentwicklung unverändert. Endet bei x=280, y=40, 240 × 160 und stimmt damit exakt mit dem Torschuss überein. Ballführung und Parcourslänge unverändert.
+
+TRAINING-PLAN.md korrigiert: Rasen und abgetretenes Gras aus tiles wiederverwenden. Vorhandenen neuen training_backdrop im Quellordner angesehen, noch nicht übernommen. Sechs sinnvolle neue Zeichnungen für Hindernisse und seitliche Dekoration konkret beschrieben; zuerst Hürde, Ballwagen und Vereinsbanner. Kein vollständiger Texturabgleich und keine Bilddateien in diesem Upload übernommen.
+
+Prüfungen: JavaScript-Syntax; bestehender Welt-/Fortschrittscheck; neuer fokussierter Check für frühe Torabwesenheit, zunehmende Torgröße, identische Endgeometrie und Ausschluss der Weltunschärfe bei allen relevanten Dialogen. Nativer Browser bei 844 × 390 und 1280 × 720: klare Mitte im Pixelvergleich, kräftigere Randabdunklung, Unschärfe am Testmuster samt Alternative ohne Canvas-Filter, kein Effekt bei geöffnetem Minispiel, Parcoursstart ohne Tor und spätes Tor geprüft. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.67 – Dezente Weltvignette und Fokus Trainingsfeld
 
 Normal erkundbare Welt wird auf dem Welt-Canvas zum Rand leicht abgedunkelt. Fokus knapp unter der Bildschirmmitte; Mitte transparent, keine Unschärfe. HUD, Hinweise und separate Minispiel-Ansichten bleiben frei. Während Dialogen und Minispielen wird die Weltvignette nicht gezeichnet.

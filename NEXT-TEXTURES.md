@@ -1,3 +1,13 @@
+# Texturen – Trainingsbahn ab 0.68
+
+Keine neue Rasentextur nötig: tiles/grass.png und grass-worn.png werden wiederverwendet. Frühere Anfragen nach ground_grass.png/ground_worn.png sind aufgehoben. Neuer training_backdrop.png im Quellordner angesehen, Einbau folgt mit der Streckendarstellung.
+
+Neue Motive für assets/minigames/training/: hurdle_low.png (96 × 64), ball_trolley.png (96 × 112), tire_stack.png (80 × 80), training_barrier.png (192 × 96), banner_fcl.png (192 × 64), distance_board.png (64 × 96). Transparente PNGs, frontal mit leicht sichtbarer Oberseite, Bodenkontakt unten mittig, keine eingebauten Schatten. Einzelheiten und Prioritäten in TRAINING-PLAN.md. Zuerst Hürde, Ballwagen und Banner, danach die weiteren drei Motive. Kein erneutes Zeichnen vorhandener Basistexturen.
+
+0.68 übernimmt keine Bilddateien. Weltvignette und spätes Erscheinen des Tors entstehen im Code. Weiterhin nur gezielter Texturabgleich nach Bedarf.
+
+## Historische Stände
+
 # Texturen – Fokus Trainingsfeld ab 0.67
 
 Container vorerst abgenommen, PC zurückgestellt. Keine neuen Zeichnungen für die Weltvignette nötig; diese wird nur während normaler Erkundung gezeichnet.
