@@ -1,3 +1,13 @@
+# Texturen – Fokus Trainingsfeld ab 0.67
+
+Container vorerst abgenommen, PC zurückgestellt. Keine neuen Zeichnungen für die Weltvignette nötig; diese wird nur während normaler Erkundung gezeichnet.
+
+Als Nächstes assets/minigames/training/ground_grass.png (128 × 128 px, nahtloser Rasen von oben) und training_backdrop.png (512 × 128 px, entfernter winterlicher Platzrand ohne Tor/Spieler/Schrift). Optional später ground_worn.png (128 × 128 px, transparente abgetretene Stellen). Verbindliche Inhaltsvorgaben und Reihenfolge siehe TRAINING-PLAN.md. Ball, Figur, Tor und Trainingsgeräte sowie vorhandene Schneeränder zuerst wiederverwenden.
+
+Ab jetzt gezielter Texturabgleich nach aktuellem Bedarf. Historische Hinweise auf Prüfungen vor jedem Upload unten sind durch ASSET-WORKFLOW.md ersetzt.
+
+## Historische Stände
+
 # Texturen – Stand 0.66
 
 Die neun Grafiken aus assets/minigames/computer/audio player sind übernommen. Komplette Tasten werden als Tasten gerendert, nicht als verkleinerte Symbole. Beide gelieferten MP3-Versionen sind berücksichtigt: Original weiterhin über vereinshymne.ogg, House Mix neu über hymne-house.ogg; Quelldateien unverändert.

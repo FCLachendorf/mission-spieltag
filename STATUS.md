@@ -1,3 +1,13 @@
+## Test 0.67 – Dezente Weltvignette und Fokus Trainingsfeld
+
+Normal erkundbare Welt wird auf dem Welt-Canvas zum Rand leicht abgedunkelt. Fokus knapp unter der Bildschirmmitte; Mitte transparent, keine Unschärfe. HUD, Hinweise und separate Minispiel-Ansichten bleiben frei. Während Dialogen und Minispielen wird die Weltvignette nicht gezeichnet.
+
+Nutzer nimmt Container vorerst ab; PC bleibt bis nach dem restlichen Spiel zurückgestellt. Trainingsfeld ist nächste abgeschlossene Baustelle. TRAINING-PLAN.md beschreibt den tatsächlichen Perspektivbruch zwischen Boden und Hindernissen, eine gezielte Texturliste und die Reihenfolge bis zur Abnahme. Trainingsmechanik in dieser Runde unverändert.
+
+Keine automatische vollständige Bildprüfung mehr vor Uploads. Nur konkret benötigte Grafiken gezielt übernehmen; weitere Änderungen kündigt der Nutzer an. ASSET-WORKFLOW.md angepasst. Für 0.67 keine Assets übernommen.
+
+Geprüft: JavaScript-Syntax und bestehender Welt-/Fortschrittscheck. Nativer Browser 844 × 390 und 1280 × 720: Vergleich bei gleichem Renderzeitpunkt zeigt unveränderte Mitte und dezente Randabdunklung; Minispiel-Canvas unverändert. Parcours und Torschuss zur Planung visuell geprüft. Kein physischer iPhone-/Safari-Test.
+
 ## Test 0.66 – Abschlusskorrekturen an PC und Tutorials
 
 CD-Player im kompakten Windows-98-Aufbau: Künstler, Titel, zwei Tracks (Original und House Mix), Trackwechsel, Play/Pause/Stop, Vor-/Rücklauf, Auswerfen/Einlegen, Lautstärke und Wiederholen. Gelieferte komplette Buttontexturen in nativer Anordnung, feste erforderliche Fenstergröße statt prozentualer Desktopfüllung. Neue House-Version als webkomprimiertes Ogg/Opus, Quelle unverändert. Papierkorb leert seine fiktive Datei mit gespeicherter Bestätigung.

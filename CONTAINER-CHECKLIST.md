@@ -1,3 +1,11 @@
+# Container – vorerst abgeschlossen ab 0.67
+
+Der Nutzer hat den Container einschließlich der Haupt-Minispiele vorerst abgenommen. Jetzt Trainingsfeld vollständig fertigstellen. Weitere PC-/Easter-Egg-Korrekturen werden gesammelt und erst nach dem restlichen Spiel wieder aufgenommen.
+
+Die folgende Liste dokumentiert den vorherigen Korrekturtest; sie fordert keinen erneuten Container-Durchgang vor jedem Upload. Entwicklungszugang vor öffentlichem Start entfernen.
+
+## Vorheriger Korrekturtest
+
 # Container – letzter Korrekturtest ab 0.66
 
 Die bereits bestätigten Räume, Wege, Kollisionen, Dekokartons und Haupt-Minispiele bleiben abgeschlossen.
