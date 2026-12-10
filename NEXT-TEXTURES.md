@@ -1,3 +1,13 @@
+# Texturen – Stand 0.76
+
+Vollständiger aktueller Zeichenauftrag in WORLD-TEXTURES.md. Priorität sind drei flache Schnee-Übergänge (32×32): snow_soft_top.png, snow_soft_outer_tl.png, snow_soft_inner_tl.png. Zuerst eine gerade Kante liefern und am Rasen prüfen. Andere Richtungen können später aus den Grundformen gedreht werden.
+
+Danach sign_board.png (96×64) als gemeinsames leeres Vereinsschild; Beschriftung ergänzt der Code. Für die Zielzone objective_ring.png (64×32), optional objective_marker.png (24×32). Bestehender Pfeil und provisorischer Bodenring funktionieren bereits. Optionale flache Schneeflecken 64×64 für natürliche Ausläufer.
+
+grass-worn.png aktualisiert. Drei neue Computericons gefunden, für später vorgemerkt; PC bleibt zurückgestellt. Keine weiteren Trainingsspiel-Zeichnungen erforderlich: Minispiel und Anleitung sind fertig.
+
+## Historische Stände
+
 # Texturen – Stand 0.75
 
 Keine neuen Zeichnungen nötig. Die vorhandene props/bench_front.png wird als Spielerbank im Trainingsareal genutzt, dazu box.png, gefüllter/leerer Ballsack, Stangenbündel, Bälle und vorhandene Winterpflanzen. Album-Pfeile weiterverwendet, sichtbare Grafik trotz asymmetrischer PNG-Ränder zentriert.

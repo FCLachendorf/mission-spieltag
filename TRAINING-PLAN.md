@@ -1,3 +1,15 @@
+# Trainingsfeld – aktuelle Fassung 0.76
+
+Minispiel vom Nutzer abgenommen und passende Anleitung ergänzt. Gemeinsames Tutorial mit echten Spielgrafiken, Spurwechsel, Richtung/Höhe und Kraftverfolgung. Beim ersten Öffnen automatisch, später über Anleitung. Keine Fortschrittsänderungen durch die Vorschau, Spiel vollständig pausiert. Escape und Wiederaufruf geprüft.
+
+Nach bestätigter Skizze Feld nach rechts verschoben. Links eine zusammenhängende gepflasterte Fläche mit Bank, Wagen und beiden Ablagen. Stationspositionen, Tor, Startpunkt und Fundortschutz entsprechend versetzt. Erst nach allen drei Stationen leeren sich Ballsack und erscheinen die dekorativen Bälle. Dauerhaft sichtbare Startzone und Richtungshilfe zum oberen Feldzentrum.
+
+Immergrüne Baumvarianten stärker vertreten, kahle Bäume selten; Schneegruppen fünf bis sechs Haufen. Zeichnen nur innerhalb des sichtbaren Kartenausschnitts. Temporärer URL-Vergleich ohne Außenfokus: ?worldFocus=off, normaler Link stellt den Effekt wieder her. Eigene Training-Vignette unverändert.
+
+Boden noch nicht final: bestehende hohe Schneeränder durch neue flache Übergänge ersetzen, sobald die ersten drei Grundformen gezeichnet sind. Auftrag in WORLD-TEXTURES.md. Generierte grüne Schilder entfernt, künftige gemeinsame Schildtextur vorgesehen. Training selbst abgeschlossen, Areal/Boden weiter in Abnahme. Container abgeschlossen, PC später.
+
+## Historische Fassung
+
 # Trainingsfeld – aktuelle Fassung 0.75
 
 Minispiel inhaltlich fertig. Letzte Bedienkorrektur: deutlich größere Pfeile auf Bildschirmmitte, etwa 15 % / 85 % der Breite, sichtbare PNG-Grafik korrekt zentriert. Trainingszäune bleiben entfernt.

@@ -1,3 +1,23 @@
+## Test 0.76 – Trainingsabschluss, linke Pflasterfläche und Welt-Vergleich
+
+Nutzer hat das Trainingsminispiel abgenommen. Anleitung im gemeinsamen Stil der Containerspiele ergänzt: drei kurze Hinweise, animierte Vorschau aus den echten Trainingsrenderern, Wiederholen/Spielen. Beim ersten Öffnen automatisch, danach über Anleitung. Live-Simulation und Eingaben pausieren; Escape schließt nur die Anleitung und lässt das Spiel bedienbar. Demo besitzt eigene Hintergrundcaches und verändert weder Torserie noch Geld noch laufenden Parcours.
+
+Bestätigte Ausrichtung: Spielfeld nach rechts, großer gepflasterter Aufenthalts-/Materialbereich links. Feld x488/y165/300×450, Rasen x448/y128/384×544. Pflaster x192/y288/256×256 mit Bank, Wagen und beiden festen Ablagen. Drei Stationen, Tor, Aktionspunkt, dekorative Bälle, Aufgabe und sichere Fundorte gemeinsam versetzt. Am Ende des Aufbaus dauerhaft sichtbare Zielzone im oberen Feldzentrum; vorhandener Richtungspfeil führt auch aus der Entfernung dorthin. Ballsack und lose Bälle wechseln erst nach Aufbau aller drei Stationen, nicht schon nach beiden Lieferungen.
+
+Mehr immergrüne Varianten einschließlich tree_snow_03/04 in der begehbaren Welt; kahle tree_snow_02 im Trainingsareal selten. Schneegruppen jetzt fünf bis sechs Haufen statt zwei bis drei, einmalig beim Start aufgebaut. Baum- und Schnee-Zeichenlisten werden vor dem Zeichnen auf den sichtbaren Kartenausschnitt begrenzt; Kollisionen bleiben vollständig. Umweltmittelpunkte bleiben innerhalb der Kartenfläche.
+
+Generierte grüne Text-Schilder entfernt. Bis zur passenden Schildtextur verwenden die Stellen eine einheitliche Markierung mit der vorhandenen handgezeichneten Richtungsgrafik. Relevante Questtexte angepasst. Boden- und Schildgrafikbrief in WORLD-TEXTURES.md: drei flache Schneekanten-Grundformen, gemeinsames Schild, Zielring, optional separates schwebendes Zeichen und flache Schneeflecken. Die bisherigen erhöhten Schnee-Kanten bleiben bis zur Grafikabnahme vorhanden; Bodenoptik noch nicht final abgenommen.
+
+Gezielter erweiterter Texturabgleich auf Nutzerwunsch: 296 Bilder geprüft, grass-worn.png verändert und übernommen; drei neue PC-Icons icon_headortails.png/icon_mines.png/icon_plinko.png gefunden und für die spätere PC-Arbeit vorgemerkt. PC bleibt unverändert.
+
+Neue Vergleichsoption nur in der URL: ?worldFocus=off überspringt Außenabdunklung und Randunschärfe, ohne Spielstandänderung. Normaler Link aktiviert den bisherigen Effekt wieder. Training-Vignette bleibt separat bestehen. Chrome-Vergleich ohne GPU, DPR1, zwölf Bilder nach Aufwärmen: 844×390 mit Welt-Effekt etwa 7,15 ms, ohne 1,96 ms; Full HD mit Effekt etwa 33,8 ms, ohne 8,0 ms. Der zusätzliche Canvas-Randeffekt ist damit ein deutlicher Kostenpunkt im Test, tatsächlicher PC-Vergleich durch den Nutzer steht noch aus.
+
+Validiert: normale Spielkamera und Gesamtplan, Touch-Ansicht 844×390 und Desktop 1920×1080. Tutorial mit Lauf- und Kraftdemo, Pause, erster Anzeige, manuellem Wiederaufruf und Escape. Automatische Prüfungen für linke Pflasterfläche, freien Zugang zu Ablagen/Stationen, späten Ballsackwechsel, Zielmarkierung, unveränderte Demo-Spielstände, temporär abschaltbaren Außeneffekt sowie Trainingsserien und Weltfortschritt.
+
+Nächster Schritt: Nutzer vergleicht Welt-Flüssigkeit über den Testlink. Anschließend flache Boden-Grundformen zeichnen und die Übergänge abnehmen. Trainingsspiel samt Anleitung abgeschlossen; Container abgeschlossen; PC zurückgestellt.
+
+## Vorheriger Stand
+
 ## Test 0.75 – Große zentrierte Pfeile, günstigere Rasenzeichnung und Trainingsareal
 
 Pfeile auf Höhe der Bildschirmmitte und bei etwa 15 % / 85 % der Breite. Touchflächen 76–104 px, Pfeilbilder 48–64 px. Die 16-×-16-PNGs haben asymmetrische transparente Ränder: links x3–10, rechts x5–12, jeweils y2–14. Deshalb die sichtbare Grafik um +1 / −1 und −0,5 Quellpixel ausgleichen. Inaktive Pfeile bleiben beim Wiederholen ausgeblendet.

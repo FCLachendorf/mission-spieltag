@@ -26,7 +26,7 @@ html body #shoot[data-mode="training"][data-phase="runner"] #shot-fire{display:n
 html body #shoot[data-mode="training"] .shot-top{background:transparent;border-bottom:0}
 
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-score{display:none}
-html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);aspect-ratio:112 / 138;padding:0;background:url('assets/minigames/training/training_scoreboard.png?v=75') center / 100% 100% no-repeat;border:0;box-shadow:none;text-align:center;z-index:4;pointer-events:none;color:#fff0c9;image-rendering:pixelated;container-type:inline-size}
+html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);aspect-ratio:112 / 138;padding:0;background:url('assets/minigames/training/training_scoreboard.png?v=76') center / 100% 100% no-repeat;border:0;box-shadow:none;text-align:center;z-index:4;pointer-events:none;color:#fff0c9;image-rendering:pixelated;container-type:inline-size}
 html body #shoot #training-score[hidden]{display:none}
 #training-score .training-total-label{position:absolute;top:9%;left:5%;width:90%;font:6cqw RasterForge,sans-serif;line-height:1}
 #training-score #training-total{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
@@ -49,7 +49,7 @@ html body #shoot #training-series-label{position:absolute;width:1px;height:1px;o
 
 /* Training-only painted vignette: composited once, with controls above it. */
 #training-vignette{display:none}
-html body #shoot[data-mode="training"] #training-vignette{display:block;position:absolute;inset:0;background:url('assets/minigames/training/vignette.png?v=75') center / 100% 100% no-repeat;opacity:.72;pointer-events:none;z-index:2}
+html body #shoot[data-mode="training"] #training-vignette{display:block;position:absolute;inset:0;background:url('assets/minigames/training/vignette.png?v=76') center / 100% 100% no-repeat;opacity:.72;pointer-events:none;z-index:2}
 html body #shoot[data-mode="training"] #shot-score{display:none!important}
 html body #shoot[data-mode="training"] .shot-controls{bottom:calc(var(--edge-bottom) + 52px);gap:12px;align-items:center;flex-wrap:nowrap}
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) .shot-controls{bottom:calc(var(--edge-bottom) + 12px)}
@@ -70,3 +70,5 @@ html body #shoot[data-mode="training"] :is(#shot-left,#shot-right){width:clamp(7
 html body #shoot[data-mode="training"] :is(#shot-left,#shot-right) img{width:clamp(48px,4.2vw,64px);height:clamp(48px,4.2vw,64px)}
 #shoot #shot-left img{transform:translate(6.25%,-3.125%)}
 #shoot #shot-right img{transform:translate(-6.25%,-3.125%)}
+
+html body #shoot[data-mode="training"] .shot-top{justify-content:flex-end;gap:8px}
