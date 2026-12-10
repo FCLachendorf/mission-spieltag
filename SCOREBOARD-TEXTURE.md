@@ -1,13 +1,12 @@
-# Sportanzeigetafel – eingebaut ab 0.73
+# Sportanzeigetafel – aktuelle Textur ab 0.74
 
-Verwendete Datei: assets/minigames/training/training_scoreboard.png, 96 × 73 Pixel. Die gelieferte Textur ist passend; keine zusätzliche Version oder Beschriftung nötig. Die frühere 192-×-160-Skizze ist damit ersetzt.
+Datei: assets/minigames/training/training_scoreboard.png, 112 × 138 Pixel. Schwarze Front mit zwei Standfüßen, keine vorgezeichneten Ziffernfächer. Die gelieferte Datei ist passend und benötigt keine Beschriftung.
 
-| Bereich | Native Koordinaten | Ergänzung durch den Code |
+| Bereich | Native Koordinaten ungefähr | Ergänzung durch den Code |
 | --- | --- | --- |
-| Überschrift | x5–91, y7–17 | TORE GESAMT |
-| Hunderter | x20–36, y21–49 | Linke Ziffer |
-| Zehner | x39–55, y21–49 | Mittlere Ziffer |
-| Einer | x58–74, y21–49 | Rechte Ziffer |
-| Dreierserie | x20–74, y56–64 | Drei quadratische Statusfelder |
+| Überschrift | x6–106, y12–20 | TORE GESAMT |
+| Zahl | x19–93, y25–52 | Zentrierte drei Ziffern, z. B. 007 |
+| Dreierserie | x28–84, y55–64 | Drei quadratische Statuslichter |
+| Standfüße | y72–138 | Originaltextur auf dem Schneeboden |
 
-Die Ziffern verwenden führende Nullen (z. B. 007). Über 999 steht 999+ auf der Tafel; der echte Gesamtstand wird weiterhin vollständig gespeichert und vorgelesen. Grüne Felder markieren Treffer, ein rotes Feld und Kreuz die gerissene Serie. Keine weichen Effekte oder zusätzliche rechteckige Fläche um die Tafel.
+Die Tafel bleibt proportional. Ihre Füße stehen im Vordergrund neben dem Feld; Anordnung wird bei Größenwechsel angepasst. Über 999 steht 999+ auf der Tafel; der echte Gesamtstand bleibt gespeichert und für Screenreader verfügbar.

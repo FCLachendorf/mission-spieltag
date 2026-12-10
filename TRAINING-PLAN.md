@@ -1,3 +1,15 @@
+# Trainingsfeld – aktuelle Fassung 0.74
+
+Testversion vollständig ohne Trainingszäune. Vergleich der wahrgenommenen Flüssigkeit durch den Nutzer ist ausdrücklich offen. Größere Bäume und Schneehaufen in zusätzlichen Außenreihen füllen die oberen Ecken; kontinuierlicher bläulicher Ferneffekt mit Auslaufkurve, keine diskreten Farbsprünge. Neues Himmelpanorama und eigene Training-Vignette eingebaut.
+
+Neue Anzeigetafel 112 × 138 mit Standfüßen neben dem Feld, schwarze Front mit programmierter Überschrift, zentrierter dreistelliger Zahl und Serienlichtern. Alte Ziffernfenster voraussetzende Anordnung ersetzt. X/Y-Markierungen beide als Strich. Grüne Kraftfläche variiert pro Schuss fair in Startpunkt, Richtung und Bewegung; Finale unverändert.
+
+Album-Pfeile nur im laufenden Parcours; Wiederholen-Aktionen ohne inaktive Pfeile mittig. Eigenständiger Fortschrittsbalken mit Abstand darunter, 3-Spuren-Titel entfernt. Torschusskulisse nach Größenwechsel einmal zwischengespeichert, Zielanzeigen und Ball separat animiert.
+
+Nächster Schritt: Abnahme am Nutzer-PC und iPhone, insbesondere Vergleich ohne Zäune. Danach Trainingsanleitung. Container abgeschlossen, PC bleibt für später.
+
+## Historische Fassung
+
 # Trainingsfeld – aktuelle Fassung 0.73
 
 Neue Landschaft direkt aus training_backdrop.png; keine zusätzlich erzeugte Baumreihe. Zwei neue Tannenvarianten, größere verschieden hohe Randbäume, langsamere Seitenbewegung (0,72), keine Flutlichter. Banner tiefer zwischen zwei tree_snow_02. Sichtbare Baumhöhen berücksichtigen die unterschiedlichen transparenten Ränder der PNGs.

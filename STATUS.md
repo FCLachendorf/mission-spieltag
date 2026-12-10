@@ -1,3 +1,23 @@
+## Test 0.74 – Trainingsvergleich ohne Zäune, weichere Tiefe und neue Tafel
+
+Gezielt drei Grafikdateien übernommen: training_backdrop.png (1024 × 128, Himmel mit dezenter Baumreihe), training_scoreboard.png (112 × 138, schwarze Front und Standfüße), neue vignette.png (1920 × 1080 mit transparentem Spielfeld). Keine Vollprüfung anderer Texturen.
+
+Trainingszäune vollständig aus Zeichenliste und Berechnung genommen, Projektionsfunktion entfernt. Die Zäune der Außenwelt bleiben bestehen. Diese Version dient dem Vergleich auf dem PC des Nutzers; Browsermessungen allein belegen die Ursache seines Ruckelns nicht. Zusätzliche äußere Reihen aus großen Bäumen und Schneehaufen schließen die oberen Seitenflächen; Sichtprüfung vor Aufnahme der Objekte. Neue Vignette als feste Ebene nur im Training, mit freier Spielmitte und darüberliegenden Bedienelementen.
+
+Ferne Sprites werden kontinuierlich zwischen Original und einmal vorberechneter bläulicher Version überblendet. Quadratische Auslaufkurve statt gerundeter Farbstufen; nur ein Farbcache je Textur, keine Filter pro Bild. Zusätzlicher weicher Übergang zwischen Panoramafuß und verschneitem Boden. Statische Torschusskulisse inklusive Torlinie und Tor wird nach Größen-/Auflösungswechsel einmal vorberechnet; Markierungen und Ball separat bewegt.
+
+3-Spuren-Text entfernt. Album-Pfeiltexturen in zentrierten Richtungsbuttons; sichtbar nur während des Laufens. Nach Kollision stehen die Wiederholen-Aktionen gemeinsam mittig. Fortschritt als eigener kleiner DOM-Balken darunter, Kollisionsmeldung in eigener Zeile oben. Keine Überschneidung zwischen Buttons, Fortschritt und Meldung.
+
+Neue Tafel proportional und mit Standfüßen auf dem Schneeboden neben dem Spielfeld. TORE GESAMT, dreistellige Zahl und quadratische Serienfelder im Code. Keine gezeichneten Ziffernfächer mehr vorausgesetzt; echter gespeicherter Gesamtstand auch oberhalb von 999 erhalten. X- und Y-Auswahl verwenden einheitlich eine Strichmarkierung.
+
+Grüner Verfolgebereich pro Trainingsschuss mit anderem Startpunkt, Richtung, Tempo und sanfter Nebenbewegung. Verlauf bleibt innerhalb x255–545, ohne Sprünge oder Neuwürfeln während des Schusses; maximale Geschwindigkeit bleibt unter dem vorherigen theoretischen Maximum. Pokalfinale behält sein bisheriges Timing. Tests prüfen 24 verschiedene Verläufe, Kontinuität, Erreichbarkeit, erfolgreiche Kraftkontrolle und unveränderte Finalbewegung.
+
+Validiert: Edge bei 844 × 390 mit Touch-/Safe-Area-Regeln, 1280 × 720 und 1920 × 1080; keine Trainingszäune, voller Canvas, stehende Tafel, Album-Pfeile, getrennte Aktionen/Fortschritt und sichere Strecke in etwa 31,3 Sekunden. Automatische Trainings-, Serien-, Geld- und Weltprüfungen. Keine Behauptung über die tatsächliche Bildrate auf dem PC des Nutzers.
+
+Nächste Abnahme: Nutzer vergleicht Bewegungsgefühl ohne Zäune, weichere Farbwechsel, Randdichte und Vignette. Container abgeschlossen, PC zurückgestellt; nach Trainingsabnahme dessen Anleitung.
+
+## Vorheriger Stand
+
 ## Test 0.73 – Neue Trainingskulisse und Sportanzeigetafel
 
 Gezielt vier Grafikdateien übernommen: aktualisierte training_backdrop.png (1024 × 128) mit der vom Nutzer gezeichneten Landschaft, neue training_scoreboard.png (96 × 73), tree_snow_03.png und tree_snow_04.png (je 96 × 128). Zusätzliche programmatisch zusammengesetzte Waldreihe entfernt. Keine Flutlichter mehr in der Trainingsszene; Außenwelt unverändert.

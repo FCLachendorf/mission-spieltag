@@ -26,13 +26,13 @@ html body #shoot[data-mode="training"][data-phase="runner"] #shot-fire{display:n
 html body #shoot[data-mode="training"] .shot-top{background:transparent;border-bottom:0}
 
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-score{display:none}
-html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);aspect-ratio:96 / 73;padding:0;background:url('assets/minigames/training/training_scoreboard.png?v=73') center / 100% 100% no-repeat;border:0;box-shadow:none;text-align:center;z-index:4;pointer-events:none;color:#fff0c9;image-rendering:pixelated;container-type:inline-size}
+html body #shoot #training-score{position:absolute;left:max(var(--edge-left),calc(50% - min(45vw,580px)));top:clamp(85px,22vh,220px);width:clamp(150px,18vw,220px);aspect-ratio:112 / 138;padding:0;background:url('assets/minigames/training/training_scoreboard.png?v=74') center / 100% 100% no-repeat;border:0;box-shadow:none;text-align:center;z-index:4;pointer-events:none;color:#fff0c9;image-rendering:pixelated;container-type:inline-size}
 html body #shoot #training-score[hidden]{display:none}
-#training-score .training-total-label{position:absolute;top:10%;left:5%;width:90%;font:6cqw RasterForge,sans-serif;line-height:1}
+#training-score .training-total-label{position:absolute;top:9%;left:5%;width:90%;font:6cqw RasterForge,sans-serif;line-height:1}
 #training-score #training-total{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-#training-score .training-digits{position:absolute;left:20.8%;top:28.8%;width:56.2%;height:38.4%;display:grid;grid-template-columns:repeat(3,1fr);gap:5.5%;align-items:center;font:20cqw RasterForge,sans-serif;line-height:1;color:#ffefb0}
-#training-score #training-score-overflow{position:absolute;left:80%;top:36%;font:12cqw RasterForge,sans-serif}
-#training-score .training-series-track{position:absolute;left:20.8%;top:76.7%;width:56.2%;height:11%;display:flex;justify-content:space-between;padding:0;margin:0;border:0;background:none}
+#training-score .training-digits{position:absolute;left:17%;top:18%;width:66%;height:20%;display:grid;grid-template-columns:repeat(3,1fr);gap:0;align-items:center;font:20cqw RasterForge,sans-serif;line-height:1;color:#ffefb0}
+#training-score #training-score-overflow{position:absolute;left:82%;top:24%;font:12cqw RasterForge,sans-serif}
+#training-score .training-series-track{position:absolute;left:25%;top:40%;width:50%;height:6%;display:flex;justify-content:space-between;padding:0;margin:0;border:0;background:none}
 #training-score .training-dot{position:relative;box-sizing:border-box;width:20%;height:100%;border:1px solid #827a68;background:#30322e;clip-path:none;border-radius:0}
 #training-score .training-dot.is-goal{background:#5dbd68;border-color:#bcf3a5}
 #training-score .training-dot.is-miss{background:#cc423b;border-color:#ffc1a8}
@@ -46,3 +46,20 @@ html body #shoot[data-mode="training"] #shot-stage,
 html body #shoot[data-mode="training"]:not([data-phase^="runner"]) #shot-status{display:none!important}
 html body #shoot #training-series-label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 
+
+/* Training-only painted vignette: composited once, with controls above it. */
+#training-vignette{display:none}
+html body #shoot[data-mode="training"] #training-vignette{display:block;position:absolute;inset:0;background:url('assets/minigames/training/vignette.png?v=74') center / 100% 100% no-repeat;opacity:.72;pointer-events:none;z-index:2}
+html body #shoot[data-mode="training"] #shot-score{display:none!important}
+html body #shoot[data-mode="training"] .shot-controls{bottom:calc(var(--edge-bottom) + 52px);gap:12px;align-items:center;flex-wrap:nowrap}
+html body #shoot[data-mode="training"]:not([data-phase^="runner"]) .shot-controls{bottom:calc(var(--edge-bottom) + 12px)}
+html body #shoot[data-mode="training"] :is(#shot-left,#shot-right){display:grid;place-items:center;box-sizing:border-box;width:52px;height:44px;min-width:52px;min-height:44px;padding:8px;line-height:1}
+html body #shoot[data-mode="training"] :is(#shot-left,#shot-right)[hidden]{display:none}
+#shoot :is(#shot-left,#shot-right) img{display:block;width:24px;height:24px;object-fit:contain;image-rendering:pixelated;pointer-events:none}
+#runner-progress{position:absolute;left:50%;bottom:var(--edge-bottom);transform:translateX(-50%);width:clamp(220px,45vw,800px);display:flex;flex-direction:column;align-items:center;gap:7px;pointer-events:none;z-index:4;color:#fff0c9;font:clamp(10px,1.3vw,16px) Minecraftia,sans-serif;line-height:1}
+#runner-progress[hidden]{display:none}
+.runner-progress-track{box-sizing:border-box;width:100%;height:12px;border:3px solid #142d24;background:#142d24}
+#runner-progress-fill{display:block;width:100%;height:100%;background:#e0c074;transform-origin:left center;transform:scaleX(0)}
+#training-score:before{content:'';position:absolute;left:10%;bottom:0;width:85%;height:4%;background:#263a4920;transform:skewX(60deg);transform-origin:left bottom;z-index:-1}
+html body #shoot[data-mode="training"] #shot-status{display:none!important}
+html body #shoot[data-mode="training"][data-phase="runner-retry"] #shot-status{display:block!important;top:calc(var(--edge-top) + 46px);bottom:auto;left:50%;right:auto;transform:translateX(-50%);width:max-content;max-width:80%;min-height:0;padding:5px 10px;background:#231b16e8}

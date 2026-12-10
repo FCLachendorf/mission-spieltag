@@ -1,3 +1,11 @@
+# Texturen – Stand 0.74
+
+Übernommen: neuer Himmel mit dezenter Baumreihe (training_backdrop.png), stehende Tafel (training_scoreboard.png, 112 × 138), zugeschnittene vignette.png (1920 × 1080, Spielmitte transparent). Album-Pfeile wiederverwendet. Überschrift, zentrierte dreistellige Zahl und Serienfelder der Tafel kommen aus dem Code.
+
+Keine weiteren Pflichtzeichnungen für diese Runde. Zuerst Bewegungsgefühl der Version ohne Trainingszäune und neue Gestaltung abnehmen; danach Anleitung fertigstellen.
+
+## Historische Stände
+
 # Texturen – Stand 0.73
 
 Die neue training_scoreboard.png ist eingebaut. Ihre tatsächliche Größe 96 × 73 und die drei vorhandenen Ziffernfelder sind maßgeblich; der frühere Vorschlag 192 × 160 ist überholt. Überschrift, Ziffern und drei farbige Serienfelder ergänzt der Code. Kein Text und keine Zahlen nachzeichnen.
