@@ -1,3 +1,23 @@
+## Test 0.77 – Weltfokus ohne Live-Blur, neue Weltgrafiken und Bodenkontakt
+
+Nutzervergleich bestätigt: ohne Weltvignette/Blur bleibt die Welt auch nach Training und drei Schüssen flüssig. Teuren Canvas-Randeffekt vollständig entfernt: keine laufenden Weltkopien, kein Blur, keine zusätzliche große Canvas-Bildzeichnung. Abdunklung jetzt als feste CSS-Verlaufsebene über der Welt, unter HUD und Dialogen. Sichtbarkeit nur bei Zustandswechseln geändert; Minispiele ausgenommen. Eigene Training-Vignette unverändert. Kein zusätzliches Vignettenbild erforderlich; ?worldFocus=off bleibt zum Vergleich verfügbar.
+
+Isolierter Chrome-Nachtest mit echter Trainingssimulation und drei Schüssen, zwölf Messbilder nach Aufwärmen: Full HD Canvas-Zeichenzeit vorher mit/ohne CSS-Ebene etwa 8,65/9,84 ms, danach 9,47/9,82 ms; 844×390 danach 2,03/2,06 ms. Kein Anstieg nach Training, keine Laufzeitfehler. Der Test misst nicht die vollständige GPU-Komposition und ersetzt keine Abnahme am Nutzer-PC.
+
+Materialwagen mit kleiner Bodenkollision nur dann, wenn er tatsächlich sichtbar ist. Alte Spielstände mit Figur im zuvor durchlaufbaren Wagen werden beim Laden auf einen freien Punkt daneben korrigiert. Flache vorberechnete Schatten für Wagen, Bank, Ballsack, Stangenbündel, Trainingsstangen, Hütchen, Aufsteller, Kleintor und Holzschilder. Keine laufenden Filter oder Bildauslesungen für diese Schatten.
+
+Zwölf gelieferte Weltdateien übernommen: zwei aktualisierte Büsche, Zielring und Marker, Holzschild, gerade weiche Schneekante sowie sechs Halo-/Partikelbilder. Dezentes aufsteigendes Ringlicht aus den gelieferten Streifen; Partikel laufen in Vorder-/Hinterhälfte um die Zielzone, sodass die Figur darin stehen kann. Zwei kleine Lichtflächen einmal vorbereitet; keine unbegrenzt wachsenden Partikellisten. Reduzierte Bewegung berücksichtigt.
+
+Gemeinsame beschriftete Holzschilder ersetzen provisorische Markierungen. snow_soft_top.png zunächst nur an geraden oberen Schneeübergängen im Trainingsareal eingesetzt; übrige Richtungen und Ecken bleiben bis zur Grafikabnahme erhalten. Größen und weiterer Bedarf in WORLD-TEXTURES.md. Sechs neue PC-Grafiken im Quellordner erkannt, für spätere PC-Arbeit zurückgestellt.
+
+Ladefilter für gespeicherte Tutorial-Markierungen korrigiert: bereits gesehene Trainingsanleitung bleibt nach Neuladen gesehen. Akzeptierte Tutorialdarstellung unverändert.
+
+Validiert: normale Kamera, Gesamtplan und Figur im Zielring, 844×390 und 1920×1080; Training bis Abschluss, Rückkehr zur Welt und Vergleich ohne Abdunklung. Regressionen für Wagenzustände, sichere Ladeposition, Schattenwiederverwendung, begrenzte Lichtcaches, Schneekanten, Anleitung nach Neuladen, Trainingsserien und Weltfortschritt bestanden. Wiederverwendbare isolierte Browser-Prüfumgebung in check-browser-harness.cjs.
+
+Nächster Schritt: Nutzer prüft normale Welt nach Training am eigenen PC und gerade weiche Schneekante. Danach zwei Eckgrafiken ergänzen. Trainingsspiel samt Anleitung und Container abgeschlossen; PC zurückgestellt.
+
+## Vorheriger Stand
+
 ## Test 0.76 – Trainingsabschluss, linke Pflasterfläche und Welt-Vergleich
 
 Nutzer hat das Trainingsminispiel abgenommen. Anleitung im gemeinsamen Stil der Containerspiele ergänzt: drei kurze Hinweise, animierte Vorschau aus den echten Trainingsrenderern, Wiederholen/Spielen. Beim ersten Öffnen automatisch, danach über Anleitung. Live-Simulation und Eingaben pausieren; Escape schließt nur die Anleitung und lässt das Spiel bedienbar. Demo besitzt eigene Hintergrundcaches und verändert weder Torserie noch Geld noch laufenden Parcours.

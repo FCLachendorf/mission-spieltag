@@ -1,3 +1,13 @@
+# Texturen – Stand 0.77
+
+Eingebaut: objective_ring.png (212×88), objective_marker.png (24×16), sign_board.png (111×101), snow_soft_top.png (32×32), drei Halo-Streifen und drei Funkelpartikel. Zwei vorhandene Büsche aktualisiert. Sechs neue PC-Grafiken für später vorgemerkt.
+
+Zuerst gerade weiche Schneekante am oberen Trainingsfeldrand beurteilen. Danach fehlen für einen vollständigen rotierbaren Satz nur snow_soft_outer_tl.png und snow_soft_inner_tl.png, jeweils 32×32. Beschreibung in WORLD-TEXTURES.md. Optionale flache Schneeflecken können später folgen.
+
+Keine zusätzliche Weltvignetten-Datei nötig: Abdunklung jetzt als feste CSS-Ebene ohne Live-Blur. Trainingsspiel und Anleitung benötigen keine weiteren Grafiken.
+
+## Vorheriger Stand
+
 # Texturen – Stand 0.76
 
 Vollständiger aktueller Zeichenauftrag in WORLD-TEXTURES.md. Priorität sind drei flache Schnee-Übergänge (32×32): snow_soft_top.png, snow_soft_outer_tl.png, snow_soft_inner_tl.png. Zuerst eine gerade Kante liefern und am Rasen prüfen. Andere Richtungen können später aus den Grundformen gedreht werden.

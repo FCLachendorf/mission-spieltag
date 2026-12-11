@@ -1,3 +1,15 @@
+# Trainingsfeld – aktuelle Fassung 0.77
+
+Minispiel und Anleitung vom Nutzer abgenommen. Bereits gesehene Anleitung bleibt nun nach Neuladen gespeichert. Feld rechts, gepflasterte Fläche links und Aufbaufolge bleiben bestehen.
+
+Weltfokus ohne Live-Blur oder Canvas-Kopien: feste CSS-Abdunklung unter der Oberfläche. Vergleich vor/nach vollständigem Training und drei Schüssen ohne erneuten Anstieg der Canvas-Zeichenzeit; Nutzer-PC-Abnahme steht aus. Eigene Trainingsvignette unverändert.
+
+Wagen mit Bodenkollision, sobald beide Lieferungen vorhanden sind. Sichere Position für alte Spielstände im Wagen. Flache vorberechnete Bodenschatten an Trainingsausrüstung und Bank. Neue Holzschilder, Zielring, schwebender Marker sowie dezentes aufsteigendes Ringlicht mit gelieferten Partikeln eingebaut. Zwei Büsche aktualisiert.
+
+Gerade obere weiche Schneekante im Trainingsareal als erster Vergleich eingebaut. Ecken und andere Richtungen nach Abnahme. Noch benötigt: snow_soft_outer_tl.png und snow_soft_inner_tl.png, jeweils 32×32. Zeichenbeschreibung in WORLD-TEXTURES.md. Keine neuen Zeichnungen für Trainingsspiel, Tutorial oder Vignette nötig. PC für später.
+
+## Vorheriger Stand
+
 # Trainingsfeld – aktuelle Fassung 0.76
 
 Minispiel vom Nutzer abgenommen und passende Anleitung ergänzt. Gemeinsames Tutorial mit echten Spielgrafiken, Spurwechsel, Richtung/Höhe und Kraftverfolgung. Beim ersten Öffnen automatisch, später über Anleitung. Keine Fortschrittsänderungen durch die Vorschau, Spiel vollständig pausiert. Escape und Wiederaufruf geprüft.

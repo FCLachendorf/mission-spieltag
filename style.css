@@ -100,3 +100,8 @@ button{border-radius:2px;border-width:2px;box-shadow:2px 2px 0 #09190f;min-heigh
 #kitchen-cold-meter{position:absolute;left:5.625%;top:30.5556%;width:14.0625%;height:3.3333%;background:#152a35;border:1px solid #b7d7df;z-index:3;pointer-events:none}#kitchen-cold-fill{display:block;height:100%;width:0;background:#7bd5f1}#kitchen-cold-label{position:absolute;left:0;right:0;bottom:100%;font-size:clamp(7px,1.2vh,10px);color:#f4f2dc;text-align:center;text-shadow:1px 1px #000}
 .kitchen-cook-progress{position:absolute;top:44.4444%;width:17.1875%;height:2.2222%;background:#1d2017;z-index:3;pointer-events:none}.kitchen-cook-progress i{display:block;height:100%;width:0;background:#e6c76c}#kitchen-progress-sausage{left:38.4375%}#kitchen-progress-fries{left:57.8125%}
 .kitchen-scene-label{position:absolute;font-size:clamp(7px,1.2vh,10px);color:#ffe9b7;text-shadow:1px 1px #000;z-index:3;pointer-events:none}#kitchen-return-count{left:24.5%;top:64%}#kitchen-crate-count{left:29%;top:94%}#kitchen-hand{position:absolute;z-index:8;pointer-events:none;background-repeat:no-repeat;image-rendering:pixelated;transform:translate(-50%,-50%);filter:drop-shadow(1px 2px 0 #0008)}#kitchen-scene #kitchen-start{position:absolute;left:50%;top:79%;transform:translate(-50%,-50%);z-index:9;min-width:150px;margin:0;min-height:38px;font-size:12px}#kitchen-scene #kitchen-start[hidden]{display:none}
+
+
+/* A static compositor layer keeps the vignette without live-canvas blur/readback. */
+#world-focus{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:1;will-change:opacity;background:radial-gradient(ellipse 76vw 76dvh at 50% 56%,rgba(9,12,18,0) 31.58%,rgba(9,12,18,.14) 74%,rgba(9,12,18,.40) 100%)}
+#world-focus[hidden]{display:block;opacity:0}

@@ -28,7 +28,7 @@ const setup=require('./check-world-update.cjs');
   assert(b.imageCalls.some(call=>call.src.includes('props/box.png')),'existing material cart not reused');
   assert.equal(t.files.training_banner,'minigames/training/banner_fcl.png');
   for(const event of t.RUN_EVENTS){assert(event.blocked.length>0&&event.blocked.length<3,'all running lanes blocked');assert(t.RUN_LANES.some(x=>t.runnerPass(event,x)),'no safe route past training equipment');}
-  b.imageCalls.length=0;t.drawWorldVignette();assert(b.imageCalls.length>0,'world edge effect missing');
+  b.imageCalls.length=0;t.drawWorldVignette();assert(!b.nodes['world-focus'].hidden,'world edge effect missing');
   for(const id of ['shoot','kitchen','repair','goods-sort','deposit-game','computer','album','uwe-dialog','settings']){
     b.nodes[id].open=true;b.imageCalls.length=0;t.drawWorldVignette();
     assert.equal(b.imageCalls.length,0,'world blur rendered while '+id+' is open');b.nodes[id].open=false;
