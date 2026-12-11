@@ -1,3 +1,13 @@
+# Trainingsfeld – aktuelle Fassung 0.78
+
+Training und Anleitung bleiben abgeschlossen. Außenareal jetzt mit flachen Schneeübergängen in allen Richtungen, wechselnden Bodenkacheln und zusammenhängenden dunkleren Rasenstreifen. Schmutz als transparente Auflage. Auffälliges Pflaster selten.
+
+Kleines Holzschild statt großer Tafel. Nur aktiver Trainingspunkt mit Ring/Licht/Raute; kein zusätzliches Rechteck. Raute vor allen Figuren. Nach Abschluss dezenter Ring zum Wiederholen, Wegpfeil führt zur nächsten Pflichtaufgabe. Beim Tragen weist er zum richtigen Bereichswechsel und zur Ablage.
+
+Schritte passend zum Grund und leise Außenatmosphäre, im Menü getrennt abschaltbar. Genauere Trainingsschatten aus vorbereiteten Alpha-Masken mit Aussparungen, keine laufenden Filter. Full-HD-Softwaretest nach Aufwärmen ungefähr 13–14 ms pro Laufbild. Nutzerabnahme der gefühlten Flüssigkeit und Audioabstimmung bleibt sinnvoll. Neue Soundideen in SOUND-PLAN.md; PC weiterhin für später.
+
+## Vorheriger Stand
+
 # Trainingsfeld – aktuelle Fassung 0.77
 
 Minispiel und Anleitung vom Nutzer abgenommen. Bereits gesehene Anleitung bleibt nun nach Neuladen gespeichert. Feld rechts, gepflasterte Fläche links und Aufbaufolge bleiben bestehen.

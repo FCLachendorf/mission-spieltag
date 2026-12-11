@@ -13,7 +13,7 @@ const setup=require('./check-world-update.cjs');
   }
   const finish=t.runnerGoalLayout(t.RUN_LENGTH);
   t.shotRun.phase='x';t.shotRun.mode='training';t.shotRun.lastTime=null;b.imageCalls.length=0;t.drawShot(1000);
-  const renderedGoal=b.imageCalls.find(call=>call.src.includes('goal_small'));
+  const renderedGoal=b.imageCalls.find(call=>call.src.includes('goal_small')&&call.args[0]===finish.x);
   assert(renderedGoal,'shooting goal missing');assert.deepEqual([finish.x,finish.y,finish.w,finish.h],renderedGoal.args,'approach must end at the shooting goal position and size');assert.equal(finish.alpha,1);
   assert(finish.w<240,'training goal not reduced');
   const aim=t.trainingTarget({x:400,y:126});assert(aim.x>finish.x&&aim.x<finish.x+finish.w&&aim.y>finish.y&&aim.y<finish.y+finish.h,'aim guide outside displayed goal');

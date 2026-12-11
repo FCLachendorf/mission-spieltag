@@ -1,0 +1,32 @@
+# Geräusche – Stand 0.78
+
+Eingebaut: sechs Untergrundgruppen mit insgesamt 16 Schrittaufnahmen und eine Außenatmosphäre. Schritte und Wind/Schnee sind im Menü getrennt abschaltbar; die Wahl bleibt auch nach Spielstand-Reset gespeichert. Audio startet erst nach einer Eingabe. Schritte nur bei tatsächlicher Bewegung, nicht gegen Hindernisse; Pause bei Dialogen, Minispielen und verborgenem Tab. Außenatmosphäre nur beim Erkunden draußen. Kein Ambient-Doppelstart nach Rückkehr aus einem Minispiel.
+
+| Untergrund | Gelieferte Sounds |
+| --- | --- |
+| path_01/02/03 | path1/2.ogg |
+| grass_01 bis grass_04, Gras mit Schmutzauflage | pitch1/2/3.ogg |
+| snow | snow1/2/3.ogg |
+| paving_01/02/03 | stone1/2/3.ogg |
+| Lagerboden | storage1/2.ogg |
+| Treffpunkt-Holzboden | wood1/2/3.ogg |
+| Draußen | ambient_outside.ogg, leise Schleife |
+
+Schritte laden pro benötigtem Untergrund einmal und wechseln möglichst ohne unmittelbare Wiederholung. Höchstens drei gleichzeitige Schrittstimmen; kurze zufällige Tonhöhenvariation. Die sechs Minuten lange Atmosphäre wird als einzelne Audiospur abgespielt, nicht als großer dekodierter Web-Audio-Puffer. CD-Player bleibt separat bedienbar.
+
+## Weitere passende Aufnahmen
+
+Noch nicht eingebaut. Kurze einzelne WAV- oder OGG-Dateien ohne Stille am Anfang/Ende reichen; keine fertigen langen Tonfolgen. Mehrere Varianten sind schön, aber zunächst genügt eine pro Ereignis. Lautstärke und gelegentliche Tonhöhenvariation lassen sich im Code abstimmen.
+
+| Bereich | Vorschlag unter assets/sounds | Klang / ungefährer Umfang |
+| --- | --- | --- |
+| Training | ball_kick.ogg, ball_post.ogg, ball_net.ogg | Kurzer Schusskontakt (0,1–0,3 s), Pfostentreffer, weiches Netzrascheln (je 0,2–0,6 s). |
+| Parcours | obstacle_bump.ogg | Kurzer dumpfer Kontakt, nicht laut oder erschreckend (0,1–0,3 s). |
+| Material | item_pick.ogg, item_place.ogg, row_clear.ogg | Dezentes Aufnehmen/Absetzen; kurze freundliche Dreier-Aufräumfolge (0,1–0,4 s). |
+| Pfand | bottle_pick.ogg, bottle_merge.ogg, crate_drop.ogg | Leises Glas-/Plastikklacken, heller Kombinier-Plopp, Flasche in Kiste (0,1–0,4 s). |
+| Schneeschaufeln | shovel_scrape.ogg, snow_push.ogg | Kurzes Schaben und weicher Schneeschub (0,3–0,8 s); optional nahtloser Schabeton für die Wischbewegung. |
+| Fenster | nail_pull.ogg, wood_creak.ogg, cloth_wipe.ogg | Metall-Plopp, kurzes Holzknarzen, Tuchreiben (0,1–0,5 s). |
+| Geld / Ergebnis | coin_gain.ogg, success.ogg, retry.ogg | Kurzes Münzklirren; kleine Erfolgsfolge; dezenter Fehlversuch (0,15–0,7 s). |
+| Bedienung | ui_click.ogg, page_turn.ogg, door_open.ogg | Sehr leiser Tastendruck (0,05–0,1 s), Papierblättern und Türgeräusch (0,2–0,7 s). |
+
+Priorität: Ballkontakt und Netz, Material/Pfand, Münzfeedback. Danach Schnee und Fenster; zuletzt allgemeine Bedienklänge. Nicht jedes Hover, jeder Partikel oder jeder kleine Bewegungsschritt benötigt zusätzlich einen Ton. Keine gesprochenen Hinweise nötig.

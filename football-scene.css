@@ -72,3 +72,6 @@ html body #shoot[data-mode="training"] :is(#shot-left,#shot-right) img{width:cla
 #shoot #shot-right img{transform:translate(-6.25%,-3.125%)}
 
 html body #shoot[data-mode="training"] .shot-top{justify-content:flex-end;gap:8px}
+
+/* Static silhouette cast from the actual board, including its two separate feet. */
+#training-score:before{inset:0;width:100%;height:100%;background:#263a49;opacity:.18;mask:url('assets/minigames/training/training_scoreboard.png?v=78') center/100% 100% no-repeat;-webkit-mask:url('assets/minigames/training/training_scoreboard.png?v=78') center/100% 100% no-repeat;transform:matrix(1,0,-.38,-.16,0,0);transform-origin:center bottom}

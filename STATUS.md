@@ -1,3 +1,23 @@
+## Test 0.78 – Natürliche Bodenvarianten, Schritte und eindeutige Ziele
+
+331 Quellbilder auf Nutzerwunsch verglichen. 43 neue/geänderte Weltbilder und 17 neue Audiodateien übernommen (60 Dateien): alle gelieferten Bodenvarianten, 20 weiche gerade Schneeränder, acht neue Schneeecken, zwei Lagerbodenvarianten sowie drei veränderte Containerfassaden. Sechs bereits bekannte PC-Bilder bleiben zurückgestellt.
+
+Alle Außenbereiche verwenden die flachen Schnee-Alphaüberlagerungen direkt auf dem Grund, einschließlich Pflaster. Alte Kontur-Auslesung entfernt. Seitliche Dateinamen beschreiben die gegenüberliegende Bodenseite; left/right beim Laden passend vertauscht. Boden wird weiterhin einmal je Bereich/Heizungszustand vorbereitet, nicht pro Bild aufgebaut. Varianten per Koordinaten-Hash stabil gewählt, ohne Flackern bei Rückkehr oder Neuladen. Pflaster mit bestehendem 24-Weltpixel-Raster; paving_03 nur etwa 2 Prozent. Dunkles grass_03/04 in jeweils drei Kacheln breiten Streifen, helle/dunkle Paare leicht variiert. Transparente grass-worn.png liegt über der jeweils gewählten Rasenfarbe. Im aktuellen Quellordner liegt eine grass-worn.png, keine separaten grass-worn_01/02. Keine fiktiven Dateien geladen.
+
+world-audio.js: 16 Schrittaufnahmen für Weg, Gras, Schnee, Stein, Lager und Holz. Nur tatsächlich zurückgelegte Strecke löst Schritte aus; keine Schritte beim Stillstehen, gegen Wände oder bei pausiertem Spiel. Zufällige Varianten ohne unmittelbare Wiederholung, geringe Tonhöhenvariation, maximal drei gleichzeitige Stimmen. Benötigte Gruppen einmalig laden/dekodieren. Außenatmosphäre als einzelne leise 6-Minuten-Schleife, nur beim Erkunden draußen; Pause in Innenräumen, Minispielen, Menüs und verborgenem Tab. Erst nach Eingabe freigeben. Schritte und Atmosphäre getrennt im Menü abschaltbar, unabhängig vom Spielstand gespeichert. Zusätzliche Soundwünsche und Dateivorschläge in SOUND-PLAN.md.
+
+Holzschilder von 96 auf 44 Weltpixel Breite verkleinert (etwa ein Fünftel der bisherigen Fläche), dunklere Schrift mit sehr kleiner heller Unterlegung. Deckender Hintergrund am Kassenpanel schließt transparente Randspalten.
+
+Doppelte Trainingsrechtecke und Stationsziffern entfernt. Nur das jeweils aktuelle Ziel erhält Ring, Licht und Raute; Raute nach der Figur zeichnen. Nach Trainingsabschluss nur ein blasser kleiner Ring ohne Licht/Raute als Wiederholmöglichkeit. Wegpfeil führt mit getragenem Material zuerst zum Bereichswechsel bzw. zur Ablage und nach dem Training zur nächsten Pflichtaufgabe. Schaufel und Eingangsinteraktionen vor abgeschlossenem Training/Fenster nicht anbieten; Schaufelgrafik erst nach Fensterreinigung zeigen.
+
+Trainingsschatten aus einmal vorbereiteten Alpha-Silhouetten der echten Objekte statt Vierecken, einschließlich Tor-/Wagendurchbrüchen und Tafelbeinen. Sehr kleine ferne Schatten auslassen. Browservergleich Full HD im Softwaremodus etwa 12,8–14,3 ms pro vollständigem Laufbild nach Aufwärmen; keine Zusage einer bestimmten Nutzer-Bildrate. Masken-/Farbflächen bleiben begrenzt und werden wiederverwendet.
+
+Validiert: echte Browseransichten 1920×1080 und 844×390, Aufbau/Transport, Raute vor Figur, dezenter Wiederholring, Torschuss und Menü; keine Laufzeitfehler. Alle 16 Schrittdateien im Browser erfolgreich dekodiert. Regressionen für Zuordnung/Abschalten/Speicherung von Audio, begrenzte Stimmen, Führung über Bereichswechsel, Reihenfolge der Zielmarkierung, frühe Sperren, seltenes Pflaster, stabile Rasenstreifen, Bodencaches, Spielstände, Tutorial und Trainingsbelohnungen bestanden.
+
+Nächste Abnahme: Nutzer prüft neue Bodenränder, Schrittlautstärke/Atmosphäre, kleinere Schilder und Wegführung. Keine weiteren Bodengrafiken als Pflicht angefordert. Container und Trainingsspiel samt Anleitung abgeschlossen; PC weiter zurückgestellt.
+
+## Vorheriger Stand
+
 ## Test 0.77 – Weltfokus ohne Live-Blur, neue Weltgrafiken und Bodenkontakt
 
 Nutzervergleich bestätigt: ohne Weltvignette/Blur bleibt die Welt auch nach Training und drei Schüssen flüssig. Teuren Canvas-Randeffekt vollständig entfernt: keine laufenden Weltkopien, kein Blur, keine zusätzliche große Canvas-Bildzeichnung. Abdunklung jetzt als feste CSS-Verlaufsebene über der Welt, unter HUD und Dialogen. Sichtbarkeit nur bei Zustandswechseln geändert; Minispiele ausgenommen. Eigene Training-Vignette unverändert. Kein zusätzliches Vignettenbild erforderlich; ?worldFocus=off bleibt zum Vergleich verfügbar.

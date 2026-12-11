@@ -1,3 +1,13 @@
+# Texturen – Stand 0.78
+
+Geliefert und eingebaut: alle vier geraden Schneerandrichtungen mit jeweils fünf Varianten, acht Schneeecken, grass_01 bis 04, path_01 bis 03, paving_01 bis 03, transparente grass-worn.png und zwei Lagerbodenvarianten. Alte Anfrage nach snow_soft_outer_tl/inner_tl ist damit erledigt. Keine weiteren Bodenzeichnungen nötig, zuerst Gesamtbild abnehmen.
+
+paving_03 nur ungefähr 2 Prozent; dunkle Rasenpaare in zusammenhängenden Streifen. Varianten stabil je Position, nicht pro Bild zufällig. Drei geänderte Containerfassaden übernommen. PC-Grafiken weiterhin zurückgestellt.
+
+16 Schrittaufnahmen und eine Außenatmosphäre eingebaut. Weitere passende Sounds mit Dateinamen, Länge und Priorität in SOUND-PLAN.md. Im aktuellen Quellordner nur grass-worn.png vorhanden; gesonderte grass-worn_01/02 noch nicht vorhanden und daher nicht angefordert/geladen.
+
+## Vorheriger Stand
+
 # Texturen – Stand 0.77
 
 Eingebaut: objective_ring.png (212×88), objective_marker.png (24×16), sign_board.png (111×101), snow_soft_top.png (32×32), drei Halo-Streifen und drei Funkelpartikel. Zwei vorhandene Büsche aktualisiert. Sechs neue PC-Grafiken für später vorgemerkt.

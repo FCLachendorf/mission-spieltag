@@ -104,3 +104,8 @@ html body #deposit-store-0{border-color:#609b66!important}html body #deposit-sto
 html body dialog#album{background-color:#c9c2bd!important;background-image:var(--album-background,none)!important;background-position:center;background-size:cover;background-repeat:no-repeat;border:0!important;border-image:none!important;box-shadow:none!important}
 html body #album::backdrop{background:#100b0999}
 html body #album :is(h2,#album-page,#album-status,.album-nav small){color:#24304d;text-shadow:1px 1px #fff9}
+
+/* Opaque backing closes tiny transparent gaps in the wallet's painted border. */
+html body header #stats{background:#300804!important;isolation:isolate;border-image-outset:0!important}
+.audio-settings{display:flex;flex-wrap:wrap;gap:12px 24px;margin:12px 0;padding:10px;border:1px solid #8e7754;font-size:12px}
+.audio-settings label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}.audio-settings input{width:20px;height:20px;accent-color:#b32a1d}
