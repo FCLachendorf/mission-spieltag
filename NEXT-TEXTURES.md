@@ -1,3 +1,11 @@
+# Grafiken und Audio – Stand 0.79
+
+Keine neuen Grafikdateien angefordert oder kopiert. Verzerrte Fenster-Vorschau, springende Live-Fensterposition und überdeckter Pflasterrand im Code behoben.
+
+24 neue Audiodateien gezielt übernommen: Container-/Kioskatmosphäre und 22 Effektaufnahmen. Schrittpegel gesenkt; neue Musik-/Geräuschregler im Menü. Der vorhandene lange Nagelzug wird über kurze Abschnitte und Abschluss verwendet. Keine zusätzliche Metallaufnahme erforderlich, zuerst im Spiel hören. Details in SOUND-PLAN.md.
+
+## Vorheriger Stand
+
 # Texturen – Stand 0.78
 
 Geliefert und eingebaut: alle vier geraden Schneerandrichtungen mit jeweils fünf Varianten, acht Schneeecken, grass_01 bis 04, path_01 bis 03, paving_01 bis 03, transparente grass-worn.png und zwei Lagerbodenvarianten. Alte Anfrage nach snow_soft_outer_tl/inner_tl ist damit erledigt. Keine weiteren Bodenzeichnungen nötig, zuerst Gesamtbild abnehmen.

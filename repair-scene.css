@@ -31,3 +31,12 @@ html body #knob,html body #repair.window-repair #repair-knob,html body .gui-demo
 html body #repair.window-repair .rotate-arrow{display:none}
 @media(max-height:500px){html body #repair.snow-repair{padding:max(8px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}html body #repair.snow-repair h2{font-size:19px}html body #repair.snow-repair #repair-help{margin:4px 0 8px;font-size:10px}html body #repair.snow-repair #snow-lanes{gap:7px}html body #repair.snow-repair #repair-status{font-size:11px;margin-top:6px}}
 @media(max-width:600px){html body #repair.snow-repair h2{font-size:17px}html body #repair.snow-repair .repair-top button{font-size:10px!important;padding:2px 6px}}
+
+/* Keep the same two-column geometry throughout pulling and cleaning. */
+html body #repair.window-repair #repair-help{display:none!important}
+html body #repair.window-repair .repair-layout{display:grid;grid-template-columns:minmax(0,1fr) clamp(132px,16vw,180px);gap:clamp(16px,3vw,42px);inset:calc(var(--edge-top) + 52px) var(--edge-right) calc(var(--edge-bottom) + 46px) var(--edge-left)}
+html body #repair.window-repair #repair-scene{width:100%;height:100%;min-width:0;justify-content:center}
+html body #repair.window-repair #nail-board{width:min(100%,calc((100dvh - var(--edge-top) - var(--edge-bottom) - 98px)*1.51282),786px)!important;height:auto!important;max-height:100%;aspect-ratio:59/39;animation:none}
+html body #repair.window-repair #repair-control{position:static!important;width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;min-width:0}
+html body #repair.window-repair[data-kind="clean"] #repair-control{visibility:hidden}
+html body #repair.window-repair .repair-top h2.screen-reader{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)}

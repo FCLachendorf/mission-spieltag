@@ -1,3 +1,25 @@
+## Test 0.79 – Zwei Audioregler, Ortsatmosphäre und ruhiger Fensterübergang
+
+Schritte bei Standardregler 50 Prozent exakt 20 dB leiser als 0.78: alter Schrittpegel 0,35, neuer effektiver Pegel 0,07×0,5=0,035. Zentrale getrennte Busse für Geräusche und Musik. Menü direkt oben mit je An/Aus, Regler 0–100 und Prozentwert. Alte Schritt-/Ambient-Schalter werden in die neuen Einstellungen überführt; Speicherung bleibt unabhängig vom Spielstand. CD-Player in den Musik-Master eingebunden.
+
+Mobile-Freigabe erweitert: pointerup, touchend und click neben pointerdown/keydown, stummer Ein-Frame-Start bei erster Freigabe und Wiederaufnahme auch aus interrupted. Gemeinsamer AudioContext für Effekte und über MediaElementSource geroutete Musik; unterstützte AudioSession auf playback. Einmaliges Vorladen kleiner Effekte, kein Quellenaufbau pro Spielbild. AudioContext und AudioSession auf realem iPhone weiterhin abnehmen; Chrome-Mobilformat allein beweist keine Safari-Gerätekompatibilität.
+
+Musik nach Ort statt nach canPlay(): draußen auch bei Uwe, Training, Pokalschießen, Fenster und Schneeschaufeln; Container innen mit eigener Atmosphäre; Kiosk mit eigener 254-Sekunden-Spur. Jede Ortsdatei besitzt genau ein wiederverwendetes Mediaelement, keine lange vollständige Web-Audio-Dekodierung. Beim Wechsel pausieren, bei Rückkehr an derselben Stelle fortsetzen. Verborgener Tab pausiert alle Spuren. Musik im Menü bleibt zur direkten Reglervorschau hörbar.
+
+24 neue Audiodateien gezielt übernommen, keine erneute Bild-Vollprüfung: zwei Ortsatmosphären und 22 Effektdateien. Schüsse (zwei Varianten), Pfosten, Kollision, Material aufnehmen/absetzen/Dreiergruppe, Pfand nehmen/kombinieren/einlagern, Türen, Albumblättern, Münzgewinn, Erfolg/Fehlversuch, Kauf buy.ogg, Schaben/Schneeschub, Tuch und Holz. sucess.ogg bewusst über Erfolgsschlüssel zugeordnet. Kauf nur nach erfolgreichem Kauf, nicht bei Casinoeinsatz oder Verlust. Kein fehlender Netzsound erfunden.
+
+Nagelzug-Aufnahme 9,874 Sekunden: kurze überblendete Abschnitte folgen dem Arbeitsfortschritt, Abschluss aus dem letzten Teil der Aufnahme. Nicht bei jedem Maus-/Touchereignis komplett neu starten. Höchstens zwei Zugabschnitte, Schritte höchstens drei, alle Effekte zusammen höchstens zwölf Stimmen; Abspielpausen/Sperren berücksichtigt. Schneeschub und Tuch ebenfalls kurz und begrenzt statt mehrfacher langer Überlagerungen.
+
+Fenster-Tutorial: beide Brett-PNGs im unverzerrten 59:39-Koordinatenraum des Fensters, keine auf 190×43 zusammengedrückten Bilder. Fenster und Putzdemo gleiche Position. Live-Reparatur mit durchgehend identischem Zweispaltenraster: rechte Kontrollspalte beim Putzen unsichtbar, behält ihren Platz. Fenstergröße und Lage bleiben identisch, kein erneuter Zoom beim Phasenwechsel. Oberer linker Zusatztext und sichtbarer Fenstertitel entfernt, untere Status-/Tippebene bleibt.
+
+Pflasterrand repariert: die zuvor darübergelegte Kantenkachel zeichnete den Grund erneut und überdeckte den Bordstein. Der zwischengespeicherte Pflaster-Bodenrand wird nun vor der Schnee-Alphaauflage mit in dieselbe Kachel gezeichnet. Fugenmaß, Schneetransparenz und Cacheverhalten bleiben erhalten.
+
+Validiert: Browser 844×390 mit echten emulierten Touch-Start/End-Ereignissen und 1920×1080; kein Laufzeitfehler. AudioContext nach Touch running, 25 kleine Klangpuffer geladen; alle 22 neuen Effektdateien erfolgreich dekodiert. Außen-/Container-/Kioskwechsel nur eine aktive Spur; Rückkehr setzt Außenzeit von ca. 2,00 auf 2,21 Sekunden fort, andere Spuren behalten Position. Live-Nagelabschluss: Fenster vor/nach Putzen exakt x145,17/y66/w393,33/h259,98. Menüregler und unverzerrte Vorschau visuell geprüft. Regressionen für 20-dB-Absenkung, Audiofreigabe nach Unterbrechung, Master/Mute/Speicherung, Musikort, kurze Nagelabschnitte, Reparatur, Sortieren, Pfand, Geldfeedback und Training bestanden.
+
+Nächste Abnahme: Nutzer prüft Schritte und Regler auf dem iPhone sowie die Klangabstimmung. Container/Training inhaltlich abgeschlossen, PC weiterhin zurückgestellt.
+
+## Vorheriger Stand
+
 ## Test 0.78 – Natürliche Bodenvarianten, Schritte und eindeutige Ziele
 
 331 Quellbilder auf Nutzerwunsch verglichen. 43 neue/geänderte Weltbilder und 17 neue Audiodateien übernommen (60 Dateien): alle gelieferten Bodenvarianten, 20 weiche gerade Schneeränder, acht neue Schneeecken, zwei Lagerbodenvarianten sowie drei veränderte Containerfassaden. Sechs bereits bekannte PC-Bilder bleiben zurückgestellt.

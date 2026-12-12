@@ -1,3 +1,17 @@
+# Geräusche und Musik – Stand 0.79
+
+Das Menü bietet zwei Gruppen: Geräusche und Musik, jeweils An/Aus plus Lautstärkeregler. Standard jeweils 50 Prozent. Schritte gegenüber 0.78 bei Standardstellung um 20 dB abgesenkt. Einstellungen bleiben nach Neuladen und Spielstand-Reset erhalten.
+
+Musik: ambient_outside.ogg draußen einschließlich Außenspielen und Uwe; ambient_container.ogg im Container; ambient_kiosk.ogg im Kioskspiel. Ortswechsel pausieren die jeweilige Spur und setzen sie bei Rückkehr fort. CD-Player ebenfalls am Musik-Master. Verborgener Tab pausiert Musik und Effekte. Safari-Freigabe über vollständige Touchgeste und Wiederaufnahme unterbrochener Kontexte verbessert, echte Geräteabnahme bleibt offen.
+
+Alle gelieferten Effekte eingebaut: ball_kick1/2, ball_post, obstacle_bump, item_pick/place, row_clear, bottle_pick/merge, crate_drop, snow_scrape/push, nail_pull, wood_creak, cloth_wipe, coin_gain, buy, sucess, retry, ui_click, page_turn und door_open. Dateinamen unverändert. Kein ball_net vorhanden; daher kein entsprechender Ladeversuch.
+
+Der vollständige Nagelzug ist knapp zehn Sekunden lang. Kurze Abschnitte folgen dem Ziehen; sein Abschluss ertönt erst beim gelösten Nagel. Dafür zunächst keinen zusätzlichen Metallton nötig. Lange Schneeschub-/Wischaufnahmen werden passend gekürzt abgespielt. Lautstärken lassen sich nach der Hörprobe weiter abstimmen.
+
+Keine weiteren Pflichtsounds für diese Fassung. Die frühere Wunschliste darunter dient nur als Referenz.
+
+## Vorheriger Stand
+
 # Geräusche – Stand 0.78
 
 Eingebaut: sechs Untergrundgruppen mit insgesamt 16 Schrittaufnahmen und eine Außenatmosphäre. Schritte und Wind/Schnee sind im Menü getrennt abschaltbar; die Wahl bleibt auch nach Spielstand-Reset gespeichert. Audio startet erst nach einer Eingabe. Schritte nur bei tatsächlicher Bewegung, nicht gegen Hindernisse; Pause bei Dialogen, Minispielen und verborgenem Tab. Außenatmosphäre nur beim Erkunden draußen. Kein Ambient-Doppelstart nach Rückkehr aus einem Minispiel.

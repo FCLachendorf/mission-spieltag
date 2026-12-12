@@ -14,7 +14,7 @@
   record.node.querySelector('.feedback-pulse')?.remove();const pulse=document.createElement('div');pulse.className='feedback-pulse'+(small?' feedback-small':'');pulse.dataset.tone=tone;record.node.append(pulse);record.lastTone=tone;record.lastPulse=now;removeLater(pulse,750);
  }
  function money(delta,{host=activeHost()}={}){
-  if(!Number.isFinite(delta)||!delta)return;const record=layerFor(host),pop=document.createElement('div'),amount=document.createElement('span'),coin=document.createElement('img');record.node.querySelector('.feedback-money')?.remove();
+  if(!Number.isFinite(delta)||!delta)return;if(delta>0)globalThis.FCLWorldAudio?.play('coin_gain',{cooldown:220,volume:.22});const record=layerFor(host),pop=document.createElement('div'),amount=document.createElement('span'),coin=document.createElement('img');record.node.querySelector('.feedback-money')?.remove();
   pop.className='feedback-money'+(delta<0?' feedback-spent':'');if(matchMedia('(prefers-reduced-motion: reduce)').matches)pop.classList.add('feedback-reduced');amount.textContent=(delta>0?'+':'')+delta;coin.src=coinURL;coin.alt='';coin.draggable=false;pop.append(amount,coin);record.node.append(pop);removeLater(pop,1200);if(delta>0)outcome(true,{host,small:delta<=5});
  }
  function balance(value,{silent=false}={}){
