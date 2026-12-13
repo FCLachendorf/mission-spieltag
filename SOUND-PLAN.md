@@ -1,3 +1,13 @@
+# Geräusche und Musik – Stand 0.81
+
+Originaldateien woosh.ogg (Spurwechsel) und ball_net.ogg (Netztreffer einschließlich Gegentoren) eingebaut. Keine synthetischen Ersatzgeräusche mehr für diese Ereignisse. ball_post.ogg bei Pfosten/Latte; Uwes synthetische Silbenstimme bleibt erhalten. Alle Ereignisse folgen dem vorhandenen Geräuschregler.
+
+Holzknarzen bereits bei 20 Prozent Nagelzug und ohne die 0,14 Sekunden Stille am Dateianfang; einmal je Nagel. Trainingsschritte auf Rasen und Ballkontakte bleiben streckengebunden, Spurwechselton nur beim tatsächlichen Spurwechsel.
+
+Beide ergänzten Originaldateien im Browser dekodiert. Reale iPhone-/Safari-Hörprobe und subjektive Lautstärkeabstimmung bleiben offen.
+
+## Vorheriger Stand
+
 # Geräusche und Musik – Stand 0.79
 
 Das Menü bietet zwei Gruppen: Geräusche und Musik, jeweils An/Aus plus Lautstärkeregler. Standard jeweils 50 Prozent. Schritte gegenüber 0.78 bei Standardstellung um 20 dB abgesenkt. Einstellungen bleiben nach Neuladen und Spielstand-Reset erhalten.
@@ -44,3 +54,4 @@ Noch nicht eingebaut. Kurze einzelne WAV- oder OGG-Dateien ohne Stille am Anfang
 | Bedienung | ui_click.ogg, page_turn.ogg, door_open.ogg | Sehr leiser Tastendruck (0,05–0,1 s), Papierblättern und Türgeräusch (0,2–0,7 s). |
 
 Priorität: Ballkontakt und Netz, Material/Pfand, Münzfeedback. Danach Schnee und Fenster; zuletzt allgemeine Bedienklänge. Nicht jedes Hover, jeder Partikel oder jeder kleine Bewegungsschritt benötigt zusätzlich einen Ton. Keine gesprochenen Hinweise nötig.
+

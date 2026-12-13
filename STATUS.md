@@ -1,3 +1,17 @@
+## Test 0.81 – Projektstände und Originaldateien zusammengeführt
+
+Desktop-Quelle ist lesbar. Vollständiger Bildvergleich: 332 Bilder geprüft; alle 26 gegenüber GitHub abweichenden Schneeränder/-ecken liegen lokal bereits in der aktuellen Desktop-Fassung vor und werden jetzt veröffentlicht. Zwei transparente grass-worn_01/02 ergänzen ausschließlich die Weltkarte. Trainingslauf bleibt auf Nutzerwunsch sauber. Die sechs noch nicht eingebauten PC-Bilder bleiben zurückgestellt; gui/status_success.png ist als einzige bestehende Desktop-Bilddatei gegenüber dem Arbeitsprojekt verändert und bleibt außerhalb dieser Korrektur unverändert.
+
+Originale woosh.ogg und ball_net.ogg aus dem Desktop-Ordner übernommen. Spurwechsel und Netztreffer verwenden diese Dateien statt synthetischer Ersatzgeräusche. Neuere Uwe-Dialoge mit Silbenstimme sowie Pfosten-/Lattenklassifikation aus dem veröffentlichten 0.80-Stand erhalten. Trainingsschritte, Ballkontakte, Schneepartikel und ansteigendes Tempo mit begrenzter Hilfe nach wiederholten Kollisionen erhalten.
+
+Pflasterrand mit Alpha-Profil-Korrektur aus dem lokalen 0.80-Stand zusammengeführt: Pflaster, Rand und weicher Schnee bleiben gemeinsam sichtbar. Holzknarzen einmal je Nagel bei 20 Prozent Zugfortschritt; 0,14 Sekunden Stille am Dateianfang übersprungen. Vorbereiteter Lampenschein aus dem neueren GitHub-Stand erhalten.
+
+Validiert: Browser 1920×1080 und 844×390 mit Hof, Training und eingeschaltetem Flutlicht; 269 Bilder geladen, keine Laufzeitfehler. Beide Originaltöne im Browser dekodiert (Woosh 0,517 s, Netz 0,859 s). Pixeltest für Pflasterrand auf zwei geraden Kanten und einer Ecke bestanden. Gezielte Prüfungen für vollständigen Parcours, begrenzte Temposenkung, Trainingsserien/Belohnungen, Tor/Pfosten/Latte, frühes einmaliges Knarzen, Reparatur, Audio-Regler, Weltfortschritt und sichere Materialpositionen bestanden. Reale iPhone-/Safari-Hörprobe bleibt offen.
+
+Nächster Schritt: Containerhof als Außenbereich mit begrenzter Abnahmeliste (Bodenanschlüsse, Kollisionen, Größen/Tiefen, Dekoration und Aufgabenführung) abschließen. Bereits abgenommene Container-Innenräume bleiben abgeschlossen. Danach Spieltagsbereich und Minispiele fertigstellen; PC-Easter-Eggs zum Schluss. Zieltermin: Freitag, 18. Dezember 2026, abends; Umfang und kompletter Spieldurchlauf müssen dafür noch geprüft werden. Optional path_soft_top.png, keine weiteren Soft-Grafiken als Pflicht.
+
+## Vorheriger Stand
+
 ## Test 0.80 – Trainingsrasen und Torgeräusche (Nachbesserung)
 
 Worn-Overlay aus der Trainingsperspektive entfernt, normale Weltkarten-Overlays unverändert. Treffer am Pfosten oder an der Latte werden in der Zielgeometrie vor Tor/Fehlschuss erkannt (8 Einheiten Training, 10 Finale). Sie zählen nicht als Tor und lösen beim Flugabschluss ball_post aus. Tore lösen ball_net aus, auch bei Gegentoren im Finale. ball_net.ogg ist derzeit nicht im Repository vorhanden; bis zur Lieferung der Originalaufnahme wird ein kurzer synthetischer Netzton als Fallback verwendet. Die vorhandene ball_post.ogg bleibt unverändert. Spielmenü wieder Version 0.80; neuer Cache-Suffix.
@@ -885,4 +899,5 @@ BrowserprÃƒÂ¼fung bei 844Ãƒâ€”390: Laden aller Grafiken, Bewegung, Ge
 ## Offen
 
 Eigentliche Platzpflege-Minispiele und ElfmeterschieÃƒÅ¸en, Finale, Abschlusskarte, Audio, individuell angepasste Figur. GebÃƒÂ¤ude sind weiterhin gezeichnete Platzhalter nach den Referenzfotos. Rasenheizung ist ein spielerisch vereinfachtes Upgrade. Noch kein vollstÃƒÂ¤ndiges 10Ã¢â‚¬â€œ20-Minuten-Spiel.
+
 

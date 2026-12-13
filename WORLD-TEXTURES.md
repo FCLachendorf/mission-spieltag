@@ -1,3 +1,13 @@
+# Boden und Licht – Stand 0.81
+
+Überarbeitete Desktop-Schneebilder mit GitHub abgeglichen: 20 gerade snow_soft-Varianten und sechs abweichende Eckbilder jetzt veröffentlicht. Pflasterrand bleibt durch eine vorberechnete Alpha-Verschiebung im transparenten Saum sichtbar; Reihenfolge Pflaster → Pflasterrand → Schnee. Keine weitere Bordsteingrafik nötig.
+
+grass-worn_01.png und grass-worn_02.png variieren die Abnutzung auf den Weltkarten. Der perspektivische Trainingslauf bleibt auf Nutzerwunsch sauber. Flutlichtschein wird einmal vorbereitet, die Lampentextur bleibt unverändert.
+
+Optional: assets/tiles/path_soft_top.png, 32×32, transparente PNG. Erdtextur passend zu path_01 oben deckend, nach unten unregelmäßig in Transparenz auslaufen lassen. Untere Hälfte überwiegend frei; kein eingebautes Grün und kein Schatten. Eine Richtung genügt zunächst. Erst nach Lieferung einbauen.
+
+## Vorheriger Stand
+
 # Boden, Schilder und Zielmarkierung – Stand 0.78
 
 Der gelieferte Schnee-Satz ist vollständig eingebaut: snow_soft_top/bottom/left/right_01 bis 05 und die acht aktualisierten snow_border_*_corner.png. Weiche gerade Kanten und Eckbilder ersetzen die bisherigen erhöhten Ränder in allen Außenbereichen. Keine zusätzlichen Außen-/Innenecken mehr zeichnen. Die seitlichen Dateinamen beschreiben die gegenüberliegende Bodenseite; im Ladeplan bereits korrekt ausgeglichen.
@@ -16,3 +26,4 @@ Alle neuen Kacheln 32×32. Position bestimmt die Variante; beim Laufen oder Neul
 Holzschild sign_board.png proportional auf 44 Weltpixel Breite verkleinert, Schrift im Code. Gelieferter Zielring und Marker unverändert nutzbar. Keine zusätzliche Rahmenmarkierung im Ring; nach Abschluss dezenter Ring ohne Licht/Raute als Wiederholhinweis. Partikel und Ringlicht nur beim aktuellen Trainingsziel. Raute liegt vor Figur und Umgebung.
 
 Keine weiteren Pflichtgrafiken für diesen Stand. Optional später flache Schneeflecken mit viel transparenter Fläche. Neue Soundliste in SOUND-PLAN.md.
+
