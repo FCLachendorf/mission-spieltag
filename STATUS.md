@@ -1,3 +1,9 @@
+## Test 0.80 RC1 – Fortsetzung nach Chat-Unterbrechung (Entwicklungszweig)
+
+Neu: Uwe-Dialoge persönlicher und in kurze Seiten unterteilt; synthetische, spielerische Silbenstimme am vorhandenen Geräuschregler. Läufer: Fortschritt erhöht Geschwindigkeit, wiederholte Kollisionen erleichtern den jeweiligen Abschnitt. Rasen-/Ballkontakte, Spurwechselton (vorläufig synthetisch), Schneepartikel und rund 10 Prozent abgenutzte Rasenkacheln. Holzknarzen bereits bei 55 Prozent Nagelzug. Pflasterrand im 32-Pixel-Cache mit lokalen statt Weltkoordinaten gezeichnet. Vorbereiteter subtiler Schein an eingeschalteten Stadionlampen.
+
+Offen: Nutzerdatei woosh.ogg und überarbeitete Schnee-/gegebenenfalls Path-soft-Grafiken sind im Ausgangsstand auf GitHub nicht verfügbar; keine neuen Nutzerassets übernommen. Der Spurwechselton ist daher vorläufig. Browser-/iPhone-Abnahme, Ausrichtung der Lampenscheine und visuelle Randkorrekturen noch nicht bestätigt. Kein Release auf main/GitHub Pages. Keine Erweiterung des Spieltagsfelds oder PC-Inhalts.
+
 ## Test 0.79 – Zwei Audioregler, Ortsatmosphäre und ruhiger Fensterübergang
 
 Schritte bei Standardregler 50 Prozent exakt 20 dB leiser als 0.78: alter Schrittpegel 0,35, neuer effektiver Pegel 0,07×0,5=0,035. Zentrale getrennte Busse für Geräusche und Musik. Menü direkt oben mit je An/Aus, Regler 0–100 und Prozentwert. Alte Schritt-/Ambient-Schalter werden in die neuen Einstellungen überführt; Speicherung bleibt unabhängig vom Spielstand. CD-Player in den Musik-Master eingebunden.
