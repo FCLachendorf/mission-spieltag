@@ -1,3 +1,9 @@
+## Test 0.80 – Trainingsrasen und Torgeräusche (Nachbesserung)
+
+Worn-Overlay aus der Trainingsperspektive entfernt, normale Weltkarten-Overlays unverändert. Treffer am Pfosten oder an der Latte werden in der Zielgeometrie vor Tor/Fehlschuss erkannt (8 Einheiten Training, 10 Finale). Sie zählen nicht als Tor und lösen beim Flugabschluss ball_post aus. Tore lösen ball_net aus, auch bei Gegentoren im Finale. ball_net.ogg ist derzeit nicht im Repository vorhanden; bis zur Lieferung der Originalaufnahme wird ein kurzer synthetischer Netzton als Fallback verwendet. Die vorhandene ball_post.ogg bleibt unverändert. Spielmenü wieder Version 0.80; neuer Cache-Suffix.
+
+Die lokal überarbeiteten Schnee-Texturen und der Original-Woosh sind weiterhin nicht verfügbar, daher keine neuen Bild- oder Audiodateien in diesem Commit. JavaScript-Syntax und Trefferklassifikation geprüft; Browser-/Hörtest offen.
+
 ## Test 0.80 RC1 – Fortsetzung nach Chat-Unterbrechung (Entwicklungszweig)
 
 Neu: Uwe-Dialoge persönlicher und in kurze Seiten unterteilt; synthetische, spielerische Silbenstimme am vorhandenen Geräuschregler. Läufer: Fortschritt erhöht Geschwindigkeit, wiederholte Kollisionen erleichtern den jeweiligen Abschnitt. Rasen-/Ballkontakte, Spurwechselton (vorläufig synthetisch), Schneepartikel und rund 10 Prozent abgenutzte Rasenkacheln. Holzknarzen bereits bei 55 Prozent Nagelzug. Pflasterrand im 32-Pixel-Cache mit lokalen statt Weltkoordinaten gezeichnet. Vorbereiteter subtiler Schein an eingeschalteten Stadionlampen.
