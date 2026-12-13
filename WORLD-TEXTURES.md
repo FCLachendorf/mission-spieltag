@@ -1,3 +1,11 @@
+# Boden und Hof – Stand 0.82
+
+Pflaster, Pflasterränder und sämtliche Schneeauflagen liegen unverändert im gemeinsamen 32×32-Raster. Die Alpha-Verschiebung aus 0.81 ist entfernt. Schnee wird genauso wie am Weg ohne Zuschneiden oder Verschieben über den Boden gelegt. Keine neuen Schnee- oder Pflastergrafiken nötig.
+
+Texturvorschläge für Bierzeltgarnitur, optionalen Mülleimer und Pflanzkübel sowie die anschließenden Innenraumpunkte stehen in COURTYARD-TEXTURES.md.
+
+## Vorheriger Stand
+
 # Boden und Licht – Stand 0.81
 
 Überarbeitete Desktop-Schneebilder mit GitHub abgeglichen: 20 gerade snow_soft-Varianten und sechs abweichende Eckbilder jetzt veröffentlicht. Pflasterrand bleibt durch eine vorberechnete Alpha-Verschiebung im transparenten Saum sichtbar; Reihenfolge Pflaster → Pflasterrand → Schnee. Keine weitere Bordsteingrafik nötig.

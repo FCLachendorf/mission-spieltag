@@ -1,3 +1,17 @@
+## Test 0.82 – Originale 32er-Kacheln und erster Containerhof-Pass
+
+Die zusätzliche Schneeverschiebung aus 0.81 war falsch für die gelieferten Kacheln und ist vollständig entfernt. Kein Alpha-Scan, keine Verschiebung und kein Zuschneiden der Schneeauflagen. Pflaster ebenfalls vom alten 24er-Raster auf die ausdrücklich gewünschten 32×32 gebracht. Reihenfolge unverändert Pflaster, Pflasterrand, Schnee. 121 Randkacheln über alle drei Außenbereiche pixelgenau mit unverändert übereinandergelegten Originalbildern verglichen: 81 gerade Ränder, 40 Ecken.
+
+Containerhof mit zehn zusätzlichen Pflanzen in fünf Randgruppen, sieben zusätzlichen Schneehaufen und einer abgegrenzten gepflasterten Sitzecke ergänzt. Vorhandene Zaungrafiken mit überlappenden Endpfosten verbunden, kleine Bodenkollisionen und Schatten. Hauptwege, Türvorplätze und Transportplätze frei. Frühere generierte beige Bank entfernt. Garnitur noch nicht vorhanden; konkrete PNG-Vorschläge in COURTYARD-TEXTURES.md. Keine nicht gelieferten Bilder geladen.
+
+Schaufel dauerhaft von Anfang an sichtbar bei x128/y314 vorne links an der Garage. Aufnehmen erst nach Training und Fensterreinigung, solange Eingänge noch freizuräumen sind. Getragene Schaufel nicht zusätzlich am Abstellplatz zeichnen; Abstellen bleibt möglich, danach kein erneutes Aufheben für die erledigte Aufgabe. Aufgabentexte und Uwe-Hinweis auf Garage angepasst.
+
+Freigeräumte Außentüren mit dezentem Zielring und Marker; aktuelle Hofaufgabe mit vorhandenem Ring, Partikeln und Marker hervorgehoben. Doppelte Marker am aktiven Eingang vermieden. Außen keine alten rechteckigen Interaktions- oder Wegmarkierungen mehr. Innenraum bleibt für die anschließende Runde: Rechteckmarkierungen, höherer transparenter Durchgang, Rückwand ohne wiederholte Sockelleiste und FUNDSTÜCK-Bodentext sind in der Texturliste notiert.
+
+Validiert: Browser 1920×1080 und 844×390 sowie Hofübersicht, 271 Bilder ohne Laufzeitfehler. Alle Türen, Schaufel, Materialplätze, Bereichswechsel und Sitzecke über zusammenhängende Laufwege erreichbar (6598/6639 freie Rasterpunkte vor/nach Türfreigabe). Alter Fundort unter neuem Zaun wird sicher versetzt, bereits gesammelte Gegenstände und Geld bleiben erhalten. Regressionen für Weltfortschritt, Trainingsserien, Trainingseffekte, Bodenvarianten, Schatten und Zielmarker bestanden.
+
+## Vorheriger Stand
+
 ## Test 0.81 – Projektstände und Originaldateien zusammengeführt
 
 Desktop-Quelle ist lesbar. Vollständiger Bildvergleich: 332 Bilder geprüft; alle 26 gegenüber GitHub abweichenden Schneeränder/-ecken liegen lokal bereits in der aktuellen Desktop-Fassung vor und werden jetzt veröffentlicht. Zwei transparente grass-worn_01/02 ergänzen ausschließlich die Weltkarte. Trainingslauf bleibt auf Nutzerwunsch sauber. Die sechs noch nicht eingebauten PC-Bilder bleiben zurückgestellt; gui/status_success.png ist als einzige bestehende Desktop-Bilddatei gegenüber dem Arbeitsprojekt verändert und bleibt außerhalb dieser Korrektur unverändert.
