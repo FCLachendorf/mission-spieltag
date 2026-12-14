@@ -1,3 +1,17 @@
+# Abnahme von 0.89
+
+Menü → Spielfeld-Test: nach dem Pfand. Eigener Stand bleibt gesichert.
+
+1. Kabelrahmen oben bis unten; Buttons verdecken auch mobil keinen Anschluss. electric.ogg ab Aufnahme, still nach Loslassen/Schließen. Falsche Verbindung: shock.ogg, stärkerer blauer Ausbruch mit Lichtbögen. Fertiger Stromkasten bis Pokalsieg ohne Kreis/Aktion.
+2. Tribüne: drei große geöffnete Mülltonnen links, daneben die Suchsymbole. Mehr Becher, Teller, Flaschen und helle Handschuhe zwischen weniger roter Kleidung; je fünf echte Funde. Lesbarkeit/Suchschwierigkeit auf dem Handy abnehmen.
+3. Julio in vier Richtungen stehend/gehend, innen und draußen sowie im Trainingslauf ansehen. Körperhöhe und Füße wie bisher, breiterer eigener Körperbau bleibt sichtbar. Schaufel als separates gehaltenes Objekt prüfen. Kreidewagen und andere Gegenstände behalten ihre Ausrichtung.
+4. Oberer Weg wieder ungespiegelt in top/mid/bottom-Reihenfolge.
+5. Nach Pokalsieg im Menü Kabelspiel/Tribüne/Kreiden wiederholen. Keine erneute Gebühr, kein Zurücksetzen erledigter Aufgaben. Kreiden kann im Menü beendet werden; Wegreisen oder Neuladen stellt den fertigen Platz wieder her. Training jederzeit im üblichen Ablauf wiederholbar.
+
+Keine weiteren Pflichttexturen für diese beiden Spiele. Charakterordner-Vorschlag in CHARACTER-ASSETS.md. Gesamtspielzeit weiterhin im vollständigen Durchlauf prüfen.
+
+## Vorheriger Stand
+
 # Abnahme von 0.88
 
 Menü → „Spielfeld-Test: nach dem Pfand“. Originalstand bleibt gesichert; Wiederherstellen weiterhin möglich.

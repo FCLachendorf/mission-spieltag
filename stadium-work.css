@@ -53,7 +53,7 @@ html body #stadium-work .search-item{position:absolute;transform:translate(-50%,
 @media(prefers-reduced-motion:reduce){#stadium-work .stand-clean,#stadium-work .clean-beam{animation-duration:.1s}#stadium-work .clean-spark{display:none}}
 
 /* Same full-screen background and bottom controls as the completed sorting games. */
-html body dialog#stadium-work[open]{padding:0;gap:0;display:block}
+html body dialog#stadium-work[open]{padding:0;gap:0;display:block;border:0!important;border-image:none!important;box-shadow:none!important}
 html body dialog#stadium-work[data-kind=wires][open]{background:#17231e var(--electric-background) center/cover no-repeat}
 html body #stadium-work .work-header[hidden],html body #stadium-work .work-wallet,html body #stadium-work [data-tutorial-help][hidden]{display:none!important}
 html body #stadium-work :is(.work-status,.work-counters){position:absolute!important;inset:auto!important;left:-10000px!important;top:0!important;width:1px!important;height:1px!important;min-height:0!important;margin:0!important;padding:0!important;clip-path:inset(50%);overflow:hidden}
@@ -70,3 +70,11 @@ html body #stadium-work .search-item[data-search-kind="1"]>img{width:calc(32px *
 html body #stadium-work .search-item[data-search-kind="2"]{width:max(44px,calc(44px * var(--prop-scale,1) + 8px));height:max(44px,calc(22px * var(--prop-scale,1) + 8px))}
 html body #stadium-work .search-item[data-search-kind="2"]>img{width:calc(44px * var(--prop-scale,1));height:calc(22px * var(--prop-scale,1))}
 #stadium-work .clean-spark{image-rendering:pixelated;object-fit:contain;filter:drop-shadow(0 0 3px #fff3a8);font:unset;text-shadow:none}
+
+/* Large native category bins and examples use the free area beside the stand. */
+#stadium-work .search-bins{left:12px;top:12px;bottom:72px}
+#stadium-work .search-bin .search-sack{width:var(--bin-size,72px);height:calc(var(--bin-size,72px) * 1.25)}
+#stadium-work .search-example{width:var(--sample-size,42px);height:var(--sample-size,42px)}
+#stadium-work .search-bin-art{gap:12px}
+
+#stadium-work[data-kind=wires] .work-footer>.sort-controls{transform:translateX(var(--wire-controls-shift,0px))}

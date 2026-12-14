@@ -1,3 +1,9 @@
+# Boden – Korrektur 0.89
+
+Die vertikalen Originale path_soft_top/mid/bottom am oberen Stromkastenweg werden nicht mehr gespiegelt. Reihenfolge von oben nach unten beibehalten, Unterlage Gras, darüber der Originalweg und transparente Schneeauflagen. Die frühere Interpretation der Kantenausrichtung war falsch. Originaldateien unverändert.
+
+## Vorheriger Stand
+
 # Boden – Stand 0.88
 
 path_soft_top/mid/bottom bilden den vertikalen Grasabschluss am oberen Stromkasten-Zugangsweg. Der Weg ist dort drei Kacheln hoch. Reihenfolge oben nach unten exakt top → mid → bottom; Laufzeitspiegelung legt die weiche Kante zur tatsächlichen Grasfläche links vom Weg. Originaldateien bleiben unverändert. Gras liegt unten, weicher Weg darüber, transparente Schneeauflagen oben. Nur diese drei Spielfeldkacheln erhalten den neuen Abschluss nach Einschalten der Heizung. Der Hofweg neben dem Container bleibt path, der untere Spielfeldeingang behält left/middle/right.

@@ -1,3 +1,21 @@
+## Test 0.89 – Julio, echte Sammeltonnen und Kabel-Feedback
+
+Original-Kabelrahmen reicht nun über die gesamte Bildschirmhöhe. Rahmen und Anschlüsse teilen dieselben Koordinaten; native Bildproportionen im Querformat erhalten. Restlichen Dialogrand entfernt. Untere Bedienelemente in die freie Lücke zwischen den Anschlussspalten gesetzt, damit auf dem Handy auch das unterste Paar frei bleibt.
+
+electric.ogg läuft als leise Schleife ab Auswahl bzw. Aufnahme des Kabels. Loslassen, Verbinden, Abbruch, Hinweis, Größenwechsel, Fensterwechsel oder Schließen stoppen die Gruppe. Ausstehende Audio-Ladevorgänge prüfen Gruppen-/Sitzungsversion, damit ein bereits losgelassenes Kabel nicht verspätet zischt. Fehler nutzen shock.ogg, dazu 90 größere blaue/weiße Pixel, drei kurze Lichtbögen und einen einmaligen blauen Lichtschein. Keine rasche Blitzfolge.
+
+Fertige Rasenheizung bietet bis zum Pokalsieg keine Aktion und keinen Interaktionskreis. Auch erfolgreiche Kiosk-Schichten und Teststand-Container-Minispiele bieten vorher keine Wiederholung. Training bleibt wiederholbar. Nach Pokalsieg: Kabelspiel und Tribüne als kostenlose, vom Aufgabenfortschritt getrennte Wiederholungen, auch im Menü. Kreiden kann im Menü erneut begonnen/beendet werden; Wiederholungsmarken bleiben getrennt vom fertigen Platz. Reise beendet diese Wiederholung, Neuladen stellt den fertigen Platz wieder her. Bereits gewonnener Pokal bleibt auch bei neu gestarteter oder verlorener Finalwiederholung freigeschaltet.
+
+Tribüne: drei neue bin_paper/bin_cobweb/bin_dirt (48×60) ersetzen Müllsäcke, proportional groß links neben der Szene. Suchsymbol deutlich größer daneben. 48 dauerhaft verteilte Requisiten, davon 24 hellere bzw. neutrale Becher, Teller, Flaschen und Torwarthandschuhe. Weniger rote Kleidung; weiterhin keine Materialwagen/Ballsäcke auf den Sitzen, vier Bälle auf Laufwegen, je fünf echte Papier-/Netz-/Schmutzfunde.
+
+Julios acht Originalposen als Testfigur statt bisherigem Weltspieler. Dateien sind tatsächlich 64×128 statt 64×96; sichtbare Körperhöhe 113 statt 77 Quellpixel. Proportionale Skalierung auf die bisherigen 40,425 Weltpixel Körperhöhe, Fußpunkt auf Quellzeile 120. Keine Stauchung. Innen weiterhin der bisherige Größenfaktor. Training nutzt dieselbe Anpassung mit bisheriger sichtbarer Laufhöhe. Gegner bleibt die alte Figur, Pierre bleibt unverändert. Schaufel als separates gehaltenes Objekt, keine acht Zusatzbilder nötig. Für kommende Personen siehe CHARACTER-ASSETS.md.
+
+Vertikale path_soft_top/mid/bottom wieder exakt in Originalrichtung ohne Spiegelung. Gras → weicher Weg → transparente Schneeauflagen unverändert.
+
+Gezielter SHA-256-Abgleich von 26 Quelldateien: drei Sammeltonnen, acht Julio-Posen und shock.ogg neu übernommen (12 Dateien); 14 bereits aktuelle Dateien unverändert. Desktop-Originale nicht geändert. Modelltests für Wiederholungssperre, isolierte Wiederholungen ohne erneute Kosten, erhaltene Kreidelinien/Pokal und alle acht Figurposen. Getrennter Audiotest für gehaltene Schleife, sofortiges Stoppen und verzögertes Laden. Bestehende Trainings-, Welt-, Kreide- und Pflasterprüfungen. Browserabnahme in Desktop-/Handy-Querformat mit echtem Mausziehen/Touch, beiden Hinweisen, Sammelflug, Glanzübergang, Audio-Dekodierung und Originalweg-Pixelvergleich. Echte Handyabnahme von Körperwirkung, Suchschwierigkeit und Soundlautstärke bleibt offen.
+
+## Vorheriger Stand
+
 ## Test 0.88 – Einheitliche Minispielansichten und plausible Requisiten
 
 Kabelspiel mit Bildschirm füllendem Originalhintergrund, transparentem Rahmen darüber und ohne sichtbare Überschrift. Gemeinsame Bedienleiste mit Verlassen und Hinweis. Beide Spiele führen eine konkrete Aktion mit der Ghost-Hand vor, ohne Fortschritt zu verändern. Ersthilfe, Verlassen-Bestätigung, Gebühr und Wiederaufnahme bleiben erhalten. Gestaltungsregeln für weitere Arbeiten in MINIGAME-DESIGN.md.
