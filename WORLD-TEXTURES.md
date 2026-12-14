@@ -1,3 +1,15 @@
+# Boden und Spielfeld – Stand 0.85
+
+Weicher Eingang jetzt exakt drei 32×32-Kacheln breit. Reihenfolge: Gras, path_soft_left/middle/right, Schneeauflagen. Auch an Schneeecken kein deckender Weggrund über den weichen Pfad gelegt. Originaldateien bleiben unverändert.
+
+Die neun snow_isle-Varianten sind in Originalgröße auf der Zwischenstufe des Hauptplatzes verteilt. 18 Stellen, die zwei großen Inseln je einmal, kleine Varianten häufiger. Keine zusätzliche Tau-Textur nötig. Nach der Tribünenreinigung ist der Platz frei.
+
+Stromkasten 20 Prozent größer, rechts neben dem oberen rechten Flutlicht. Zugang und Pflasterpodest ergänzt. Vor der Tribüne liegt zur Platzseite ein längerer Pflasterstreifen mit Anschluss an den bisherigen Vorplatz.
+
+Begehbare Tribüne noch offen: sichtbarer mittiger Aufgang in der Weltgrafik fehlt. Erst diese Treppe bzw. ein passendes separates Treppenstück liefern; danach Mittelzugang freigeben, Seiten und hintere Kante sperren. Die Minispielgrafiken bleiben davon getrennt.
+
+## Vorheriger Stand
+
 # Boden und Hof - Stand 0.84
 
 Gelieferte path_soft_left/middle/right.png (32×32) am Übergang vom Weg zum Rasen eingebaut. Pflaster samt Rändern und Schnee unverändert. Neue Bank und Stromkasten verwenden die Originalgrafiken.

@@ -1,26 +1,20 @@
-# Spielfeld – Abnahme von 0.84
+# Spielfeld – Abnahme von 0.85
 
-Die bestehenden Positionen bleiben erhalten. Der Hauptablauf ist jetzt Heizung (35 Taler, Kabelspiel), Tribüne (25 Taler, Suchspiel), Kreiden, Kiosk und Elfmeterfinale. Abgebrochene Kabel-/Suchspiele behalten Fortschritt und kosten beim Fortsetzen nichts zusätzlich. Alte erledigte Aufgaben müssen nicht wiederholt werden.
+## Jetzt kontrollieren
 
-## Bitte jetzt testen
+1. Kreidewagen aufnehmen: Kreis und Richtungspfeil verschwinden. Vorne am Rad wird gekreidet. Den Wagen mitten auf dem Platz abstellen: Standort bleibt erhalten und wird wieder markiert, auch nach Neuladen.
+2. Tribüne: neue große worn-Grafik, je 15 Müll/Spinnweben/Schmutz und zusätzliche Requisiten. Nur anklicken; Funde fliegen zu den drei Säcken links. Abbruch/Fortsetzen kostet nichts zusätzlich. Nach allem Aufräumen schräger Glanzstreifen, saubere Grafik und kurze Sterne.
+3. Eingangspfad links/Mitte/rechts; Schnee liegt darüber. Schneeinseln in der Auftauphase ansehen, nach Reinigung verschwinden sie vollständig.
+4. Größeren Stromkasten am oberen rechten Flutlicht und Pflaster vor der Tribüne prüfen.
 
-1. Nach dem Pfand: Pfeil zum Ausgang, Dekoration nur als optionaler Kreis.
-2. Heizung: vier Paare nach Farbe und Form verbinden; auch Antippen statt Ziehen ausprobieren. Einmal abbrechen und fortsetzen. Platz danach noch leicht verschneit.
-3. Tribüne: je fünf Schalen, Flaschen und Müllbeutel einsammeln; Fundzähler prüfen. Wieder öffnen darf nichts erneut kosten. Nach Abschluss restaurierte Tribüne und ganz freier Rasen.
-4. Erst dann Kreidewagen nehmen, Linien fahren, Kiosk und Finale erreichen.
+Alte vollständig erledigte Tribünen bleiben erledigt. Neue Reinigung daher mit neuem bzw. noch nicht abgeschlossenem Spielstand prüfen; eigenen Fortschritt dafür nicht unabsichtlich zurücksetzen.
 
-Die Suchszene ist ein erster spielbarer Stand. Mit nur 15 offen liegenden Objekten auf Schnee ist sie eher eine kurze Aufräumaufgabe als ein anspruchsvolles Suchbild. Für ein stärkeres Suchgefühl empfiehlt sich ein dichter gezeichnetes Bild. Noch keinen Zeitdruck ergänzen, bevor Sichtbarkeit und mobile Bedienung passen.
+## Nächste Grafiken
 
-## Sinnvolle nächste Grafiken
+- Die neun Schneeinseln reichen vorerst, zusätzliche Tau-Textur nicht nötig.
+- Optional später eigene transparente Pixel-Props für Spinnweben (etwa 32×32) und Schmutz (32×32); momentan kleine SVG-Details.
+- Für begehbare Welttribüne einen sichtbaren Mittelaufgang liefern. Aktuelle Treppen liegen außen; keine unsichtbare Korridor-Kollision durch Sitzreihen einbauen. Danach Seiten und hintere Kante sperren, mittig Zugang erlauben.
+- Telefonpunkt für Jörg weiterhin optional als eigene 48×64-PNG; bisher vorläufige Zeichnung.
+- Kreidestrich-Grafik später 32×8 mit transparentem Rand. Bestehende Fahrstrecken und Geometrie bleiben erhalten.
 
-| Priorität | Datei | Vorschlag |
-| --- | --- | --- |
-| Zuerst | props/call_joerg.png | Etwa 48×64, transparent; Telefon auf wetterfester kleiner Ablage, ohne Text oder Boden. Ersetzt die vorläufige Zeichnung am Ausbaupunkt. |
-| Zuerst | tiles/grass_thaw.png | 32×32, transparent, nahtlos wiederholbare unregelmäßige Schneereste. Vorhandener Rasen bleibt darunter sichtbar. |
-| Danach | minigames/stands/search_background.png | Etwa 960×480: größere frontale Tribüne samt Vorplatz, passender Pixelstil, verschiedene nicht sammelbare Details. Keine der 15 Suchobjekte fest einzeichnen; diese werden separat zufällig verteilt. |
-| Optional | minigames/stands/cup_empty.png | 24×32 oder 32×32, transparenter umgekippter leerer Becher. Kann später die vorläufigen Essensschalen ersetzen. Vorhandene cup_empty-Dateien zeigen eine Flasche. |
-| Später | tiles/chalk_stroke.png | 32×8, transparenter Rand, waagerechte etwas körnige weiße Linie; keine komplette Platzgrafik. Erst nach Hauptablauf-Abnahme einbauen. |
-
-Bank, Stromkasten und drei weiche Wegkacheln sind bereits vorhanden. Für Material und Dekoration reichen zunächst die vorhandenen Geräte, Boxen und Zielringe. Zusätzliche Aufgabenobjekte nur zeichnen, wenn sie die jeweilige Handlung klarer machen.
-
-Charakterwahl, NPCs, Elfmeterschützen-Reihenfolge und spielbares Bierpong bleiben bis nach einem vollständigen funktionierenden Hauptdurchlauf zurückgestellt. Gesamtspielzeit weiterhin 15–20 Minuten; die zwei neuen Aufgaben müssen dafür im echten Durchlauf zeitlich geprüft werden.
+Gesamtziel weiterhin 15–20 Minuten; 45 Reinigungsstellen jetzt im echten Durchlauf auf Dauer und Sichtbarkeit prüfen. Charakterwahl, NPCs, Elfmeterschützen-Reihenfolge und spielbares Bierpong erst nach Hauptablauf-Abnahme.
