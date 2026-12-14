@@ -1,19 +1,24 @@
-# Minispiel-Texturen – Stand 0.87
+# Minispiel-Texturen – Stand 0.88
 
-## Übernommen
+## Eingebaut und ausreichend
 
-| Ordner unter assets/minigames | Dateien | Verwendung |
+- electricity/background.png und frame.png (320×180): Hintergrund füllt den Bildschirm, Rahmen mit Anschlüssen proportional darüber.
+- Fünf connector_start/end-Farbpaare (64×32), passende cable-Farbstreifen (2×8). Farben und Symbole aus den Originalgrafiken. Start und Ende jeweils sieben Quellpixel kürzen, gemeinsames Aufleuchten. Kleine blaue Fehlerfunken entstehen im Code; keine Blitzgrafik nötig.
+- grandstand/paper_1/2.png, cobweb_1/2.png und dirt_1/2.png: je fünf Funde mit zwei Varianten. Bildgrößen im Koordinatenraum der Tribüne: Papier 16×16, Netz 32×28, Schmutz 44×22. Mindestens 44×44 große Treffflächen bleiben unabhängig davon bedienbar.
+- grandstand/scarf.png und gloves.png, vorhandene Trikots, Bälle, Hütchen und Tücher: 40 verteilte plausible Requisiten. Vier Fußbälle auf Laufwegen; Kleidung auf Sitzreihen; Hütchen unten an den Treppen. Keine Materialwagen oder großen Ballsäcke auf den Sitzen. Gleiche Requisiten mit größerem Abstand.
+- grandstand/stand_worn_front.png und stand_front.png (561×410): unverzerrte Szene, Glanzstreifen wechselt zur sauberen Ansicht.
+- particles/sparkle_1.png, sparkle_2.png und sparkle_3.png: vorhandene Pixelsterne für den Abschluss. Keine neuen Sternpartikel nötig.
+- sounds/electric.ogg: neuer Stromsound, kurz bei Erfolg und länger bei Überlastung, weich ausgeblendet. Vorhandene item_pick-, cloth_wipe-, crate_drop- und success-Geräusche reichen für das Einsammeln und den Abschluss.
+- tiles/path_soft_top.png, path_soft_mid.png und path_soft_bottom.png (32×32): vertikaler Abschluss am oberen Kastenweg in dieser Reihenfolge.
+
+## Noch sinnvoll zu zeichnen
+
+Eine neutrale Mülleimer-Textur genügt als nächster Schritt:
+
+| Datei unter assets | Format | Gestaltung |
 | --- | --- | --- |
-| electricity | background.png, frame.png | Je 320×180, proportionaler Kastenhintergrund und Schienen |
-| electricity | connector_start_blue/green/magenta/red/yellow.png | 64×32, Startteile, bei Auswahl rechts sieben Quellpixel gekürzt |
-| electricity | connector_end_blue/green/magenta/red/yellow.png | 64×32, nach richtiger Verbindung links sieben Quellpixel gekürzt |
-| electricity | cable_blue/green/magenta/red/yellow.png | 2×8, als gerade Leitungen wiederholt, nicht verbogen |
-| grandstand | paper_1/2.png | Je 32×32, fünf Papier-Funde mit zwei Varianten |
-| grandstand | cobweb_1/2.png | 48×32 bzw. 32×32, fünf Netze |
-| grandstand | dirt_1/2.png | Je 64×32, fünf Schmutzstellen |
-| grandstand | scarf.png, gloves.png | 98×34 bzw. 64×32, zusätzliche erkennbare Requisiten |
-| grandstand | stand_worn_front.png, stand_front.png | Vorhandene 561×410-Ansichten unverändert |
+| minigames/grandstand/bin.png | 48×64 PNG, transparent | Vorderansicht mit leicht sichtbarer Oberseite passend zur Tribüne, dunkle Öffnung, klare Pixelsilhouette. Keine eingebauten Wörter, Kategoriezeichen oder farbigen Mülltrennungslabels. |
 
-Farben und Symbole stammen aus den Originalteilen. Alle fünf Paare werden benutzt. Keine Buchsen-, Kabel-, Papier- oder Netz-Platzhalter mehr. Start, Leitung und Ende erhalten ein kurzes gemeinsames Aufleuchten; kleine blaue Fehlerfunken entstehen im Code. Keine zusätzliche Blitztextur erforderlich.
+Den Eimer anschließend dreimal verwenden und Papier-, Netz- bzw. Schmutzsymbol daneben aus den vorhandenen Grafiken anzeigen. Unterschiedliche Eimerfarben würden hier eine reale Mülltrennung vortäuschen, die bei Spinnweben und Schmutz nicht sinnvoll wäre. Es sind drei Sammelkategorien des Spiels. Bis die neue Textur vorliegt, bleiben die drei bisherigen Müllsäcke als Platzhalter bestehen.
 
-Die Tribüne steht als größere frontale Szene auf Schneeboden, ohne dunkles Panel. Es bleiben je fünf Funde und 56 weitere Requisiten, drei Sammelsäcke, automatischer Sammelflug und der Glanzübergang. Nächster Schritt ist die Abnahme auf dem Handy, keine Pflicht zu weiteren Texturen. Optional später zusätzliche deutlich unterscheidbare Umgebungsrequisiten gegen Wiederholungen.
+Keine weiteren Pflichtgrafiken oder Pflichtsounds. Optional später zusätzliche einzelne Kleidungsvarianten gegen sichtbare Wiederholungen.

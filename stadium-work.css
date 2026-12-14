@@ -51,3 +51,22 @@ html body #stadium-work .search-item{position:absolute;transform:translate(-50%,
 @keyframes bag-bump{50%{transform:scale(1.13) rotate(5deg)}}
 @media(max-height:500px){#stadium-work .work-status{min-height:18px;font-size:9px}#stadium-work .work-counters{min-height:24px;font-size:10px}#stadium-work[data-kind=cleanup] .work-status{font-size:9px}#stadium-work .search-bins{width:68px;left:4px;top:48px;bottom:26px}#stadium-work .search-bin{font-size:8px;gap:1px}#stadium-work .search-bin .search-sack{width:37px;height:37px}#stadium-work .search-bin strong{font-size:12px}#stadium-work .search-example{width:24px;height:24px}#stadium-work .search-bin-art{gap:2px}html body #stadium-work .search-item{width:44px;height:44px}#stadium-work .search-item>img{width:36px;height:36px}#stadium-work .search-item[data-search-kind="2"]{width:56px}#stadium-work .search-item[data-search-kind="2"]>img{width:50px;height:30px}#stadium-work .search-decoy{width:calc(24px * var(--clutter-scale,1));height:calc(27px * var(--clutter-scale,1))}#stadium-work .search-decoy[data-clutter="0"]{width:62px;height:28px}#stadium-work .search-decoy[data-clutter="1"]{width:44px;height:26px}}
 @media(prefers-reduced-motion:reduce){#stadium-work .stand-clean,#stadium-work .clean-beam{animation-duration:.1s}#stadium-work .clean-spark{display:none}}
+
+/* Same full-screen background and bottom controls as the completed sorting games. */
+html body dialog#stadium-work[open]{padding:0;gap:0;display:block}
+html body dialog#stadium-work[data-kind=wires][open]{background:#17231e var(--electric-background) center/cover no-repeat}
+html body #stadium-work .work-header[hidden],html body #stadium-work .work-wallet,html body #stadium-work [data-tutorial-help][hidden]{display:none!important}
+html body #stadium-work :is(.work-status,.work-counters){position:absolute!important;inset:auto!important;left:-10000px!important;top:0!important;width:1px!important;height:1px!important;min-height:0!important;margin:0!important;padding:0!important;clip-path:inset(50%);overflow:hidden}
+html body #stadium-work .work-stage{position:absolute;inset:0;width:100%;height:100%;padding:0}
+html body #stadium-work .work-wires{display:block;overflow:hidden}
+html body #stadium-work .electric-board{position:absolute}
+html body #stadium-work .work-footer{position:fixed;left:var(--edge-left,20px);right:var(--edge-right,20px);bottom:var(--edge-bottom,16px);height:44px;width:auto;z-index:10;display:flex;justify-content:center;align-items:center;margin:0;padding:0;border:0!important;border-image:none!important;background:none!important;box-shadow:none}
+html body #stadium-work .work-footer>.sort-controls{display:flex;align-items:center;justify-content:center;gap:8px;padding:0;border:0!important;border-image:none!important;background:none!important}
+#stadium-work .search-bins{top:12px;bottom:72px}
+html body #stadium-work .search-item{width:max(44px,calc(16px * var(--prop-scale,1) + 8px));height:max(44px,calc(16px * var(--prop-scale,1) + 8px))}
+html body #stadium-work .search-item>img{width:calc(16px * var(--prop-scale,1));height:calc(16px * var(--prop-scale,1))}
+html body #stadium-work .search-item[data-search-kind="1"]{width:max(44px,calc(32px * var(--prop-scale,1) + 8px));height:max(44px,calc(28px * var(--prop-scale,1) + 8px))}
+html body #stadium-work .search-item[data-search-kind="1"]>img{width:calc(32px * var(--prop-scale,1));height:calc(28px * var(--prop-scale,1))}
+html body #stadium-work .search-item[data-search-kind="2"]{width:max(44px,calc(44px * var(--prop-scale,1) + 8px));height:max(44px,calc(22px * var(--prop-scale,1) + 8px))}
+html body #stadium-work .search-item[data-search-kind="2"]>img{width:calc(44px * var(--prop-scale,1));height:calc(22px * var(--prop-scale,1))}
+#stadium-work .clean-spark{image-rendering:pixelated;object-fit:contain;filter:drop-shadow(0 0 3px #fff3a8);font:unset;text-shadow:none}

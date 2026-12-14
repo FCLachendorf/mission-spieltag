@@ -1,3 +1,17 @@
+# Abnahme von 0.88
+
+Menü → „Spielfeld-Test: nach dem Pfand“. Originalstand bleibt gesichert; Wiederherstellen weiterhin möglich.
+
+1. Stromkasten: Hintergrund über den ganzen Bildschirm, keine sichtbare Überschrift, unten Verlassen/Hinweis. Hinweis zeigt die längste offene Verbindung ohne selbst etwas zu lösen. Keine neue direkte Gegenüber-Zuordnung; mehrere lange diagonale Wege. Richtiger Anschluss leuchtet auf und zischt kurz. Fehler löst alle Kabel mit längerem Zischen und blauen Pixeln. Fortschritt und einmalige Gebühr bleiben bei Wiederaufnahme erhalten.
+2. Tribüne: keine überflüssigen Kopftexte; Symbol und 0/5 an den Sammelbehältern. Hinweis zeigt Antippen und automatischen Sammelflug, ohne einen echten Fund zu verbrauchen. Papier deutlich kleiner als Ball; Kleidung plausibel größer. Requisiten verteilt, gleiche Gegenstände weiter auseinander. Je fünf Papierstücke, Netze und Schmutzstellen; danach Glanzstreifen und vorhandene Pixelsterne.
+3. Oberer Stromkastenweg nach Einschalten: top/mid/bottom bilden eine weiche vertikale Kante. Hofweg daneben und horizontaler Spielfeldeingang bleiben sauber.
+
+Noch eine sinnvolle Grafik: neutraler transparenter 48×64-Mülleimer, Details in MINISPIEL-TEXTUREN.md. Bis dahin drei Müllsäcke als Platzhalter. Keine neuen Sterne oder weiteren Pflichtsounds nötig. Gemeinsame Gestaltung in MINIGAME-DESIGN.md.
+
+Echte Handyabnahme und kompletter 15–20-Minuten-Durchlauf bleiben offen. Sichtbarer Mittelaufgang für eine begehbare Welttribüne ist ein separater Punkt; Charakterwahl, NPCs und spielbares Bierpong erst nach Hauptablauf-Abnahme.
+
+## Vorheriger Stand
+
 # Abnahme von 0.87
 
 Menü → „Spielfeld-Test: nach dem Pfand“. Originalstand bleibt gesichert; Wiederherstellen weiterhin möglich.

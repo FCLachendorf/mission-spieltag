@@ -1,3 +1,11 @@
+# Boden – Stand 0.88
+
+path_soft_top/mid/bottom bilden den vertikalen Grasabschluss am oberen Stromkasten-Zugangsweg. Der Weg ist dort drei Kacheln hoch. Reihenfolge oben nach unten exakt top → mid → bottom; Laufzeitspiegelung legt die weiche Kante zur tatsächlichen Grasfläche links vom Weg. Originaldateien bleiben unverändert. Gras liegt unten, weicher Weg darüber, transparente Schneeauflagen oben. Nur diese drei Spielfeldkacheln erhalten den neuen Abschluss nach Einschalten der Heizung. Der Hofweg neben dem Container bleibt path, der untere Spielfeldeingang behält left/middle/right.
+
+Alle zwölf relevanten Wegkacheln im Browser pixelgenau gegen die jeweiligen Originalschichten geprüft. Pflasterkomposition weiterhin separat validiert.
+
+## Vorheriger Stand
+
 # Boden – Korrektur 0.87
 
 Die Gras-Unterlage des weichen Wegabschlusses ausschließlich auf die drei Kacheln des vorgesehenen Spielfeldeingangs begrenzt. Der ebenfalls drei Kacheln breite Hofweg rechts neben dem Container bleibt vollständig aus path aufgebaut, mit Schnee darüber. Trainingswege ebenfalls unverändert. Keine neuen Wegdateien erforderlich.

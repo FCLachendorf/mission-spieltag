@@ -1,0 +1,13 @@
+# Gemeinsame Gestaltung der Minispiele
+
+Referenzen sind das abgeschlossene Pfandspiel und das Materialspiel. Neue Spiele übernehmen diese Gestaltung.
+
+- Szenenhintergrund über die gesamte Fläche. Pixelgrafiken proportional, mit scharfen Pixeln. Interaktive Elemente passen vollständig zwischen Bildschirmrand und Bedienleiste.
+- Keine sichtbare Überschrift, zusätzliche Kopfzeile oder erklärenden Textblöcke. Namen und Statusmeldungen bleiben für Screenreader verfügbar. Nur notwendige Spielinformationen erscheinen sichtbar, etwa die gesammelte Anzahl.
+- Unten die dezenten Bedienelemente „Verlassen“ und „Hinweis“, mit sicheren Abständen zu Displayrundungen und Bedienleisten.
+- „Hinweis“ zeigt den konkreten Ablauf mit der gemeinsamen Ghost-Hand, ohne Spielstand oder Guthaben zu verändern. Eingaben bleiben während der Vorführung gesperrt.
+- Erstmalige Einführung, Verlassen-Bestätigung und Ergebnisanzeige verwenden die gemeinsamen Komponenten. Beim Fortsetzen bleiben Fortschritt, Zufallsanordnung und bereits bezahlte Gebühren erhalten.
+- Requisiten nach plausibler Größe platzieren: Papier kleiner als ein Fußball, Trikots größer; Wagen und große Taschen gehören nicht auf Sitzflächen. Gleiche Gegenstände verteilt anordnen.
+- Kurze, dezente Rückmeldung für richtige Aktionen und Fehler. Vorhandene Sounds und Pixelpartikel nutzen.
+
+Das gilt auch bei späteren Änderungen an Rasenheizung und Tribüne. Layouts mindestens in 844×390 und 1920×1080 prüfen; echte Handyabnahme bleibt zusätzlich erforderlich.

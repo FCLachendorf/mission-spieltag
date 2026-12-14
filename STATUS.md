@@ -1,3 +1,17 @@
+## Test 0.88 – Einheitliche Minispielansichten und plausible Requisiten
+
+Kabelspiel mit Bildschirm füllendem Originalhintergrund, transparentem Rahmen darüber und ohne sichtbare Überschrift. Gemeinsame Bedienleiste mit Verlassen und Hinweis. Beide Spiele führen eine konkrete Aktion mit der Ghost-Hand vor, ohne Fortschritt zu verändern. Ersthilfe, Verlassen-Bestätigung, Gebühr und Wiederaufnahme bleiben erhalten. Gestaltungsregeln für weitere Arbeiten in MINIGAME-DESIGN.md.
+
+Neue Kabelrunden wählen aus zwölf Anordnungen ohne direkt gegenüberliegendes Paar. Mindestens eine Verbindung über vier Reihen, zwei über mindestens drei Reihen; Gesamtversatz mindestens zehn. Gespeicherte angebrochene Runden behalten ihre Zuordnung. electric.ogg eingebaut, kurze Ausschnitte mit weichem Ausklang statt mehrfach überlagerter ganzer Datei.
+
+Tribüne ohne sichtbare Kopfzeile oder überflüssige Texte. Drei Sammelanzeigen mit Symbol und Anzahl, 15 Funde und 40 plausible zusätzliche Requisiten. Papier kleiner als Bälle, Trikots größer. Keine Materialwagen oder Ballsäcke auf den Sitzen; vier Fußbälle auf Laufwegen. Gleichartige Requisiten mit größerem Abstand. Glanzabschluss nutzt die drei vorhandenen Pixelsternbilder. Für neue Mülleimer genügt eine neutrale 48×64-Textur; bis dahin bleiben die bisherigen Säcke. Einzelheiten in MINISPIEL-TEXTUREN.md.
+
+Oben am Stromkastenweg drei vertikale weiche Kacheln top/mid/bottom, auf der tatsächlich freien Gras-Seite gespiegelt. Reihenfolge Gras → weicher Weg → transparente Schneeauflagen. Hofweg und horizontaler Spielfeldeingang bleiben erhalten. Gezielter SHA-256-Abgleich von sieben Quelldateien: drei aktualisierte Wegbilder und electric.ogg übernommen, drei vorhandene Sternbilder unverändert. Desktop-Originale nicht geändert.
+
+Validiert: 120 Kabelzuordnungen und 25 dauerhaft verteilte Tribünenlayouts; bestehende Modell-, Welt-, Audio- und Pflasterprüfungen. Echter isolierter Browser in 1920×1080 und 844×390 mit Mausziehen, Touch-Tipp, beiden Ghost-Händen ohne Zustandsänderung, Überlastungsreset, exaktem Sieben-Pixel-Zuschnitt, gemeinsamem Aufleuchten, Wiederaufnahme ohne Zusatzgebühr, Sammelflug und Glanzabschluss mit 30 nativen Sternbildern. Sechs Eingangskacheln, drei vertikale Wegkacheln und drei Hofkacheln pixelgenau gegen Originalkomposition geprüft. 140 Pflaster-Ränder und -Ecken korrekt. 315 Bilder ohne Laufzeitfehler. Neuer OGG-Sound im Browser erfolgreich dekodiert. Reales Handy-Spielgefühl und vollständige Spielzeit bleiben zur Abnahme.
+
+## Vorheriger Stand
+
 ## Test 0.87 - Original-Kabelteile und Tribüne als Szene
 
 Gezielter Quellenabgleich: 27 PNGs unter minigames/electricity und minigames/grandstand per SHA-256 geprüft; 25 neue Originale übernommen, die beiden Tribünenbilder unverändert. Keine Quelldateien verändert. Gelieferte Skizze ließ sich in dieser Sitzung nicht öffnen; Anschlüsse anhand der sichtbaren Schienen des gelieferten 320×180-Rahmens ausgerichtet.
