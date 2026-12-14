@@ -1,3 +1,9 @@
+# Hof – Stand 0.90
+
+props/telefon_box.png (64×168) eingebaut, ersetzt den generierten Anruf-Platzhalter rechts neben dem Container am unveränderten Aufgabenpunkt. Proportional 24×63 Weltpixel, Fußpunkt an derselben Stelle. Aufgabenbeschreibung verweist auf die Telefonbox.
+
+## Vorheriger Stand
+
 # Containerhof - Stand 0.84
 
 Bank jetzt geliefert und eingebaut: props/courtyard_bench.png, 192×48 proportional auf 112 Weltpixel Breite, von Anfang an sichtbar. Bierpongtisch erscheint nach optionaler Dekoration. Neue props/power_box.png für die Rasenheizung eingebaut. Wege bleiben erreichbar; keine weiteren zufälligen Pflanzen nötig.

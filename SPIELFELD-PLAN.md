@@ -1,3 +1,15 @@
+# Abnahme von 0.90
+
+Menü → Spielfeld-Test: nach dem Pfand. Eigener Stand bleibt gesichert.
+
+1. Heizungsrunde auf dem Handy komplett durchspielen. Metallschienen oben bis unten; alle Anschlüsse und Kabelwege oberhalb der linken Buttons bedienbar. Verlassen/Hinweis unten links mit seitlichem Sicherheitsabstand.
+2. Letztes Kabel: noch kein Erfolgssound und keine grüne Vignette. Beides genau einmal beim Ergebnisfenster. Button heißt Verlassen. Dasselbe beim letzten Tribünenfund nach dem Glanzübergang prüfen.
+3. Tonnen direkt links neben der Tribüne, mit allen Symbolen/Zählern außerhalb der Dynamic Island und Displayrundungen.
+4. Im eigenen frühen Spielstand: Sammelobjekte mit jeweils einem Texturring, ohne generierte Ellipse. Danach Stangenbündel und Ballsack gleichzeitig mit denselben Effekten; zuerst den Ballsack liefern und verbleibenden Stangenmarker prüfen.
+5. Telefonbox am bisherigen Jörg-Anrufpunkt. Julio innen/außen um 17 Prozent größer. Schaufel größer und zur Hand ausgerichtet; alle vier Richtungen beim Gehen ansehen.
+
+## Vorheriger Stand
+
 # Abnahme von 0.89
 
 Menü → Spielfeld-Test: nach dem Pfand. Eigener Stand bleibt gesichert.

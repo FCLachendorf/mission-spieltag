@@ -1,3 +1,19 @@
+## Test 0.90 – Mobile Bedienelemente, einmaliger Erfolg und Aufgabenmarker
+
+Erfolgsrückmeldung von Kabelspiel und Tribüne ausschließlich beim Ergebnisfenster: sofortigen Erfolgssound aus changed() entfernt; allgemeine HUD-Fortschrittspulse während eines offenen Stadion-Minispiels unterdrückt. Das HUD aktualisiert seinen Fortschrittsvergleich trotzdem, sodass beim Schließen kein zweiter Puls nachkommt. Beide Ergebnisfenster mit explizitem exitLabel „Verlassen“ statt „Zum Container“.
+
+Verlassen/Hinweis wie beim Pfand-/Materialspiel unten links, dieselben Schriftgrößen, Abstände und --edge-left/--edge-bottom einschließlich 60-Pixel-Mindestabstand im mobilen Querformat. Metallschienen als eigene Bildebene über die gesamte Bildschirmhöhe. Proportionale interaktive Kabelfläche vollständig innerhalb der sicheren Fläche oberhalb der Bedienleiste; keine Kabelwege oder Anschlüsse unter Buttons. Tonnen und Tribüne als zusammenhängende zentrierte Gruppe innerhalb derselben sicheren Fläche, links direkt neben der Tribüne statt am Bildschirmrand. Alle drei Zähler bleiben oberhalb der Buttons sichtbar.
+
+Erste Sammelaufgabe ohne generierte goldene Ellipsen. Einheitlich objective_ring mit vorhandenen Licht-/Pixelpartikeln, genau einmal pro noch offenem Gegenstand. Nahinteraktion zeichnet keinen zweiten Ring darüber. Beim Trainingsaufbau erhalten Stangenbündel und Ballsack gleichermaßen die vollen Marker, solange beide zur Wahl stehen. Bereits gelieferte oder getragene Geräte nicht erneut am Abholplatz markieren; Lieferreihenfolge bleibt frei.
+
+Neue telefon_box.png (64×168) ersetzt den generierten Platzhalter am bisherigen Anrufpunkt. Proportional 24×63 Weltpixel. Aufgabenbeschreibung nennt nun die Telefonbox. Genau eine angekündigte Quelldatei per SHA-256 abgeglichen und übernommen, Desktop-Original unverändert.
+
+Julio innen und draußen mit Faktor 1,17 vergrößert, sichtbare Außenhöhe nun rund 47,30 statt 40,425 Weltpixel. Fußpunkt und bestehender Innenraumfaktor erhalten. Schatten und gehaltene Gegenstände passen sich an. Schaufel von 20 auf 32 lokale Bildpixel vergrößert, am Schaft statt an der Bildmitte zur Hand ausgerichtet, Drehung nach innen korrigiert, Gehbewegung berücksichtigt. Rückenansicht zeichnet die Schaufel hinter dem Körper. Keine zusätzlichen Figurenbilder nötig.
+
+Validiert: Browser 1920×1080 und 844×390 mit Touch-/Coarse-Pointer und 60-Pixel-Seitenabständen. Genau ein Erfolgssound und ein grüner Ergebnispuls je Spiel nachgewiesen; kein Erfolg vor dem Pop-up. Voller Rahmen, freier Button-/Anschlussbereich, benachbarte sichere Tonnen mit Zählern, beide Ghost-Hinweise, Sammelflug und Glanzabschluss. 312 Bilder und beide OGG-Dateien ohne Laufzeitfehler. Zwölf Wegkacheln und 140 Pflaster-Ränder/-Ecken weiterhin pixelgenau. Modellprüfungen für Sammel-/Trainingsmarker, freie Lieferreihenfolge, Figurengröße/Fußpunkt, Schaufel und Telefontextur. Bestehende Trainings-, Währungs-, Wiederholungs- und Audioprüfungen bestanden. Sichtbare Wirkung von Schaufel und Größe sowie reale Dynamic-Island-Abnahme bleiben auf dem echten iPhone zu kontrollieren.
+
+## Vorheriger Stand
+
 ## Test 0.89 – Julio, echte Sammeltonnen und Kabel-Feedback
 
 Original-Kabelrahmen reicht nun über die gesamte Bildschirmhöhe. Rahmen und Anschlüsse teilen dieselben Koordinaten; native Bildproportionen im Querformat erhalten. Restlichen Dialogrand entfernt. Untere Bedienelemente in die freie Lücke zwischen den Anschlussspalten gesetzt, damit auf dem Handy auch das unterste Paar frei bleibt.
