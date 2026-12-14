@@ -1,3 +1,9 @@
+# Geräusche und Musik – Stand 0.83
+
+Original bottle_speedup.ogg für angenommene Pfand-Boost-Eingaben ergänzt, leise mit kurzem Ausklang. Kein doppelter Ton durch Pointerdown plus Click; kein Ton bei vollem Raster, Spielende oder Tutorial. Automatisches Nachladen erzeugt keinen Klick. Überarbeitete ball_post.ogg, row_clear.ogg und woosh.ogg übernommen und im Browser dekodiert.
+
+## Vorheriger Stand
+
 # Geräusche und Musik – Stand 0.81
 
 Originaldateien woosh.ogg (Spurwechsel) und ball_net.ogg (Netztreffer einschließlich Gegentoren) eingebaut. Keine synthetischen Ersatzgeräusche mehr für diese Ereignisse. ball_post.ogg bei Pfosten/Latte; Uwes synthetische Silbenstimme bleibt erhalten. Alle Ereignisse folgen dem vorhandenen Geräuschregler.

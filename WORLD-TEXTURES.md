@@ -1,3 +1,9 @@
+# Boden und Hof – Stand 0.83
+
+32×32-Bodenkomposition aus 0.82 unverändert. Holzzäune samt Bilddateien und Kollisionen entfernt. Der Hof bekommt einen Bierpongtisch nach der Dekoration und später eine einzelne Bierzeltbank; aktuelle Texturliste und optionale Schlussrunde in COURTYARD-TEXTURES.md.
+
+## Vorheriger Stand
+
 # Boden und Hof – Stand 0.82
 
 Pflaster, Pflasterränder und sämtliche Schneeauflagen liegen unverändert im gemeinsamen 32×32-Raster. Die Alpha-Verschiebung aus 0.81 ist entfernt. Schnee wird genauso wie am Weg ohne Zuschneiden oder Verschieben über den Boden gelegt. Keine neuen Schnee- oder Pflastergrafiken nötig.

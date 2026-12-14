@@ -1,3 +1,21 @@
+## Test 0.83 – Hofobjekte, Innenraum und Originaldateien
+
+Vollständiger angeforderter Abgleich: 337 Bilder und 44 OGG-Dateien geprüft; 19 neue/geänderte Dateien übernommen, darunter Bierpongtisch, korrigierter Pierre-Sprung, Erfolgshaken, drei überarbeitete Klänge und bottle_speedup.ogg. Sechs Markus-Posen und sechs PC-Grafiken sind synchronisiert, noch ohne neue Auswahl- oder NPC-Funktion. Die vorhandenen Musik-OGGs bleiben unverändert. Die zwei vom Nutzer gelöschten Holzzaungrafiken auch aus dem Projekt entfernt; keine Lade- oder Kollisionsreferenzen bleiben bestehen.
+
+Schaufel rechts an die Garage nach x458/y314 versetzt, weiterhin von Anfang an sichtbar und erst zur Schneeaufgabe aufnehmbar. Bierzeltbank wurde laut Nutzer noch nicht gezeichnet und folgt im nächsten Update. Der echte Bierpongtisch steht nach dem Aufhängen der Dekoration auf der Steinfläche, mit Schatten, kleinen Kollisionen und sicherer Freisetzung der Figur bei Zustandswechseln. Noch kein spielbares Bierpong-Minispiel.
+
+Wegschilder ausschließlich für Training, Spielfeld und Container. Bereichsname und entsprechende Hinweise von Spieltag zu Spielfeld geändert; Spieltitel und Spieltag als Ereignis bleiben erhalten. Ausbaupunkt als vorhandener Materialwagen rechts am Container, Materialablage mit vorhandenen Geräte-Silhouetten/Zielring und Rasenheizung mit kleinem Schaltkasten. Busch am ehemaligen Ausbauschild in den freien Randbereich versetzt. Containerkollision oben vom transparenten Bereich auf den gemeinsamen sichtbaren Dachbeginn der vier Fassadenzustände begrenzt; Dach und Gebäude weiterhin blockiert.
+
+Innen: rechteckige Bodenhinweise vollständig durch vorhandene Ringe und aktuelle Aufgabenmarker mit Partikeln ersetzt. Innenführung zum Sortieren, Pfand oder Ausgang. Rückwand bei gleicher Höhe mit Wandkörper ohne Sockelleiste und genau einem unteren Sockel zusammengesetzt. Transparenter Durchgang bis y217 nach oben erweitert, sodass die Figur an der oberen begehbaren Kante vollständig darunter liegt. Physische Öffnung bleibt unverändert. Verdeckten FUNDSTÜCK-Bodentext entfernt.
+
+Pfand-Boost nutzt bottle_speedup.ogg leise und kurz, einmal pro angenommenem Pointer-/Tastaturdruck. Kein zweiter Ton durch den nachfolgenden Maus-Click; kein Boost/Ton bei vollem Raster, Ende oder Tutorial. Automatische Flaschen erzeugen keinen Boost-Klick. Neuer Klang am bestehenden Geräuschregler.
+
+Validiert: Browser 1920×1080 und 844×390 mit Durchgang, Tisch, Hofzuständen und Schaltkasten; 270 Bilder ohne Laufzeitfehler. Rückwand-Pixelprüfung findet die dunkle Sockelleiste nur in den letzten vier Zeilen. Alle vier betroffenen OGGs erfolgreich dekodiert; Boost mit Pointer, Keyboard und vollem Raster geprüft. Wege zu Türen, Schaufel, Material und Bereichswechseln vor/nach Dekoration erreichbar (6793/6789 Rasterpunkte); alte Fundorte sicher versetzt, Fortschritt/Geld erhalten. Regressionen für Pfand, Sortieren, Schneeschaufeln, Weltfortschritt, Audio-Regler, Trainingsserien und 121 unveränderte Pflaster-Randkacheln bestanden. Reale iPhone-Hörprobe bleibt offen.
+
+Nächste Schritte: Nutzer prüft Hof und Innenraum und liefert später die Bank. Außenfläche nicht weiter wahllos füllen; Laufraum für spätere NPCs erhalten. Zuerst vollständigen Hauptspielablauf fertigstellen und abnehmen. Danach optional Bierpong-Minispiel, Charakterwahl vor Spielstart, nicht gewählte Vereinsfiguren nach Fortschritt als NPCs und Schützenreihenfolge vor dem Finale. Details in COURTYARD-TEXTURES.md.
+
+## Vorheriger Stand
+
 ## Test 0.82 – Originale 32er-Kacheln und erster Containerhof-Pass
 
 Die zusätzliche Schneeverschiebung aus 0.81 war falsch für die gelieferten Kacheln und ist vollständig entfernt. Kein Alpha-Scan, keine Verschiebung und kein Zuschneiden der Schneeauflagen. Pflaster ebenfalls vom alten 24er-Raster auf die ausdrücklich gewünschten 32×32 gebracht. Reihenfolge unverändert Pflaster, Pflasterrand, Schnee. 121 Randkacheln über alle drei Außenbereiche pixelgenau mit unverändert übereinandergelegten Originalbildern verglichen: 81 gerade Ränder, 40 Ecken.
