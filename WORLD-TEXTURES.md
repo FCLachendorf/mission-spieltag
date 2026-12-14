@@ -1,3 +1,13 @@
+# Boden und Spielfeld – Stand 0.86
+
+Auftauphase jetzt mit 36 statt 18 Inseln aus denselben neun Originalen. Großformen weiterhin nur je einmal. Keine neuen Schneeinseln nötig. Rund 37 Prozent der gesamten Platzfläche sind dabei mehrheitlich deckend mit Schnee belegt; weiche Ränder zusätzlich. Nach der Tribünenreinigung verschwinden die Inseln vor dem Kreiden.
+
+Stromkasten gegenüber 0.85 weitere 40 Prozent größer (87,36 Weltpixel Breite) mit passender Bodenkollision. Rechte Umgebungsgruppe an den Rand versetzt, sodass kein Baum oder hoher Schneehaufen den Kasten verdeckt. Linke Gruppe ebenfalls weiter nach außen: keine Kronen oder Haufen mehr auf dem Feld oder über der Kreidelinie. Vorhandene Wege und Pflaster bleiben erhalten.
+
+Nord-/Süd-Kreidewagen ohne zusätzliche Drehung und genau mittig vor der Figur. Radpunkt für Kreide und geparkter Marker unverändert gekoppelt. Neue Minispiel-Texturen: MINISPIEL-TEXTUREN.md.
+
+## Vorheriger Stand
+
 # Boden und Spielfeld – Stand 0.85
 
 Weicher Eingang jetzt exakt drei 32×32-Kacheln breit. Reihenfolge: Gras, path_soft_left/middle/right, Schneeauflagen. Auch an Schneeecken kein deckender Weggrund über den weichen Pfad gelegt. Originaldateien bleiben unverändert.

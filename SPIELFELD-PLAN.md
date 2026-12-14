@@ -1,20 +1,12 @@
-# Spielfeld – Abnahme von 0.85
+# Abnahme von 0.86
 
-## Jetzt kontrollieren
+Menü → „Spielfeld-Test: nach dem Pfand“. Start vor dem Container mit erledigtem Pfand, 120 Testtalern und allen Spielfeldaufgaben offen. Der Originalstand ist separat gesichert; über „Eigenen Spielstand wiederherstellen“ zurückkehren.
 
-1. Kreidewagen aufnehmen: Kreis und Richtungspfeil verschwinden. Vorne am Rad wird gekreidet. Den Wagen mitten auf dem Platz abstellen: Standort bleibt erhalten und wird wieder markiert, auch nach Neuladen.
-2. Tribüne: neue große worn-Grafik, je 15 Müll/Spinnweben/Schmutz und zusätzliche Requisiten. Nur anklicken; Funde fliegen zu den drei Säcken links. Abbruch/Fortsetzen kostet nichts zusätzlich. Nach allem Aufräumen schräger Glanzstreifen, saubere Grafik und kurze Sterne.
-3. Eingangspfad links/Mitte/rechts; Schnee liegt darüber. Schneeinseln in der Auftauphase ansehen, nach Reinigung verschwinden sie vollständig.
-4. Größeren Stromkasten am oberen rechten Flutlicht und Pflaster vor der Tribüne prüfen.
+1. Rasenheizung bezahlen und Kabel verbinden. Absichtlich nach einer oder mehreren richtigen Leitungen eine falsche verbinden: alle müssen sich lösen. Abbruch/Fortsetzen kostet nichts zusätzlich.
+2. Größeren Stromkasten und freien Zugang prüfen. Deutlich mehr flache Schneeinseln, keine hohen Haufen vor dem Kasten.
+3. Tribüne: je fünf Funde, größer dargestellt, 56 weitere Requisiten. Säcke zeigen Suchbeispiele. Fundstücke nur antippen; Sammelflug und Glanzübergang prüfen.
+4. Kreiden: Wagen mittig und nicht kopfüber. Der Kreis verschwindet während des Schiebens; nach Abstellen markiert er den Standort. Hohe Schneehaufen und Baumkronen liegen nicht mehr über den Linien.
 
-Alte vollständig erledigte Tribünen bleiben erledigt. Neue Reinigung daher mit neuem bzw. noch nicht abgeschlossenem Spielstand prüfen; eigenen Fortschritt dafür nicht unabsichtlich zurücksetzen.
+Texturbrief: MINISPIEL-TEXTUREN.md. Vier neue Grafiken zuerst: Stromkasten innen (768×432), Papier, Spinnennetz und Schmutz (je 32×32 transparent). Die beiden Tribünenansichten und neun Schneeinseln reichen aus. Optionale acht Umgebungsrequisiten erhöhen die Bildvielfalt.
 
-## Nächste Grafiken
-
-- Die neun Schneeinseln reichen vorerst, zusätzliche Tau-Textur nicht nötig.
-- Optional später eigene transparente Pixel-Props für Spinnweben (etwa 32×32) und Schmutz (32×32); momentan kleine SVG-Details.
-- Für begehbare Welttribüne einen sichtbaren Mittelaufgang liefern. Aktuelle Treppen liegen außen; keine unsichtbare Korridor-Kollision durch Sitzreihen einbauen. Danach Seiten und hintere Kante sperren, mittig Zugang erlauben.
-- Telefonpunkt für Jörg weiterhin optional als eigene 48×64-PNG; bisher vorläufige Zeichnung.
-- Kreidestrich-Grafik später 32×8 mit transparentem Rand. Bestehende Fahrstrecken und Geometrie bleiben erhalten.
-
-Gesamtziel weiterhin 15–20 Minuten; 45 Reinigungsstellen jetzt im echten Durchlauf auf Dauer und Sichtbarkeit prüfen. Charakterwahl, NPCs, Elfmeterschützen-Reihenfolge und spielbares Bierpong erst nach Hauptablauf-Abnahme.
+Begehbare Welttribüne weiterhin separat offen: zuerst sichtbaren Mittelaufgang liefern. Charakterwahl, NPCs, Elfmeterschützen-Reihenfolge und spielbares Bierpong erst nach einem stabilen Hauptdurchlauf. Ziel weiterhin 15–20 Minuten.
