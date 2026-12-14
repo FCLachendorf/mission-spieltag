@@ -1,3 +1,11 @@
+# Boden – Korrektur 0.87
+
+Die Gras-Unterlage des weichen Wegabschlusses ausschließlich auf die drei Kacheln des vorgesehenen Spielfeldeingangs begrenzt. Der ebenfalls drei Kacheln breite Hofweg rechts neben dem Container bleibt vollständig aus path aufgebaut, mit Schnee darüber. Trainingswege ebenfalls unverändert. Keine neuen Wegdateien erforderlich.
+
+Original-Kabel- und Tribünengrafiken: MINISPIEL-TEXTUREN.md.
+
+## Vorheriger Stand
+
 # Boden und Spielfeld – Stand 0.86
 
 Auftauphase jetzt mit 36 statt 18 Inseln aus denselben neun Originalen. Großformen weiterhin nur je einmal. Keine neuen Schneeinseln nötig. Rund 37 Prozent der gesamten Platzfläche sind dabei mehrheitlich deckend mit Schnee belegt; weiche Ränder zusätzlich. Nach der Tribünenreinigung verschwinden die Inseln vor dem Kreiden.

@@ -2,11 +2,11 @@
 (() => {
  const unique=(a,n)=>Array.isArray(a)?[...new Set(a.filter(x=>Number.isInteger(x)&&x>=0&&x<n))]:[];
  class Wires{
-  constructor(random=Math.random){this.order=[0,1,2,3];for(let i=3;i>0;i--){const j=Math.min(i,Math.floor(random()*(i+1)));[this.order[i],this.order[j]]=[this.order[j],this.order[i]];}if(this.order.every((x,i)=>x===i))this.order.reverse();this.connected=[];}
-  connect(left,right){if(this.won||!Number.isInteger(left)||!Number.isInteger(right)||left<0||left>3||right<0||right>3||this.connected.includes(left))return false;if(this.order[right]!==left){this.connected=[];return false;}this.connected.push(left);return true;}
-  get won(){return this.connected.length===4;}
-  snapshot(){return{v:1,order:[...this.order],connected:[...this.connected]};}
-  static restore(data){if(!data||data.v!==1||!Array.isArray(data.order)||data.order.length!==4||unique(data.order,4).length!==4)return null;const r=new Wires(()=>0);r.order=[...data.order];r.connected=unique(data.connected,4);return r;}
+  constructor(random=Math.random){this.order=[0,1,2,3,4];for(let i=4;i>0;i--){const j=Math.min(i,Math.floor(random()*(i+1)));[this.order[i],this.order[j]]=[this.order[j],this.order[i]];}if(this.order.every((x,i)=>x===i))this.order.reverse();this.connected=[];}
+  connect(left,right){if(this.won||!Number.isInteger(left)||!Number.isInteger(right)||left<0||left>4||right<0||right>4||this.connected.includes(left))return false;if(this.order[right]!==left){this.connected=[];return false;}this.connected.push(left);return true;}
+  get won(){return this.connected.length===5;}
+  snapshot(){return{v:2,order:[...this.order],connected:[...this.connected]};}
+  static restore(data){if(!data||![1,2].includes(data.v)||!Array.isArray(data.order))return null;const n=data.v===1?4:5;if(data.order.length!==n||unique(data.order,n).length!==n)return null;const r=new Wires(()=>0);if(data.v===1){const map=[4,2,1,3],ids=unique(data.connected,4);r.order=data.order.map(id=>map[id]);r.order.splice(2,0,0);r.connected=ids.length===4?[0,1,2,3,4]:ids.map(id=>map[id]);}else{r.order=[...data.order];r.connected=unique(data.connected,5);}return r;}
  }
  class Search{
   constructor(seed=Math.floor(Math.random()*4294967296)){this.seed=seed>>>0;this.found=[];const {ids,random}=Search.shuffle(this.seed,15);this.items=ids.map((value,i)=>({id:i,kind:value%3,x:12+i%5*19+(random()-.5)*9,y:17+Math.floor(i/5)*33+(random()-.5)*12,rotation:(random()-.5)*35}));}

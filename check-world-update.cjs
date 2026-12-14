@@ -39,7 +39,7 @@ if(require.main===module)(async()=>{
  round();assert.equal(t.state.trainingEarnings,60);assert.equal(t.coins(),80);assert.equal(t.state.practiceGoals,3);
  t.state.windowCleaned=true;t.state.entrances={material:true,meeting:true};t.state.entranceCleared=true;t.state.zone='base';t.state.x=880;t.state.y=330;assert(t.perform(t.actions().find(a=>a.id==='upgrade')));assert.equal(t.coins(),10);
  t.state.sorted=[0,1,2,3,4,5];assert.equal(t.coins(),25);t.state.garage=true;assert.equal(t.coins(),50);
-  b.sandbox.FCLStadiumWorkUI={busy:()=>false,open:o=>{const Model=o.kind==='wires'?b.sandbox.FCLStadiumWork.Wires:b.sandbox.FCLStadiumWork.Search,r=new Model();if(o.kind==='wires')for(let i=0;i<4;i++)r.connect(i,r.order.indexOf(i));else for(let i=0;i<15;i++)r.find(i);o.onChange(r.snapshot());o.onWin();return true;}};
+  b.sandbox.FCLStadiumWorkUI={busy:()=>false,open:o=>{const Model=o.kind==='wires'?b.sandbox.FCLStadiumWork.Wires:b.sandbox.FCLStadiumWork.Search,r=new Model();if(o.kind==='wires')for(let i=0;i<5;i++)r.connect(i,r.order.indexOf(i));else for(let i=0;i<15;i++)r.find(i);o.onChange(r.snapshot());o.onWin();return true;}};
   t.state.zone='stadium';t.state.x=t.heater.x;t.state.y=t.heater.y+26;assert(t.perform(t.actions().find(a=>a.id==='heat')));assert.equal(t.coins(),15);
   assert(!t.performMatchday(t.matchdayActions().find(a=>a.step==='stands')));round();assert.equal(t.coins(),30);assert(t.performMatchday(t.matchdayActions().find(a=>a.step==='stands')));assert.equal(t.coins(),5);
   t.state.chalkMarks=t.chalkCourse.samples.map((_,i)=>i);assert(!t.performMatchday(t.matchdayActions().find(a=>a.step==='kiosk')));round();assert.equal(t.coins(),20);assert(t.performMatchday(t.matchdayActions().find(a=>a.step==='kiosk')));assert.equal(t.coins(),0);
