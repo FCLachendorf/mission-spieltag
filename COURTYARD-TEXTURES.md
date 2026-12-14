@@ -1,3 +1,13 @@
+# Containerhof - Stand 0.84
+
+Bank jetzt geliefert und eingebaut: props/courtyard_bench.png, 192×48 proportional auf 112 Weltpixel Breite, von Anfang an sichtbar. Bierpongtisch erscheint nach optionaler Dekoration. Neue props/power_box.png für die Rasenheizung eingebaut. Wege bleiben erreichbar; keine weiteren zufälligen Pflanzen nötig.
+
+Der Ausbaupunkt zeigt statt des doppelten Trainingswagens vorläufig ein Telefon auf einer kleinen Ablage. Gewünschte eigene Textur: props/call_joerg.png, etwa 48×64, transparente PNG, Telefon auf kleinem wetterfestem Podest bzw. Wandkasten, Weltperspektive wie bestehende Objekte, ohne eingebauten Text und Boden. Den Anruf bei Jörg als Interaktion darstellen; keine zusätzliche Pflicht zum Hin- und Hertragen. Position bleibt rechts neben dem Container.
+
+Dekoration hat bereits Boxen und Aufhängestellen; Material hat Geräte und Ablagen. Dafür sind vorerst keine zusätzlichen Pflichttexturen nötig. Dekoration wird nur dezent markiert und vom Hauptpfeil nicht mehr als Pflichtziel behandelt. Weitere Spielfeld-Texturwünsche in SPIELFELD-PLAN.md.
+
+## Vorheriger Stand
+
 # Containerhof – Stand 0.83
 
 Die Steinfläche vor dem Container ist künftig für einen Bierpongtisch und eine einzelne Bierzeltbank gedacht. Keine echte Bierzeltgarnitur mit Esstisch. Holzzaun entfernt; Randbäume und Büsche reichen vorerst aus. Durchgänge und freie Flächen für spätere NPCs erhalten.

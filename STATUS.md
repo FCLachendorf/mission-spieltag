@@ -1,3 +1,17 @@
+## Test 0.84 - Freiwillige Dekoration und Spielfeld-Aufgaben
+
+Nach dem Pfand führt der Hauptpfeil zum Ausgang und zur nächsten Pflichtaufgabe. Dekoration bleibt über einen dezenten Kreis auffindbar. Neue Originale eingebaut: courtyard_bench.png (192×48), power_box.png (168×104), path_soft_left/middle/right.png (je 32×32). Die Bank steht von Anfang an vor dem Container, der Bierpongtisch weiterhin erst nach der Dekoration. Pflasterkomposition unverändert. Weicher Übergang am unteren Wegende zum Rasen; Originalbilder ohne Alpha-Verschiebung. Doppelten Materialwagen am Ausbaupunkt durch vorläufig gezeichnetes Telefon auf einer Ablage ersetzt; eigene Telefongrafik folgt.
+
+Neuer Hauptablauf: Rasenheizung bezahlen (35) und vier Kabel verbinden → Platz teilweise aufgetaut → Tribüne bezahlen (25) und je fünf Schalen, Flaschen und Müllbeutel finden → Platz vollständig aufgetaut und Tribüne restauriert → Kreiden → Kiosk herrichten und Schicht → Elfmeterfinale. Bestehende Positionen bleiben erhalten. Kabel unterscheiden sich in Farbe, Form und Namen; Ziehen, Antippen und Tastatur möglich. Gemeinsame überspringbare Anleitungen. Einmal bezahlte Minispiele behalten Zuordnung, Fundstellen und Fortschritt auch nach Schließen/Neuladen. Alte abgeschlossene Aufgaben bleiben erledigt, Guthaben bleibt erhalten.
+
+Erste spielbare Suchszene mit vorhandenen Grafiken. Die als cup_empty bezeichnete Originaldatei zeigt tatsächlich eine Flasche; deshalb werden für die dritte Sorte die vorhandenen leeren Essensschalen genutzt. Szene und Schwierigkeit sind noch zur Abnahme, ein eigenes Suchbild wäre eine deutliche optische Verbesserung. Teilweises Auftauen vorerst als Mischung der vorhandenen Schnee-/Rasentexturen; keine zusätzliche Tau-Grafik behauptet. Keine Echtzeit-Tauanimation: Zwischenzustand nach Heizung, vollständiges Auftauen nach Tribüne. Kreidegeometrie unverändert und erst auf vollständig freiem Platz aktiv.
+
+Validiert: 100 zufällige Kabel-/Suchlayouts; falsche und doppelte Verbindungen abgelehnt; exakt 3×5 Funde; gleiche Fundstellen nach Laden; bezahlte Versuche ohne erneute Abbuchung; alter und neuer Spielfortschritt; Hauptpfeil. Echter Browser mit Mausziehen, falschem Kabel, Abbruch/Fortsetzen und Abschluss beider Spiele, 1920×1080 und 844×390, 276 Bilder ohne Laufzeitfehler. Hofwege und Bank-Kollision, 121 Pflasterränder, Training und Pfand geprüft. Reale Handybedienung und kompletter 15–20-Minuten-Durchlauf bleiben zur Nutzerabnahme.
+
+Nächste Texturen und Abnahme: SPIELFELD-PLAN.md. Erst Hauptablauf und Schwierigkeit abnehmen; Charakterwahl, NPCs, spielbares Bierpong und Schützenreihenfolge bleiben Schluss-Extras.
+
+## Vorheriger Stand
+
 ## Test 0.83 – Hofobjekte, Innenraum und Originaldateien
 
 Vollständiger angeforderter Abgleich: 337 Bilder und 44 OGG-Dateien geprüft; 19 neue/geänderte Dateien übernommen, darunter Bierpongtisch, korrigierter Pierre-Sprung, Erfolgshaken, drei überarbeitete Klänge und bottle_speedup.ogg. Sechs Markus-Posen und sechs PC-Grafiken sind synchronisiert, noch ohne neue Auswahl- oder NPC-Funktion. Die vorhandenen Musik-OGGs bleiben unverändert. Die zwei vom Nutzer gelöschten Holzzaungrafiken auch aus dem Projekt entfernt; keine Lade- oder Kollisionsreferenzen bleiben bestehen.

@@ -1,3 +1,13 @@
+# Boden und Hof - Stand 0.84
+
+Gelieferte path_soft_left/middle/right.png (32×32) am Übergang vom Weg zum Rasen eingebaut. Pflaster samt Rändern und Schnee unverändert. Neue Bank und Stromkasten verwenden die Originalgrafiken.
+
+Für die Zwischenphase nach Einschalten der Heizung wäre tiles/grass_thaw.png sinnvoll: 32×32, transparente PNG mit unregelmäßigen Schneeresten, überwiegend durchsichtiger Fläche und nahtlos wiederholbar. Kein eingebautes Grün und kein Schatten; die vorhandenen Rasenstreifen liegen darunter. Bisherige Zwischenphase nutzt eine Schnee-/Rasenmischung, nach Tribünenabschluss bleibt der Rasen frei.
+
+Eigene Kreidelinien sind optional: zuerst ein waagerechtes chalk_stroke.png, 32×8 mit transparenter Umgebung und leicht unregelmäßigem weißem Strich. Später gedreht bzw. entlang der bestehenden Linien benutzt. Keine komplette Spielfeldgrafik zeichnen: Fahrstrecken, Kreise und Fortschritt bleiben in der bestehenden Geometrie, damit das Kreiden zuverlässig bleibt. Vor dem Feinschliff zunächst den neuen Ablauf abnehmen.
+
+## Vorheriger Stand
+
 # Boden und Hof – Stand 0.83
 
 32×32-Bodenkomposition aus 0.82 unverändert. Holzzäune samt Bilddateien und Kollisionen entfernt. Der Hof bekommt einen Bierpongtisch nach der Dekoration und später eine einzelne Bierzeltbank; aktuelle Texturliste und optionale Schlussrunde in COURTYARD-TEXTURES.md.
