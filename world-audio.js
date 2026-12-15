@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const KEY='fcl-world-audio-v1',VERSION='89',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
+ const KEY='fcl-world-audio-v1',VERSION='91',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
  const effects={shock:['shock'],electric:['electric'],bottle_speedup:['bottle_speedup'],woosh:['woosh'],ball_kick:['ball_kick1','ball_kick2'],ball_post:['ball_post'],ball_net:['ball_net'],bottle_merge:['bottle_merge'],bottle_pick:['bottle_pick'],buy:['buy'],cloth_wipe:['cloth_wipe'],coin_gain:['coin_gain'],crate_drop:['crate_drop'],door_open:['door_open'],item_pick:['item_pick'],item_place:['item_place'],nail_pull:['nail_pull'],obstacle_bump:['obstacle_bump'],page_turn:['page_turn'],retry:['retry'],row_clear:['row_clear'],snow_push:['snow_push'],snow_scrape:['snow_scrape'],success:['sucess'],ui_click:['ui_click'],wood_creak:['wood_creak']};
  const musicFiles={outside:'ambient_outside',container:'ambient_container',kiosk:'ambient_kiosk'};
  let prefs={effects:true,effectsVolume:.5,music:true,musicVolume:.5};
@@ -57,6 +57,7 @@
  }
  const synthetic=new Map();
  function generated(kind){if(!ensureContext())return null;if(synthetic.has(kind))return synthetic.get(kind);const rate=22050,isWhoosh=kind==='woosh',length=Math.round(rate*(isWhoosh?.14:.085)),buffer=context.createBuffer(1,length,rate),data=buffer.getChannelData(0);let noise=0,seed=12345;const freq={a:225,e:262,i:300,o:190,u:168}[kind]||240;for(let i=0;i<length;i++){const t=i/rate,p=i/length,env=Math.sin(Math.PI*p)**1.4;seed=(Math.imul(seed,1664525)+1013904223)>>>0;noise=.77*noise+.23*(seed/2147483648-1);data[i]=env*(isWhoosh?noise*.8:Math.sin(2*Math.PI*freq*t+Math.sin(t*60)*.25)*.46+Math.sin(4*Math.PI*freq*t)*.17+Math.sin(6*Math.PI*freq*t)*.07);}synthetic.set(kind,buffer);return buffer;}
+ function trashDrop(){if(!unlocked||!prefs.effects||document.hidden)return false;const now=performance.now();if(now-(lastPlayed.trashDrop??-Infinity)<90)return false;lastPlayed.trashDrop=now;const key='trash-drop';let buffer=synthetic.get(key);if(!buffer&&ensureContext()){const rate=22050,n=Math.round(rate*.22);buffer=context.createBuffer(1,n,rate);const data=buffer.getChannelData(0);let smooth=0,seed=4189;for(let i=0;i<n;i++){const t=i/rate;seed=(Math.imul(seed,1664525)+1013904223)>>>0;const noise=seed/2147483648-1;smooth=.86*smooth+.14*noise;const rustle=Math.sin(Math.PI*i/n)**.7*Math.exp(-t*9);data[i]=((noise-smooth)*.22+smooth*.55)*rustle+Math.sin(2*Math.PI*92*t)*Math.exp(-t*35)*.12;}synthetic.set(key,buffer);}voice(buffer,{group:'cleanup',volume:.16});return !!buffer;}
  function speakUwe(chars){if(!unlocked||!prefs.effects||!prefs.effectsVolume||document.hidden)return;const now=performance.now();if(now-(lastPlayed.uwe??-Infinity)<76)return;lastPlayed.uwe=now;const key=(chars.toLowerCase().match(/[aeiouäöü]/u)||['a'])[0],kind={ä:'e',ö:'o',ü:'u'}[key]||key;voice(generated(kind),{group:'uwe',volume:.14,rate:.96+Math.random()*.14});}
  function prepareRunner(){if(unlocked&&prefs.effects)warm('pitch');}
  function runnerStep(){if(!unlocked||!prefs.effects||document.hidden)return;const choices=['pitch1','pitch2','pitch3'].filter(k=>k!==previous.runnerStep&&buffers.has(k));const key=choices[Math.floor(Math.random()*choices.length)];if(key){previous.runnerStep=key;voice(buffers.get(key),{group:'runner',volume:.07,rate:.96+Math.random()*.08});}}
@@ -80,6 +81,6 @@
   document.addEventListener('click',e=>{const b=e.target.closest?.('button');if(b&&!b.disabled&&!b.matches('.goods-slot,.deposit-cell,.snow-lane,[id^="nail-"],#repair-step,#deposit-generate'))play('ui_click');});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(unlocked&&context?.state!=='running')context?.resume().catch(()=>{});syncMusic();});globalThis.addEventListener?.('pageshow',()=>{if(unlocked)unlock();});
  }
- mount();globalThis.FCLWorldAudio={update,setPreference,unlock,play,nail,stop,speakUwe,prepareRunner,runnerStep,runnerWoosh,connectMusicElement,get preferences(){return{...prefs};}};
+ mount();globalThis.FCLWorldAudio={update,setPreference,unlock,play,nail,stop,trashDrop,speakUwe,prepareRunner,runnerStep,runnerWoosh,connectMusicElement,get preferences(){return{...prefs};}};
 })();
 

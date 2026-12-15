@@ -1,3 +1,13 @@
+# Tribüne – Stand 0.91
+
+cloth_wipe.ogg ist vorhanden: hörbarer kurzer Ausschnitt beim Entfernen von Netzen/Schmutz, weiterer Ausschnitt beim Glanzübergang. Die Tonne verwendet jetzt FCLWorldAudio.trashDrop(), einen kurzen eigenen gefilterten Raschelton statt crate_drop. Einmal erzeugter Web-Audio-Puffer, 90-ms-Mindestabstand, dieselben Geräusch-/Lautstärkeeinstellungen. Keine zusätzlichen Pflichtdateien nötig.
+
+Optional für später: eigene Aufnahme eines kurzen Papier-/Müllraschelns (ungefähr 0,2–0,4 s, ohne Flaschen- oder Kistenklappern) und ein kurzer sauberer Wischzug. Erst nach echter Hörabnahme ersetzen.
+
+Sperrbildschirm-Player vorerst belassen; keine riskante Änderung der bislang funktionierenden iPhone-Audiositzung. Referenzen: https://www.w3.org/TR/mediasession/ und https://www.w3.org/TR/audio-session/ .
+
+## Vorheriger Stand
+
 # Geräusche und Musik – Stand 0.83
 
 Original bottle_speedup.ogg für angenommene Pfand-Boost-Eingaben ergänzt, leise mit kurzem Ausklang. Kein doppelter Ton durch Pointerdown plus Click; kein Ton bei vollem Raster, Spielende oder Tutorial. Automatisches Nachladen erzeugt keinen Klick. Überarbeitete ball_post.ogg, row_clear.ogg und woosh.ogg übernommen und im Browser dekodiert.

@@ -86,3 +86,10 @@ html body #stadium-work .work-footer>.sort-controls{position:absolute;left:0;bot
 html body #stadium-work .sort-controls button{min-height:38px;padding:5px 12px;font-size:10px!important;margin:0}
 @media(max-height:420px){html body #stadium-work .sort-controls button{min-height:36px;font-size:9px!important}}
 #stadium-work .search-bin strong{margin:0;min-height:16px}
+
+/* Larger visible targets for older players; hit boxes stay at least 44 pixels. */
+html body #stadium-work .search-item>img{width:calc(22px * var(--prop-scale,1));height:calc(22px * var(--prop-scale,1))}
+html body #stadium-work .search-item[data-search-kind="1"]>img{width:calc(38px * var(--prop-scale,1));height:calc(32px * var(--prop-scale,1))}
+html body #stadium-work .search-item[data-search-kind="2"]>img{width:calc(52px * var(--prop-scale,1));height:calc(26px * var(--prop-scale,1))}
+html body #stadium-work .search-item[data-search-kind="1"]{width:max(44px,calc(46px * var(--prop-scale,1)));height:max(44px,calc(40px * var(--prop-scale,1)))}
+html body #stadium-work .search-item[data-search-kind="2"]{width:max(44px,calc(60px * var(--prop-scale,1)));height:max(44px,calc(34px * var(--prop-scale,1)))}

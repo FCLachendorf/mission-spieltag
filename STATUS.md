@@ -1,3 +1,23 @@
+## Test 0.91 – Figurenwahl, lesbare Tribüne und vollständige Aufgabenmarker
+
+Telefonbox bleibt nach dem Containerausbau als Weltobjekt stehen. Ihr kleiner Boden-Fußabdruck bleibt ebenfalls bestehen, ohne dass die erledigte Ausbauaufgabe erneut einen Marker erhält.
+
+Sammelringe auch auf dem Trainingsfeld: die frühere Ausnahme in outdoor() entfernt. Der allgemeine Marker-Durchlauf verwendet dieselbe Zielliste für die Pfeiltextur über dem Objekt wie für Ring und Effekte. Dadurch erhalten sowohl Stangenbündel als auch Ballsack einen objective_marker. Keine doppelte Zeichnung des bisherigen Trainingsziels; bereits erledigtes Training behält seinen dezenten Wiederholungsring. Im Modell tatsächliche Ring- und Marker-Zeichenaufrufe für alle drei Außenbereiche und beide Liefergegenstände gezählt.
+
+Tribünenbild proportional auf die maximal mögliche Bildschirmhöhe vergrößert, begrenzt nur durch Bildverhältnis und sichere Gesamtbreite neben den Tonnen. Bei 844×390 mit Touch-Pointer mehr als 95 Prozent Bildschirmhöhe. Tonnen/Zähler weiter innerhalb der sicheren Fläche oberhalb der linken Buttons. Sichtbares Papier von 16 auf 22 Bildpixel, Netze auf 38×32 und Schmutz auf 52×26 vergrößert; Bälle 28×28, mindestens 44×44 große Treffflächen beibehalten. Vorhandenes cloth_wipe deutlicher beim Entfernen von Netzen/Schmutz und am Glanzübergang. Pfandkisten-Drop durch eigenen kurzen synthetischen Raschelton ersetzt, 90-ms-Mindestabstand gegen Klangstapel. Keine neue Sounddatei nötig. Eigene Aufnahmen später optional. Vignette erst nach finaler Szenenabnahme.
+
+Kreiden mit eigener sichtbarer Prozentanzeige unter dem Guthaben, auch bei eingeklappter Aufgabenanzeige und abgestelltem Wagen. Fortschritt aus tatsächlichen Kreidemarken, inklusive Wiederholung. Fertiger Platz blendet die Anzeige aus. Nordwagen vorsichtig vier Weltpixel nach unten verschoben (Bildoffset -64 statt -68); Rad und Kreideauftrag bleiben an derselben gemeinsamen Layoutberechnung. Seiten-/Südansicht unverändert.
+
+Im Menü Julio, Phillip und Timo direkt auswählbar. Je acht Originalposen aus den neuen Personenordnern characters/penalty/fc/<name>/ geladen, Auswahl im Spielstand gespeichert; Teststarts und Neustart erhalten die gewählte Figur. Legacy-Spielstände starten mit Julio. Alle 24 Bilder sind 64×128, sichtbare Höhe 113 Quellpixel, Fußpunkt 120; dieselbe Weltgröße für alle drei. Chrissi/Lewin noch leer, daher nicht als unfertige Optionen angeboten. Quelldateien gezielt per SHA-256 abgeglichen, 24 Dateien übernommen, Desktop unverändert.
+
+Innenraumfaktor zusätzlich ×1,18: sichtbare Figurenhöhe innen etwa 62,69, außen weiter 47,30 Weltpixel. Brücken-/Durchgangs-Transparenzbereich an die größere Bildhöhe angepasst. Getragene Dekobox bei Rückenansicht vor dem Figurzeichnen, bei Front-/Seitenansicht danach; dadurch hinter dem nach oben laufenden Spieler.
+
+Sperrbildschirm-Audio bewusst unverändert: bestehendes playback-Verhalten und Pause bei Hintergrundbetrieb erhalten. Keine Umstellung auf ambient, die das Verhalten zu Stummschalter/anderen Audioquellen ändern könnte. Die Plattformdarstellung der Mediensteuerung lässt sich nicht verlässlich als verschwunden abnehmen, ohne ein echtes iPhone einzubeziehen. Quellenprüfung: W3C Media Session und Audio Session, WebKit AudioSession-Berichte.
+
+Validiert: Browser 1920×1080 und 844×390, große Tribüne, sichere Tonnen/Buttons, Ghost-Hinweise, Sammelflug und Glanzabschluss. Einmaliger Erfolg unverändert, vollständige Heizungsrunde weiterhin bestanden. Alle drei Figuren live umgeschaltet, gleiche Außenhöhe, vergrößerte Innenraumansicht mit rückwärtiger Dekobox und sichtbare Kreideprozentanzeige geprüft. 336 Bildreferenzen ohne Laufzeitfehler. Modellprüfungen für Auswahl/Wiederaufnahme, permanente Telefonbox, Ringe/Marker in allen Zonen, Dekobox-Tiefenreihenfolge in vier Richtungen, Fußpunkte, Nordrad und Kreidefortschritt. Bestehende Trainings-, Währungs-, Audio- und Wiederholungsprüfungen bestanden. Endgültige Suchbarkeit/Soundwirkung und Nordwagenposition bitte auf dem echten Handy abnehmen.
+
+## Vorheriger Stand
+
 ## Test 0.90 – Mobile Bedienelemente, einmaliger Erfolg und Aufgabenmarker
 
 Erfolgsrückmeldung von Kabelspiel und Tribüne ausschließlich beim Ergebnisfenster: sofortigen Erfolgssound aus changed() entfernt; allgemeine HUD-Fortschrittspulse während eines offenen Stadion-Minispiels unterdrückt. Das HUD aktualisiert seinen Fortschrittsvergleich trotzdem, sodass beim Schließen kein zweiter Puls nachkommt. Beide Ergebnisfenster mit explizitem exitLabel „Verlassen“ statt „Zum Container“.

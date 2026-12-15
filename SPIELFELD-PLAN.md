@@ -1,3 +1,14 @@
+# Abnahme von 0.91
+
+Heizung vom Nutzer abgenommen. Keine neue Spielmechanik daran ergänzen.
+
+1. Tribüne im Handy-Querformat nahezu volle Höhe, deutlichere Fundbilder. Tonnen samt Zählern bleiben links sicher sichtbar, Buttons darunter frei. Wischsound und eigener leiser Tonnen-Raschelton, kein Pfandkistenklang. Eigene Aufnahmen optional, Vignette nach Szenenabnahme.
+2. Kreiden: eigene Prozentanzeige unter dem Guthaben. Nordwagen minimal näher an der Figur, weiterhin derselbe Radpunkt für den Kreideauftrag. Abstellen, Wiederaufnehmen und Neuladen behalten den tatsächlichen Fortschritt.
+3. Frühe Sammelaufgabe in allen drei Außenbereichen mit Ring und Marker. Stangen und Ballsack gleichermaßen markiert; zuerst Ballsack liefern und verbleibende Stangenmarkierung prüfen.
+4. Telefonbox nach Ausbau noch vorhanden. Im Menü zwischen Julio/Phillip/Timo wechseln. Im Container zusätzliche 18 Prozent Höhe und Dekobox bei Nordbewegung hinter dem Spieler kontrollieren.
+
+## Vorheriger Stand
+
 # Abnahme von 0.90
 
 Menü → Spielfeld-Test: nach dem Pfand. Eigener Stand bleibt gesichert.

@@ -111,3 +111,7 @@ html body header #stats{background:#300804!important;isolation:isolate;border-im
 .audio-settings label{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer}.audio-settings input{width:20px;height:20px;accent-color:#b32a1d}
 
 .audio-settings{display:block}.audio-row{display:grid;grid-template-columns:90px 64px minmax(80px,1fr) 46px;align-items:center;gap:12px;margin:6px 0}.audio-row input[type=range]{width:100%;height:32px;min-width:0;touch-action:pan-x}.audio-row output{text-align:right;font-size:11px}.audio-row button{margin:0}.audio-row label{min-height:0}@media(max-width:600px){.audio-row{grid-template-columns:76px 58px minmax(70px,1fr) 40px;gap:7px}}
+
+#chalk-progress{position:fixed;left:50%;top:calc(var(--edge-top,12px) + 52px);transform:translateX(-50%);z-index:4;padding:7px 12px;color:#fff0d3;background:#32140ddd;border:2px solid #ad8b59;font:12px Minecraftia,monospace;white-space:nowrap;pointer-events:none}
+#chalk-progress[hidden]{display:none}
+.character-choices{display:flex;flex-wrap:wrap;gap:6px}.character-choices button{flex:1;margin:0!important}.character-choices button[aria-pressed=true]{outline:2px solid #efcd76;outline-offset:1px}

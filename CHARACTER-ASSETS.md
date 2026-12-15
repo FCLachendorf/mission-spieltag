@@ -1,15 +1,11 @@
-# Figuren – Test mit Julio ab 0.90
+# Figuren – Stand 0.91
 
-Aktuelle Originale: assets/characters/penalty/fc/julio_front_s.png, julio_front_w.png, entsprechend back, left und right. Acht einzelne Bilder, keine Animationsstreifen. Die Dateinamen und der Desktop-Quellordner bleiben vorerst erhalten.
+Menüauswahl für Julio, Phillip und Timo, gespeichert mit character im Spielstand. Personenordner unter assets/characters/penalty/fc/<name>/; je front_s.png, front_w.png, back_s.png, back_w.png, left_s.png, left_w.png, right_s.png, right_w.png. Chrissi und Lewin haben noch keine Bilder und erscheinen deshalb nicht im Menü.
 
-WORLD_CHARACTER in game.js enthält Ordner, Namen, Dateimaße, Fußpunkt, sichtbare Körperhöhe und gewünschte Spielhöhe. Damit lassen sich auch Figuren mit mehr transparentem Platz und anderen Dateihöhen proportional einpassen. Julio ist 64×128 mit sichtbaren Zeilen 7 bis 119; Fußpunkt 120. Seit 0.90 beträgt seine sichtbare Körperhöhe rund 47,30 Weltpixel: Ausgangsmaß 40,425 × WORLD_PLAYER_SCALE (1,17). Fußpunkt und Proportionen bleiben erhalten. Innen wird der bisherige Größenfaktor verwendet. Im Trainingslauf gilt dieselbe Normalisierung auf die bisherige Laufhöhe.
+Alle 24 aktuellen Bilder sind 64×128 mit sichtbaren Zeilen 7 bis 119, Fußpunkt 120 und sichtbarer Höhe 113. WORLD_CHARACTERS definiert die angebotenen Personen; WORLD_CHARACTER enthält die gemeinsame Geometrie und den gewählten Ordner. applyWorldCharacter setzt die acht Welt-/Training-Referenzen um. Keine erneuten Netzabrufe beim Menüwechsel. Dateiproportionen bleiben erhalten.
 
-Für weitere Personen empfiehlt sich ein Ordner pro Figur:
+Sichtbare Außenhöhe 40,425 × 1,17 = rund 47,30 Weltpixel. Innen zusätzlich Faktor 1,08 × 1,04 × 1,18, also rund 62,69 Weltpixel. Fußpunkt unverändert. Training verwendet weiter seine eigene normalisierte Darstellung. Die transparenten Durchgangsflächen richten sich nach der größeren Innenraum-Bildhöhe.
 
-| Beispielordner | Einheitliche Dateien |
-| --- | --- |
-| assets/characters/players/julio/ | front_s.png, front_w.png, back_s.png, back_w.png, left_s.png, left_w.png, right_s.png, right_w.png |
+Gehaltene Gegenstände separat zeichnen; keine zusätzlichen Schaufelbilder nötig. Dekobox bei Rückenansicht vor dem Spieler zeichnen, bei anderen Richtungen danach. Steh-/Gehposen einer Person sollten dieselbe Leinwand, Körperhöhe und Fußhöhe behalten. Abweichende Maße einer neuen Person erst ausmessen und normalisieren, statt Bilder zu stauchen.
 
-Stand und Gehpose einer Richtung sollten dieselbe Leinwand, Körperhöhe und Fußhöhe haben. Transparenter Hintergrund, keine eingebauten Werkzeuge. Schaufel und andere gehaltene Gegenstände werden separat gezeichnet. Die Schaufel nutzt einen eigenen Schaft-Griffpunkt, richtungsabhängige Ausrichtung und größere Darstellung; die Rückenansicht liegt hinter der Figur. Zusätzliche Torwartposen können später in einem eigenen Unterordner keeper liegen.
-
-Die spätere Figurenauswahl und zusätzliche NPCs sind nicht Teil dieses Tests. Vor einer Übernahme weiterer Figuren zuerst Julio in Welt, Innenraum, Training und mit gehaltenen Gegenständen abnehmen.
+Login-Figurenauswahl, NPCs und weitere Personen bleiben spätere Erweiterungen. Zunächst Größenwirkung und Bewegungen dieser drei Figuren abnehmen.

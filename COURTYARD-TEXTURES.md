@@ -1,3 +1,9 @@
+# Hof – Stand 0.91
+
+Die Telefonbox bleibt nach dem Containerausbau an ihrem Platz. Die Aufgabe bleibt abgeschlossen; das Weltobjekt und sein kleiner Fußabdruck bestehen fort. Stangenbündel und Ballsack besitzen beide Ring, Partikel und objective_marker, solange sie abgeholt werden können. Sammelmarkierungen gelten auch auf dem Trainingsfeld.
+
+## Vorheriger Stand
+
 # Hof – Stand 0.90
 
 props/telefon_box.png (64×168) eingebaut, ersetzt den generierten Anruf-Platzhalter rechts neben dem Container am unveränderten Aufgabenpunkt. Proportional 24×63 Weltpixel, Fußpunkt an derselben Stelle. Aufgabenbeschreibung verweist auf die Telefonbox.
