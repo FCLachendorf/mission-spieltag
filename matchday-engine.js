@@ -10,7 +10,7 @@
   tick(dt){if(!this.started||this.ended||!Number.isFinite(dt)||dt<=0)return;dt=Math.min(dt,180-this.elapsed);this.elapsed+=dt;
    this.tickStations(dt);
    for(const c of this.customers)c.patience-=dt;const before=this.customers.length;this.customers=this.customers.filter(c=>c.patience>0);this.lost+=before-this.customers.length;
-   if(this.lost>=(this.lossLimit??Infinity)){this.ended=true;this.won=false;return;}
+   if((this.mistakes??this.lost)>=(this.lossLimit??Infinity)){this.ended=true;this.won=false;return;}
    this.spawnIn-=dt;if(this.customers.length<3&&this.spawnIn<=0){this.spawn();this.spawnIn=7;}
    if(this.elapsed>=180){this.ended=true;this.won=this.served>=10;}
   }
@@ -19,14 +19,15 @@
   serve(id,k){if(!this.started||this.ended||!FOOD.includes(k)||this.stock[k]<1)return false;const c=this.customers.find(c=>c.id===id);if(!c||!c.items.includes(k)||c.delivered.includes(k))return false;this.stock[k]--;c.delivered.push(k);if(c.items.every(k=>c.delivered.includes(k))){this.served++;this.customers=this.customers.filter(x=>x.id!==id);if(this.served>=10){this.ended=this.won=true;}}return true;}
  }
  class KioskRound extends CookingRound{
-  reset(){super.reset();this.lossLimit=3;this.hand=null;this.handPlate=[];this.handOrigin=null;this.handCount=1;this.plates=[[],[],[]];this.fullCrates=[6,6,6];this.emptyCrates=[0,0,0];this.emptyBottles=0;this.returnedBottles=0;this.discarded=0;this.times={sausage:{cook:6,burn:24},fries:{cook:7,burn:20},beer:TIMES.beer};this.units={sausage:Array.from({length:8},()=>this.emptyUnit()),fries:Array.from({length:2},()=>this.emptyUnit()),beer:Array.from({length:3},()=>this.emptyUnit())};this.syncStations();}
+  reset(){super.reset();this.lossLimit=3;this.burnMistakes=0;this.nextBatch=0;this.penalizedBatches=new Set();this.hand=null;this.handPlate=[];this.handOrigin=null;this.handCount=1;this.plates=[[],[],[]];this.fullCrates=[6,6,6];this.emptyCrates=[0,0,0];this.emptyBottles=0;this.returnedBottles=0;this.discarded=0;this.times={sausage:{cook:6,burn:24},fries:{cook:7,burn:20},beer:TIMES.beer};this.units={sausage:Array.from({length:8},()=>this.emptyUnit()),fries:Array.from({length:2},()=>this.emptyUnit()),beer:Array.from({length:3},()=>this.emptyUnit())};this.syncStations();}
   emptyUnit(){return{phase:'idle',time:0};}
   get plate(){return this.plates[0];}set plate(v){this.plates[0]=v;}
   get active(){return this.started&&!this.ended;}
+  get mistakes(){return this.lost+this.burnMistakes;}
   get cold(){const occupied=this.units.beer.filter(u=>u.phase!=='idle');return occupied.length?occupied.reduce((v,u)=>v+this.unitProgress('beer',u),0)/occupied.length:0;}
   unitProgress(k,u){return u.phase==='idle'?0:u.phase==='cooking'?Math.min(1,u.time/this.times[k].cook):1;}
   syncStations(){for(const k of FOOD){const occupied=this.units[k].filter(u=>u.phase!=='idle'),u=occupied.find(u=>u.phase==='ready')||occupied.find(u=>u.phase==='burnt')||occupied[0];this.stations[k]={phase:u?.phase||'idle',time:u?.time||0,remaining:occupied.length};}}
-  tickStations(dt){for(const k of FOOD)for(const u of this.units[k]){const t=this.times[k];if(u.phase==='cooking'){u.time+=dt;if(u.time>=t.cook){u.time-=t.cook;u.phase='ready';}}else if(u.phase==='ready')u.time+=dt;if(u.phase==='ready'&&u.time>=t.burn){u.phase='burnt';u.time=0;}}this.syncStations();}
+  tickStations(dt){for(const k of FOOD)for(const u of this.units[k]){const t=this.times[k];if(u.phase==='cooking'){u.time+=dt;if(u.time>=t.cook){u.time-=t.cook;u.phase='ready';}}else if(u.phase==='ready')u.time+=dt;if(u.phase==='ready'&&u.time>=t.burn){u.phase='burnt';u.time=0;const batch=u.batch??k;if(!this.penalizedBatches.has(batch)){this.penalizedBatches.add(batch);this.burnMistakes++;}} }this.syncStations();}
   clearHand(){this.hand=null;this.handOrigin=null;this.handPlate=[];this.handCount=1;}
   parse(value){const [kind,n]=value.split(':');return{kind,index:n===undefined?null:Number(n)};}
   take(source){if(this.hand)return false;const {kind,index}=this.parse(source),i=index??0;if(index!==null&&(!Number.isInteger(index)||index<0))return false;if(!this.active&&!(this.started&&kind==='returns'))return false;
@@ -44,8 +45,8 @@
    if(kind==='empty-crate'&&h==='empty-beer'){if(i>2||this.emptyCrates[i]>=6)return false;this.emptyCrates[i]++;this.returnedBottles++;this.clearHand();return true;}
    if(kind==='full-crate'&&h==='warm-beer'){if(i>2||this.fullCrates[i]>=6)return false;this.fullCrates[i]++;this.clearHand();return true;}
    if(kind==='beer'&&['warm-beer','cold-beer'].includes(h)){const slot=index??this.units.beer.findIndex(u=>u.phase==='idle');if(slot<0||slot>2||this.units.beer[slot].phase!=='idle')return false;this.units.beer[slot]={phase:h==='cold-beer'?'ready':'cooking',time:0};this.clearHand();this.syncStations();return true;}
-   if(kind==='sausage'&&h==='raw-sausage'){const free=this.units.sausage.map((u,i)=>u.phase==='idle'?i:-1).filter(i=>i>=0);if(free.length<2)return false;for(const slot of free.slice(0,2))this.units.sausage[slot]={phase:'cooking',time:0};this.clearHand();this.syncStations();return true;}
-   if(kind==='fries'&&h==='raw-fries'){const slot=index??this.units.fries.findIndex(u=>u.phase==='idle');if(slot<0||slot>1||this.units.fries[slot].phase!=='idle')return false;this.units.fries[slot]={phase:'cooking',time:0};this.clearHand();this.syncStations();return true;}
+   if(kind==='sausage'&&h==='raw-sausage'){const free=this.units.sausage.map((u,i)=>u.phase==='idle'?i:-1).filter(i=>i>=0);if(free.length<2)return false;const batch=++this.nextBatch;for(const slot of free.slice(0,2))this.units.sausage[slot]={phase:'cooking',time:0,batch};this.clearHand();this.syncStations();return true;}
+   if(kind==='fries'&&h==='raw-fries'){const slot=index??this.units.fries.findIndex(u=>u.phase==='idle');if(slot<0||slot>1||this.units.fries[slot].phase!=='idle')return false;this.units.fries[slot]={phase:'cooking',time:0,batch:++this.nextBatch};this.clearHand();this.syncStations();return true;}
    if(kind==='ingredient-sausage'&&h==='raw-sausage'||kind==='ingredient-fries'&&h==='raw-fries'){this.clearHand();return true;}
    if(kind==='prep'&&i<=2){if(h==='plate'&&!this.plates[i].length){this.plates[i]=[...this.handPlate];this.clearHand();return true;}if(['sausage','fries'].includes(h)&&!this.plates[i].includes(h)&&this.plates[i].length<2){this.plates[i].push(h);this.clearHand();return true;}}
    return false;
@@ -75,3 +76,4 @@
  }
  const api={CookingRound,KioskRound,ChalkCourse,PenaltyMatch,FOOD,TIMES};globalThis.FCLMatchday=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })();
+

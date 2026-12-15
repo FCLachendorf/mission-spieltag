@@ -100,6 +100,15 @@
 /* Continue the native wooden floor below the scene on short displays. Props retain
    their exact coordinates relative to the background, above the shared footer. */
 #kitchen{--kiosk-footer-floor:0px}
-#kitchen::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--kiosk-footer-floor);background:url('assets/minigames/kiosk/kiosk_inside.png?v=94') center bottom/100vw 100dvh no-repeat;pointer-events:none;z-index:0}
+#kitchen::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--kiosk-footer-floor);background:url('assets/minigames/kiosk/kiosk_inside.png?v=95') center bottom/100vw 100dvh no-repeat;pointer-events:none;z-index:0}
 #kitchen-scene{z-index:1;height:calc(100% - var(--kiosk-footer-floor));bottom:var(--kiosk-footer-floor)}
 @media(max-height:500px){#kitchen{--kiosk-footer-floor:max(36px,calc(env(safe-area-inset-bottom) + 24px))}}
+
+/* Small alignment pass requested after the 0.94 phone review. */
+#kitchen-full-crate-0,#kitchen-full-crate-1,#kitchen-full-crate-2,#kitchen-empty-crate-0,#kitchen-empty-crate-1,#kitchen-empty-crate-2{top:76.944444%}
+#kitchen-full-crate-0{left:18.4375%}#kitchen-full-crate-1{left:25.15625%}#kitchen-full-crate-2{left:31.875%}
+#kitchen-prep-plate-0,#kitchen-prep-plate-1,#kitchen-prep-plate-2{width:5.578125%;height:6.611111%}
+#kitchen-prep-plate-0{left:21.875%}#kitchen-prep-plate-1{left:27.453125%}#kitchen-prep-plate-2{left:33.03125%}
+
+#kitchen-prep-plate-0{left:21.5625%}#kitchen-prep-plate-1{left:27.140625%}#kitchen-prep-plate-2{left:32.71875%}
+#kitchen-returns{left:20.3125%}

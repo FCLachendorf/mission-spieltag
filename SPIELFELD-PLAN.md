@@ -1,3 +1,11 @@
+# Abnahme von 0.95
+
+Kiosk-Test nutzen. Zwei Lieferreihenfolgen mit Essen/Trinken, leicht korrigierte Kisten/große Teller, X bei verbrannten Zubereitungsportionen plus gegangenen Kunden und neues Verlustfenster prüfen. Sechs unterschiedliche Figuren auswählbar (Simon noch identisch zu Lauro), ausgewählte Figur weiterhin kein Kioskgast. Alle 459 Quellbilder abgeglichen, 42 Bildaktualisierungen plus Trink-Sound übernommen.
+
+Nächster Schritt nach der Kiosk-Abnahme: Auswechselbank → einen von zwei FC-Keepern und Schützenreihenfolge auswählen → Finale. Vorgaben, Bewertungsfragen und fehlender zweiter Keeper in PENALTY-PLAN.md gespeichert. Aktiver Finalablauf erst im Zuge dieser vollständigen Umsetzung umstellen.
+
+## Vorherige Abnahmen
+
 # Abnahme von 0.94
 
 Menü → Kiosk-Test: nach dem Kreiden. Alle Voraufgaben fertig, Kiosk sofort offen, Originalsicherung und gewählte Figur erhalten. Eigene Fortschritte danach über Menü wiederherstellen. Auto-Verkaufsstart, native Kistenposition, linke Teller, große Kühlschrank-Abgabefläche/gezielte Entnahme und sieben eigene Sounds gemäß KIOSK-PLAN.md testen. Fertige Runde nicht in den nächsten Test übernehmen. Kein dauerhafter Geschafft-Balken unten rechts.
