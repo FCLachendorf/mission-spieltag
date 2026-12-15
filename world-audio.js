@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const KEY='fcl-world-audio-v1',VERSION='92',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
+ const KEY='fcl-world-audio-v1',VERSION='93',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
  const effects={clean:['clean'],trash:['trash'],shock:['shock'],electric:['electric'],bottle_speedup:['bottle_speedup'],woosh:['woosh'],ball_kick:['ball_kick1','ball_kick2'],ball_post:['ball_post'],ball_net:['ball_net'],bottle_merge:['bottle_merge'],bottle_pick:['bottle_pick'],buy:['buy'],cloth_wipe:['cloth_wipe'],coin_gain:['coin_gain'],crate_drop:['crate_drop'],door_open:['door_open'],item_pick:['item_pick'],item_place:['item_place'],nail_pull:['nail_pull'],obstacle_bump:['obstacle_bump'],page_turn:['page_turn'],retry:['retry'],row_clear:['row_clear'],snow_push:['snow_push'],snow_scrape:['snow_scrape'],success:['sucess'],ui_click:['ui_click'],wood_creak:['wood_creak']};
  const musicFiles={outside:'ambient_outside',container:'ambient_container',kiosk:'ambient_kiosk'};
  let prefs={effects:true,effectsVolume:.5,music:true,musicVolume:.5};
@@ -78,7 +78,7 @@
  function setPreference(name,value){name={steps:'effects',ambient:'music'}[name]||name;if(!(name in prefs))return;prefs[name]=name.endsWith('Volume')?Math.max(0,Math.min(1,Number(value)||0)):!!value;save();if(!prefs.effects)stop();updateGains();refreshControls();if(prefs.effects||prefs.music)unlock();syncMusic();}
  function mount(){for(const key of ['effects','music']){document.getElementById('audio-'+key)?.addEventListener('click',()=>setPreference(key,!prefs[key]));document.getElementById('audio-'+key+'-volume')?.addEventListener('input',e=>setPreference(key+'Volume',Number(e.target.value)/100));}refreshControls();
   for(const name of ['pointerdown','pointerup','touchend','click','keydown'])document.addEventListener(name,unlock,{capture:true,passive:true});
-  document.addEventListener('click',e=>{const b=e.target.closest?.('button');if(b&&!b.disabled&&!b.matches('.goods-slot,.deposit-cell,.snow-lane,[id^="nail-"],#repair-step,#deposit-generate'))play('ui_click');});
+  document.addEventListener('click',e=>{const b=e.target.closest?.('button');if(b&&!b.disabled&&!b.matches('.goods-slot,.deposit-cell,.snow-lane,.search-item,[id^="nail-"],#repair-step,#deposit-generate'))play('ui_click');});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();else if(unlocked&&context?.state!=='running')context?.resume().catch(()=>{});syncMusic();});globalThis.addEventListener?.('pageshow',()=>{if(unlocked)unlock();});
  }
  mount();globalThis.FCLWorldAudio={update,setPreference,unlock,play,nail,stop,trashDrop,speakUwe,prepareRunner,runnerStep,runnerWoosh,connectMusicElement,get preferences(){return{...prefs};}};

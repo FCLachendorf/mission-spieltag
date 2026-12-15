@@ -1,4 +1,6 @@
-# Container-Tutorials – Stand 0.66
+# Minispiel-Tutorials - Stand 0.93
+
+Kiosk nutzt dieselbe Tutorialkarte mit eigener Ghost-Hand-Vorschau: rohe Wurst zum Grill, fertige Wurst auf den Teller, Pommes zubereiten/ergänzen, Kombiteller abgeben, Bier kühlen/abgeben und Leergut zurückbringen. Native Kioskgrafiken und ein vollständig vorhandener FC-Gast, der nicht die ausgewählte Figur ist. Erstmals automatisch, später über Hinweis links unten. Vorschau verändert die echte Schicht nicht; Timer, Kundengeduld und Geräte pausieren. Kioskkennzeichen bleibt beim Laden erhalten. Reduzierte Bewegung erhält wie bei den übrigen Hilfen ein Schlüsselbild.
 
 Echtes Spiel liegt abgedunkelt und pausiert hinter einer roten Erklärung. Links unabhängige Canvas-Vorschau mit den echten Spielgrafiken, rechts drei kurze Stichpunkte. Wiederholen startet den Ablauf neu, Spielen überspringt ihn. Reduzierte Bewegung erhält ein Schlüsselbild. Vorlage verändert keine echte Runde.
 

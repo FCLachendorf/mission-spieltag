@@ -1,3 +1,11 @@
+# Abnahme von 0.93
+
+Tribüne: normaler Klick je Fund, Tonnenklang wie abgenommen, clean.ogg nur beim letzten Glanzwischen. Kreiden: Prozent nur mit aufgenommenem Wagen; Norden x-zentriert bei unveränderter abgesenkter Höhe. Andere Richtungen wie abgenommen.
+
+Kiosk nun zur Handyabnahme bereit, siehe KIOSK-PLAN.md. Eigene Sounds mit Dateinamen und tatsächlichen Gerätezeiten in KIOSK-SOUNDS.md. Schwierigkeit erst nach dieser Bedienungsabnahme abstimmen; danach Finale und Gesamtdurchlauf.
+
+## Vorherige Abnahmen
+
 # Abnahme von 0.92
 
 Heizung abgeschlossen; Tribünenmechanik vom Nutzer abgenommen, eigene Sounds/Vignette nun integriert. Kurz mobil kontrollieren: Müllankunft, Glanzton, Tonnenzahlen und Buttons trotz Vignette frei. Norden beim Kreiden mit sichtbarem Wagen an der rechten Hand; Kreide am Rad, Seiten/Süden wie zuvor. Gegner heißt auch nach Laden alter Spielstände TuS Rasendorf und verwendet native Torwartposen; Wappen in der Finalstartkarte.
