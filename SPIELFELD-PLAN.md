@@ -1,3 +1,9 @@
+# Abnahme von 0.94
+
+Menü → Kiosk-Test: nach dem Kreiden. Alle Voraufgaben fertig, Kiosk sofort offen, Originalsicherung und gewählte Figur erhalten. Eigene Fortschritte danach über Menü wiederherstellen. Auto-Verkaufsstart, native Kistenposition, linke Teller, große Kühlschrank-Abgabefläche/gezielte Entnahme und sieben eigene Sounds gemäß KIOSK-PLAN.md testen. Fertige Runde nicht in den nächsten Test übernehmen. Kein dauerhafter Geschafft-Balken unten rechts.
+
+## Vorherige Abnahmen
+
 # Abnahme von 0.93
 
 Tribüne: normaler Klick je Fund, Tonnenklang wie abgenommen, clean.ogg nur beim letzten Glanzwischen. Kreiden: Prozent nur mit aufgenommenem Wagen; Norden x-zentriert bei unveränderter abgesenkter Höhe. Andere Richtungen wie abgenommen.

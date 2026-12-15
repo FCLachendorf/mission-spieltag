@@ -88,3 +88,18 @@
 #kitchen-full-label,#kitchen-empty-label{display:none}
 @media(orientation:portrait){#kitchen .kitchen-top{gap:8px}#kitchen .kitchen-controls{left:max(12px,env(safe-area-inset-left))}#kitchen-hand-bar{max-width:94vw}#kitchen #kitchen-status{display:none}}
 
+
+/* Restore the artist-aligned crate row and move the enlarged trays clear of the grill. */
+#kitchen-full-crate-0,#kitchen-full-crate-1,#kitchen-full-crate-2,#kitchen-empty-crate-0,#kitchen-empty-crate-1,#kitchen-empty-crate-2{top:78.6111%}
+#kitchen-prep-plate-0{left:22.5%}#kitchen-prep-plate-1{left:27.8125%}#kitchen-prep-plate-2{left:33.125%}
+#kitchen #kitchen-status[hidden]{display:none!important}
+
+#kitchen-fridge-bank[hidden],#kitchen [id^="kitchen-hit-beer-"][hidden]{display:none!important}
+#kitchen-scene #kitchen-fridge-bank{z-index:6}
+
+/* Continue the native wooden floor below the scene on short displays. Props retain
+   their exact coordinates relative to the background, above the shared footer. */
+#kitchen{--kiosk-footer-floor:0px}
+#kitchen::before{content:"";position:absolute;left:0;right:0;bottom:0;height:var(--kiosk-footer-floor);background:url('assets/minigames/kiosk/kiosk_inside.png?v=94') center bottom/100vw 100dvh no-repeat;pointer-events:none;z-index:0}
+#kitchen-scene{z-index:1;height:calc(100% - var(--kiosk-footer-floor));bottom:var(--kiosk-footer-floor)}
+@media(max-height:500px){#kitchen{--kiosk-footer-floor:max(36px,calc(env(safe-area-inset-bottom) + 24px))}}
