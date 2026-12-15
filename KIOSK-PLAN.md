@@ -1,0 +1,12 @@
+# Kiosk fertigstellen – nächster Arbeitsschritt nach 0.92
+
+Grundablauf beibehalten: rohe Zutaten → Grill/Fritteuse, Teller zusammenstellen, Bier kühlen, Kunden bedienen und leere Flaschen zurückgeben. Ziel zehn zufriedene Kunden in drei Minuten; beim dritten verlorenen Kunden scheitert die Schicht bereits jetzt. Zubereitung sechs/sieben Sekunden, Bier vier Sekunden, Geduld bisher immer 60 Sekunden. Eine kürzere Gesamtzeit allein erhöht vor allem Zeitdruck beim Erlernen.
+
+1. Erst Lesbarkeit/Bedienung: sichtbare Pappteller und Speisen proportional vergrößern; getrennte, mindestens 44 CSS-Pixel große Touchziele, keine verdeckten Zutaten/Abgabeplätze. Sowohl Tippen zum Aufnehmen/Abgeben als auch Ziehen unterstützen; Fehler dürfen nichts unbemerkt löschen. Handzustand und richtige Abgabestelle verständlich anzeigen.
+2. Gemeinsames Design übernehmen: Verlassen/Hinweis links unten mit Safe Area, Ghost-Hand zeigt eine vollständige kleine Bestellung, pausiert die Schicht und verändert den Spielstand nicht. Ergebnisfenster mit Gewinn/Verlust und genau einem Erfolgssound samt Vignette; gescheitert erneut versuchen, geschafft Verlassen. Verlassen-/Fortsetzenverhalten einheitlich.
+3. Kunden und Feedback: mehrere vorhandene Charaktere statt dreimal desselben Spielers; Bestellbilder, Teilabgabe und Geduld klar lesbar. Kurze passende Töne für Aufnehmen, Ablegen, Grill/Fritteuse, Flasche und fertige Bestellung; vorhandene Sounds zuerst prüfen. Fehlende eigene Aufnahmen dann konkret anfordern.
+4. Anschließend Schwierigkeit im Browser abstimmen: erste Bestellungen einfach, später Kombinationen; Geduld vorschlagsweise 60 → 40 Sekunden, Ankunftsabstand 7 → 5,5 Sekunden. Drei aktive Kunden/zehn Erfolge/drei Fehler beibehalten. Diese Zahlen sind Startwerte für den Test, keine bereits validierte Balance. Nach wiederholtem Scheitern behutsame Hilfe erwägen. Anfängerrunde auf Handy muss mit realistischen Eingabepausen schaffbar bleiben.
+
+Abnahme: vollständiger Touchlauf auf 844×390 inklusive Kombiteller/Bier, absichtlich falsche Abgabe, verbranntes Essen, dritte verlorene Bestellung, Zeitablauf, Hinweis/Pause, Sieg und Rückkehr zur richtigen nächsten Aufgabe. Keine Ergebnis-/Belohnungsdopplung, keine Veränderung des gesicherten Hauptspielstands durch Tests.
+
+Neue Texturen sind dafür zunächst nicht erforderlich; vorhandene Kioskgrafiken/FC-Sprites prüfen. Weitere Personenordner alleine reichen zum Freischalten nicht: je Person sind alle acht front/back/left/right × s/w mit einheitlichen Ankerpunkten erforderlich.

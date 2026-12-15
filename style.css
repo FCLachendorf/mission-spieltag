@@ -105,3 +105,6 @@ button{border-radius:2px;border-width:2px;box-shadow:2px 2px 0 #09190f;min-heigh
 /* A static compositor layer keeps the vignette without live-canvas blur/readback. */
 #world-focus{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:1;will-change:opacity;background:radial-gradient(ellipse 76vw 76dvh at 50% 56%,rgba(9,12,18,0) 31.58%,rgba(9,12,18,.14) 74%,rgba(9,12,18,.40) 100%)}
 #world-focus[hidden]{display:block;opacity:0}
+
+/* Native tribune vignette stays behind the bins and touch controls. */
+.stand-vignette{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;image-rendering:pixelated}.cup-opponent-badge{float:right;width:44px;height:51px;object-fit:contain;image-rendering:pixelated;margin:0 0 8px 12px}

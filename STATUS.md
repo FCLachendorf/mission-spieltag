@@ -1,3 +1,15 @@
+## Test 0.92 – Tribünenabschluss und TuS Rasendorf
+
+Heizung und bisherige Tribünenbedienung vom Nutzer abgenommen. Die neuen Originaldateien clean.ogg (1,55 s), trash.ogg (0,91 s) und minigames/grandstand/vignette.png eingebunden. Reinigen beim Entfernen von Netzen/Schmutz und beim Glanzübergang; Müllgeräusch bei Ankunft in der Tonne. Kein Pfandkistenklang. Native Vignette bildschirmfüllend über der Szene, unter Tonnen und Bedienelementen, ohne Zeigerereignisse. Im echten Browser Alpha links 133/255, Mitte 0, rechts 76/255; Touch-Fund trotz Vignette erfolgreich.
+
+Nordwagen von y−64 auf y−40 und zwölf Weltpixel zur rechten Hand versetzt. Bleibt hinter der nordwärts laufenden Figur, ist seitlich sichtbar und schwebt nicht mehr über ihrem Kopf. Originalgrafik ohne Rotation; andere Richtungen unverändert. Radpunkt/Kreideauftrag folgen derselben Berechnung. Zentriert nur nach unten; der alte Zentrierungstest für Norden ist entsprechend angepasst.
+
+Fiktiver Gegner überall TuS Rasendorf, einschließlich Spielstandmigration und Startkarte mit Originalwappen. Alle 15 PNG-Dateien aus characters/penalty/tus/ übernommen. Sechs native Torwartposen ersetzen den alten Skin; gleicher Pose-/Kontaktpunkt-Vertrag wie Pierre. Gegnerischer Schütze mit den neuen Rückenposen sichtbar. Eigener Torwart Pierre bleibt bestehen; Auswahl der Spielfigur unabhängig. Elfmetermenü und Balance werden später gesondert finalisiert.
+
+18 angekündigte Originaldateien gezielt per SHA-256 abgeglichen/übernommen, Desktop unverändert. 345 Spielbilder geladen. Cache-Version 92. Neue Prüfung check-stadium-v92.cjs für Gegnername/Posen/Schütze, Nordlayout, Vignette und dekodierbare Originalsounds; bestehender vollständiger Stadion-Browsertest einschließlich Maus/Touch, Ghosts, Popup-Erfolg nur einmal, Fortschritt, Wiederholungen und Spielstandsicherung bestanden.
+
+Kiosk nur geprüft, Bedienung/Balance unverändert. Tatsächlich bereits vorhanden: 10 Kunden in 180 Sekunden, Niederlage beim dritten verlorenen Kunden, drei Plätze, alle sieben Rezepte sofort zufällig, 60 Sekunden Geduld und sieben Sekunden Ankunftsabstand. Keine gemeinsamen Ergebnis-/Ghost-Tutorial-Abläufe. Nächster konkreter Arbeitsschritt in KIOSK-PLAN.md; vorgeschlagene schwierigere Werte sind noch nicht spielgetestet oder aktiviert.
+
 ## Test 0.91 – Figurenwahl, lesbare Tribüne und vollständige Aufgabenmarker
 
 Telefonbox bleibt nach dem Containerausbau als Weltobjekt stehen. Ihr kleiner Boden-Fußabdruck bleibt ebenfalls bestehen, ohne dass die erledigte Ausbauaufgabe erneut einen Marker erhält.

@@ -1,3 +1,11 @@
+# Abnahme von 0.92
+
+Heizung abgeschlossen; Tribünenmechanik vom Nutzer abgenommen, eigene Sounds/Vignette nun integriert. Kurz mobil kontrollieren: Müllankunft, Glanzton, Tonnenzahlen und Buttons trotz Vignette frei. Norden beim Kreiden mit sichtbarem Wagen an der rechten Hand; Kreide am Rad, Seiten/Süden wie zuvor. Gegner heißt auch nach Laden alter Spielstände TuS Rasendorf und verwendet native Torwartposen; Wappen in der Finalstartkarte.
+
+Als Nächstes Kiosk gemäß KIOSK-PLAN.md, danach Elfmeterschießen finalisieren. Weitere FC-Personen erst bei vollständigen Sprite-Sätzen freischalten. Freies Herumlaufen anderer Spieler bleibt optional nach den Pflichtspielen.
+
+## Vorherige Abnahmen
+
 # Abnahme von 0.91
 
 Heizung vom Nutzer abgenommen. Keine neue Spielmechanik daran ergänzen.
