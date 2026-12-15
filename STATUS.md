@@ -1,3 +1,15 @@
+## Test 0.96 - Kiosk-Ankunft, Pfandhindernisse und proportionale Szene
+
+Kunden laufen mit zwei vorhandenen seitlichen Posen in 0,9 Sekunden hinter der Ausgabe an ihren Bestellplatz. Bestellung und Geduld beginnen erst bei Ankunft; die Schichtzeit läuft weiter. Hinweis pausiert auch die Ankunft. Die gewählte Spielfigur bleibt aus dem Gästepool ausgeschlossen.
+
+Leere Flaschen belegen jetzt konkrete Tellerplätze, gleichmäßig auf die drei Plätze verteilt. Zwei Flaschen blockieren zwei Plätze, drei alle drei. Antippen einer Flasche und Abgabe in eine freie Leergutkiste gibt genau diesen Platz frei. Vorbereitetes Essen darunter bleibt erhalten. Abgebrochene/ungültige Abgabe stellt die Flasche an ihren ursprünglichen Platz zurück; volle Kisten überschreiben nichts. Die obere Handanzeige samt Zurücklegen-/Wegwerfen-Buttons entfällt, der Gegenstand selbst bleibt beim Zeiger sichtbar. Wegwerfen geht weiterhin an der Mülltonne. Keine zusätzlichen Fehlerpunkte für liegen gebliebenes Pfand und keine verkürzten Gar-/Geduldzeiten: zunächst diese neue Organisationsaufgabe testen.
+
+Gemeinsamer nativer 320×180-Szenenrenderer kiosk-scene.js für echtes Spiel und Ghost-Hand-Vorschau. Kisten, Teller, Zutaten, Kühlschrank und Gäste verwenden dieselben Positionen; alle drei Leergutkisten sind im Tutorial sichtbar. Die 22-Sekunden-Vorschau zeigt auch den blockierten Teller und dessen Freigabe. Die echte Runde bleibt dabei unverändert und pausiert.
+
+Mobile/Desktop: Kioskszene proportional in die verfügbare Fläche oberhalb der Footerbuttons eingepasst, inklusive Safe Areas. Kein Strecken auf ein fremdes Bildverhältnis und kein zweiter Hintergrund unter dem Bild. Dunkle Restflächen bei abweichenden Bildschirmformaten. Der Canvas zeichnet die vorhandenen Assets mit ausgeschalteter Glättung; DOM-Treffflächen folgen derselben Geometrie.
+
+Validierung: Modelltest check-kiosk-v96.cjs für Ankunft, Geduld, konkrete Flaschenplätze, Rückgabe, volle Kisten und erhaltene Teller. Neuer Browsercheck für 844×390, 956×440, 1920×1080 und 390×844, echten Touch zum Freiräumen, pausierte Ankunft und identische Kistenkoordinaten in Spiel/Tutorial. Komplette Touch-Schicht mit zehn Bestellungen inklusive Aufräumen, Mausdrag, Gewinn/Verlust, Sounds, Testsicherung sowie bestehende Welt-/Stadion-/Audio-/Feedbackprüfungen bestanden. Keine neuen Assets übernommen. Cache-Version 96.
+
 ## Test 0.95 – Übergabesounds, Servicefehler und neue FC-Figuren
 
 Essgeräusch kiosk_customer_happy jetzt ausschließlich bei erfolgreicher Tellerübergabe, neuer bestätigter Originalsound kiosk_drink.ogg ausschließlich bei Getränkeübergabe. Beide auch vor Abschluss einer gemischten Bestellung, unabhängig von der Lieferreihenfolge. Falsche Übergabe bleibt ohne Konsumgeräusch. Letztes Essen/Trinken darf beim Ergebnisfenster ausklingen; generischer Erfolg weiterhin genau einmal. Eigene Konsum-Audiogruppe wird bei Hinweis/Schließen/neuer Runde beendet. Ankunfts-/Verlustereignis allein löst kein Essgeräusch mehr aus.
@@ -1111,5 +1123,3 @@ BrowserprÃƒÂ¼fung bei 844Ãƒâ€”390: Laden aller Grafiken, Bewegung, Ge
 ## Offen
 
 Eigentliche Platzpflege-Minispiele und ElfmeterschieÃƒÅ¸en, Finale, Abschlusskarte, Audio, individuell angepasste Figur. GebÃƒÂ¤ude sind weiterhin gezeichnete Platzhalter nach den Referenzfotos. Rasenheizung ist ein spielerisch vereinfachtes Upgrade. Noch kein vollstÃƒÂ¤ndiges 10Ã¢â‚¬â€œ20-Minuten-Spiel.
-
-

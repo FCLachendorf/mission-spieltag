@@ -1,4 +1,14 @@
-# Kiosk – Abnahme von 0.95
+# Kiosk - Abnahme von 0.96
+
+Im Menü Kiosk-Test starten. Kunden sollen sichtbar hinter der Ausgabe ankommen und erst an ihrem Platz bestellen. Hinweis muss auch eine laufende Ankunft pausieren. Die obere Handanzeige und ihre Zusatzbuttons sind entfernt; gehaltene Gegenstände bleiben sichtbar und können zur Mülltonne gebracht werden.
+
+Pfand bewusst liegen lassen: eine Flasche blockiert einen Tellerplatz, zwei blockieren zwei, drei alle drei. Flasche antippen und unten in eine freie Leergutkiste legen. Genau dieser Platz muss wieder benutzbar werden; bereits vorbereitetes Essen bleibt liegen. Volle Kisten nehmen nichts mehr an. So entsteht eine zusätzliche Organisationsaufgabe, bevor Garzeiten oder Kundengeduld verändert werden. Zeitwerte und bestehendes Drei-X-Limit bleiben wie 0.95.
+
+Auf dem Handy richtige Proportionen ohne wiederholtes Hintergrundstück prüfen. Die komplette 16:9-Szene passt oberhalb der linken Buttons in die sichere Fläche, bei anderem Bildschirmformat mit dunklen Rändern. Tutorial und echtes Spiel verwenden denselben Renderer und dieselben Objektpositionen; drei leere Kisten und das Freiräumen eines Tellers werden vorgeführt.
+
+Danach Schwierigkeit einschätzen: erst wenn das Pfandwegräumen weiter sehr leicht bleibt, gezielt Ankunftsabstand/Geduld abstimmen. Nicht gleichzeitig mehrere Zeitwerte verkürzen.
+
+## Vorherige Abnahme 0.95
 
 Menü → Kiosk-Test: nach dem Kreiden. Neue Runde mit eigener gesicherter Originaldatei wie 0.94. Kein separater Startbutton; Spielen im Tutorial startet direkt.
 

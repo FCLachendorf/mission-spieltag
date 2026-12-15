@@ -1,4 +1,8 @@
-# Abnahme von 0.95
+# Abnahme von 0.96
+
+Kiosk auf dem Handy über den Kiosk-Test prüfen: proportionale Szene ohne wiederholten Hintergrund, ankommende Gäste, keine obere Hand-Textleiste und Tutorial mit den echten Objektpositionen samt drei Leergutkisten. Pfand ist jetzt ein echtes Hindernis: zwei Flaschen blockieren zwei Tellerplätze, drei alle drei. Einzeln wegräumen gibt jeweils den passenden Platz frei und bewahrt vorbereitetes Essen. Zeitlimits zunächst gleich lassen und diese neue Schwierigkeit bewerten. Details in KIOSK-PLAN.md.
+
+## Vorherige Abnahme 0.95
 
 Kiosk-Test nutzen. Zwei Lieferreihenfolgen mit Essen/Trinken, leicht korrigierte Kisten/große Teller, X bei verbrannten Zubereitungsportionen plus gegangenen Kunden und neues Verlustfenster prüfen. Sechs unterschiedliche Figuren auswählbar (Simon noch identisch zu Lauro), ausgewählte Figur weiterhin kein Kioskgast. Alle 459 Quellbilder abgeglichen, 42 Bildaktualisierungen plus Trink-Sound übernommen.
 

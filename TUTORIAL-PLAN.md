@@ -1,4 +1,6 @@
-# Minispiel-Tutorials - Stand 0.94
+# Minispiel-Tutorials - Stand 0.96
+
+Kiosk-Vorschau und echtes Spiel verwenden jetzt gemeinsam kiosk-scene.js mit nativen 320×180-Koordinaten. Alle Geräte, Teller, Zutaten und sechs Kisten stehen in beiden Ansichten gleich. Die 22-Sekunden-Vorführung ergänzt die Kundenankunft, den durch Leergut blockierten Teller und die Rückgabe in eine der tatsächlich sichtbaren leeren Kisten. Die eigene Demorunde verändert die echte Schicht nicht. Hinweis pausiert weiterhin Timer, Geräte, Geduld und nun auch Ankunftsbewegungen.
 
 Kiosk nutzt dieselbe Tutorialkarte mit eigener Ghost-Hand-Vorschau: rohe Wurst zum Grill, fertige Wurst auf den Teller, Pommes zubereiten/ergänzen, Kombiteller abgeben, Bier kühlen/abgeben und Leergut zurückbringen. Native Kioskgrafiken und ein vollständig vorhandener FC-Gast, der nicht die ausgewählte Figur ist. Erstmals automatisch, später über Hinweis links unten. Vorschau verändert die echte Schicht nicht; Timer, Kundengeduld und Geräte pausieren. Spielen startet den Verkauf direkt; ein bereits gestarteter Verkauf wird danach nur fortgesetzt. Kioskkennzeichen bleibt beim Laden erhalten. Reduzierte Bewegung erhält wie bei den übrigen Hilfen ein Schlüsselbild.
 
