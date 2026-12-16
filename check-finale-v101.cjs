@@ -13,13 +13,13 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await run('Promise.all([...document.querySelectorAll(".penalty-person .penalty-face")].map(i=>i.decode()))');
  for(const [w,h]of [[844,390],[956,440],[1920,1080],[390,844]]){
   await cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:w<1000?2:1,mobile:w<1000});
-  const b=await run(`(()=>{const d=document.getElementById('penalty-setup');d.style.paddingBottom='21px';const n=document.getElementById('penalty-setup-next').getBoundingClientRect(),l=document.getElementById('penalty-setup-list').getBoundingClientRect();return{w:innerWidth,h:innerHeight,bottom:n.bottom,x:n.x,right:n.right,listH:l.height,overflow:d.scrollWidth>d.clientWidth,background:getComputedStyle(d).backgroundColor,backdrop:getComputedStyle(d,'::backdrop').backgroundColor};})()`);
-  assert(b.bottom<=h-21);assert(b.listH>50);assert(!b.overflow);assert.equal(b.background,'rgba(0, 0, 0, 0)');layouts.push(b);if(w===844||w===1920)shots.push(await screenshot('tactics-'+w));
+  const b=await run(`(()=>{const d=document.getElementById('penalty-setup');d.style.paddingBottom='21px';const n=document.getElementById('penalty-setup-forward').getBoundingClientRect(),l=document.getElementById('penalty-setup-list').getBoundingClientRect();return{w:innerWidth,h:innerHeight,bottom:n.bottom,x:n.x,right:n.right,listH:l.height,overflow:d.scrollWidth>d.clientWidth,background:getComputedStyle(d).backgroundColor,backdrop:getComputedStyle(d,'::backdrop').backgroundColor};})()`);
+  assert(b.bottom<=h-21&&b.bottom>0&&b.x>=0&&b.right<=w);assert(b.listH>50);assert(!b.overflow);assert.equal(b.background,'rgba(0, 0, 0, 0)');layouts.push(b);if(w===844||w===1920)shots.push(await screenshot('tactics-'+w));
  }
  await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  async function tap(selector){const p=await run(`(()=>{const b=document.querySelector(${JSON.stringify(selector)});b.scrollIntoView({block:'nearest'});const r=b.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2};})()`);await cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...p,id:1}]});await cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});}
  for(const [i,id]of ['chrissi','samuel','soren','tobi','markus'].entries()){await tap(`[data-player="${id}"]`);assert.equal(await run('document.getElementById("penalty-setup-next").disabled'),i<4);}
- await tap('#penalty-setup-next');await sleep(600);await tap('[data-player=pierre]');await tap('#penalty-setup-next');
+ await tap('#penalty-setup-forward');await sleep(350);await tap('[data-player=pierre]');await tap('#penalty-setup-next');
  assert(!await run('document.getElementById("penalty-setup").open'));assert(!await run('document.getElementById("shoot").open'));assert(!await run('document.getElementById("finale-intro").open'));
  assert.equal(await run('preview.state.x'),214);assert.equal(await run('preview.state.y'),492);
  const target=await run('preview.worldDestination()');assert.deepEqual(target,{x:450,y:255});
@@ -40,7 +40,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  }
  await finishMatch(false);assert(await run('document.getElementById("finale-result").open'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'false');assert(!await run('preview.state.cupWon'));assert(!await run('preview.containerReplay()'));
  const loss=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(loss).away,3);shots.push(await screenshot('loss-card'));
- await tap('#finale-result-exit');await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-next").click()');await sleep(600);await tap('#penalty-setup-next');
+ await tap('#finale-result-exit');await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-forward").click()');await sleep(600);await tap('#penalty-setup-next');
  assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),loss);
  await run('preview.state.economyCredit-=preview.coins();preview.save()');assert.equal(await run('preview.coins()'),0);await run('preview.state.zone="training";if(!preview.openShot("training"))throw Error("training locked after loss");preview.closeShot();preview.state.zone="stadium"');assert(!await run('preview.openFinaleAtPoint()'));assert.equal(await run('preview.state.cupAttempts'),1);assert.equal(await run('preview.state.cupRetrySpent'),0);
  await run('preview.state.trainingEarnings+=30;preview.save();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);
@@ -60,7 +60,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await tap('#finale-result-exit');await run('preview.state.trainingEarnings+=15;preview.save();document.getElementById("menu").click();document.getElementById("finale-card-open").click()');assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),win,'exported result changed during freeplay');
  await tap('#finale-result-exit');await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
- await run('preview.openPenaltySetup();document.querySelectorAll(".penalty-person[aria-pressed=false]").forEach(b=>b.click());document.getElementById("penalty-setup-next").click()');await sleep(600);await run('document.getElementById("penalty-setup-next").click();preview.openFinaleAtPoint()');
+ await run('preview.openPenaltySetup();document.querySelectorAll(".penalty-person[aria-pressed=false]").forEach(b=>b.click());document.getElementById("penalty-setup-forward").click()');await sleep(600);await run('document.getElementById("penalty-setup-next").click();preview.openFinaleAtPoint()');
  assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),3);assert.equal(await run('preview.state.cupLineup.selected.length'),20);assert.equal(await run('document.getElementById("finale-intro").dataset.reduced'),'true');await run('FCLFinaleUI.finishIntro();preview.closeShot()');
  assert.equal(await run('localStorage.getItem("fcl-mission-spieltag-v2-container-backup")'),originalBackup);
  return{layouts,players:20,keepers:keepers.length,loss:JSON.parse(loss),win:JSON.parse(win),paidOnce:true,freeplay:true,export:{file:path.join(exportDir,exported),bytes:png.length},screenshots:shots};

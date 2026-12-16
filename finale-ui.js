@@ -1,18 +1,31 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id);let intro=null,result=null,exporting=false;
- function finishIntro(){if(!intro)return;const done=intro.done;clearInterval(intro.timer);intro=null;$('finale-intro').close();done();}
+ function stopIntro(){if(!intro)return null;const current=intro;clearInterval(current.timer);intro=null;return current;}
+ function finishIntro(){const current=stopIntro();if(!current)return;$('finale-intro').close();current.done();}
+ function drawRays(angle){
+  const canvas=$('finale-intro-rays'),c=canvas.getContext('2d'),w=canvas.width,h=canvas.height,x=Math.round(w/2),y=h;
+  c.clearRect(0,0,w,h);c.fillStyle='#fff0ce';const radius=Math.ceil(Math.hypot(w,h));
+  for(let i=0;i<12;i++){const a=angle+i*Math.PI/6,b=a+.13;c.beginPath();c.moveTo(x,y);c.lineTo(Math.round(x+Math.cos(a)*radius),Math.round(y+Math.sin(a)*radius));c.lineTo(Math.round(x+Math.cos(b)*radius),Math.round(y+Math.sin(b)*radius));c.closePath();c.fill();}
+ }
  function showIntro({assets,onDone}){
   if(intro)return false;$('finale-intro-home').src=assets.home.src;$('finale-intro-away').src=assets.away.src;
   const scene=$('finale-intro-scene'),c=scene.getContext('2d');scene.width=Math.max(1,Math.round(innerWidth/2));scene.height=Math.max(1,Math.round(innerHeight/2));c.imageSmoothingEnabled=false;
   if(assets.scene)c.drawImage(assets.scene,0,0,scene.width,scene.height);
   $('finale-intro').dataset.reduced=String(matchMedia('(prefers-reduced-motion: reduce)').matches);$('finale-intro').dataset.paused=String(document.hidden);
-  intro={done:onDone,timer:null};$('finale-intro').showModal();$('finale-intro-start').focus();
-  globalThis.FCLWorldAudio?.play('woosh',{volume:.22,cooldown:200});return true;
+  const rays=$('finale-intro-rays');rays.width=240;rays.height=Math.max(1,Math.round(240*innerHeight/innerWidth));drawRays(.1);
+  const reduced=$('finale-intro').dataset.reduced==='true';intro={done:onDone,timer:null,elapsed:0,last:performance.now(),cue:0};$('finale-intro').showModal();$('finale-intro-start').focus();
+  const cues=[[0,'woosh'],[280,'ball_kick'],[520,'woosh'],[800,'ball_kick']];
+  if(!reduced)intro.timer=setInterval(()=>{
+   if(!intro)return;const now=performance.now(),dt=now-intro.last;intro.last=now;if(document.hidden)return;
+   intro.elapsed+=dt;drawRays(.1+intro.elapsed*.000065);
+   while(intro.cue<cues.length&&intro.elapsed>=cues[intro.cue][0]){globalThis.FCLWorldAudio?.play(cues[intro.cue++][1],{volume:.2,cooldown:100});}
+  },50);return true;
  }
  $('finale-intro-start').onclick=finishIntro;
  $('finale-intro').addEventListener('cancel',e=>{e.preventDefault();});
- document.addEventListener('visibilitychange',()=>{if(intro)$('finale-intro').dataset.paused=String(document.hidden);});
+ $('finale-intro').addEventListener('close',()=>{if(!$('finale-intro').open)stopIntro();});
+ document.addEventListener('visibilitychange',()=>{if(intro){intro.last=performance.now();$('finale-intro').dataset.paused=String(document.hidden);}});
  function text(c,value,x,y,size,color='#fff0ce',font='Minecraftia',align='center',max=900){c.font=`${size}px ${font}, monospace`;c.fillStyle=color;c.textAlign=align;c.fillText(value,x,y,max);}
  function image(c,img,x,y,w,h){const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;c.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
  function drawCard(canvas,s,assets){

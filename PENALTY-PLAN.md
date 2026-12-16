@@ -1,11 +1,11 @@
-# Finale – Stand 0.102, 16.12.2026
+# Finale – Stand 0.103, 16.12.2026
 
 Die bisherige 0.100-Auswahl wurde erweitert. Aktueller Ablauf:
 
 1. Kiosk abschließen → zur Auswechselbank bei (190, 492).
-2. Auf der Original-Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Links/rechts bleibt die Welt sichtbar, die Tafel selbst ist deckend. Ganze Tafel und Inhalt scrollen gemeinsam. Originale Drehphasen führen zur Rückseite. Profilkreis aus gui/profil_circle.png, Minecraftia-Nummern und kein Keeper-Haken. Namen und Werte kompakt, vertikal zentriert. Die einmalige Anleitung erklärt die Liste; kein Hinweisbutton oder Seitenzähler in der Auswahl.
+2. Auf der Original-Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Links/rechts bleibt die Welt sichtbar, die Tafel selbst ist deckend. Ganze Tafel und Inhalt scrollen gemeinsam. Originale Drehphasen führen zur Rückseite. Profilkreis aus gui/profil_circle.png, Minecraftia-Nummern und kein Keeper-Haken. Zwei Schützen pro Zeile, vergrößerte Köpfe und farbige Werte. Seitliche Sammelheft-Pfeile wechseln die Seite; die Drehung dauert 275 ms. Markus oben und Pierre unten neben den fest in der Rückseite eingezeichneten Toren. Die einmalige Anleitung erklärt die Liste; kein Hinweisbutton oder Seitenzähler in der Auswahl.
 3. „Aufstellung steht“ speichert nur die vorbereitete Aufstellung und schließt die Tafel. Kein direktes Finale und keine Abbuchung. Zielring und Pfeil führen zum oberen Elfmeterpunkt bei (450, 255).
-4. Erst dort startet der Antritt. FC-Wappen fliegt von links, TuS-Wappen von rechts ein; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Das Intro bleibt stehen, bis der Nutzer „Finale starten“ drückt; auch Escape startet es nicht. Der Hintergrund zeigt echte Spielpixel statt generischer Verläufe. Reduzierte Bewegung wird berücksichtigt.
+4. Erst dort startet der Antritt. FC-Wappen schlägt von oben ein, dann VS, danach TuS von unten; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Das Intro bleibt stehen, bis der Nutzer „Elfmeterschießen starten“ drückt; auch Escape startet es nicht. Der Hintergrund zeigt echte Spielpixel und dezente rotierende Pixelstrahlen ab der unteren Mitte. Der Startbutton steht groß und mittig unter dem Titel. Reduzierte Bewegung wird berücksichtigt.
 5. Schießen und Halten wechseln sich ab. Nach dem entschiedenen Match erscheint die Abschlusskarte automatisch.
 
 ## Wiederantritt und freies Spielen
