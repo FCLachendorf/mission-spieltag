@@ -5,11 +5,13 @@
  const plates=[0,1,2].map(i=>({x:spots['prep:'+i].x,y:110.52,w:17.85,h:11.9})),fullCrates=[0,1,2].map(i=>({x:59+i*21.5,y:135.5,w:26.4,h:26.4})),emptyCrates=[0,1,2].map(i=>({x:133+i*21.5,y:135.5,w:26.4,h:26.4})),beer=[26,36.5,47].map(x=>({x,y:90,w:5,h:15}));
  const plateKey=p=>p.length===2?'kitchen_plate_combo':p[0]==='fries'?'kitchen_plate_fries':'kitchen_plate_sausage';
  function guest(c,time=0){const duration=.9,u=1-Math.max(0,Math.min(1,(c.arrival||0)/duration)),target=111+c.slot*44,side=c.approach||(c.slot===2?'right':'left'),start=side==='right'?248:54,arriving=u<1;return{x:arriving?start+(target-start)*u:target,y:59.07,w:22.632,h:45.264,pose:arriving?(side==='right'?'left':'right')+'_'+(Math.floor((duration-(c.arrival||0))/.13)%2?'w':'s'):'front_s',arriving};}
- function returnsLayout(value){const slots=Array.isArray(value)?value:Array.from({length:value},(_,i)=>i%3),seen=[0,0,0];return slots.slice(0,12).map(slot=>{const p=plates[slot],row=seen[slot]++;return{slot,x:p.x+p.w/2-2.5+(row%2?-1:1)*row*1.5,y:107+row*2,w:5,h:15,angle:row?(slot%2?.4:-.4):0};});}
+ function returnsLayout(value){const slots=Array.isArray(value)?value:Array.from({length:value},(_,i)=>i%3),seen=[0,0,0],counts=[0,1,2].map(i=>slots.filter(slot=>slot===i).length);return slots.map(slot=>{const p=plates[slot],n=seen[slot]++,row=Math.floor(n/3),columns=Math.min(3,counts[slot]-row*3);return{slot,x:p.x+p.w/2-2.5+(n%3-(columns-1)/2)*6,y:107-row*8,w:5,h:15,angle:0};}).sort((a,b)=>a.y-b.y);}
+ function status(r){const seconds=Math.max(0,Math.ceil(180-(r.elapsed||0))),served=Math.max(0,Math.min(10,r.served||0)),mistakes=Math.max(0,Math.min(3,r.mistakes||0));return{clock:Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0'),served,remaining:10-served,score:served+'/10',mistakes};}
+ function drawBoard(c,r){const s=status(r);c.save();c.textBaseline='alphabetic';c.textAlign='center';c.font='7px RasterForge,Minecraftia,monospace';for(let i=0;i<3;i++){c.fillStyle=i<s.mistakes?'#f57c72':'#d7cdb5';c.fillText('X',270+i*10,52,7);}c.textAlign='left';c.fillStyle='#f4e7ca';c.font='5px Minecraftia,monospace';c.fillText(s.score,278,74,20);c.fillText(s.clock,278,92,20);c.font='3px Minecraftia,monospace';c.fillStyle='#d7cdb5';c.fillText(s.remaining+' offen',278,80,20);c.restore();}
  function draw(c,imgs,r,{time=0,orders=false,meters=false,trash=false}={}){
   const art=(key,b)=>{const img=imgs[key];if(img?.complete&&img.naturalWidth)c.drawImage(img,b.x,b.y,b.w,b.h);},whole={x:0,y:0,w:320,h:180};c.imageSmoothingEnabled=false;c.clearRect(0,0,320,180);art('kitchen_window',whole);
   for(const person of r.customers){const b=guest(person,time);art('char_'+(person.character||'julio')+'_'+b.pose,{...b,x:b.x-b.w/2});}
-  art(trash?'kitchen_scene_trash':'kitchen_scene',whole);
+  art(trash?'kitchen_scene_trash':'kitchen_scene',whole);drawBoard(c,r);
   for(const kind of ['sausage','fries'])r.units[kind].forEach((u,i)=>{if(u.phase==='idle')return;const b=kind==='sausage'?{x:132+i%2*21,y:97+Math.floor(i/2)*3,w:20,h:Math.floor(i/2)===3?2:3}:{x:192+i*24,y:95,w:i?23:24,h:10},img=imgs['kitchen_'+kind+(u.phase==='burnt'?'_burnt':'')];if(!img?.naturalWidth)return;if(u.phase==='burnt'){const scale=Math.min(b.w/img.naturalWidth,b.h/img.naturalHeight),w=img.naturalWidth*scale,h=img.naturalHeight*scale;c.drawImage(img,b.x+(b.w-w)/2,b.y+(b.h-h)/2,w,h);}else c.drawImage(img,b.x,b.y,b.w,b.h,b.x,b.y,b.w,b.h);});
   for(let i=0;i<3;i++){if(r.units.beer[i].phase!=='idle')art(r.units.beer[i].phase==='ready'?'kitchen_bottle_cold':'kitchen_bottle',beer[i]);art(r.plates[i].length?plateKey(r.plates[i]):'kitchen_empty_plate',plates[i]);art('kitchen_crate_'+r.fullCrates[i],fullCrates[i]);art('kitchen_empty_crate_'+r.emptyCrates[i],emptyCrates[i]);}
   for(const b of returnsLayout(r.emptyBottleSlots||r.emptyBottles)){c.save();c.translate(b.x+b.w/2,b.y+b.h/2);c.rotate(b.angle);art('kitchen_bottle_empty',{x:-b.w/2,y:-b.h/2,w:b.w,h:b.h});c.restore();}
@@ -32,8 +34,8 @@
   else if(t<17.4){hand={x:p[0],y:114};caption='Leere Flaschen versperren die Tellerplätze';}
   else if(t<19){move('kitchen_bottle_empty',[p[0],114],empty,17.4,19,5,15);caption='Leere Flasche in die Leergutkiste stellen';}
   else{hand={x:empty[0],y:empty[1]};caption='Leergut verstaut – der Tellerplatz ist wieder frei';}
-  return{round:r,caption,hand,floating};
+  r.elapsed=t;r.served=t>=16?1:0;return{round:r,caption,hand,floating};
  }
  function drawDemo(canvas,imgs,ms,character){const c=canvas.getContext('2d'),d=demo(ms,character);c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,400,240);c.fillStyle='#1f110c';c.fillRect(0,0,400,240);c.save();c.translate(0,7.5);c.scale(1.25,1.25);draw(c,imgs,d.round,{orders:true,meters:true,time:ms});if(d.floating){const b=d.floating,img=imgs[b.key];if(img?.naturalWidth)c.drawImage(img,b.x,b.y,b.w,b.h);}c.restore();return{caption:d.caption,hand:d.hand?{x:d.hand.x*1.25,y:7.5+d.hand.y*1.25}:null};}
- const api={spots,plates,fullCrates,emptyCrates,beer,guest,returnsLayout,draw,demo,drawDemo};globalThis.FCLKioskScene=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
+ const api={spots,plates,fullCrates,emptyCrates,beer,guest,returnsLayout,status,drawBoard,draw,demo,drawDemo};globalThis.FCLKioskScene=api;if(typeof module!=='undefined'&&module.exports)module.exports=api;
 })();

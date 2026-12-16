@@ -1,4 +1,12 @@
-# Kiosk - Abnahme von 0.97
+# Kiosk - Abnahme von 0.98
+
+Neue Originaltexturen mit verlängerter Kreidetafel eingebunden. Obere Leiste samt Vollbildbutton entfällt. Auf der Tafel oben drei X, am Personen-Symbol bedient/10 plus noch offene Kunden, an der Stoppuhr die Restzeit. Auch Tutorial zeigt dieselbe Tafel. Auf dem iPhone Lesbarkeit und Zuordnung zu den Kreidebildern prüfen.
+
+Keine sichtbare 2x/3x-Pfandanzeige mehr. Stattdessen einzelne aufrechte Flaschen nebeneinander. Sechs liegengelassene Rückgaben müssen als sechs Flaschen erkennbar sein und einzeln weggeräumt werden. Der jeweilige Teller bleibt bis zur letzten darauf stehenden Flasche blockiert. Verlassen und Hinweis bleiben unten links: eine laufende Schicht lässt sich weiterhin freiwillig unterbrechen, statt auf den Zeitablauf warten zu müssen. Sonstige Bedienung/Balance unverändert.
+
+Nach dieser Abnahme weiter zur Elfmetervorbereitung an der Auswechselbank gemäß PENALTY-PLAN.md.
+
+## Vorherige Abnahme 0.97
 
 Darstellung aus 0.96 verworfen. Kiosk jetzt wie die Rasenheizung bildfüllend mit proportionalem cover, unten verankert: obere Dekoration kann bei sehr breiten Displays beschnitten werden, Geräte/Teller/Kisten bleiben erreichbar. Keine dunklen Restflächen und kein wiederholter Hintergrund. Kunden und Einzelobjekte direkt aus den Originalgrafiken in Bildschirmauflösung zeichnen; kein Herunterrechnen auf einen kleinen Gesamtcanvas. Kistenreihe geringfügig höher für frei bedienbare Touchflächen über den linken Buttons, auch mit Handy-Sicherheitsabstand.
 

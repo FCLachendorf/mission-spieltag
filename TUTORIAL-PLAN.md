@@ -1,4 +1,6 @@
-# Minispiel-Tutorials - Stand 0.97
+# Minispiel-Tutorials - Stand 0.98
+
+Die verlängerte Kiosk-Kreidetafel wird auch in der Vorschau mit drei X, Kundenzahl und Restzeit gezeichnet. Spiel und Demo teilen FCLKioskScene.status/drawBoard; die Demo verwendet ausschließlich eigene Werte. Rückgabeflaschen wie im echten Spiel einzeln aufrecht, ohne zusätzliche Mengenanzeige.
 
 Kiosk behält den gemeinsamen Szenenrenderer für Spiel und Vorschau. Die echte Szene wird jetzt direkt in Bildschirmauflösung gezeichnet und füllt den Dialog mit proportionalem cover; die Vorschau behält ihren eigenen hoch aufgelösten Canvas. Gemeinsame Kistenkoordinaten inklusive kleiner Höhenkorrektur zur freien Handybedienung. Keine Rückkehr zur alten getrennt positionierten Tutorialansicht.
 

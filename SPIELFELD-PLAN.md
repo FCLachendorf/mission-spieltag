@@ -1,4 +1,8 @@
-# Abnahme von 0.97
+# Abnahme von 0.98
+
+Kiosk-Test: Status auf der neuen Kreidetafel prüfen. Drei X oben, Kunden am Personenbild, Restzeit an der Stoppuhr. Keine obere Leiste/kein Kiosk-Vollbildbutton. Pfand als einzelne aufrechte Flaschen ohne sichtbare Zahl; auch sechs Flaschen einzeln zurückgeben. Verlassen/Hinweis bleiben verfügbar. Danach wie vereinbart Auswechselbank/Elfmetervorbereitung.
+
+## Vorherige Abnahme 0.97
 
 Kiosk-Darstellung korrigiert: bildfüllend wie Rasenheizung, ohne dunklen Rahmen, native Details der Kunden statt eines vergrößerten 320×180-Zwischenbildes. Am Handy mit Kiosk-Test prüfen. Kisten-Touchflächen auch mit unterem Sicherheitsabstand frei, Kundenankunft/Pfand/Tutorial erhalten. Schwierigkeit unverändert; nach Abnahme weiter zur Auswechselbank gemäß PENALTY-PLAN.md.
 
