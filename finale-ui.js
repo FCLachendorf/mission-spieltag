@@ -2,17 +2,17 @@
 (() => {
  const $=id=>document.getElementById(id);let intro=null,result=null,exporting=false;
  function finishIntro(){if(!intro)return;const done=intro.done;clearInterval(intro.timer);intro=null;$('finale-intro').close();done();}
- function tickIntro(){if(!intro)return;const now=performance.now(),dt=Math.max(0,now-intro.last);intro.last=now;if(document.hidden)return;intro.elapsed+=dt;if(intro.elapsed>=intro.duration)finishIntro();}
  function showIntro({assets,onDone}){
   if(intro)return false;$('finale-intro-home').src=assets.home.src;$('finale-intro-away').src=assets.away.src;
-  const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  $('finale-intro').dataset.reduced=String(reduced);$('finale-intro').dataset.paused=String(document.hidden);
-  intro={done:onDone,last:performance.now(),elapsed:0,duration:reduced?700:3900,timer:null};$('finale-intro').showModal();intro.timer=setInterval(tickIntro,40);$('finale-intro-skip').focus();
+  const scene=$('finale-intro-scene'),c=scene.getContext('2d');scene.width=Math.max(1,Math.round(innerWidth/2));scene.height=Math.max(1,Math.round(innerHeight/2));c.imageSmoothingEnabled=false;
+  if(assets.scene)c.drawImage(assets.scene,0,0,scene.width,scene.height);
+  $('finale-intro').dataset.reduced=String(matchMedia('(prefers-reduced-motion: reduce)').matches);$('finale-intro').dataset.paused=String(document.hidden);
+  intro={done:onDone,timer:null};$('finale-intro').showModal();$('finale-intro-start').focus();
   globalThis.FCLWorldAudio?.play('woosh',{volume:.22,cooldown:200});return true;
  }
- $('finale-intro-skip').onclick=finishIntro;
- $('finale-intro').addEventListener('cancel',e=>{e.preventDefault();finishIntro();});
- document.addEventListener('visibilitychange',()=>{if(intro){intro.last=performance.now();$('finale-intro').dataset.paused=String(document.hidden);}});
+ $('finale-intro-start').onclick=finishIntro;
+ $('finale-intro').addEventListener('cancel',e=>{e.preventDefault();});
+ document.addEventListener('visibilitychange',()=>{if(intro)$('finale-intro').dataset.paused=String(document.hidden);});
  function text(c,value,x,y,size,color='#fff0ce',font='Minecraftia',align='center',max=900){c.font=`${size}px ${font}, monospace`;c.fillStyle=color;c.textAlign=align;c.fillText(value,x,y,max);}
  function image(c,img,x,y,w,h){const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;c.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
  function drawCard(canvas,s,assets){

@@ -1,21 +1,45 @@
-# Texturen für die Spielerauswahl
+# Texturen für Bank, Finale und Abschluss – Stand 0.102
 
-## Aktuell 0.101: Abschluss-Hintergründe
+## Bereits vorhanden und eingebaut
 
-Alle Figuren sind jetzt vollständig. Kreisporträts und Taktiktafel funktionieren ohne weitere Texturen. Für die spätere Abschlussgestaltung zwei PNGs in **1080×1920** liefern: `assets/minigames/finale/credits_win.png` in Rot/Gold und `assets/minigames/finale/credits_loss.png` in Blau. Noch nicht automatisch geladen, erst nach Lieferung gezielt integrieren.
+- `assets/gui/profil_circle.png`, 32×32: echter Pixelrahmen um alle Köpfe, auch bei den Keepern. Keine neu gezeichnete CSS-Umrandung.
+- `assets/minigames/penalty/coaching board_front.png`, 125×168: undurchsichtige Schützentafel. Die gesamte Tafel samt Inhalt bewegt sich beim Scrollen.
+- `coaching board_1.png`, `coaching board_2.png`, `coaching board_3.png`, je 125×168: echte Drehphasen.
+- `coaching board_back.png`, 125×168: Rückseite mit beiden Keepern. Alle fünf Tafelframes behalten dieselbe Leinwand.
+- Alle 20 Köpfe werden aus den fertigen Frontansichten genommen. Namen, Spaßwerte, Auswahl und Nummern sind dynamisch. Keine Zahlen oder Haken als Bild zeichnen.
 
-Keine Zahlen, Namen, Ergebnisse oder Statistiken in die Hintergrunddateien zeichnen. Der aktuelle variable Aufbau verwendet: Titel oben etwa y=100–240; Wappenbereich y=295–645; Ergebnisüberschrift/Endstand y=700–950; Datenfeld x=85–995, y=980–1540; Abschlusszeilen y=1600–1830. Dort ruhige Flächen lassen. Ein gestalteter Rahmen und Deko an den Rändern sind möglich. Die aktuelle Codegestaltung ist vorläufig, der Aufbau lässt sich mit dem späteren Entwurf abstimmen.
+Die Welt bleibt links und rechts sichtbar. Das Tafelmaterial selbst ist deckend. Die aktuelle Ansicht wirkt durch Anschnitt wie eine vor dem Spieler gehaltene Tafel; sichtbare Hände sind noch nicht gezeichnet.
 
-Die folgenden älteren Porträt-/Menüvorschläge bleiben optional; fehlende Spielergesichter gibt es jetzt nicht mehr.
+## Sinnvolle nächste Zeichenaufträge
 
-Das Menü funktioniert mit den vorhandenen Figuren und gezeichneten Kreisen/Nummern. Eigene Texturen sind eine gestalterische Ergänzung.
+| Datei unter assets/ | Native Größe | Was zeichnen? |
+| --- | --- | --- |
+| `minigames/penalty/hand_left.png` | 32×48 PNG, transparent | Linke Hand mit etwas Ärmel, die seitlich an den linken Tafelrahmen greift. Daumen ragt nach innen über die Vorderkante. Gleiche Pixelgröße/Farben wie die Figuren. |
+| `minigames/penalty/hand_right.png` | 32×48 PNG, transparent | Passende rechte Hand. Keine Tafel mit einzeichnen. Beide Hände getrennt, damit sie an verschiedene Bildschirmgrößen passen. |
+| `minigames/penalty/keeper_goal.png` | 112×64 PNG, transparent | Gerades Tor von vorn, leeres Netz und gut erkennbare Pfosten. Innenfläche ungefähr x8–103, y8–55. Ohne Bälle, Ergebnisfarben oder Schrift: Die zehn Positionen werden darüber gezeichnet. |
+| `minigames/penalty/intro_background.png` | 320×180 PNG | Winterliches Lachtestadion oder Stadionkulisse im gleichen Pixelstil. Links dunkle Rot-/Schwarztöne, rechts dunkle Grün-/Schwarztöne möglich. Mitte und unteres Drittel ruhig halten. Keine Logos, kein VS, keine Überschrift und keine Buttons einzeichnen. |
+| `minigames/finale/credits_win.png` | 270×480 PNG | Siegerhintergrund in Rot/Gold, gern mit gezeichnetem Rahmen und dezenten Vereins-/Winterdetails. Keine variablen Daten oder Logos einzeichnen. Wird exakt vierfach als Story ausgegeben. |
+| `minigames/finale/credits_loss.png` | 270×480 PNG | Passende blaue Variante mit derselben Aufteilung. Keine große echte Spielszene oder neue Figuren nötig. |
 
-| Priorität | Datei / Vorschlag | Maße | Inhalt |
-| --- | --- | --- | --- |
-| Optional | `assets/characters/penalty/fc/<name>/portrait.png` | 64×64 PNG, transparent | Nur Kopf und etwas Hals, frontal, mittig. Gesicht vollständig innerhalb der mittleren 48×48 Pixel halten, außen Luft für runden Zuschnitt. Keine Kreisumrandung, Zahl oder Schrift einzeichnen. |
-| Optional | `assets/minigames/penalty/setup_background.png` | 640×360 PNG | Ruhiger Hintergrund einer winterlichen Auswechselbank oder Kabine, rote/schwarze FC-Akzente. Mitte ruhig/dunkel halten, damit die Spielerliste lesbar bleibt. Keine Namen, Werte oder Buttons einzeichnen. |
-| Später | `assets/minigames/penalty/player_row.png` | 384×64 PNG | Eine leere, schlichte Zeile im gewünschten Pixelstil. Rand mit 6 Pixeln Abstand, Mitte ohne Symbole oder Text. Erst nach Abnahme des grundsätzlichen Menüs nötig. |
+Die 270×480-Hintergründe werden mit ausgeschalteter Glättung auf 1080×1920 vergrößert. Alternativ eine bereits exakt vierfach exportierte 1080×1920-Datei liefern; die sichtbaren Pixel sollen weiterhin aus der kleineren Vorlage stammen.
 
-Die vorhandenen Frontansichten liefern jetzt alle 20 Kreisporträts. Eigene separate Porträts und Hintergründe sind noch nicht angeschlossen; nach Lieferung gezielt prüfen und einbinden.
+### Abschlusskarte: freie Bereiche in 270×480
 
-Die Kreisform, transparente rote Auswahlfläche und Zahlen 1–20 entstehen im Code. Auch Weiter (grau/rot), Zurück, Namen und Bewertungen bleiben dynamisch. Keine zwanzig einzelnen Nummernvarianten zeichnen.
+- Titel oben etwa y25–60.
+- Wappen etwa y74–161.
+- Überschrift und Endstand etwa y175–238.
+- Statistikfläche x21–249, y245–385 ruhig halten.
+- Untere Zeilen ungefähr y400–457.
+
+Die spätere Gestaltung kann diese Aufteilung noch ändern; Texte und Daten bleiben im Code.
+
+## Nur optional
+
+- `keeper_saved.png` und `keeper_scored.png`, je 8×8 PNG transparent: zwei gut unterscheidbare Pixelmarkierungen für gehalten/Tor, etwa grüne Handschuhmarke und roter Ball. Nicht die zehn verschiedenen Positionen einzeln zeichnen. Bis dahin reichen kleine, dynamische Pixelmarkierungen auf dem vorhandenen Tor.
+- `player_row.png`, 112×12: nur falls du echte Leisten auf der Tafel möchtest. Leere, unbeschriftete Zeile mit höchstens 2 Pixeln Rand; dezent auf hellem Tafelmaterial. Köpfe, Namen und Werte werden darüber gesetzt. Der aktuelle Stand verwendet direkt beschriftete Tafelzeilen ohne neue generische Fenstergrafik.
+
+## Was weiterhin bewusst dynamisch bleibt
+
+Nummern verwenden Minecraftia, keine Systemschrift. Der Keeper hat keinen Unicode-Haken. Bewertungen und die fiktiven letzten zehn Elfmeter sind ausschließlich Spaß-Deko; Schüsse und Paraden funktionieren für alle Personen gleich. Die Körpergröße verändert nur die Grafik.
+
+Die einmalige Erklärung an der Bank übernimmt die Bedienung. In der eigentlichen Auswahl gibt es weder Hilfe-Button noch Seitenzähler oder Erklärungssätze; nur eine kurze Mindestanzahl und die Weiter-/Zurückbedienung.

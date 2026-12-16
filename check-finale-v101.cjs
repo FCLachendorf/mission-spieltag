@@ -8,9 +8,9 @@ const source=fs.readFileSync('game.js','utf8').replace(/\}\)\(\);\s*$/,'globalTh
 const output=process.env.MISSION_CHECK_OUTPUT||os.tmpdir(),exportDir=fs.mkdtempSync(path.join(output,'finale101-export-'));
 browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screenshot,sleep})=>{
  const shots=[],layouts=[];await cdp('Emulation.setTouchEmulationEnabled',{enabled:true,maxTouchPoints:1});await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
- await run('for(const d of document.querySelectorAll("dialog[open]"))d.close();if(!preview.startPenaltyTest())throw Error("setup closed");preview.resize();preview.render(performance.now())');
- assert.equal(await run('document.querySelectorAll(".character-choices button").length'),20);assert.equal(await run('document.querySelectorAll(".penalty-person img").length'),20);
- await run('Promise.all([...document.querySelectorAll(".penalty-person img")].map(i=>i.decode()))');
+ await run('for(const d of document.querySelectorAll("dialog[open]"))d.close();if(!preview.startPenaltyTest())throw Error("setup closed");FCLTutorial.close(document.getElementById("penalty-setup"));preview.resize();preview.render(performance.now())');
+ assert.equal(await run('document.querySelectorAll(".character-choices button").length'),20);assert.equal(await run('document.querySelectorAll(".penalty-person .penalty-face").length'),20);
+ await run('Promise.all([...document.querySelectorAll(".penalty-person .penalty-face")].map(i=>i.decode()))');
  for(const [w,h]of [[844,390],[956,440],[1920,1080],[390,844]]){
   await cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:w<1000?2:1,mobile:w<1000});
   const b=await run(`(()=>{const d=document.getElementById('penalty-setup');d.style.paddingBottom='21px';const n=document.getElementById('penalty-setup-next').getBoundingClientRect(),l=document.getElementById('penalty-setup-list').getBoundingClientRect();return{w:innerWidth,h:innerHeight,bottom:n.bottom,x:n.x,right:n.right,listH:l.height,overflow:d.scrollWidth>d.clientWidth,background:getComputedStyle(d).backgroundColor,backdrop:getComputedStyle(d,'::backdrop').backgroundColor};})()`);
@@ -19,7 +19,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  async function tap(selector){const p=await run(`(()=>{const b=document.querySelector(${JSON.stringify(selector)});b.scrollIntoView({block:'nearest'});const r=b.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2};})()`);await cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...p,id:1}]});await cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});}
  for(const [i,id]of ['chrissi','samuel','soren','tobi','markus'].entries()){await tap(`[data-player="${id}"]`);assert.equal(await run('document.getElementById("penalty-setup-next").disabled'),i<4);}
- await tap('#penalty-setup-next');await tap('[data-player=pierre]');await tap('#penalty-setup-next');
+ await tap('#penalty-setup-next');await sleep(600);await tap('[data-player=pierre]');await tap('#penalty-setup-next');
  assert(!await run('document.getElementById("penalty-setup").open'));assert(!await run('document.getElementById("shoot").open'));assert(!await run('document.getElementById("finale-intro").open'));
  assert.equal(await run('preview.state.x'),214);assert.equal(await run('preview.state.y'),492);
  const target=await run('preview.worldDestination()');assert.deepEqual(target,{x:450,y:255});
@@ -27,7 +27,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await run('preview.render(performance.now())');shots.push(await screenshot('walk-to-spot'));
  const firstMoney=await run('preview.coins()');await run('preview.state.x=450;preview.state.y=255;preview.performMatchday(preview.matchdayActions().find(a=>a.id==="final-shoot"))');
  assert(await run('document.getElementById("finale-intro").open'));assert(!await run('document.getElementById("shoot").open'));assert.equal(await run('preview.coins()'),firstMoney);assert.equal(await run('preview.state.cupAttempts'),1);
- await sleep(1600);shots.push(await screenshot('badge-intro'));await tap('#finale-intro-skip');assert(await run('document.getElementById("shoot").open'));
+ await sleep(1600);shots.push(await screenshot('badge-intro'));await tap('#finale-intro-start');assert(await run('document.getElementById("shoot").open'));
  const keepers=await run(`(()=>{const c=document.createElement('canvas').getContext('2d'),out=[];c.drawImage=(img,...args)=>out.push({src:img.src,w:img.naturalWidth,h:img.naturalHeight,args});for(const id of ['pierre','markus','tus'])for(const cell of [null,0,2,4,7,12])preview.drawPenaltyKeeper(c,900,id,cell,1);return out;})()`);
  assert.equal(keepers.length,18);for(const k of keepers){if(k.src.includes('/tus/'))assert([64,96].includes(k.w));else assert([80,120].includes(k.w));}
  // Play complete, legal three-pair matches through the actual aim/flight/keeper handlers.
@@ -40,7 +40,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  }
  await finishMatch(false);assert(await run('document.getElementById("finale-result").open'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'false');assert(!await run('preview.state.cupWon'));assert(!await run('preview.containerReplay()'));
  const loss=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(loss).away,3);shots.push(await screenshot('loss-card'));
- await tap('#finale-result-exit');await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-next").click();document.getElementById("penalty-setup-next").click()');
+ await tap('#finale-result-exit');await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-next").click()');await sleep(600);await tap('#penalty-setup-next');
  assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),loss);
  await run('preview.state.economyCredit-=preview.coins();preview.save()');assert.equal(await run('preview.coins()'),0);await run('preview.state.zone="training";if(!preview.openShot("training"))throw Error("training locked after loss");preview.closeShot();preview.state.zone="stadium"');assert(!await run('preview.openFinaleAtPoint()'));assert.equal(await run('preview.state.cupAttempts'),1);assert.equal(await run('preview.state.cupRetrySpent'),0);
  await run('preview.state.trainingEarnings+=30;preview.save();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);
@@ -48,7 +48,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  // Reload during the intro must keep the paid entry, lineup and paused match.
  await run('location.reload()');for(let i=0;i<180;i++){try{if(await run('!!preview?.ready'))break;}catch{}await sleep(100);}
  await run('for(const d of document.querySelectorAll("dialog[open]"))d.close();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);assert(await run('document.getElementById("finale-intro").open'));
- await tap('#finale-intro-skip');await finishMatch(true);assert(await run('preview.state.cupWon'));assert(await run('preview.containerReplay()'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'true');assert(!await run('document.getElementById("container-replays").hidden'));
+ await tap('#finale-intro-start');await finishMatch(true);assert(await run('preview.state.cupWon'));assert(await run('preview.containerReplay()'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'true');assert(!await run('document.getElementById("container-replays").hidden'));
  const win=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(win).attempt,2);assert.equal(JSON.parse(win).home,3);
  for(const [w,h]of [[844,390],[956,440],[1920,1080],[390,844]]){
   await cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:w<1000?2:1,mobile:w<1000});
@@ -60,7 +60,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await tap('#finale-result-exit');await run('preview.state.trainingEarnings+=15;preview.save();document.getElementById("menu").click();document.getElementById("finale-card-open").click()');assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),win,'exported result changed during freeplay');
  await tap('#finale-result-exit');await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
- await run('preview.openPenaltySetup();document.querySelectorAll(".penalty-person[aria-pressed=false]").forEach(b=>b.click());document.getElementById("penalty-setup-next").click();document.getElementById("penalty-setup-next").click();preview.openFinaleAtPoint()');
+ await run('preview.openPenaltySetup();document.querySelectorAll(".penalty-person[aria-pressed=false]").forEach(b=>b.click());document.getElementById("penalty-setup-next").click()');await sleep(600);await run('document.getElementById("penalty-setup-next").click();preview.openFinaleAtPoint()');
  assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),3);assert.equal(await run('preview.state.cupLineup.selected.length'),20);assert.equal(await run('document.getElementById("finale-intro").dataset.reduced'),'true');await run('FCLFinaleUI.finishIntro();preview.closeShot()');
  assert.equal(await run('localStorage.getItem("fcl-mission-spieltag-v2-container-backup")'),originalBackup);
  return{layouts,players:20,keepers:keepers.length,loss:JSON.parse(loss),win:JSON.parse(win),paidOnce:true,freeplay:true,export:{file:path.join(exportDir,exported),bytes:png.length},screenshots:shots};

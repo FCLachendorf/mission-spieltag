@@ -1,64 +1,56 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id),model=globalThis.FCLPenalty;
- let config=null,draft=model.selection(null),step='shooters',rows=[];
+ let config=null,draft=model.selection(null),step='shooters',rows=[],flipping=false,flipTimers=[];
  const format=n=>String(n).replace('.',',');
- function portrait(player) {
+ const busy=()=>flipping||globalThis.FCLTutorial?.busy($('penalty-setup'));
+ function portrait(player){
   const circle=document.createElement('span');circle.className='penalty-portrait';circle.setAttribute('aria-hidden','true');
-  if(player.sprite){const img=document.createElement('img');img.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=101';img.alt='';img.draggable=false;circle.append(img);}
-  else{const initials=document.createElement('span');initials.className='penalty-initials';initials.textContent=player.name.slice(0,2).toUpperCase();circle.append(initials);}
-  const number=document.createElement('span');number.className='penalty-number';circle.append(number);return circle;
+  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=102';face.alt='';face.draggable=false;
+  const overlay=document.createElement('span');overlay.className='penalty-number';
+  const frame=document.createElement('img');frame.className='penalty-profile-frame';frame.src=config.assets.profile_circle.src;frame.alt='';frame.draggable=false;const crop=document.createElement('span');crop.className='penalty-head';crop.append(face);circle.append(crop,overlay,frame);return circle;
  }
- function rating(value,label) {
-  const box=document.createElement('span');box.className='penalty-rating';
-  const name=document.createElement('small');name.textContent=label;
-  const number=document.createElement('strong');number.textContent=format(value)+'/10';number.style.color=value>=8?'#a7d6a0':value>=5?'#f3d48b':'#f3a899';
-  box.append(name,number);return box;
+ function rating(value,label){const n=document.createElement('span');n.className='penalty-rating';n.textContent=format(value)+'/10';n.setAttribute('aria-label',label+' '+format(value)+' von 10');return n;}
+ function history(player){
+  const plot=document.createElement('span');plot.className='penalty-history';plot.setAttribute('aria-label','Fiktive letzte zehn Elfmeter: fünf gehalten, fünf Tore');
+  const goal=document.createElement('img');goal.src=config.assets.goal_large.src;goal.alt='';goal.draggable=false;plot.append(goal);
+  const positions=[[.18,.24],[.78,.27],[.49,.18],[.3,.51],[.69,.55],[.13,.77],[.87,.74],[.42,.66],[.57,.82],[.52,.42]];
+  positions.forEach(([x,y],i)=>{const dot=document.createElement('span');dot.className='penalty-history-dot '+(i%2===0?'saved':'goal');dot.style.left=(9+(player.id==='pierre'?1-x:x)*82)+'%';dot.style.top=(12+y*62)+'%';dot.setAttribute('aria-hidden','true');plot.append(dot);});
+  const title=document.createElement('small');title.textContent='LETZTE 10';plot.append(title);return plot;
  }
- function build() {
-  const keeper=step==='keepers';$('penalty-setup').dataset.step=step;
-  $('penalty-setup-title').textContent=keeper?'Wer hält den Kasten sauber?':'Wer schießt zuerst?';
-  $('penalty-setup-step').textContent=keeper?'2 / 2 · TORWART':'1 / 2 · SCHÜTZEN';
-  $('penalty-setup-help').textContent=keeper?'Pierre und Markus dürfen auch schießen. Wähle einen von beiden für das Tor.':'In deiner Wunschreihenfolge antippen. Erneut tippen entfernt den Spieler und rückt die Nummern nach.';
-  $('penalty-setup-rule').textContent=keeper?'Danach geht es zu Fuß zum oberen Elfmeterpunkt.'+(config?.price?' Neuer Antritt dort: '+config.price+' Taler.':' Der erste Antritt ist kostenlos.'):'Mindestens fünf wählen. Danach folgen übrige Spieler in Listenreihenfolge. Erst wenn alle dran waren, beginnt die Reihenfolge erneut.';
-  $('penalty-setup-back').textContent=keeper?'Zurück zu den Schützen':'Verlassen';
-  $('penalty-setup-next').textContent=keeper?'Aufstellung steht':'Weiter';
-  rows=[];
-  const buttons=model.players.filter(p=>!keeper||p.keeping!==null).map(player=>{
-   const button=document.createElement('button');button.type='button';button.className='penalty-person';button.dataset.player=player.id;
-   const face=portrait(player),name=document.createElement('span');name.className='penalty-name';name.textContent=player.name;
-   if(player.keeping!==null){const role=document.createElement('small');role.textContent='TORWART';name.append(role);}
-   button.append(face,name);
-   if(keeper){button.append(rating(player.keeping,'Halten'));const height=document.createElement('span');height.className='penalty-rating';height.textContent=format(player.height.toFixed(2))+' m';button.append(height);}
-   else button.append(rating(player.safety,'Sicherheit'),rating(player.power,'Schusskraft'));
-   button.onclick=()=>{
-    if(keeper)draft.keeper=player.id;
-    else{const at=draft.selected.indexOf(player.id);if(at>=0)draft.selected.splice(at,1);else draft.selected.push(player.id);}
-    config?.onChange?.(model.selection(draft));update();
-   };
-   rows.push({player,button,number:face.querySelector('.penalty-number')});return button;
-  });
-  $('penalty-setup-list').replaceChildren(...buttons);$('penalty-setup-list').scrollTop=0;update();
- }
- function update() {
+ function update(){
   const keeper=step==='keepers';
-  for(const {player,button,number}of rows){
-   const at=draft.selected.indexOf(player.id),chosen=keeper?draft.keeper===player.id:at>=0;
-   button.setAttribute('aria-pressed',String(chosen));number.textContent=chosen?(keeper?'✓':String(at+1)):'';
-   button.setAttribute('aria-label',player.name+(keeper?', Halten '+format(player.keeping)+' von 10, '+format(player.height)+' Meter':', Sicherheit '+player.safety+' von 10, Schusskraft '+player.power+' von 10')+(chosen?keeper?', ausgewählt':', Schütze '+(at+1):''));
-  }
-  const allowed=keeper?model.valid(draft):draft.selected.length>=5,next=$('penalty-setup-next');
-  next.disabled=!allowed;next.dataset.ready=String(allowed);
-  $('penalty-setup-count').textContent=keeper?(model.get(draft.keeper)?.name||'Noch keinen Torwart gewählt'):draft.selected.length+' / 20 gewählt · mindestens 5';
+  for(const {player,button,number}of rows){const at=draft.selected.indexOf(player.id),chosen=keeper?draft.keeper===player.id:at>=0;button.setAttribute('aria-pressed',String(chosen));number.textContent=chosen&&!keeper?String(at+1):'';button.setAttribute('aria-label',player.name+(keeper?', Torwart':', Schütze')+(chosen?keeper?', ausgewählt':', Nummer '+(at+1):''));}
+  const allowed=keeper?model.valid(draft):draft.selected.length>=5;$('penalty-setup-next').disabled=flipping||!allowed;$('penalty-setup-back').disabled=flipping;
+  $('penalty-setup-count').textContent=keeper?(model.get(draft.keeper)?.name||'Torwart wählen'):draft.selected.length+' gewählt · min. 5';
  }
- function close() {
-  if(!$('penalty-setup').open)return;const previous=config;config=null;$('penalty-setup').close();previous?.onClose?.();
+ function build(){
+  const keeper=step==='keepers';$('penalty-setup').dataset.step=step;$('penalty-board-players').dataset.role=step;
+  $('penalty-setup-title').textContent=keeper?'Torwart auswählen':'Schützenreihenfolge festlegen';$('penalty-board-players').setAttribute('aria-label',keeper?'Torwart auswählen':'Schützenreihenfolge');
+  $('penalty-setup-back').textContent=keeper?'Zurück':'Verlassen';$('penalty-setup-next').textContent=keeper?'Aufstellen':'Weiter';rows=[];
+  const buttons=model.players.filter(p=>!keeper||p.keeping!==null).map(player=>{
+   const b=document.createElement('button');b.type='button';b.className='penalty-person';b.dataset.player=player.id;
+   const face=portrait(player),name=document.createElement('span'),values=document.createElement('span');name.className='penalty-name';name.textContent=player.name;values.className='penalty-values';
+   if(keeper){values.append(rating(player.keeping,'Halten'));const height=document.createElement('span');height.className='penalty-rating';height.textContent=format(player.height.toFixed(2))+' m';values.append(height);}
+   else values.append(rating(player.safety,'Sicherheit'),rating(player.power,'Schusskraft'));
+   b.append(face,name,values);if(keeper)b.append(history(player));
+   b.onclick=()=>{if(busy())return;if(keeper)draft.keeper=player.id;else{const i=draft.selected.indexOf(player.id);if(i>=0)draft.selected.splice(i,1);else draft.selected.push(player.id);}config?.onChange?.(model.selection(draft));update();};
+   rows.push({player,button:b,number:face.querySelector('.penalty-number')});return b;
+  });
+  $('penalty-board-players').replaceChildren(...buttons);update();
  }
- $('penalty-setup-back').onclick=()=>{if(step==='keepers'){step='shooters';build();$('penalty-setup-next').focus();}else close();};
- $('penalty-setup-next').onclick=()=>{
-  if(step==='shooters'){if(draft.selected.length<5)return;step='keepers';build();rows[0]?.button.focus();}
-  else if(model.valid(draft)){const value=model.selection(draft),submit=config?.onSubmit;close();submit?.(value);}
- };
- $('penalty-setup').addEventListener('cancel',e=>{e.preventDefault();close();});
- globalThis.FCLPenaltySetup={open(options){if($('penalty-setup').open)return false;config=options;draft=model.selection(options.selection);step='shooters';build();$('penalty-setup').showModal();rows[0]?.button.focus();return true;},close};
+ function setBoard(pose){$('penalty-board-art').src=config.assets['coaching_'+pose].src;}
+ function clearFlip(){flipTimers.forEach(clearTimeout);flipTimers=[];flipping=false;$('penalty-setup').dataset.flipping='false';}
+ function turn(to){
+  if(busy())return;const poses=to==='keepers'?['front','1','2','3','back']:['back','3','2','1','front'];
+  $('penalty-setup-list').scrollTop=0;flipping=true;$('penalty-setup').dataset.flipping='true';update();
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){step=to;setBoard(poses[4]);build();clearFlip();update();rows[0]?.button.focus({preventScroll:true});return;}
+  poses.forEach((pose,i)=>flipTimers.push(setTimeout(()=>{if(config)setBoard(pose);},i*110)));
+  flipTimers.push(setTimeout(()=>{if(!config)return;step=to;build();clearFlip();update();rows[0]?.button.focus({preventScroll:true});},550));
+ }
+ function close(){if(!$('penalty-setup').open)return;globalThis.FCLTutorial?.close($('penalty-setup'),false);clearFlip();const previous=config;config=null;$('penalty-setup').close();previous?.onClose?.();}
+ $('penalty-setup-back').onclick=()=>{if(busy())return;if(step==='keepers')turn('shooters');else close();};
+ $('penalty-setup-next').onclick=()=>{if(busy())return;if(step==='shooters'){if(draft.selected.length>=5)turn('keepers');}else if(model.valid(draft)){const value=model.selection(draft),submit=config?.onSubmit;close();submit?.(value);}};
+ $('penalty-setup').addEventListener('cancel',e=>{e.preventDefault();if(!busy())close();});
+ globalThis.FCLPenaltySetup={open(options){if($('penalty-setup').open)return false;config=options;draft=model.selection(options.selection);step='shooters';clearFlip();setBoard('front');build();$('penalty-setup').showModal();$('penalty-setup-list').scrollTop=0;rows[0]?.button.focus({preventScroll:true});return true;},close};
 })();

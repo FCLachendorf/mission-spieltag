@@ -1,3 +1,19 @@
+## Test 0.102 – Originaltafel, reine Spaßwerte und bewusster Finalstart
+
+Nutzerkorrektur verbindlich umgesetzt: Bewertungen beeinflussen das Spiel überhaupt nicht. Alle 20 Schützen haben identisches Zieltempo, 55 Pixel Kontrollhalbbereite und 650 ms Flugzeit. Beide Keeper haben 650 ms Eingabefenster und 72 Pixel Reichweite; die unterschiedliche Körpergröße verändert nur die Zeichnung. Zahlen und Zehn-Elfmeter-Bilder sind reine fiktive Deko. Werte aus dem eigentlichen Schuss-HUD entfernt.
+
+Sechs neue Originaltexturen gezielt per SHA-256 geprüft und übernommen: gui/profil_circle.png (32×32), coaching board_front/back sowie drei Drehphasen (je 125×168). Originalrahmen um ausgeschnittene Köpfe, Minecraftia für Reihenfolgenummern, kein Unicode-Haken beim Keeper. Kompakte Namen/Werte, vertikale Textausrichtung korrigiert. Die Tafel ist deckend; nur die Welt um die Seiten bleibt sichtbar. Bild und Liste bewegen sich als ein physisches Objekt beim Scrollen, bis der untere Originalrand sichtbar ist. Keeper auf der Rückseite, Umblättern mit den drei echten Frames. Zwei fiktive Zehn-Schuss-Verteilungen auf dem vorhandenen Spieltor, bis eine eigene Statistik-Torgrafik geliefert wird.
+
+Fülltexte, Seitennummern und Hinweisbutton aus der Liste entfernt. Einmalige Anleitung nach demselben System wie die übrigen Minispiele, danach nur kurze Mindestanzahl und Auswahlbedienung. Bestehende Reihenfolgen, Kosten, Bank→oberer Punkt, Ergebnis und Speichern erhalten.
+
+Intro startet nicht automatisch, auch Escape startet es nicht. „Finale starten“ ist die bewusste Freigabe. Hintergrund zeigt echte Spielpixel statt generischer Verläufe/Schrägstreifen. Die Wappen kommen weiterhin von links/rechts; reduzierte Bewegung bleibt unterstützt.
+
+Weitere native Winterpflanzen im Stadion, ohne zusätzliche Kollisionen. Schutzrechtecke für gesamtes Spielfeld, beide Tore, Bank, Kiosk, Heizung/Arbeitsfläche, Kreidewagen, Tribüne, Zufahrt und Lampen. Die sichtbaren Bilder bleiben komplett innerhalb der 960×864-Karte. Wege sowie Fundstücksicherheitsprüfung bleiben erreichbar.
+
+Neue Prüfung check-penalty-v102.cjs: identische Personenphysik, einmaliges Tutorial ohne Hilfe-Button, Originalkreis/Nummernschrift, keine Fülltext-/Seiten-DOM-Elemente, echter Fingerscroll mit gemeinsam bewegtem Tafelbild und Inhalt, unterer Rand, alle Original-Drehframes, beide sichtbaren Keeper, kein Haken, zehn Dekomarken pro Keeper, kein Start nach über vier Sekunden oder Escape, Start nur per Button, Spielfeldroute und nicht blockierende Begrünung. Screenshots für Tafel, Keeper, Intro und Stadion visuell geprüft. Fortbestehende Welt-, Figuren- und Kiosk-Modellprüfungen sowie vollständiger Finale-/Retry-/PNG-Export-Ablauf geprüft. Cache-Version 102.
+
+Offene Zeichenaufträge mit konkreten nativen Pixelmaßen in PENALTY-TEXTURES.md: getrennte Hände, eigene Keeper-Torgrafik, optional zwei Ereignismarker, eigener Intro-Hintergrund sowie Sieger-/Niederlagenkarten. Vorhandene Tafel, Kreise und Köpfe nicht erneut zeichnen. Startscreen/Charakterwahl/App-Icon bleiben im anschließenden Launch-Block.
+
 ## Test 0.101 – Bank, oberer Elfmeterpunkt, Intro und Storykarte
 
 Nutzerablauf umgesetzt: halbtransparente Taktiktafel über sichtbarer Welt, Schützen und Keeper wählen, danach zurück in die Welt. Keine direkte Finalöffnung. Zielring/Pfeil zum oberen Elfmeterpunkt (450,255), Bank bleibt (190,492). Erst am Punkt eigenständiges, überspringbares Wappen-Intro mit FC von links und TuS von rechts, VS und Pokalfinaltitel. Etwa 3,9 Sekunden, reduzierte Bewegung, Pause bei verborgenem Tab. Laufende Partien werden am Punkt fortgesetzt.

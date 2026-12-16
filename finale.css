@@ -11,7 +11,7 @@ html body #finale-intro{background:#100d12;isolation:isolate}
 .finale-intro-title{position:absolute;left:0;right:0;top:66%;margin:0;text-align:center;font:clamp(30px,6.5vw,110px)/1 RasterForge,monospace;text-shadow:4px 5px #000b;z-index:4;animation:intro-title .6s 1.05s both}
 .finale-intro-title small{display:block;font:clamp(11px,2.1vw,30px)/1.8 Minecraftia,monospace;color:#f7d58d;margin-top:8px}
 .finale-intro-flash{position:absolute;inset:0;background:#fff2dc;opacity:0;z-index:3;pointer-events:none;animation:intro-flash .5s .8s both}
-html body #finale-intro-skip{position:absolute;right:max(46px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:6}
+html body #finale-intro-start{position:absolute;right:max(46px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));z-index:6}
 #finale-intro[data-paused=true] *{animation-play-state:paused}
 #finale-intro[data-reduced=true] *{animation:none!important}
 @keyframes badge-home{from{transform:translateX(-130vw) rotate(-17deg) scale(1.3)}70%{transform:translateX(3vw) rotate(3deg)}to{transform:none}}
@@ -29,3 +29,9 @@ html body #finale-result p{font:11px/1.8 Minecraftia,monospace;margin:0}
 #finale-export-status{font:9px/1.5 Minecraftia,monospace;color:#ccbca6}
 @media(orientation:portrait){html body #finale-result[open]{flex-direction:column;gap:12px;padding:14px 18px;overflow:auto;touch-action:pan-y}#finale-card{height:auto;max-height:57dvh;max-width:100%;width:auto;min-height:0}.finale-result-controls{width:100%;max-height:none;overflow:visible}.finale-export-buttons button{flex:1}html body #finale-result p{font-size:9px}.finale-result-controls{gap:7px}.finale-intro-badge{top:22%;width:38%;height:35%}#finale-intro-home{left:5%}#finale-intro-away{right:5%}.finale-intro-vs{top:35%}.finale-intro-title{top:64%}}
 @media(prefers-reduced-motion:reduce){#finale-intro *{animation:none!important}}
+
+/* Actual game pixels behind the badges; no procedural gradients or diagonal shine. */
+#finale-intro-scene{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:-1}
+.finale-intro-half{background:#5b1722a8;border-right:3px solid #dfc584}
+.finale-intro-half.away{background:#10271bb8;border-right:0;border-left:3px solid #dfc584}
+.finale-intro-half:after,.finale-intro-flash{display:none}

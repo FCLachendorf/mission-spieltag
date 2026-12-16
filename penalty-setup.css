@@ -1,37 +1,39 @@
-/* Scroll belongs to the roster, so the next button stays reachable on a phone. */
-html body #penalty-setup{position:fixed;inset:0;margin:0;width:100vw;max-width:none;height:100dvh;max-height:none;padding:max(14px,env(safe-area-inset-top)) max(20px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(20px,env(safe-area-inset-left));border:0!important;border-radius:0;background:transparent;color:#fff0ce;box-shadow:none!important;overflow:hidden}
-html body #penalty-setup[open]{display:flex;flex-direction:column;gap:8px}
+/* The original board and its list form one physical, scrolling object. */
+html body #penalty-setup{--board-width:min(760px,calc(100vw - 96px));position:fixed;inset:0;margin:0;width:100vw;max-width:none;height:100dvh;max-height:none;padding:0;border:0!important;border-radius:0;background:transparent;box-shadow:none!important;overflow:hidden;color:#f5e5c7}
 html body #penalty-setup:not([open]){display:none}
-.penalty-setup-inner{display:flex;flex-direction:column;gap:8px;position:relative;max-width:1040px;width:100%;height:100%;min-height:0;margin:0 auto;padding:10px 16px;background:#102d25d9;border:7px solid #806346;box-shadow:0 12px 40px #0007;isolation:isolate}
-.penalty-setup-header{position:static;inset:auto;z-index:auto;flex:none;display:flex;justify-content:space-between;align-items:center;gap:12px;border-bottom:2px solid #bfd0b44d;padding-bottom:8px;pointer-events:auto}
-#penalty-setup-title{font:400 clamp(22px,3vw,34px)/1.2 RasterForge,monospace;margin:0}
-#penalty-setup-step{font-size:10px;color:#edb3a5;white-space:nowrap}
-html body #penalty-setup p{font:400 10px/1.7 Minecraftia,monospace;margin:0}
-#penalty-setup-list{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-color:#b4493a #301d18;display:flex;flex-direction:column;gap:6px;padding:4px 8px 8px 4px;scroll-padding:5px}
-html body #penalty-setup button.penalty-person{flex:none;display:grid;grid-template-columns:52px minmax(100px,1fr) 116px 116px;align-items:center;gap:14px;width:100%;min-height:72px;margin:0;padding:6px 12px!important;background:#193b30c4!important;border:2px solid #886951!important;border-image:none!important;border-radius:3px!important;text-align:left;-webkit-tap-highlight-color:transparent}
-html body #penalty-setup button.penalty-person[aria-pressed=true]{border-color:#e48c74!important;background:#6d242ac9!important}
-.penalty-portrait{position:relative;display:block;width:52px;height:52px;border:2px solid #efd6ab;border-radius:50%;overflow:hidden;background:#241b19;isolation:isolate}
-.penalty-portrait>img{position:absolute;width:190%;max-width:none;height:auto;left:-45%;top:-19%;image-rendering:pixelated}
-.penalty-initials{position:absolute;inset:0;display:grid;place-items:center;font-size:14px;color:#e8c99a}
-.penalty-number{position:absolute;inset:0;display:none;place-items:center;background:#b2222aa6;color:#fff5da;text-shadow:1px 2px #4e0b0b;font:700 26px/1 Arial,sans-serif}
-[aria-pressed=true] .penalty-number{display:grid}
-.penalty-name{font-size:14px;min-width:0}
-.penalty-name>small{display:block;color:#dbb98d;font-size:8px;margin-top:3px}
-.penalty-rating{font-size:11px;text-align:center}
-.penalty-rating>small{display:block;font-size:8px;color:#dbc3aa;margin-bottom:3px}
-.penalty-rating>strong{font-weight:400;font-size:12px}
-#penalty-setup[data-step=keepers] #penalty-setup-list{justify-content:safe center}
-.penalty-setup-footer{flex:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;border-top:2px solid #bfd0b44d;padding-top:8px}
-#penalty-setup-count{font:400 10px/1.6 Minecraftia,monospace;text-align:center}
-html body #penalty-setup-next{border:3px solid #d98471!important;border-image:none!important;background:#ab282e!important;color:#fff5dd!important;min-width:130px}
-html body #penalty-setup-next:disabled{background:#565251!important;border-color:#857d75!important;opacity:1;color:#cdc4ba!important}
-@media(orientation:landscape) and (max-height:500px){html body #penalty-setup{padding-top:max(8px,env(safe-area-inset-top));padding-bottom:max(8px,env(safe-area-inset-bottom));padding-left:max(54px,env(safe-area-inset-left));padding-right:max(40px,env(safe-area-inset-right))}.penalty-setup-inner{gap:4px}.penalty-setup-header{padding-bottom:4px}html body #penalty-setup p{font-size:9px;line-height:1.55}.penalty-setup-footer{padding-top:4px}html body #penalty-setup button.penalty-person{min-height:66px}}
-@media(max-width:600px){html body #penalty-setup button.penalty-person{grid-template-columns:44px minmax(60px,1fr) 72px 72px;gap:6px;padding:6px!important}.penalty-portrait{width:44px;height:44px}.penalty-name{font-size:11px}.penalty-rating>small{font-size:7px}.penalty-rating>strong{font-size:10px}.penalty-setup-header{display:block}#penalty-setup-step{display:block;margin-top:6px}.penalty-setup-footer{gap:6px;grid-template-columns:1fr 1fr}#penalty-setup-count{grid-column:1/-1;grid-row:1}html body #penalty-setup-next{min-width:0}.penalty-number{font-size:23px}}
-
-/* Keep the selected person below the score instead of across it. */
+#penalty-setup::backdrop{background:#07120d38}
+#penalty-setup-list{position:absolute;inset:max(12px,env(safe-area-inset-top)) 0 84px;overflow-y:auto;overflow-x:hidden;touch-action:pan-y;overscroll-behavior:contain;scrollbar-width:none;scroll-padding:12px}
+#penalty-setup-list::-webkit-scrollbar{display:none}
+#penalty-board{position:relative;width:var(--board-width);height:calc(var(--board-width)*168/125);margin:0 auto;isolation:isolate}
+#penalty-board-art{position:absolute;inset:0;display:block;width:100%;height:100%;image-rendering:pixelated;pointer-events:none}
+#penalty-board-players{position:absolute;inset:3.5% 7%;display:grid;grid-template-rows:repeat(20,minmax(0,1fr));align-items:stretch}
+html body #penalty-setup button.penalty-person{display:grid;grid-template-columns:40px 90px 108px;justify-content:center;align-items:center;gap:12px;width:100%;min-height:44px;margin:0;padding:0!important;border:0!important;border-image:none!important;border-radius:0!important;background:none!important;box-shadow:none!important;color:#292b29!important;text-align:left;-webkit-tap-highlight-color:transparent;translate:none}
+html body #penalty-setup button.penalty-person[aria-pressed=true]{color:#a22d36!important;background:#a22d3615!important}
+html body #penalty-setup button.penalty-person:focus-visible{outline:2px solid #9a2934;outline-offset:-2px}
+.penalty-portrait{position:relative;display:block;width:40px;height:40px;overflow:hidden;isolation:isolate}
+.penalty-head{position:absolute;inset:8%;clip-path:circle(50%);overflow:hidden}.penalty-face{position:absolute;width:190%;max-width:none;height:auto;left:-45%;top:-19%;image-rendering:pixelated}
+.penalty-profile-frame{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:3;pointer-events:none}
+.penalty-number{position:absolute;inset:7%;display:grid;place-items:center;clip-path:circle(50%);background:transparent;color:#fff4d8;text-shadow:2px 2px #4e0b0b;font:400 18px/1 Minecraftia,monospace;padding-top:5px;z-index:2}
+[aria-pressed=true] .penalty-number{background:#b2222a9c}
+.penalty-name,.penalty-values{padding-top:10px}
+.penalty-name{font:400 14px/1.3 Minecraftia,monospace;white-space:nowrap;align-self:center}
+.penalty-values{display:flex;justify-content:center;align-items:center;gap:16px}
+.penalty-rating{font:400 11px/1.3 Minecraftia,monospace;white-space:nowrap}
+.penalty-setup-footer{position:absolute;bottom:max(21px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);width:var(--board-width);display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}
+#penalty-setup-count{font:400 10px/1.5 Minecraftia,monospace;text-align:center;padding:5px 8px;background:#15291de6}
+html body #penalty-setup-next{min-width:120px}
+html body #penalty-setup-next:not(:disabled){border-image-source:var(--gui-primary)!important}
+html body #penalty-setup-next:disabled{filter:grayscale(1);opacity:.8}
+#penalty-setup[data-flipping=true] #penalty-board-players{visibility:hidden;pointer-events:none}
+#penalty-board-players[data-role=keepers]{display:flex;flex-direction:column;justify-content:flex-start;gap:20px;padding-top:8px}
+html body #penalty-setup[data-step=keepers] button.penalty-person{min-height:112px;grid-template-columns:64px 105px 78px 168px;gap:14px}
+[data-step=keepers] .penalty-portrait{width:64px;height:64px}
+[data-step=keepers] .penalty-values{flex-direction:column;gap:8px}
+.penalty-history{display:block;position:relative;width:168px;height:96px;align-self:center}
+.penalty-history>img{display:block;width:100%;height:100%;image-rendering:pixelated}
+.penalty-history>small{color:#292b29;position:absolute;top:-18px;left:0;right:0;text-align:center;font:400 8px Minecraftia,monospace}
+.penalty-history-dot{position:absolute;width:7px;height:7px;transform:translate(-50%,-50%);box-shadow:1px 1px #fff3;border:1px solid #203326}
+.penalty-history-dot.saved{background:#3c8b49}.penalty-history-dot.goal{background:#c64c42}
+@media(orientation:portrait){html body #penalty-setup{--board-width:min(760px,calc(100vw - 24px))}#penalty-board-players{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(10,minmax(0,1fr));grid-auto-flow:column;inset:3.5% 5%}html body #penalty-setup button.penalty-person{grid-template-columns:30px minmax(32px,1fr) 50px;gap:3px;min-height:44px}.penalty-portrait{width:30px;height:30px}.penalty-name{font-size:8px}.penalty-name,.penalty-values{padding-top:6px}.penalty-values{gap:4px}.penalty-rating{font-size:7px}.penalty-number{font-size:13px;padding-top:4px}.penalty-setup-footer{gap:3px}#penalty-setup-count{font-size:8px;padding:4px}html body #penalty-setup-next{min-width:85px}html body #penalty-setup[data-step=keepers] button.penalty-person{grid-template-columns:40px 68px 45px 100px;gap:6px;min-height:120px}[data-step=keepers] .penalty-portrait{width:40px;height:40px}.penalty-history{width:100px;height:58px}.penalty-history-dot{width:5px;height:5px}.penalty-history>small{font-size:7px}}
+/* The current shooter name stays below the score. */
 html body #shoot[data-mode=final] #shot-stage{top:74px;left:50%;transform:translateX(-50%);max-width:calc(100% - 108px);text-align:center;font-size:clamp(8px,1vw,12px);white-space:normal}
-
-#penalty-setup::backdrop{background:#07120d42}
-.penalty-setup-inner:before{content:'';position:absolute;inset:48px 25px 85px;border:2px solid #dfe9d324;z-index:-1;background:linear-gradient(90deg,transparent 49.8%,#dfe9d324 49.8% 50.2%,transparent 50.2%)}
-.penalty-setup-inner:after{content:'';position:absolute;left:calc(50% - 65px);top:calc(50% - 65px);width:130px;height:130px;border:2px solid #dfe9d324;border-radius:50%;z-index:-1}
-@media(orientation:landscape) and (max-height:500px){.penalty-setup-inner{padding:5px 9px;border-width:5px}#penalty-setup-title{font-size:clamp(20px,3vw,30px)}}

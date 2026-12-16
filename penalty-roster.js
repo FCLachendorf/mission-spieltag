@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- // Personal ratings supplied by Simon, 16 December 2026. A rating is not a real scoring percentage.
+ // Fictional joke ratings supplied by Simon, 16 December 2026. Display only; never used by physics.
  const rows = [
   ['chrissi','Chrissi',6,7], ['florian','Florian',3,10], ['jamie','Jamie',8,7],
   ['julio','Julio',1,4], ['lauro','Lauro',9,8], ['lewin','Lewin',9,5],
@@ -20,14 +20,9 @@
  function valid(value) { const s=selection(value);return s.selected.length>=5&&s.keeper!==null; }
  function order(value) { const s=selection(value);return [...s.selected,...players.filter(p=>!s.selected.includes(p.id)).map(p=>p.id)]; }
  function shooter(value,index) { const ids=order(value);return get(ids[Math.max(0,Math.floor(index)||0)%ids.length]); }
- function shotTuning(id) {
-  const p=get(id)||get('chrissi');
-  return {aimRate:1.28-(p.safety-1)*.045,controlHalfWidth:43+(p.safety-1)*2.5,flightMs:950-p.power*45};
- }
- function keeperTuning(id) {
-  const candidate=get(id),p=candidate&&candidate.keeping!==null?candidate:get('pierre');
-  return {reactionMs:500+p.keeping*17,reach:45+p.keeping*3.5+(p.height-1.6)*50,scale:1.35*p.height/1.67};
- }
+ // Ratings are fictional dressing. Every person uses the same shooting and saving rules.
+ function shotTuning(){return {aimRate:1,controlHalfWidth:55,flightMs:650};}
+ function keeperTuning(id){const p=get(id)||get('pierre');return {reactionMs:650,reach:72,scale:1.35*(p.height||1.67)/1.67};}
  // Same pitch coordinates as the final goal; no random reroll based on the chosen person.
  const point=cell=>({x:220+(cell%5+.5)*72,y:90+(Math.floor(cell/5)+.5)*175/3});
  function inReach(cell,target,reach) {

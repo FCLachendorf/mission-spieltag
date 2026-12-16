@@ -1,11 +1,11 @@
-# Finale – Stand 0.101, 16.12.2026
+# Finale – Stand 0.102, 16.12.2026
 
 Die bisherige 0.100-Auswahl wurde erweitert. Aktueller Ablauf:
 
 1. Kiosk abschließen → zur Auswechselbank bei (190, 492).
-2. Auf einer halbtransparenten Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Alle 20 vollständig gestalteten Figuren sind verfügbar. Welt und Bank bleiben sichtbar. Reihenfolge/Nummerierung wie bisher.
+2. Auf der Original-Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Links/rechts bleibt die Welt sichtbar, die Tafel selbst ist deckend. Ganze Tafel und Inhalt scrollen gemeinsam. Originale Drehphasen führen zur Rückseite. Profilkreis aus gui/profil_circle.png, Minecraftia-Nummern und kein Keeper-Haken. Namen und Werte kompakt, vertikal zentriert. Die einmalige Anleitung erklärt die Liste; kein Hinweisbutton oder Seitenzähler in der Auswahl.
 3. „Aufstellung steht“ speichert nur die vorbereitete Aufstellung und schließt die Tafel. Kein direktes Finale und keine Abbuchung. Zielring und Pfeil führen zum oberen Elfmeterpunkt bei (450, 255).
-4. Erst dort startet der Antritt. FC-Wappen fliegt von links, TuS-Wappen von rechts ein; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Intro etwa 3,9 Sekunden, überspringbar. Reduzierte Bewegung wird berücksichtigt. In einem versteckten Tab pausiert das Intro.
+4. Erst dort startet der Antritt. FC-Wappen fliegt von links, TuS-Wappen von rechts ein; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Das Intro bleibt stehen, bis der Nutzer „Finale starten“ drückt; auch Escape startet es nicht. Der Hintergrund zeigt echte Spielpixel statt generischer Verläufe. Reduzierte Bewegung wird berücksichtigt.
 5. Schießen und Halten wechseln sich ab. Nach dem entschiedenen Match erscheint die Abschlusskarte automatisch.
 
 ## Wiederantritt und freies Spielen
@@ -32,8 +32,16 @@ Talerzahl meint die tatsächlich erspielten Aufgaben-/Trainingsbelohnungen vor A
 
 Pierre und Markus haben je sechs aktuelle Keeperposen: Stand 80×120, Seite 120×100, hoch 80×160, tief 80×100. Gemeinsame normalisierte Fuß-/Handanker und Faktor 1,25. Gegnerkeeper weiter mit eigenständigen 64er-/96er-Metadaten; seine Maße werden nicht aus Pierre abgeleitet. Desktop unverändert.
 
-Bewertungen und erste Balance bleiben in `penalty-roster.js`: Sicherheit → Markierungstempo und Kontrollzone, Kraft → Flugzeit und Gegnerreichweite, Keeperwert/Größe → Reaktionsfenster, Reichweite und Grafik. Eine Zehn erzeugt kein automatisches Tor. Pierre 7,8/10 und 1,61 m; Markus 5/10 und 1,67 m.
+Am 16.12. ausdrücklich korrigiert: Alle Bewertungen sind ein Gag. Für alle Schützen gelten identisches Zieltempo, 55 Pixel Kontrollhalbbereite und 650 ms Flugzeit. Beide Keeper haben 650 ms Reaktionszeit und 72 Pixel Reichweite. Körpergröße verändert nur die Zeichnung. Weder Werte noch fiktive Zehn-Elfmeter-Bilder beeinflussen das Ergebnis. Pierre 7,8/10 und Markus 5/10 bleiben reine Anzeigewerte.
 
 ## Danach
 
 Noch nötig: Nutzerabnahme des eigentlichen Elfmeterschießens und der Paraden, weitere Balance, individuelle Abschluss-Hintergründe. Anschließend den Start vollständig überarbeiten. Verbindliche offene Punkte stehen in `LAUNCH-CHECKLIST.md`, Texturvorgaben in `PENALTY-TEXTURES.md`.
+
+## Stilkorrektur 0.102
+
+Sechs neue Originaldateien gezielt per SHA-256 abgeglichen und übernommen: Profilkreis und fünf Tafelframes. Die Keeper-Rückseite verwendet vorerst das vorhandene Spieltor für die Spaßstatistik; ein eigens gezeichnetes Statistik-Tor und Hände sind die nächsten optionalen Grafiken. Nur die Ränder um die Tafel sind durchsichtig.
+
+15 zusätzliche Winterpflanzen um das Spielfeld, außerhalb von Feld, Toren, Ausbauten, Arbeitszielen, Wegzufahrt und Lampen. Keine zusätzliche Kollision. Pflanzen bleiben mit ihrer gesamten Grafik innerhalb der 960×864-Stadionkarte. Neue/alte Fundstücke werden weiterhin gegen verdeckte Positionen geprüft.
+
+Aktuelle Zeichenaufträge einschließlich Maße stehen vollständig in PENALTY-TEXTURES.md. Keine neue generische Tafel, keine neue Zahlenserie und keine neue Kopfserie zeichnen.
