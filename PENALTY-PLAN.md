@@ -1,26 +1,60 @@
-# Nächster Schritt nach der Kiosk-Abnahme: Elfmetervorbereitung an der Auswechselbank
+# Elfmetervorbereitung – Stand 0.100, 16.12.2026
 
-Kiosk mit 0.99 vom Nutzer abgenommen. Die Vorbereitung an der Auswechselbank ist jetzt der nächste Arbeitsbereich.
+Nach der abgenommenen Kiosk-Schicht führen Aufgabenanzeige, Ring und Pfeil an die vorhandene FC-Auswechselbank. Dort öffnet sich die Vorbereitung. Der Menüeintrag „Elfmeter-Test: Auswahl an der Bank“ erstellt einen gesicherten Teststand nach dem Kiosk. „Eigenen Spielstand wiederherstellen“ verwendet dieselbe vorhandene Originalsicherung.
 
-Aktualisierter Assetstand: Im Desktop-Quellordner characters/penalty/fc/ sind nun sowohl pierre_* als auch markus_* mit jeweils idle_1, idle_2, dive_left, dive_right, save_high und save_low vorhanden. Beide Sätze am aktuellen Stand geprüft: idle 64×96, seitliche Paraden 96×80, hoch 64×128, tief 64×80. Markus besitzt zusätzlich einen vollständigen Lauf-Sprite-Satz im Personenordner markus/. Noch nicht für die neue Auswahl importiert oder eingebunden. Der frühere offene zweite Keeper ist damit grafisch vorhanden; keine neuen Torwarttexturen anfordern, solange die Sichtprüfung nicht etwas Konkretes ergibt.
+## Auswahl
 
-Offen sind die Werte pro Person (Elfmetersicherheit/Schusskraft, Keeperfähigkeit jeweils 1–10), ihre konkreten Spieleinflüsse und die Fortsetzung der Reihenfolge nach den ersten fünf Schüssen. Keine individuellen Werte aus Namen oder Sprites ableiten. Zuerst eine mobile Auswahl an der Bank, anschließend das Finale mit derselben getroffenen Auswahl verbinden; danach Gesamtdurchlauf und Feinschliff.
+1. Zuerst Schützen: alle 20 Personen, je Kreisporträt, Name, Elfmetersicherheit und Schusskraft. Antippen hängt die Person an die Reihenfolge. Halbtransparenter roter Kreis mit Nummer über dem Gesicht. Erneutes Antippen entfernt die Person; die übrigen Nummern rücken nach.
+2. Mindestens fünf, höchstens alle 20. Weiter ist zuvor grau und deaktiviert, ab fünf rot. Die Liste scrollt unabhängig vom festen Footer.
+3. Danach Torwart: Markus oder Pierre, mit Keeperwert und Größe. Beide können zusätzlich als Schützen ausgewählt werden. Zurück erlaubt Änderungen der Schützenreihenfolge.
+4. Zum Finale übernimmt die Aufstellung. Der bestehende Finalstart gegen TuS Rasendorf folgt. In einer laufenden Partie führt die Bank direkt zum Fortsetzen; die Aufstellung bleibt fest.
 
-Vom Nutzer am 15.12.2026 festgelegt: Nach dem Kiosk zur Auswechselbank führen, nicht zum bisherigen Strafraum-/Elfmeterpunkt. Dort zuerst den FC-Keeper aus zwei Kandidaten wählen und die Schützenreihenfolge festlegen; erst danach das Elfmeterschießen öffnen. Diese neue Vorbereitung ist noch nicht implementiert. Bis dahin den bestehenden Abschlussablauf nicht zu einer funktionslosen Bank-Aktion umbiegen.
+Bei Gleichstand folgen zunächst alle noch nicht ausgewählten Personen in der angezeigten Listenreihenfolge. Erst nach allen 20 beginnt dieselbe Reihenfolge erneut. Diese Regel steht vor dem Weiterbutton. Dadurch muss auch bei einer Auswahl von fünf niemand vorzeitig zweimal schießen.
 
-## Grober Ablauf
+Auswahlentwurf (`penaltySelection`) und verwendete Aufstellung (`cupLineup`) werden getrennt gespeichert. Abbrechen behält den Entwurf und verändert kein Match. Ältere begonnene Partien ohne Aufstellung behalten ihr Ergebnis und erhalten eine kompatible Standardreihenfolge mit Pierre im Tor. Alle Bewertungen stehen zentral in `penalty-roster.js`.
 
-1. Kiosk geschafft → Ring/Marker und Aufgabenpfeil an der vorhandenen FC-Auswechselbank.
-2. Keeper wählen: Porträt/Sprite, Name und Bewertung fürs Elfmeterhalten.
-3. Schützen ordnen: Namen/Sprites und Werte für Elfmetersicherheit sowie Schusskraft. Zunächst fünf Schützen, Fortsetzung bei Gleichstand im nächsten Schritt verbindlich regeln. Jede Person nur einmal pro Reihenfolgeliste.
-4. Auswahl bestätigen → gewählte Aufstellung speichern → Finale gegen TuS Rasendorf starten. Bei Rückkehr zur Bank die eigene Auswahl wieder anbieten.
+## Vorgegebene Werte
 
-## Bewertungen und Darstellung
+1 = Elfmetersicherheit, 2 = Schusskraft. Alle folgenden Feldspielerwerte wurden vom Nutzer am 16.12.2026 genannt; keine Zufallswerte.
 
-Alle Werte 1–10, eins schwach/rot, zehn stark/grün. Zusätzlich immer die Zahl anzeigen; Farbe dient als Ergänzung. Der Nutzer nannte das erste Schützenattribut „Elfmeterquote“. Für eine fiktive Zehnerskala wäre „Elfmetersicherheit“ eindeutiger als eine vermeintliche reale Prozentstatistik; finalen Text bei der Gestaltung abstimmen. Noch keine individuellen Werte erfinden.
+| Person | Sicherheit | Schusskraft |
+| --- | ---: | ---: |
+| Chrissi | 6 | 7 |
+| Florian | 3 | 10 |
+| Jamie | 8 | 7 |
+| Julio | 1 | 4 |
+| Lauro | 9 | 8 |
+| Lewin | 9 | 5 |
+| Malte | 7 | 6 |
+| Markus | 5 | 5 |
+| Pierre | 8 | 9 |
+| Marvin | 2 | 6 |
+| Mauritz | 1 | 7 |
+| Niklas | 8 | 10 |
+| Patto | 8 | 7 |
+| Phillip | 7 | 6 |
+| Samuel | 10 | 10 |
+| Simon | 6 | 8 |
+| Sören | 8 | 9 |
+| Timo | 5 | 3 |
+| Tobi | 5 | 6 |
+| Yannick | 2 | 10 |
 
-Vorgesehene Daten pro Person: id, Anzeigename, Rolle, Sprite/Porträt und Bewertungen. Keeperfähigkeit getrennt von Schützenwerten. FC-Kandidaten sind Pierre und Markus mit den oben geprüften Posen; der TuS-Keeper ist der Gegner und kein zweiter FC-Kandidat. Pierre ist bisher der aktive eigene Keeper.
+Pierre: Halten 7,8/10, Größe 1,61 m. Markus: Halten 5/10, Größe 1,67 m. Durchschnitt der Schützen: Sicherheit 5,9; Kraft 7,15. Zehnerskala, keine behauptete reale Trefferquote.
 
-Die Werte sollen später nachvollziehbare Spieleinflüsse erhalten, beispielsweise Sicherheit auf die Zielsteuerung, Kraft auf die Fluggeschwindigkeit und Keeperwert auf die Reaktionshilfe. Einfluss und Grenzen gesondert testen: Eine Zehn soll keinen automatischen Sieg erzeugen, die Eingabe des Spielers bleibt entscheidend. Keine versteckte nachträgliche Ergebnismanipulation anhand der Personenwahl.
+## Erste spielbare Balance
 
-Finales Design und weitere Detailtexturen erstellt der Nutzer später. Bereits neu vorhanden: FC-Wappen unter characters/penalty/fc/fc_lachendorf.png, TuS-Wappen und gegnerische Spieler-/Torwartposen. Drei neue eigenständige Lauf-Sprites sind in 0.95 schon für Welt und Kioskkunden nutzbar; Simon ist noch eine exakte Kopie von Lauro und bleibt bis zur Gestaltung inaktiv; reine Lauf-Sprites ersetzen keine Torwart-Paraden.
+- Sicherheit: langsamere Richtungs-/Höhenmarkierung und breiterer grüner Kontrollbereich. Perfekte Werte ersetzen keine Eingabe; Kraftkontrolle und Torgrenzen bleiben nötig.
+- Kraft: kürzere sichtbare Flugzeit (950 − 45 × Wert Millisekunden) und dadurch weniger Zeit für die Reichweite des gegnerischen Keepers. Gewertet werden der tatsächlich gestoppte Zielpunkt und die vor dem Schuss festgelegte gegnerische Sprungrichtung.
+- Keeperwert: Reaktionsfenster (500 + 17 × Wert Millisekunden) und geometrische Reichweite. Körpergröße verändert Reichweite und proportional die Grafik. Keine nachträgliche Ergebnisänderung oder statistische Tor-Garantie.
+- Auswahl der Person beeinflusst keine zufällige gegnerische Zielwahl. Grundlegende Fünferregel, vorzeitige Entscheidung und paarweise Entscheidung im Sudden Death bleiben erhalten.
+
+## Texturen und offene Arbeit
+
+Für die neue Auswahl gezielt 45 vorhandene Dateien mit dem Desktop-Quellordner per SHA-256 verglichen: 9 Änderungen und 18 neue Bilder übernommen. Je Front-Stand/Rücken-Stand/Rücken-Gang für 13 Personen geprüft; Markuss sechs aktualisierte Keeperposen zusätzlich übernommen. Keine Quelldateien verändert und kein übriger Texturabgleich.
+
+Markus ist jetzt tatsächlich 80×120 im Stand, 120×100 seitlich, 80×160 hoch und 80×100 tief. Das ist Faktor 1,25 gegenüber den alten Metadaten; Zeichenmaßstab, Fuß- und Kontaktpunkte berücksichtigen diesen Faktor gemeinsam. Pierre verwendet fürs Porträt und Schießen seine neue Laufgrafik, fürs Halten vorerst die vorhandenen älteren Paraden. Seine Sprungdarstellung wird später gemeinsam überarbeitet; neue Keeperposen jetzt nicht pauschal anfordern.
+
+13 eigene Frontansichten für die Auswahl vorhanden. Mauritz, Niklas, Patto, Samuel, Sören, Tobi und Yannick erscheinen bis zur Fertigstellung ihrer Bilder mit Initialen; sie bleiben voll spielbar. Die bestehende Auswahl der Weltfigur bleibt bei ihren sechs vollständig eingebundenen Sätzen. Für Simon wurden hier nur die drei benötigten neuen Ansichten übernommen, nicht alle acht Weltposen.
+
+Zeichenvorschläge stehen in `PENALTY-TEXTURES.md`. Kreis, Auswahlüberlagerung, Zahlen, Namen und Werte werden im Menü gezeichnet. Noch offen: Nutzerabnahme auf dem echten Handy, Schwierigkeit im vollständigen Finale, Pierre-Paraden und spätere gestalterische Texturen.
