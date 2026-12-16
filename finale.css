@@ -5,13 +5,14 @@ html body #finale-intro{background:#100d12;isolation:isolate}
 .finale-intro-half{position:absolute;inset:0 50% 0 0;background:#5b1722a8;border-right:3px solid #dfc584}
 .finale-intro-half.away{inset:0 0 0 50%;background:#10271bb8;border-right:0;border-left:3px solid #dfc584}
 #finale-intro-rays{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;opacity:.085;pointer-events:none;z-index:1}
-.finale-intro-badge{position:absolute;top:3%;width:30%;height:48%;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 8px 0 #0009);z-index:2;will-change:transform}
-#finale-intro-home{left:11%;animation:badge-home 420ms cubic-bezier(.15,.75,.22,1) both}
-#finale-intro-away{right:11%;animation:badge-away 420ms 520ms cubic-bezier(.15,.75,.22,1) both}
-.finale-intro-vs{position:absolute;left:43%;right:43%;top:18%;font:clamp(35px,8vw,130px)/1 RasterForge,monospace;text-align:center;color:#f6d487;text-shadow:4px 4px #231412;z-index:4;animation:intro-title 150ms 390ms both}
-.finale-intro-title{position:absolute;left:0;right:0;top:54%;margin:0;text-align:center;font:clamp(30px,6.5vw,110px)/1 RasterForge,monospace;text-shadow:4px 5px #000b;z-index:4;animation:intro-title 200ms 880ms both}
+.finale-intro-badge{position:absolute;top:14%;width:26%;height:38%;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(0 8px 0 #0009);z-index:2;will-change:transform}
+#finale-intro-home{left:21%;animation:badge-home 420ms cubic-bezier(.15,.75,.22,1) both}
+#finale-intro-away{right:21%;animation:badge-away 420ms 520ms cubic-bezier(.15,.75,.22,1) both}
+.finale-intro-vs{position:absolute;left:43.5%;top:27%;width:13%;height:14%;object-fit:contain;image-rendering:pixelated;z-index:4;animation:intro-title 150ms 390ms both}
+#finale-intro-particles{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:3;pointer-events:none}
+.finale-intro-title{position:absolute;left:0;right:0;top:58%;margin:0;text-align:center;font:clamp(30px,6.5vw,110px)/1 RasterForge,monospace;text-shadow:4px 5px #000b;z-index:4;animation:intro-title 200ms 880ms both}
 .finale-intro-flash{position:absolute;inset:0;background:#fff2dc;opacity:0;z-index:3;pointer-events:none;animation:intro-flash 940ms linear both}
-html body #finale-intro-start{position:absolute;left:50%;top:75%;transform:translateX(-50%);width:min(560px,calc(100vw - 120px));min-height:64px;padding:14px 20px;font:400 clamp(14px,2.1vw,25px)/1.5 Minecraftia,monospace;white-space:normal;z-index:6;border-image-source:var(--gui-primary)!important;animation:intro-start 200ms 1000ms both}
+html body #finale-intro-start{position:absolute;left:50%;top:78%;transform:translateX(-50%);width:min(560px,calc(100vw - 120px));min-height:64px;padding:14px 20px;font:400 clamp(14px,2.1vw,25px)/1.5 Minecraftia,monospace;white-space:normal;z-index:6;border-image-source:var(--gui-primary)!important;animation:intro-start 200ms 1000ms both}
 #finale-intro[data-paused=true] *{animation-play-state:paused}
 #finale-intro[data-reduced=true] *{animation:none!important}
 @keyframes badge-home{0%{opacity:0;transform:translate(-3vw,-110vh) rotate(-23deg) scale(1.35)}12%{opacity:1}66%{transform:translate(1vw,2vh) rotate(5deg) scale(1.04)}80%{transform:translate(-.6vw,-.8vh) rotate(-5deg)}100%{transform:rotate(-3deg)}}
@@ -19,7 +20,7 @@ html body #finale-intro-start{position:absolute;left:50%;top:75%;transform:trans
 @keyframes intro-title{from{opacity:0;transform:scale(1.4)}to{opacity:1;transform:none}}
 @keyframes intro-start{from{opacity:0;transform:translateX(-50%) scale(.9)}to{opacity:1;transform:translateX(-50%)}}
 @keyframes intro-flash{0%,28%,36%,83%,92%,100%{opacity:0}30%,86%{opacity:.16}}
-@media(orientation:portrait){.finale-intro-badge{top:18%;height:30%;width:36%}#finale-intro-home{left:6%}#finale-intro-away{right:6%}.finale-intro-vs{top:31%}.finale-intro-title{top:56%}html body #finale-intro-start{top:68%;width:calc(100vw - 60px);min-height:72px}}
+@media(orientation:portrait){.finale-intro-badge{top:18%;height:30%;width:36%}#finale-intro-home{left:6%}#finale-intro-away{right:6%}.finale-intro-vs{top:31%;left:44%;width:12%;height:10%}.finale-intro-title{top:56%}html body #finale-intro-start{top:68%;width:calc(100vw - 60px);min-height:72px}}
 html body #finale-result{background:#130e16;padding:max(14px,env(safe-area-inset-top)) max(45px,env(safe-area-inset-right)) max(18px,env(safe-area-inset-bottom)) max(54px,env(safe-area-inset-left))}
 html body #finale-result[open]{display:flex;align-items:center;justify-content:center;gap:clamp(20px,4vw,70px)}
 #finale-card{height:100%;width:auto;max-width:45%;aspect-ratio:9/16;object-fit:contain;flex:none;box-shadow:0 0 35px #0008}

@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='103',WORLD_PLAYER_SCALE=1.17;
+const ASSET_VERSION='104',WORLD_PLAYER_SCALE=1.17;
 // Visible body height and foot anchor are independent of transparent file padding.
 const WORLD_CHARACTERS=FCLPenalty.players.map(({id,name,sprite})=>({id,name,sprite}));
 const WORLD_CHARACTER={id:'julio',folder:'characters/penalty/fc/julio/',width:64,height:128,foot:120,visibleHeight:113,worldHeight:40.425*WORLD_PLAYER_SCALE};
@@ -20,7 +20,7 @@ for(const [corner,name] of Object.entries({tl:'topleft',tr:'topright',bl:'bottom
 for(const person of WORLD_CHARACTERS)for(const d of ['front','back','left','right'])for(const p of ['s','w'])files['char_'+person.id+'_'+d+'_'+p]=`characters/penalty/fc/${person.sprite||person.id}/${d}_${p}.png`;
 
 files.telefon_box='props/telefon_box.png';
-files.tus_badge='characters/penalty/tus/tus_rasendorf.png';files.fc_badge='characters/penalty/fc/fc_lachendorf.png';files.profile_circle='gui/profil_circle.png';for(const pose of ['front','1','2','3','back'])files['coaching_'+pose]='minigames/penalty/coaching board_'+pose+'.png';
+files.tus_badge='characters/penalty/tus/tus_rasendorf.png';files.fc_badge='characters/penalty/fc/fc_lachendorf.png';files.profile_circle='gui/profil_circle.png';files.profile_selected='gui/profil_circle_selected.png';files.finale_vs='characters/penalty/vs.png';files.credits_win='gui/credits_win.png';files.credits_loss='gui/credits_loss.png';for(const pose of ['front','1','2','3','back'])files['coaching_'+pose]='minigames/penalty/coaching board_'+pose+'.png';
 for(const pose of ['idle_1','idle_2','dive_left','dive_right','save_high','save_low','back_s','back_w'])files['tus_'+pose]='characters/penalty/tus/'+pose+'.png';
 files.stand_vignette='minigames/grandstand/vignette.png';
 for(const pose of ['neutral','explain','point','think','happy'])files['uwe_'+pose]='characters/uwe/uwe_'+pose+'.png';
@@ -207,7 +207,7 @@ function openFinaleAtPoint(){
   if(price)globalThis.FCLWorldAudio?.play('buy');
  }
  release();cupRun.match=match;
- if(!state.cupIntroSeen)return FCLFinaleUI.showIntro({assets:{home:imgs.fc_badge,away:imgs.tus_badge,scene:canvas},onDone:()=>{state.cupIntroSeen=true;save();openShot('final');}});
+ if(!state.cupIntroSeen)return FCLFinaleUI.showIntro({assets:{home:imgs.fc_badge,away:imgs.tus_badge,vs:imgs.finale_vs,scene:canvas},onDone:()=>{state.cupIntroSeen=true;save();openShot('final');}});
  return openShot('final');
 }
 function recordFinaleResult(){
@@ -222,7 +222,7 @@ function showFinaleCredits(){
  if(cupRun.match?.result){recordFinaleResult();save();}
  if(!state.lastFinale)return false;
  cupRun.resultAt=null;shotRun.ball=null;shotRun.phase='cup-ended';$('shoot').close();release();resetGhost();
- return FCLFinaleUI.showResult({snapshot:state.lastFinale,assets:{home:imgs.fc_badge,away:imgs.tus_badge},freeplay:state.cupWon,onClose:()=>{release();save();}});
+ return FCLFinaleUI.showResult({snapshot:state.lastFinale,assets:{home:imgs.fc_badge,away:imgs.tus_badge,vs:imgs.finale_vs,win:imgs.credits_win,loss:imgs.credits_loss},freeplay:state.cupWon,onClose:()=>{release();save();}});
 }
 function cupCell(x,y){if(x<FINAL_GOAL.left||x>FINAL_GOAL.right||y<FINAL_GOAL.top||y>FINAL_GOAL.bottom)return null;return Math.min(4,Math.floor((x-FINAL_GOAL.left)/(FINAL_GOAL.right-FINAL_GOAL.left)*5))+5*Math.min(2,Math.floor((y-FINAL_GOAL.top)/(FINAL_GOAL.bottom-FINAL_GOAL.top)*3));}
 function cupPoint(cell){return{x:FINAL_GOAL.left+(cell%5+.5)*(FINAL_GOAL.right-FINAL_GOAL.left)/5,y:FINAL_GOAL.top+(Math.floor(cell/5)+.5)*(FINAL_GOAL.bottom-FINAL_GOAL.top)/3};}

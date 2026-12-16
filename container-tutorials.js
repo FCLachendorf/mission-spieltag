@@ -8,7 +8,7 @@
   if(key==='lineup'){
    const keeper=t>=5,pose=keeper?'back':'front';art('minigames/penalty/coaching board_'+pose+'.png',112,4,176,236);
    const people=keeper?['markus','pierre']:['chrissi','florian','jamie','lauro','lewin'];
-   people.forEach((id,i)=>{const y=keeper?68+i*88:28+i*34,a=image('characters/penalty/fc/'+id+'/front_s.png');c.save();c.beginPath();c.arc(141,y+12,10,0,Math.PI*2);c.clip();if(a.complete&&a.naturalWidth)c.drawImage(a,15,7,34,35,131,y+2,20,20);if(!keeper&&t>i*.6+.5){fill(130,y+1,22,22,'#ac2739aa');label(String(i+1),136,y+16,10,'#fff2d6');}c.restore();art('gui/profil_circle.png',129,y,24,24);label(id.charAt(0).toUpperCase()+id.slice(1),160,y+15,8,'#292b29');});
+   people.forEach((id,i)=>{const y=keeper?68+i*88:28+i*34,a=image('characters/penalty/fc/'+id+'/front_s.png');c.save();c.beginPath();c.arc(141,y+12,10,0,Math.PI*2);c.clip();if(a.complete&&a.naturalWidth)c.drawImage(a,15,7,34,35,131,y+2,20,20);if(!keeper&&t>i*.6+.5){art('gui/profil_circle_selected.png',129,y,24,24);label(String(i+1),136,y+16,10,'#fff2d6');}c.restore();art('gui/profil_circle.png',129,y,24,24);label(id.charAt(0).toUpperCase()+id.slice(1),160,y+15,8,'#292b29');});
    hand(150,keeper?155:45+Math.min(4,Math.floor(t/.6))*34,true);caption=keeper?'Torwart auswählen und aufstellen.':'Mindestens fünf wählen. Die Tafel lässt sich verschieben.';canvas.setAttribute('aria-label',caption);return caption;
   }
   if(key==='kiosk'&&progress.renderKioskDemo){const d=progress.renderKioskDemo(canvas,ms);c.setTransform(2,0,0,2,0,0);if(d.hand)hand(d.hand.x,d.hand.y);canvas.setAttribute('aria-label',d.caption);return d.caption;}

@@ -8,18 +8,31 @@
   c.clearRect(0,0,w,h);c.fillStyle='#fff0ce';const radius=Math.ceil(Math.hypot(w,h));
   for(let i=0;i<12;i++){const a=angle+i*Math.PI/6,b=a+.13;c.beginPath();c.moveTo(x,y);c.lineTo(Math.round(x+Math.cos(a)*radius),Math.round(y+Math.sin(a)*radius));c.lineTo(Math.round(x+Math.cos(b)*radius),Math.round(y+Math.sin(b)*radius));c.closePath();c.fill();}
  }
+ function drawParticles(elapsed){
+  const canvas=$('finale-intro-particles'),c=canvas.getContext('2d'),w=canvas.width,h=canvas.height;c.clearRect(0,0,w,h);
+  for(const [side,hit]of [[0,280],[1,800]]){
+   const x=w*(side?.66:.34),y=h*.33,age=elapsed-hit,flight=elapsed-(side?520:0);
+   if(flight>=0&&flight<280){const p=flight/280,cy=y+(side?1:-1)*h*1.1*(1-p)**3;
+    for(let i=0;i<14;i++){const size=1+i%3;c.globalAlpha=(1-p)*.7;c.fillStyle=i%3?'#fff0ce':side?'#a6cf8b':'#f1a054';c.fillRect(Math.round(x+Math.sin(i*9.1)*12),Math.round(cy+(side?1:-1)*i*4),size,size);}
+   }
+   if(age>=0&&age<650){const t=age/1000;
+    for(let i=0;i<40;i++){const a=i*2.39996,speed=32+(i*19%81),life=300+i*13%330;if(age>life)continue;c.globalAlpha=(1-age/life)*.9;c.fillStyle=i%4===0?(side?'#87bd72':'#d94c3e'):i%3?'#fff0ce':'#e7c572';const size=1+i%3;c.fillRect(Math.round(x+Math.cos(a)*speed*t),Math.round(y+Math.sin(a)*speed*t+35*t*t),size,size);}
+    if(age<220){const r=Math.round(10+age*.14);c.globalAlpha=(1-age/220)*.55;c.fillStyle='#fff0ce';for(const [dx,dy]of [[-1,0],[1,0],[0,-1],[0,1]])c.fillRect(Math.round(x+dx*r)-2,Math.round(y+dy*r)-2,4,4);}
+   }
+  }c.globalAlpha=1;
+ }
  function showIntro({assets,onDone}){
-  if(intro)return false;$('finale-intro-home').src=assets.home.src;$('finale-intro-away').src=assets.away.src;
+  if(intro)return false;$('finale-intro-home').src=assets.home.src;$('finale-intro-away').src=assets.away.src;$('finale-intro-vs').src=assets.vs.src;
   const scene=$('finale-intro-scene'),c=scene.getContext('2d');scene.width=Math.max(1,Math.round(innerWidth/2));scene.height=Math.max(1,Math.round(innerHeight/2));c.imageSmoothingEnabled=false;
   if(assets.scene)c.drawImage(assets.scene,0,0,scene.width,scene.height);
   $('finale-intro').dataset.reduced=String(matchMedia('(prefers-reduced-motion: reduce)').matches);$('finale-intro').dataset.paused=String(document.hidden);
-  const rays=$('finale-intro-rays');rays.width=240;rays.height=Math.max(1,Math.round(240*innerHeight/innerWidth));drawRays(.1);
+  const rays=$('finale-intro-rays');rays.width=240;rays.height=Math.max(1,Math.round(240*innerHeight/innerWidth));drawRays(.1);const particles=$('finale-intro-particles');particles.width=320;particles.height=Math.max(1,Math.round(320*innerHeight/innerWidth));drawParticles(-1);
   const reduced=$('finale-intro').dataset.reduced==='true';intro={done:onDone,timer:null,elapsed:0,last:performance.now(),cue:0};$('finale-intro').showModal();$('finale-intro-start').focus();
-  const cues=[[0,'woosh'],[280,'ball_kick'],[520,'woosh'],[800,'ball_kick']];
+  const cues=[[0,'woosh'],[280,'badge_hit'],[520,'woosh'],[800,'badge_hit']];
   if(!reduced)intro.timer=setInterval(()=>{
    if(!intro)return;const now=performance.now(),dt=now-intro.last;intro.last=now;if(document.hidden)return;
-   intro.elapsed+=dt;drawRays(.1+intro.elapsed*.000065);
-   while(intro.cue<cues.length&&intro.elapsed>=cues[intro.cue][0]){globalThis.FCLWorldAudio?.play(cues[intro.cue++][1],{volume:.2,cooldown:100});}
+   intro.elapsed+=dt;drawRays(.1+intro.elapsed*.000065);drawParticles(intro.elapsed);
+   while(intro.cue<cues.length&&intro.elapsed>=cues[intro.cue][0]){const name=cues[intro.cue++][1];globalThis.FCLWorldAudio?.play(name,{volume:name==='badge_hit'?.4:.2,cooldown:100});}
   },50);return true;
  }
  $('finale-intro-start').onclick=finishIntro;
@@ -30,12 +43,10 @@
  function image(c,img,x,y,w,h){const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;c.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
  function drawCard(canvas,s,assets){
   canvas.width=1080;canvas.height=1920;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
-  const won=s.result==='home',gold=won?'#f0cf75':'#b8daef',g=c.createLinearGradient(0,0,1080,1920);g.addColorStop(0,won?'#7c1828':'#12375f');g.addColorStop(1,won?'#1e1018':'#091d36');c.fillStyle=g;c.fillRect(0,0,1080,1920);
-  // Provisional background; the artist's later red/gold and blue textures can replace this layer.
-  c.strokeStyle=gold+'33';c.lineWidth=2;for(let i=-1920;i<1080;i+=120){c.beginPath();c.moveTo(i,0);c.lineTo(i+1920,1920);c.stroke();}
-  c.strokeStyle=gold;c.lineWidth=5;c.strokeRect(45,50,990,1820);c.fillStyle='#080b1699';c.fillRect(85,930,910,610);
+  const won=s.result==='home',gold=won?'#f0cf75':'#b8daef',background=won?assets.win:assets.loss;
+  c.fillStyle=won?'#641020':'#091d36';c.fillRect(0,0,1080,1920);if(background?.naturalWidth)c.drawImage(background,0,0,1080,1920);
   text(c,'MISSION SPIELTAG',540,172,78,gold,'RasterForge');text(c,'FC LACHENDORF',540,232,28);
-  image(c,assets.home,110,295,340,350);image(c,assets.away,630,295,340,350);text(c,'VS',540,505,60,gold,'RasterForge');
+  image(c,assets.home,110,295,340,350);image(c,assets.away,630,295,340,350);if(assets.vs)image(c,assets.vs,470,445,140,90);else text(c,'VS',540,505,60,gold,'RasterForge');
   text(c,won?'POKALSIEGER!':'FINALE VERLOREN',540,770,100,gold,'RasterForge');
   text(c,s.home+' : '+s.away,540,893,108,'#fff5df','RasterForge');text(c,'POKALFINALE · ELFMETERSCHIESSEN',540,952,23,gold);
   const rows=[['TALER ERSPIELT',String(s.earned)], [s.timingComplete?'AKTIVE SPIELZEIT':'SPIELZEIT SEIT UPDATE',FCLFinale.clock(s.activeMs)],['TRAININGS-TORE',String(s.trainingGoals)],['FINALVERSUCH',String(s.attempt)]];

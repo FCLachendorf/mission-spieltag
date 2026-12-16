@@ -1,9 +1,9 @@
-# Finale – Stand 0.103, 16.12.2026
+# Finale – Stand 0.104, 16.12.2026
 
 Die bisherige 0.100-Auswahl wurde erweitert. Aktueller Ablauf:
 
 1. Kiosk abschließen → zur Auswechselbank bei (190, 492).
-2. Auf der Original-Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Links/rechts bleibt die Welt sichtbar, die Tafel selbst ist deckend. Ganze Tafel und Inhalt scrollen gemeinsam. Originale Drehphasen führen zur Rückseite. Profilkreis aus gui/profil_circle.png, Minecraftia-Nummern und kein Keeper-Haken. Zwei Schützen pro Zeile, vergrößerte Köpfe und farbige Werte. Seitliche Sammelheft-Pfeile wechseln die Seite; die Drehung dauert 275 ms. Markus oben und Pierre unten neben den fest in der Rückseite eingezeichneten Toren. Die einmalige Anleitung erklärt die Liste; kein Hinweisbutton oder Seitenzähler in der Auswahl.
+2. Auf der Original-Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Links/rechts bleibt die Welt sichtbar, die Tafel selbst ist deckend. Ganze Tafel und Inhalt scrollen gemeinsam. Originale Drehphasen führen zur Rückseite. Profilkreis aus gui/profil_circle.png, optisch zentrierte Minecraftia-Nummern, Original-Auswahltextur und kein Keeper-Haken. Zwei Schützen pro Zeile, vergrößerte Köpfe und farbige Werte. Beschriftete Bewertungen mit Rot-Grün-Skala; Zähler 0/5 bis 20/5 oben rechts. Seitliche Sammelheft-Pfeile wechseln bei unveränderter Scrollposition die Seite; die Drehung dauert 275 ms. Markus oben und Pierre unten neben den fest in der Rückseite eingezeichneten Toren. Die einmalige Anleitung erklärt die Liste; kein Hinweisbutton oder Seitenzähler in der Auswahl.
 3. „Aufstellung steht“ speichert nur die vorbereitete Aufstellung und schließt die Tafel. Kein direktes Finale und keine Abbuchung. Zielring und Pfeil führen zum oberen Elfmeterpunkt bei (450, 255).
 4. Erst dort startet der Antritt. FC-Wappen schlägt von oben ein, dann VS, danach TuS von unten; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Das Intro bleibt stehen, bis der Nutzer „Elfmeterschießen starten“ drückt; auch Escape startet es nicht. Der Hintergrund zeigt echte Spielpixel und dezente rotierende Pixelstrahlen ab der unteren Mitte. Der Startbutton steht groß und mittig unter dem Titel. Reduzierte Bewegung wird berücksichtigt.
 5. Schießen und Halten wechseln sich ab. Nach dem entschiedenen Match erscheint die Abschlusskarte automatisch.
@@ -18,7 +18,7 @@ Entwurf (`penaltySelection`), nächste bestätigte Aufstellung (`cupPreparedLine
 
 ## Abschlusskarte
 
-Vorläufig im Code gestaltete Storykarte, blau für Niederlage und rot/gold für Sieg. PNG-Export in 1080×1920, zusätzlich Teilen über das native Freigabemenü, wo Datei-Sharing verfügbar ist. Sonst Download. Kein automatischer Instagram-Post. Die zuletzt abgeschlossene Karte ist über „Meine Abschlusskarte“ erneut verfügbar.
+Original-Storyhintergründe gui/credits_loss.png und gui/credits_win.png, blau für Niederlage und rot/gold für Sieg. PNG-Export in 1080×1920, zusätzlich Teilen über das native Freigabemenü, wo Datei-Sharing verfügbar ist. Sonst Download. Kein automatischer Instagram-Post. Die zuletzt abgeschlossene Karte ist über „Meine Abschlusskarte“ erneut verfügbar.
 
 Gespeicherte Werte pro Ergebnis: Endstand, Sieg/Niederlage, Finalversuch, aktive Spielzeit, erspielte Taler aus Aufgaben/Training, Trainingstore, gewählter Keeper und Spielfigur. Ergebniswerte werden beim Abschluss eingefroren und durch spätere Trainingsrunden oder Wiederholungen nicht verändert.
 
@@ -40,7 +40,7 @@ Noch nötig: Nutzerabnahme des eigentlichen Elfmeterschießens und der Paraden, 
 
 ## Stilkorrektur 0.102
 
-Sechs neue Originaldateien gezielt per SHA-256 abgeglichen und übernommen: Profilkreis und fünf Tafelframes. Die Keeper-Rückseite verwendet vorerst das vorhandene Spieltor für die Spaßstatistik; ein eigens gezeichnetes Statistik-Tor und Hände sind die nächsten optionalen Grafiken. Nur die Ränder um die Tafel sind durchsichtig.
+Original-Profilkreis und fünf Tafelframes sind eingebaut. Die Rückseite enthält die beiden festen Tore samt Treffermarken; es werden keine zusätzlichen Tore darüber gezeichnet. Seit 0.104 auch eigene Auswahlgrafik, beschriftete Werte, Zähler oben rechts, VS, Wappeneinschlag-Sound, Abschlusskarten und Icon. Hände entfallen. Nur die Welt um die Tafel bleibt sichtbar.
 
 15 zusätzliche Winterpflanzen um das Spielfeld, außerhalb von Feld, Toren, Ausbauten, Arbeitszielen, Wegzufahrt und Lampen. Keine zusätzliche Kollision. Pflanzen bleiben mit ihrer gesamten Grafik innerhalb der 960×864-Stadionkarte. Neue/alte Fundstücke werden weiterhin gegen verdeckte Positionen geprüft.
 

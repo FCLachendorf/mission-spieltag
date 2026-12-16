@@ -1,32 +1,22 @@
-# Texturen für Bank, Finale und Abschluss – Stand 0.103
+# Texturen für Bank, Finale und Abschluss – Stand 0.104
 
-## Vorhanden und eingebaut
+Alle gelieferten Texturen sind eingebaut:
 
-- `assets/gui/profil_circle.png`, 32×32: Originalrahmen für alle Köpfe; Nummern bleiben in Minecraftia dynamisch.
-- `assets/minigames/penalty/coaching board_front.png`, 125×168: deckende Schützentafel. Zwei Spieler nebeneinander, große Gesichter und farbige Werte. Bild und Inhalt scrollen gemeinsam.
-- `coaching board_1.png`, `coaching board_2.png`, `coaching board_3.png`, je 125×168: echte Drehphasen, jetzt zusammen 275 ms mit dezenter Bewegungsunschärfe.
-- `coaching board_back.png`, 125×168: aktualisierte Originalrückseite mit fest eingezeichneten Toren und Treffermarken. Markus steht neben dem oberen, Pierre neben dem unteren Tor. Keine weiteren Tore oder Punkte darüber zeichnen.
-- Beide Wappen: getrennte Einschläge von oben/unten, danach manueller Start.
-- Strahlen: laufend in niedriger Pixelauflösung gezeichnet, unten mittig verankert; keine Textur nötig.
+| Datei unter assets/ | Verwendung |
+| --- | --- |
+| `gui/profil_circle.png` | Originalrahmen um alle Köpfe |
+| `gui/profil_circle_selected.png` | Originale transparente rote Auswahlfläche, auch beim Keeper und im Tutorial |
+| `minigames/penalty/coaching board_front.png` und `coaching board_1/2/3/back.png` | Tafel und Drehphasen; unveränderte Scrollposition während und nach dem Drehen |
+| `characters/penalty/vs.png` | Neues Pixel-VS im Intro und auf der Storykarte |
+| `sounds/badge_hit.ogg` | Einschlag beider Wappen, synchron zu den Landungen |
+| `gui/credits_win.png` | Rot/goldene Siegerkarte, ungeglättet von 270×480 auf 1080×1920 |
+| `gui/credits_loss.png` | Blaue Niederlagenkarte mit gleicher Datenaufteilung |
+| `gui/icon.png` | App-, Apple-Touch- und Browser-Icon aus der unveränderten 512×512-Vorlage |
 
-Die Tafel beginnt mit sichtbarem oberen Rand und reicht im Querformat über den unteren Bildschirmrand. Beim Scrollen wird die untere Hälfte erreichbar. Links/rechts bleibt die Welt sichtbar. Hände werden nicht verwendet und sind nicht zu zeichnen.
+Die Tafel braucht keine Hände. Ihre obere Kante beginnt mit Abstand zum Bildschirmrand, kann beim Scrollen aber vollständig über den tatsächlichen Bildschirmrand hinauswandern. Der Auswahlzähler gehört zur Tafel und scrollt mit. Die Köpfe werden an der äußeren Pixelform des Kreises beschnitten; die Transparenz der roten Auswahlfläche verändert nicht die Deckkraft des Kopfes.
 
-## Sinnvolle nächste Dateien
+Bewertungen tragen Titel: Elfmetersicherheit, Schusskraft beziehungsweise Torwartstärke und Größe. Werte 1–10 laufen von Rot über Gelb zu Grün. Nummern bleiben dynamisch und werden anhand ihrer sichtbaren Schriftfläche zentriert. Die beiden Tore samt Markierungen bleiben Teil der gelieferten Rückseite; darüber steht jeweils „Letzte 10 Elfmeter“.
 
-| Datei unter assets/ | Format | Inhalt |
-| --- | --- | --- |
-| `sounds/finale_impact.ogg` | OGG oder WAV, etwa 0,3–0,7 s | Kurzer kräftiger Einschlag mit etwas tiefem Druck, ohne Stimme und ohne langen Nachhall. Derselbe Sound kann beide Wappen begleiten. Vorläufig verwenden wir die vorhandenen Woosh-/Ballgeräusche. |
-| `minigames/finale/credits_win.png` | 270×480 oder exakt vierfach 1080×1920 PNG | Rot/goldener Siegerhintergrund. Keine variablen Daten oder Logos einzeichnen. |
-| `minigames/finale/credits_loss.png` | Gleiche Abmessungen wie Siegerkarte | Blaue Niederlagenvariante mit gleicher Aufteilung. |
+Pixelstrahlen, kantige Anflugspuren und Einschlagpartikel entstehen im Code in niedriger Auflösung. Dafür sind keine weiteren Texturen erforderlich.
 
-Die bereits gezeichneten Abschlusskarten können in diesen Pfaden abgelegt werden. Übernahme beim nächsten ausdrücklich genannten Texturabgleich.
-
-## Freie Flächen der Abschlusskarte bei 270×480
-
-- Titel oben etwa y25–60.
-- Wappen etwa y74–161.
-- Überschrift und Endstand etwa y175–238.
-- Statistikfläche x21–249, y245–385 ruhig halten.
-- Untere Zeilen ungefähr y400–457.
-
-Namen, Werte, Reihenfolge, Keeperwahl und Ergebnisdaten bleiben im Code. Bewertungen beeinflussen die Schuss- und Haltemechanik nicht; diese interne Designentscheidung wird Spielern nicht erklärt.
+Die beiden zusätzlich vorliegenden MP3-Hymnen sind die Originale der bereits verwendeten OGG-Fassungen im Vereins-PC. Ein Vergleich der ersten zehn Sekunden nach Dekodierung bestätigt denselben Audioinhalt (Korrelation 0,980 beziehungsweise 0,990). Die bestehenden komprimierten Spiel-Dateien bleiben aktiv; keine doppelten Titel oder großen zusätzlichen MP3-Downloads.
