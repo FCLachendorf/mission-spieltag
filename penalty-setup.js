@@ -5,7 +5,7 @@
  const format=n=>String(n).replace('.',',');
  function portrait(player) {
   const circle=document.createElement('span');circle.className='penalty-portrait';circle.setAttribute('aria-hidden','true');
-  if(player.sprite){const img=document.createElement('img');img.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=100';img.alt='';img.draggable=false;circle.append(img);}
+  if(player.sprite){const img=document.createElement('img');img.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=101';img.alt='';img.draggable=false;circle.append(img);}
   else{const initials=document.createElement('span');initials.className='penalty-initials';initials.textContent=player.name.slice(0,2).toUpperCase();circle.append(initials);}
   const number=document.createElement('span');number.className='penalty-number';circle.append(number);return circle;
  }
@@ -20,9 +20,9 @@
   $('penalty-setup-title').textContent=keeper?'Wer hält den Kasten sauber?':'Wer schießt zuerst?';
   $('penalty-setup-step').textContent=keeper?'2 / 2 · TORWART':'1 / 2 · SCHÜTZEN';
   $('penalty-setup-help').textContent=keeper?'Pierre und Markus dürfen auch schießen. Wähle einen von beiden für das Tor.':'In deiner Wunschreihenfolge antippen. Erneut tippen entfernt den Spieler und rückt die Nummern nach.';
-  $('penalty-setup-rule').textContent=keeper?'Keeperwert: Reaktionszeit und Reichweite. Körpergröße: Darstellung und Reichweite.':'Mindestens fünf wählen. Danach folgen übrige Spieler in Listenreihenfolge. Erst wenn alle dran waren, beginnt die Reihenfolge erneut.';
+  $('penalty-setup-rule').textContent=keeper?'Danach geht es zu Fuß zum oberen Elfmeterpunkt.'+(config?.price?' Neuer Antritt dort: '+config.price+' Taler.':' Der erste Antritt ist kostenlos.'):'Mindestens fünf wählen. Danach folgen übrige Spieler in Listenreihenfolge. Erst wenn alle dran waren, beginnt die Reihenfolge erneut.';
   $('penalty-setup-back').textContent=keeper?'Zurück zu den Schützen':'Verlassen';
-  $('penalty-setup-next').textContent=keeper?'Zum Finale':'Weiter';
+  $('penalty-setup-next').textContent=keeper?'Aufstellung steht':'Weiter';
   rows=[];
   const buttons=model.players.filter(p=>!keeper||p.keeping!==null).map(player=>{
    const button=document.createElement('button');button.type='button';button.className='penalty-person';button.dataset.player=player.id;

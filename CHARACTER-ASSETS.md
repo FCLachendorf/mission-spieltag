@@ -1,11 +1,9 @@
-# Figuren – Stand 0.91
+# Figuren – Stand 0.101
 
-Menüauswahl für Julio, Phillip und Timo, gespeichert mit character im Spielstand. Personenordner unter assets/characters/penalty/fc/<name>/; je front_s.png, front_w.png, back_s.png, back_w.png, left_s.png, left_w.png, right_s.png, right_w.png. Chrissi und Lewin haben noch keine Bilder und erscheinen deshalb nicht im Menü.
+Alle 20 Spieler sind vollständig importiert: je front_s/front_w/back_s/back_w/left_s/left_w/right_s/right_w in 64×128. Im vorhandenen Menü auswählbar, persistent gespeichert und für Kioskkunden verfügbar. Gewählte Figur bleibt aus dem Gästepool ausgeschlossen. Gleiche Weltgeometrie/Fußanker wie bisher, ohne Strecken der Quelldateien.
 
-Alle 24 aktuellen Bilder sind 64×128 mit sichtbaren Zeilen 7 bis 119, Fußpunkt 120 und sichtbarer Höhe 113. WORLD_CHARACTERS definiert die angebotenen Personen; WORLD_CHARACTER enthält die gemeinsame Geometrie und den gewählten Ordner. applyWorldCharacter setzt die acht Welt-/Training-Referenzen um. Keine erneuten Netzabrufe beim Menüwechsel. Dateiproportionen bleiben erhalten.
+Die stabilen IDs `soren` und `tobi` verweisen auf die tatsächlichen Ordner `sören` und `tobias`. Andere Namen stimmen mit Ordnern überein. `WORLD_CHARACTERS` wird aus dem gemeinsamen Elfmeterkader erzeugt. Simons kompletter Satz ist jetzt eigenständig.
 
-Sichtbare Außenhöhe 40,425 × 1,17 = rund 47,30 Weltpixel. Innen zusätzlich Faktor 1,08 × 1,04 × 1,18, also rund 62,69 Weltpixel. Fußpunkt unverändert. Training verwendet weiter seine eigene normalisierte Darstellung. Die transparenten Durchgangsflächen richten sich nach der größeren Innenraum-Bildhöhe.
+Pierre und Markus mit aktuellen sechs Keeperposen in 80×120 / 120×100 / 80×160 / 80×100. Beide auf dieselbe logische Geometrie normalisiert. TuS-Keeper verwendet weiterhin die eigenen kleineren Quelldateien.
 
-Gehaltene Gegenstände separat zeichnen; keine zusätzlichen Schaufelbilder nötig. Dekobox bei Rückenansicht vor dem Spieler zeichnen, bei anderen Richtungen danach. Steh-/Gehposen einer Person sollten dieselbe Leinwand, Körperhöhe und Fußhöhe behalten. Abweichende Maße einer neuen Person erst ausmessen und normalisieren, statt Bilder zu stauchen.
-
-Login-Figurenauswahl, NPCs und weitere Personen bleiben spätere Erweiterungen. Zunächst Größenwirkung und Bewegungen dieser drei Figuren abnehmen.
+Eigener Startbildschirm mit Charakterwahl und neues App-Icon folgen nach Abnahme des Finales; siehe LAUNCH-CHECKLIST.md.

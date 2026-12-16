@@ -1,60 +1,39 @@
-# Elfmetervorbereitung – Stand 0.100, 16.12.2026
+# Finale – Stand 0.101, 16.12.2026
 
-Nach der abgenommenen Kiosk-Schicht führen Aufgabenanzeige, Ring und Pfeil an die vorhandene FC-Auswechselbank. Dort öffnet sich die Vorbereitung. Der Menüeintrag „Elfmeter-Test: Auswahl an der Bank“ erstellt einen gesicherten Teststand nach dem Kiosk. „Eigenen Spielstand wiederherstellen“ verwendet dieselbe vorhandene Originalsicherung.
+Die bisherige 0.100-Auswahl wurde erweitert. Aktueller Ablauf:
 
-## Auswahl
+1. Kiosk abschließen → zur Auswechselbank bei (190, 492).
+2. Auf einer halbtransparenten Taktiktafel mindestens fünf Schützen und anschließend Pierre oder Markus wählen. Alle 20 vollständig gestalteten Figuren sind verfügbar. Welt und Bank bleiben sichtbar. Reihenfolge/Nummerierung wie bisher.
+3. „Aufstellung steht“ speichert nur die vorbereitete Aufstellung und schließt die Tafel. Kein direktes Finale und keine Abbuchung. Zielring und Pfeil führen zum oberen Elfmeterpunkt bei (450, 255).
+4. Erst dort startet der Antritt. FC-Wappen fliegt von links, TuS-Wappen von rechts ein; roter/schwarzer und grüner/schwarzer Hintergrund, VS und „Pokal-Finale – Elfmeterschießen“. Intro etwa 3,9 Sekunden, überspringbar. Reduzierte Bewegung wird berücksichtigt. In einem versteckten Tab pausiert das Intro.
+5. Schießen und Halten wechseln sich ab. Nach dem entschiedenen Match erscheint die Abschlusskarte automatisch.
 
-1. Zuerst Schützen: alle 20 Personen, je Kreisporträt, Name, Elfmetersicherheit und Schusskraft. Antippen hängt die Person an die Reihenfolge. Halbtransparenter roter Kreis mit Nummer über dem Gesicht. Erneutes Antippen entfernt die Person; die übrigen Nummern rücken nach.
-2. Mindestens fünf, höchstens alle 20. Weiter ist zuvor grau und deaktiviert, ab fünf rot. Die Liste scrollt unabhängig vom festen Footer.
-3. Danach Torwart: Markus oder Pierre, mit Keeperwert und Größe. Beide können zusätzlich als Schützen ausgewählt werden. Zurück erlaubt Änderungen der Schützenreihenfolge.
-4. Zum Finale übernimmt die Aufstellung. Der bestehende Finalstart gegen TuS Rasendorf folgt. In einer laufenden Partie führt die Bank direkt zum Fortsetzen; die Aufstellung bleibt fest.
+## Wiederantritt und freies Spielen
 
-Bei Gleichstand folgen zunächst alle noch nicht ausgewählten Personen in der angezeigten Listenreihenfolge. Erst nach allen 20 beginnt dieselbe Reihenfolge erneut. Diese Regel steht vor dem Weiterbutton. Dadurch muss auch bei einer Auswahl von fünf niemand vorzeitig zweimal schießen.
+Erster Antritt kostenlos. Nach einer Niederlage zunächst 25 Vereinstaler pro neuem Antritt, erst am Elfmeterpunkt abgezogen. Neuaufstellen oder Abbrechen an der Bank kostet nichts. Das neu angelegte Match, die Aufstellung und die Abbuchung werden gemeinsam gespeichert, bevor das Intro erscheint. Ein Neuladen im Intro oder ein fortgesetztes Match kostet kein zweites Mal. Bei Speicherfehler keine neue Buchung.
 
-Auswahlentwurf (`penaltySelection`) und verwendete Aufstellung (`cupLineup`) werden getrennt gespeichert. Abbrechen behält den Entwurf und verändert kein Match. Ältere begonnene Partien ohne Aufstellung behalten ihr Ergebnis und erhalten eine kompatible Standardreihenfolge mit Pierre im Tor. Alle Bewertungen stehen zentral in `penalty-roster.js`.
+Nach einer Niederlage bleibt insbesondere das Training erreichbar: weitere Dreierserien bringen je 15 Taler. Zu wenig Geld führt nicht in eine Sackgasse. Nach dem ersten Pokalsieg bleibt freies Spielen dauerhaft offen, inklusive kostenloser weiterer Finalantritte; ein verlorenes späteres Freundschaftsfinale entzieht diese Freigabe nicht.
 
-## Vorgegebene Werte
+Entwurf (`penaltySelection`), nächste bestätigte Aufstellung (`cupPreparedLineup`) und laufende Aufstellung (`cupLineup`) sind getrennt. Laufende Partien werden am Punkt fortgesetzt. Bei Gleichstand folgen übrige Personen in Listenreihenfolge, erst nach allen 20 wird wiederholt.
 
-1 = Elfmetersicherheit, 2 = Schusskraft. Alle folgenden Feldspielerwerte wurden vom Nutzer am 16.12.2026 genannt; keine Zufallswerte.
+## Abschlusskarte
 
-| Person | Sicherheit | Schusskraft |
-| --- | ---: | ---: |
-| Chrissi | 6 | 7 |
-| Florian | 3 | 10 |
-| Jamie | 8 | 7 |
-| Julio | 1 | 4 |
-| Lauro | 9 | 8 |
-| Lewin | 9 | 5 |
-| Malte | 7 | 6 |
-| Markus | 5 | 5 |
-| Pierre | 8 | 9 |
-| Marvin | 2 | 6 |
-| Mauritz | 1 | 7 |
-| Niklas | 8 | 10 |
-| Patto | 8 | 7 |
-| Phillip | 7 | 6 |
-| Samuel | 10 | 10 |
-| Simon | 6 | 8 |
-| Sören | 8 | 9 |
-| Timo | 5 | 3 |
-| Tobi | 5 | 6 |
-| Yannick | 2 | 10 |
+Vorläufig im Code gestaltete Storykarte, blau für Niederlage und rot/gold für Sieg. PNG-Export in 1080×1920, zusätzlich Teilen über das native Freigabemenü, wo Datei-Sharing verfügbar ist. Sonst Download. Kein automatischer Instagram-Post. Die zuletzt abgeschlossene Karte ist über „Meine Abschlusskarte“ erneut verfügbar.
 
-Pierre: Halten 7,8/10, Größe 1,61 m. Markus: Halten 5/10, Größe 1,67 m. Durchschnitt der Schützen: Sicherheit 5,9; Kraft 7,15. Zehnerskala, keine behauptete reale Trefferquote.
+Gespeicherte Werte pro Ergebnis: Endstand, Sieg/Niederlage, Finalversuch, aktive Spielzeit, erspielte Taler aus Aufgaben/Training, Trainingstore, gewählter Keeper und Spielfigur. Ergebniswerte werden beim Abschluss eingefroren und durch spätere Trainingsrunden oder Wiederholungen nicht verändert.
 
-## Erste spielbare Balance
+Aktive Zeit zählt sichtbares Spiel einschließlich Aufstellung und Intro, pausiert bei verborgenem Tab, im Einstellungsmenü, in GUI-Prüfansicht und auf der Ergebnisansicht. Sie endet mit dem ersten Pokalsieg. Regelmäßig und bei Spielaktionen gespeichert. Für ältere Spielstände ohne bisherige Zeitmessung lautet die Kennzeichnung „Spielzeit seit Update“; alte Spielzeit wird nicht erfunden. Beim späteren Startbildschirm den Beginn ausdrücklich auf „Spiel starten“ legen.
 
-- Sicherheit: langsamere Richtungs-/Höhenmarkierung und breiterer grüner Kontrollbereich. Perfekte Werte ersetzen keine Eingabe; Kraftkontrolle und Torgrenzen bleiben nötig.
-- Kraft: kürzere sichtbare Flugzeit (950 − 45 × Wert Millisekunden) und dadurch weniger Zeit für die Reichweite des gegnerischen Keepers. Gewertet werden der tatsächlich gestoppte Zielpunkt und die vor dem Schuss festgelegte gegnerische Sprungrichtung.
-- Keeperwert: Reaktionsfenster (500 + 17 × Wert Millisekunden) und geometrische Reichweite. Körpergröße verändert Reichweite und proportional die Grafik. Keine nachträgliche Ergebnisänderung oder statistische Tor-Garantie.
-- Auswahl der Person beeinflusst keine zufällige gegnerische Zielwahl. Grundlegende Fünferregel, vorzeitige Entscheidung und paarweise Entscheidung im Sudden Death bleiben erhalten.
+Talerzahl meint die tatsächlich erspielten Aufgaben-/Trainingsbelohnungen vor Ausgaben, ohne Test-Startguthaben, Migrationsgutschrift oder PC-Einsätze/-Auszahlungen. Auf der Karte entsprechend beschriftet.
 
-## Texturen und offene Arbeit
+## Grafikstand
 
-Für die neue Auswahl gezielt 45 vorhandene Dateien mit dem Desktop-Quellordner per SHA-256 verglichen: 9 Änderungen und 18 neue Bilder übernommen. Je Front-Stand/Rücken-Stand/Rücken-Gang für 13 Personen geprüft; Markuss sechs aktualisierte Keeperposen zusätzlich übernommen. Keine Quelldateien verändert und kein übriger Texturabgleich.
+182 relevante Dateien mit Desktop-Quelle per SHA-256 abgeglichen: 86 neue und 11 geänderte Bilder übernommen. Alle 20 Personen mit acht 64×128-Posen. Sörens Ordner heißt `sören`, Tobis Ordner `tobias`; IDs bleiben kompatibel `soren`/`tobi`. Jetzt auch alle 20 im vorhandenen Spielfiguren-Menü und Kiosk-Gästepool. Neuer Startbildschirm bleibt eigener nächster Schritt.
 
-Markus ist jetzt tatsächlich 80×120 im Stand, 120×100 seitlich, 80×160 hoch und 80×100 tief. Das ist Faktor 1,25 gegenüber den alten Metadaten; Zeichenmaßstab, Fuß- und Kontaktpunkte berücksichtigen diesen Faktor gemeinsam. Pierre verwendet fürs Porträt und Schießen seine neue Laufgrafik, fürs Halten vorerst die vorhandenen älteren Paraden. Seine Sprungdarstellung wird später gemeinsam überarbeitet; neue Keeperposen jetzt nicht pauschal anfordern.
+Pierre und Markus haben je sechs aktuelle Keeperposen: Stand 80×120, Seite 120×100, hoch 80×160, tief 80×100. Gemeinsame normalisierte Fuß-/Handanker und Faktor 1,25. Gegnerkeeper weiter mit eigenständigen 64er-/96er-Metadaten; seine Maße werden nicht aus Pierre abgeleitet. Desktop unverändert.
 
-13 eigene Frontansichten für die Auswahl vorhanden. Mauritz, Niklas, Patto, Samuel, Sören, Tobi und Yannick erscheinen bis zur Fertigstellung ihrer Bilder mit Initialen; sie bleiben voll spielbar. Die bestehende Auswahl der Weltfigur bleibt bei ihren sechs vollständig eingebundenen Sätzen. Für Simon wurden hier nur die drei benötigten neuen Ansichten übernommen, nicht alle acht Weltposen.
+Bewertungen und erste Balance bleiben in `penalty-roster.js`: Sicherheit → Markierungstempo und Kontrollzone, Kraft → Flugzeit und Gegnerreichweite, Keeperwert/Größe → Reaktionsfenster, Reichweite und Grafik. Eine Zehn erzeugt kein automatisches Tor. Pierre 7,8/10 und 1,61 m; Markus 5/10 und 1,67 m.
 
-Zeichenvorschläge stehen in `PENALTY-TEXTURES.md`. Kreis, Auswahlüberlagerung, Zahlen, Namen und Werte werden im Menü gezeichnet. Noch offen: Nutzerabnahme auf dem echten Handy, Schwierigkeit im vollständigen Finale, Pierre-Paraden und spätere gestalterische Texturen.
+## Danach
+
+Noch nötig: Nutzerabnahme des eigentlichen Elfmeterschießens und der Paraden, weitere Balance, individuelle Abschluss-Hintergründe. Anschließend den Start vollständig überarbeiten. Verbindliche offene Punkte stehen in `LAUNCH-CHECKLIST.md`, Texturvorgaben in `PENALTY-TEXTURES.md`.

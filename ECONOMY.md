@@ -45,3 +45,9 @@ Kurze, ueberspringbare Einfuehrung vor jedem Minispiel, spaeter erneut aufrufbar
 ## Optionaler PC ab 0.65
 
 Vereinstaler werden durch pcCasino.net um Einsätze und Auszahlungen ergänzt; Aufgaben/Training unverändert. Eine bezahlte Runde gleichzeitig, 1–1.000 ganze Taler und höchstens Guthaben. Auszahlung inklusive Einsatz, ganzzahlig abgerundet, genau einmal. Ergebnis beim Einsatz festgelegt, nach Neuladen erhalten. Speicherfehler verhindern neue Buchung. Drei zusätzliche Trainingstreffer geben weiterhin 15 Taler.
+
+## Finale ab 0.101
+
+Erster Antritt kostenlos. Nach Niederlage 25 Taler für einen neuen Antritt, Zahlung erst beim Start am oberen Elfmeterpunkt. Auswahl an der Bank kostenlos. Ein laufendes Match und ein nach Neuladen wiederholtes Intro kosten nichts zusätzlich. Training bleibt zum Verdienen weiterer 15 Taler pro Dreierserie verfügbar. Nach dem ersten Pokalsieg alle weiteren Finalantritte kostenlos; Freispiel bleibt auch nach einer späteren Niederlage freigeschaltet.
+
+`cupRetrySpent` ist die kumulierte Ausgabe zusätzlich zur bestehenden Wirtschaft. Keine Änderung bisheriger Baupreise oder Belohnungen. Die Storykarte zeigt Brutto-Belohnungen aus Aufgaben und Training, ausdrücklich ohne optionalen PC-Zahlungsverkehr oder Testguthaben.

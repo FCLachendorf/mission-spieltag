@@ -10,9 +10,7 @@
   ['simon','Simon',6,8], ['soren','Sören',8,9], ['timo','Timo',5,3],
   ['tobi','Tobi',5,6], ['yannick','Yannick',2,10]
  ];
- // Only inspected, present sprites are used. Missing faces stay recognizable as initials.
- const sprites = new Set(['chrissi','florian','jamie','julio','lauro','lewin','malte','markus','pierre','marvin','phillip','simon','timo']);
- const players = Object.freeze(rows.map(([id,name,safety,power,keeping=null,height=null])=>Object.freeze({id,name,safety,power,keeping,height,sprite:sprites.has(id)?id:null})));
+ const players = Object.freeze(rows.map(([id,name,safety,power,keeping=null,height=null])=>Object.freeze({id,name,safety,power,keeping,height,sprite:id==='soren'?'s\u00f6ren':id==='tobi'?'tobias':id})));
  const byId = new Map(players.map(p=>[p.id,p]));
  const get = id=>byId.get(id)||null;
  function selection(value) {
