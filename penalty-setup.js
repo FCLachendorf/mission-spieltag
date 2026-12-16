@@ -6,7 +6,7 @@
  const busy=()=>flipping||globalThis.FCLTutorial?.busy($('penalty-setup'));
  function portrait(player){
   const circle=document.createElement('span');circle.className='penalty-portrait';circle.setAttribute('aria-hidden','true');
-  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=104';face.alt='';face.draggable=false;
+  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=105';face.alt='';face.draggable=false;
   const selected=document.createElement('img');selected.className='penalty-selected';selected.src=config.assets.profile_selected.src;selected.alt='';selected.draggable=false;
   const overlay=document.createElement('canvas');overlay.className='penalty-number';overlay.width=overlay.height=64;
   const frame=document.createElement('img');frame.className='penalty-profile-frame';frame.src=config.assets.profile_circle.src;frame.alt='';frame.draggable=false;const crop=document.createElement('span');crop.className='penalty-head';crop.append(face);circle.append(crop,selected,overlay,frame);return circle;
@@ -32,7 +32,7 @@
  function build(){
   const keeper=step==='keepers';$('penalty-setup').dataset.step=step;$('penalty-board-players').dataset.role=step;
   $('penalty-setup-title').textContent=keeper?'Torwart auswählen':'Schützenreihenfolge festlegen';$('penalty-board-players').setAttribute('aria-label',keeper?'Torwart auswählen':'Schützenreihenfolge');
-  $('penalty-setup-back').textContent=keeper?'Zurück':'Verlassen';$('penalty-setup-next').textContent='Aufstellen';rows=[];
+  $('penalty-setup-back').textContent='Verlassen';$('penalty-setup-next').textContent='Aufstellen';rows=[];
   const buttons=model.players.filter(p=>!keeper||p.keeping!==null).map(player=>{
    const b=document.createElement('button');b.type='button';b.className='penalty-person';b.dataset.player=player.id;
    const face=portrait(player),name=document.createElement('span'),values=document.createElement('span');name.className='penalty-name';name.textContent=player.name;values.className='penalty-values';
@@ -55,10 +55,15 @@
   flipTimers.push(setTimeout(()=>{if(!config)return;step=to;build();$('penalty-setup-list').scrollTop=scroll;clearFlip();update();focusPage();},275));
  }
  function close(){if(!$('penalty-setup').open)return;globalThis.FCLTutorial?.close($('penalty-setup'),false);clearFlip();const previous=config;config=null;$('penalty-setup').close();previous?.onClose?.();}
- $('penalty-setup-back').onclick=()=>{if(busy())return;if(step==='keepers')turn('shooters');else close();};
+ $('penalty-setup-back').onclick=()=>{if(!busy())close();};
  $('penalty-setup-prev').onclick=()=>{if(step==='keepers')turn('shooters');};
  $('penalty-setup-forward').onclick=()=>{if(step==='shooters'&&draft.selected.length>=5)turn('keepers');};
  $('penalty-setup-next').onclick=()=>{if(busy())return;if(step==='shooters'){if(draft.selected.length>=5)turn('keepers');}else if(model.valid(draft)){const value=model.selection(draft),submit=config?.onSubmit;close();submit?.(value);}};
+ let outsideTap=null;
+ function outsideBoard(e){const r=$('penalty-board').getBoundingClientRect();return e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom;}
+ $('penalty-setup').addEventListener('pointerdown',e=>{outsideTap=!busy()&&e.isPrimary&&e.button===0&&!e.target.closest?.('button')&&outsideBoard(e)?{x:e.clientX,y:e.clientY}:null;});
+ $('penalty-setup').addEventListener('pointercancel',()=>outsideTap=null);
+ $('penalty-setup').addEventListener('click',e=>{const start=outsideTap;outsideTap=null;if(start&&!busy()&&!e.target.closest?.('button')&&outsideBoard(e)&&Math.hypot(e.clientX-start.x,e.clientY-start.y)<8){e.preventDefault();e.stopPropagation();close();}});
  document.fonts.ready.then(()=>{if(config)update();});
  $('penalty-setup').addEventListener('cancel',e=>{e.preventDefault();if(!busy())close();});
  globalThis.FCLPenaltySetup={open(options){if($('penalty-setup').open)return false;config=options;draft=model.selection(options.selection);step='shooters';clearFlip();setBoard('front');build();$('penalty-setup').showModal();$('penalty-setup-list').scrollTop=0;rows[0]?.button.focus({preventScroll:true});return true;},close};

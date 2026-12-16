@@ -9,7 +9,7 @@ html body #finale-intro{background:#100d12;isolation:isolate}
 #finale-intro-home{left:21%;animation:badge-home 420ms cubic-bezier(.15,.75,.22,1) both}
 #finale-intro-away{right:21%;animation:badge-away 420ms 520ms cubic-bezier(.15,.75,.22,1) both}
 .finale-intro-vs{position:absolute;left:43.5%;top:27%;width:13%;height:14%;object-fit:contain;image-rendering:pixelated;z-index:4;animation:intro-title 150ms 390ms both}
-#finale-intro-particles{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:3;pointer-events:none}
+#finale-intro-particles{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:1;pointer-events:none}
 .finale-intro-title{position:absolute;left:0;right:0;top:58%;margin:0;text-align:center;font:clamp(30px,6.5vw,110px)/1 RasterForge,monospace;text-shadow:4px 5px #000b;z-index:4;animation:intro-title 200ms 880ms both}
 .finale-intro-flash{position:absolute;inset:0;background:#fff2dc;opacity:0;z-index:3;pointer-events:none;animation:intro-flash 940ms linear both}
 html body #finale-intro-start{position:absolute;left:50%;top:78%;transform:translateX(-50%);width:min(560px,calc(100vw - 120px));min-height:64px;padding:14px 20px;font:400 clamp(14px,2.1vw,25px)/1.5 Minecraftia,monospace;white-space:normal;z-index:6;border-image-source:var(--gui-primary)!important;animation:intro-start 200ms 1000ms both}

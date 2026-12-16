@@ -45,7 +45,7 @@
   canvas.width=1080;canvas.height=1920;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
   const won=s.result==='home',gold=won?'#f0cf75':'#b8daef',background=won?assets.win:assets.loss;
   c.fillStyle=won?'#641020':'#091d36';c.fillRect(0,0,1080,1920);if(background?.naturalWidth)c.drawImage(background,0,0,1080,1920);
-  text(c,'MISSION SPIELTAG',540,172,78,gold,'RasterForge');text(c,'FC LACHENDORF',540,232,28);
+  text(c,'MISSION FC STADION',540,172,78,gold,'RasterForge');text(c,'FC LACHENDORF',540,232,28);
   image(c,assets.home,110,295,340,350);image(c,assets.away,630,295,340,350);if(assets.vs)image(c,assets.vs,470,445,140,90);else text(c,'VS',540,505,60,gold,'RasterForge');
   text(c,won?'POKALSIEGER!':'FINALE VERLOREN',540,770,100,gold,'RasterForge');
   text(c,s.home+' : '+s.away,540,893,108,'#fff5df','RasterForge');text(c,'POKALFINALE · ELFMETERSCHIESSEN',540,952,23,gold);
@@ -58,7 +58,7 @@
   try{
    await document.fonts.ready;drawCard($('finale-card'),result.snapshot,result.assets);
    const blob=await new Promise((resolve,reject)=>$('finale-card').toBlob(b=>b?resolve(b):reject(Error('PNG konnte nicht erstellt werden.')),'image/png'));
-   const file=new File([blob],'mission-spieltag-'+(result.snapshot.result==='home'?'pokalsieg':'finale')+'.png',{type:'image/png'});
+   const file=new File([blob],'mission-fc-stadion-'+(result.snapshot.result==='home'?'pokalsieg':'finale')+'.png',{type:'image/png'});
    if(share&&navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'Mein Spieltag beim FC Lachendorf'});status.textContent='Storybild geteilt.';}
    else{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='PNG gespeichert. Du kannst es in deiner Story verwenden.';}
   }catch(e){status.textContent=e.name==='AbortError'?'Teilen abgebrochen.':'Export nicht möglich: '+e.message;}finally{exporting=false;}

@@ -1,3 +1,15 @@
+## Test 0.105 – Kompaktere Tafel und „Mission FC Stadion“
+
+Gesamte Originaltafel in beiden Ausrichtungen um 10 % verkleinert (maximal 1116 statt 1240 Pixel). Einträge, Köpfe und Schriften zusätzlich etwas kompakter, mehr freier Originalrand oben/unten, Zähler im Verhältnis präsenter. Zweispaltenliste bleibt. Porträt-Ausschnitt von 190 % auf 160 % zurückgenommen und verschoben, damit außer dem Kopf auch Hals und etwas Kragen sichtbar sind. Originalkreis und transparente Auswahlgrafik erhalten.
+
+Unten links auf beiden Seiten ausschließlich „Verlassen“; Seitenwechsel nur über die seitlichen Pfeile. Kurzer primärer Hintergrund-Tap außerhalb der echten Tafel schließt ebenfalls. Tastflächen ausgenommen, Start und Ende müssen außerhalb liegen, Bewegung unter acht Pixel; Scrollen und Pointer-Abbruch schließen nicht. Tutorial und Drehung sperren diese Aktion. Vorbereitete Auswahl bleibt gespeichert. Physische Scrollposition beim Blättern unverändert.
+
+Torwartstärke und Größe stehen linksbündig unter dem Keepernamen in zwei eigenen vertikalen Abschnitten. Einschlagpartikel hinter die Wappen gelegt, oberhalb der Hintergrundflächen. Strahlen und manuelle Startfreigabe unverändert.
+
+Neuer Titel „Mission FC Stadion“ in HTML-Titel, Anwendungstitel, Einstellungen, Webmanifest und Story-Export; Kurzname am Home-Bildschirm „Mission FC“. Das vorhandene Original-Icon ist weiter unverändert als Apple-Touch-, Browser- und Webmanifest-Icon eingebunden, Cache-Verweise 105. Bestehende Speicherkennungen und Repository-/Seitenadresse bleiben kompatibel. Keine neuen Zeichnungen nötig.
+
+Prüfungen: check-penalty-v105.cjs erweitert Touch- und Layoutprüfungen um die 10-Prozent-Abmessung, Ausschnitt, Verlassen auf beiden Seiten, Hintergrund-Tap und Wisch-Abgrenzung, erhaltenen Auswahlentwurf, linksbündig gestapelte Keeperwerte, Partikelebenen, Titel und Icon-Einbindung. check-finale-v101.cjs prüft weiterhin fünf Bildschirmformate, Niederlage, Wiederantritt ohne Doppelbuchung, Sieg/Freispiel und 1080×1920-Export. Visuelle Kontrolle der kleinen Querformatansichten.
+
 ## Test 0.104 – Beschriftete Werte, echte Auswahlgrafik und neue Finale-Assets
 
 Erweiterten, ausdrücklich angeforderten Assetabgleich durchgeführt: 617 Bild-/Audiodateien per SHA-256 verglichen, acht neue Dateien gefunden, keine vorhandenen Änderungen. Sechs sinnvolle neue Assets unverändert übernommen: gui/profil_circle_selected.png (32×32, bereits teiltransparent), gui/credits_win/loss.png (270×480), gui/icon.png (512×512), characters/penalty/vs.png (180×84), sounds/badge_hit.ogg. Zwei MP3s sind Originale der bereits eingebauten Hymnen; dekodierte Zehn-Sekunden-Vergleiche mit Korrelation 0,980 und 0,990. OGG-Player bleibt ohne doppelte Titel bestehen, keine unnötigen 15 MB zusätzlichen Downloads.

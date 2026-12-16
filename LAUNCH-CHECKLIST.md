@@ -5,7 +5,7 @@ Diese Punkte stammen aus der Nutzerplanung vom 16.12.2026 und sind ausdrücklich
 - [ ] Elfmeterschießen, Sprungdarstellung, Schwierigkeit und kompletten Finale-Ablauf auf dem echten Handy abnehmen.
 - [ ] Finale Intro optisch und akustisch mit dem Nutzer fein abstimmen.
 - [x] Individuelle Abschluss-Hintergründe integriert (0.104): Niederlage blau, Pokalsieg rot/gold. Variable Stats und Endstand weiter im Code.
-- [ ] Danach wirklich vor den bisherigen Spielbeginn springen: eigener Startbildschirm mit Mission-Spieltag-Titel.
+- [ ] Danach wirklich vor den bisherigen Spielbeginn springen: eigener Startbildschirm mit Titel „Mission FC Stadion“.
 - [ ] Neue Partie und Fortsetzen klar trennen; bestehende Spielstände erhalten.
 - [ ] Charakterwahl als Teil des Starts mit allen 20 fertigen Figuren, gut sichtbarer Vorschau und Bestätigung.
 - [ ] Aktive Spielzeit beim tatsächlichen Spielstart beginnen lassen, nicht beim Betrachten des Startmenüs.

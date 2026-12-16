@@ -1,4 +1,4 @@
-# Texturen für Bank, Finale und Abschluss – Stand 0.104
+# Texturen für Bank, Finale und Abschluss – Stand 0.105
 
 Alle gelieferten Texturen sind eingebaut:
 
@@ -13,10 +13,12 @@ Alle gelieferten Texturen sind eingebaut:
 | `gui/credits_loss.png` | Blaue Niederlagenkarte mit gleicher Datenaufteilung |
 | `gui/icon.png` | App-, Apple-Touch- und Browser-Icon aus der unveränderten 512×512-Vorlage |
 
-Die Tafel braucht keine Hände. Ihre obere Kante beginnt mit Abstand zum Bildschirmrand, kann beim Scrollen aber vollständig über den tatsächlichen Bildschirmrand hinauswandern. Der Auswahlzähler gehört zur Tafel und scrollt mit. Die Köpfe werden an der äußeren Pixelform des Kreises beschnitten; die Transparenz der roten Auswahlfläche verändert nicht die Deckkraft des Kopfes.
+Die Tafel braucht keine Hände. Seit 0.105 ist sie insgesamt 10 % kleiner; die kompakteren Einträge lassen mehr freien Rand oben und unten. Profile zeigen zusätzlich etwas Hals und Trikotkragen. Ihre obere Kante beginnt mit Abstand zum Bildschirmrand, kann beim Scrollen aber vollständig über den tatsächlichen Bildschirmrand hinauswandern. Der Auswahlzähler gehört zur Tafel und scrollt mit. Die etwas weiter herausgezoomten Köpfe werden an der äußeren Pixelform des Kreises beschnitten; die Transparenz der roten Auswahlfläche verändert nicht die Deckkraft des Kopfes.
 
 Bewertungen tragen Titel: Elfmetersicherheit, Schusskraft beziehungsweise Torwartstärke und Größe. Werte 1–10 laufen von Rot über Gelb zu Grün. Nummern bleiben dynamisch und werden anhand ihrer sichtbaren Schriftfläche zentriert. Die beiden Tore samt Markierungen bleiben Teil der gelieferten Rückseite; darüber steht jeweils „Letzte 10 Elfmeter“.
 
 Pixelstrahlen, kantige Anflugspuren und Einschlagpartikel entstehen im Code in niedriger Auflösung. Dafür sind keine weiteren Texturen erforderlich.
 
 Die beiden zusätzlich vorliegenden MP3-Hymnen sind die Originale der bereits verwendeten OGG-Fassungen im Vereins-PC. Ein Vergleich der ersten zehn Sekunden nach Dekodierung bestätigt denselben Audioinhalt (Korrelation 0,980 beziehungsweise 0,990). Die bestehenden komprimierten Spiel-Dateien bleiben aktiv; keine doppelten Titel oder großen zusätzlichen MP3-Downloads.
+
+Der Spieltitel lautet „Mission FC Stadion“. Browser-Titel, Einstellungen, Storykarte und PNG-Dateiname tragen den neuen Namen; das vorhandene Original-Icon bleibt in Webmanifest und Apple-Touch-Verknüpfung aktiv.
