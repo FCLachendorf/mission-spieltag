@@ -1,3 +1,13 @@
+## Test 0.106 – Handy-Tafel und Safe Areas
+
+Nur im Handy-Querformat (grober primärer Zeiger, ohne Hover, bis 1100 Pixel Breite) skaliert die gesamte Tafel samt Inhalt zusätzlich auf 82 %. Ein innerer, gemeinsam skalierter Bereich erhält Karten, Köpfe, Schrift und Original-Drehframes in denselben Proportionen. Der äußere Scrollkörper entspricht exakt der sichtbaren Größe. PC-Fenster und 1116-Pixel-Maximum unverändert, auch bei schmalem Mausfenster. Im Hochformat bleibt die bisherige optionale Darstellung erhalten.
+
+Verlassen/Aufstellen bleiben unskaliert und innerhalb der sichtbaren Tafelbreite; zusätzlicher Abstand zu Safe Areas links/rechts/unten. Seitenpfeile berücksichtigen ebenfalls die sicheren Ränder. Mehr reservierter Scrollraum oberhalb der Fußbuttons, damit die letzten Karten erreichbar bleiben. Originale Scrollposition in beiden Drehrichtungen, Hintergrund-Tap und Wisch-Abgrenzung erhalten.
+
+Beim Öffnen wird eine Kopie der 20 Karten mit Fisher-Yates gemischt, ohne globale Kaderdaten zu verändern. Reihenfolge bleibt auf derselben geöffneten Tafel beim Hin- und Herblättern stabil. Keeper bleiben passend zur Originaltextur Markus oben/Pierre unten. Ausgewählte Schützenreihenfolge, Nummern und gespeicherter Entwurf unabhängig von Kartenpositionen. Neue reine Anzeigewerte: Malte Elfmetersicherheit 3, Simon Elfmetersicherheit 4, Jamie Schusskraft 6. Einheitliche Spielphysik erhalten.
+
+Prüfungen: check-penalty-v106.cjs mit nativer CDP-Safe-Area-Simulation 59/59 Pixel seitlich und 21 unten, drei Handy-Querformaten 667×375, 844×390 und 956×440; Tafelbreite exakt 82 %, sichere Fußbuttons/Pfeile, Aufstellen weiterhin mindestens 40 Pixel hoch. Desktop mit feinem Zeiger bei 844×390 und 1920×1080 auf unveränderte Maße geprüft. Alle 20 Karten genau einmal, gemischt und beim Rückweg gleich, Zähler/Nummern, neuer Wertebestand und gesamte Auswahl/Intro-Interaktion geprüft. check-finale-v101.cjs: kompletter Niederlage-/Wiederantritt-/Siegablauf und Story-Export weiterhin erfolgreich. Visuelle Kontrolle der mobilen Tafelseiten und unveränderten PC-Tafel.
+
 ## Test 0.105 – Kompaktere Tafel und „Mission FC Stadion“
 
 Gesamte Originaltafel in beiden Ausrichtungen um 10 % verkleinert (maximal 1116 statt 1240 Pixel). Einträge, Köpfe und Schriften zusätzlich etwas kompakter, mehr freier Originalrand oben/unten, Zähler im Verhältnis präsenter. Zweispaltenliste bleibt. Porträt-Ausschnitt von 190 % auf 160 % zurückgenommen und verschoben, damit außer dem Kopf auch Hals und etwas Kragen sichtbar sind. Originalkreis und transparente Auswahlgrafik erhalten.

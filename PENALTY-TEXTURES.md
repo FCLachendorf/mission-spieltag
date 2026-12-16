@@ -1,4 +1,4 @@
-# Texturen für Bank, Finale und Abschluss – Stand 0.105
+# Texturen für Bank, Finale und Abschluss – Stand 0.106
 
 Alle gelieferten Texturen sind eingebaut:
 
@@ -22,3 +22,5 @@ Pixelstrahlen, kantige Anflugspuren und Einschlagpartikel entstehen im Code in n
 Die beiden zusätzlich vorliegenden MP3-Hymnen sind die Originale der bereits verwendeten OGG-Fassungen im Vereins-PC. Ein Vergleich der ersten zehn Sekunden nach Dekodierung bestätigt denselben Audioinhalt (Korrelation 0,980 beziehungsweise 0,990). Die bestehenden komprimierten Spiel-Dateien bleiben aktiv; keine doppelten Titel oder großen zusätzlichen MP3-Downloads.
 
 Der Spieltitel lautet „Mission FC Stadion“. Browser-Titel, Einstellungen, Storykarte und PNG-Dateiname tragen den neuen Namen; das vorhandene Original-Icon bleibt in Webmanifest und Apple-Touch-Verknüpfung aktiv.
+
+Im Handy-Querformat wird seit 0.106 die gesamte Tafel samt Inhalt zusätzlich auf 82 % skaliert. Die PC-Darstellung behält ihre Größe. Unskalierte Fußbuttons und Seitenpfeile berücksichtigen Safe-Area-Abstände; die Karten sind pro Öffnen gemischt und beim Seitenwechsel stabil. Malte: Elfmetersicherheit 3, Simon: Elfmetersicherheit 4, Jamie: Schusskraft 6.
