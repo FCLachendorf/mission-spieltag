@@ -1,4 +1,8 @@
-# Abnahme von 0.96
+# Abnahme von 0.97
+
+Kiosk-Darstellung korrigiert: bildfüllend wie Rasenheizung, ohne dunklen Rahmen, native Details der Kunden statt eines vergrößerten 320×180-Zwischenbildes. Am Handy mit Kiosk-Test prüfen. Kisten-Touchflächen auch mit unterem Sicherheitsabstand frei, Kundenankunft/Pfand/Tutorial erhalten. Schwierigkeit unverändert; nach Abnahme weiter zur Auswechselbank gemäß PENALTY-PLAN.md.
+
+## Vorherige Abnahme 0.96
 
 Kiosk auf dem Handy über den Kiosk-Test prüfen: proportionale Szene ohne wiederholten Hintergrund, ankommende Gäste, keine obere Hand-Textleiste und Tutorial mit den echten Objektpositionen samt drei Leergutkisten. Pfand ist jetzt ein echtes Hindernis: zwei Flaschen blockieren zwei Tellerplätze, drei alle drei. Einzeln wegräumen gibt jeweils den passenden Platz frei und bewahrt vorbereitetes Essen. Zeitlimits zunächst gleich lassen und diese neue Schwierigkeit bewerten. Details in KIOSK-PLAN.md.
 

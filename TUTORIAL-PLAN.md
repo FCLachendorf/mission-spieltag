@@ -1,4 +1,6 @@
-# Minispiel-Tutorials - Stand 0.96
+# Minispiel-Tutorials - Stand 0.97
+
+Kiosk behält den gemeinsamen Szenenrenderer für Spiel und Vorschau. Die echte Szene wird jetzt direkt in Bildschirmauflösung gezeichnet und füllt den Dialog mit proportionalem cover; die Vorschau behält ihren eigenen hoch aufgelösten Canvas. Gemeinsame Kistenkoordinaten inklusive kleiner Höhenkorrektur zur freien Handybedienung. Keine Rückkehr zur alten getrennt positionierten Tutorialansicht.
 
 Kiosk-Vorschau und echtes Spiel verwenden jetzt gemeinsam kiosk-scene.js mit nativen 320×180-Koordinaten. Alle Geräte, Teller, Zutaten und sechs Kisten stehen in beiden Ansichten gleich. Die 22-Sekunden-Vorführung ergänzt die Kundenankunft, den durch Leergut blockierten Teller und die Rückgabe in eine der tatsächlich sichtbaren leeren Kisten. Die eigene Demorunde verändert die echte Schicht nicht. Hinweis pausiert weiterhin Timer, Geräte, Geduld und nun auch Ankunftsbewegungen.
 

@@ -1,4 +1,10 @@
-# Kiosk - Abnahme von 0.96
+# Kiosk - Abnahme von 0.97
+
+Darstellung aus 0.96 verworfen. Kiosk jetzt wie die Rasenheizung bildfüllend mit proportionalem cover, unten verankert: obere Dekoration kann bei sehr breiten Displays beschnitten werden, Geräte/Teller/Kisten bleiben erreichbar. Keine dunklen Restflächen und kein wiederholter Hintergrund. Kunden und Einzelobjekte direkt aus den Originalgrafiken in Bildschirmauflösung zeichnen; kein Herunterrechnen auf einen kleinen Gesamtcanvas. Kistenreihe geringfügig höher für frei bedienbare Touchflächen über den linken Buttons, auch mit Handy-Sicherheitsabstand.
+
+Im Kiosk-Test zuerst die Größe und Details der Kunden sowie das vollständige Hintergrundbild auf dem iPhone prüfen. Danach normale Bestellungen, Pfandblockade und Hinweis. Schwierigkeit bleibt für diesen Darstellungsvergleich unverändert. Anschließend wie vereinbart Elfmetervorbereitung an der Auswechselbank.
+
+## Vorherige Abnahme 0.96
 
 Im Menü Kiosk-Test starten. Kunden sollen sichtbar hinter der Ausgabe ankommen und erst an ihrem Platz bestellen. Hinweis muss auch eine laufende Ankunft pausieren. Die obere Handanzeige und ihre Zusatzbuttons sind entfernt; gehaltene Gegenstände bleiben sichtbar und können zur Mülltonne gebracht werden.
 

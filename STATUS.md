@@ -1,3 +1,13 @@
+## Test 0.97 - Bildfüllender Kiosk und wieder erkennbare Originalfiguren
+
+Die Darstellungsänderung aus 0.96 war vom Nutzer abgelehnt: dunkle Restflächen, zu kleine Szene und Detailverlust in den Kunden. Vergleich mit der Rasenheizung: dort proportionaler cover-Hintergrund über den ganzen Dialog. Kiosk nun ebenfalls bildfüllend mit einheitlichem Maßstab, unten verankert. Auf breiten Handys wird obere Dekoration beschnitten; keine Geräte oder Kisten seitlich abgeschnitten. Kein zweites Hintergrundstück und kein dunkler Szenenrahmen.
+
+Ursache der groben Kunden: Originale 64×128 wurden in den festen 320×180-Gesamtcanvas auf etwa 23×45 heruntergerechnet und danach vergrößert. Zeichenfläche nun an tatsächliche Szenengröße und Pixeldichte angepasst (bis Faktor 2), Layout bleibt 320×180. Originalgrafiken werden direkt in diese Fläche gezeichnet. Dadurch bleiben Gesicht, Trikot, Teller, Flaschen und Zutaten deutlich detaillierter. Geometrie und Touchflächen verwenden weiterhin denselben Maßstab; Ankunft, Pfandhindernisse, Sounds und gemeinsames Tutorial erhalten.
+
+Sechs Kisten samt Treffflächen drei logische Pixel höher, damit auch mit 21 Pixeln unterem Handy-Sicherheitsabstand mindestens 44 Pixel freie Bedienhöhe vor den Footerbuttons verbleiben. Mobile Kopfzeile auf 40 Pixel, damit sie die oberen Bestellblasen nicht überdeckt. Vorhandene Geräte-/Tellerpositionen und sämtliche Zeitwerte beibehalten.
+
+Validierung: Screenshots visuell in 844×390 mit Pixeldichte 2, 956×440 mit Pixeldichte 3, 1600×736 entsprechend Nutzerscreenshot und 1920×1080 geprüft. check-kiosk-v97-browser.cjs prüft bildfüllende unverzerrte Szene, native Kundendetails ohne kleinen Zwischenraster, freie Touchflächen mit simuliertem 21-Pixel-Sicherheitsabstand und echte Pfandrückgabe. Vollständige Touch-Schicht und Mausdrag sowie bestehende Kioskmodelle/Sounds/Testsicherung geprüft. Keine neuen Assets übernommen. Cache-Version 97.
+
 ## Test 0.96 - Kiosk-Ankunft, Pfandhindernisse und proportionale Szene
 
 Kunden laufen mit zwei vorhandenen seitlichen Posen in 0,9 Sekunden hinter der Ausgabe an ihren Bestellplatz. Bestellung und Geduld beginnen erst bei Ankunft; die Schichtzeit läuft weiter. Hinweis pausiert auch die Ankunft. Die gewählte Spielfigur bleibt aus dem Gästepool ausgeschlossen.

@@ -12,4 +12,6 @@ Referenzen sind das abgeschlossene Pfandspiel und das Materialspiel. Neue Spiele
 
 Das gilt auch bei späteren Änderungen an Rasenheizung und Tribüne. Layouts mindestens in 844×390 und 1920×1080 prüfen; echte Handyabnahme bleibt zusätzlich erforderlich.
 
+Bei bildfüllenden Szenen dient die Rasenheizung als Referenz: Hintergrund proportional mit cover, ohne dunklen Rahmen oder wiederholtes Bildstück. Im Kiosk am unteren Bildrand verankern, damit Geräte und Kisten erreichbar bleiben. Hoch aufgelöste Einzelgrafiken direkt in einen zur Bildschirmgröße passenden Canvas zeichnen; nicht erst die komplette Szene auf 320×180 rastern und danach vergrößern. Die 320×180-Werte sind Layoutkoordinaten, keine Obergrenze für die Zeichenauflösung. Figuren müssen ihre nativen Details und Proportionen behalten.
+
 Erfolgssound und grüne Vignette nur einmal beim Ergebnisfenster. Kein zusätzlicher Minispiel- oder HUD-Erfolg direkt beim letzten Spielzug. Ergebnisbutton passend zum tatsächlichen Ziel beschriften. Seitliche Sammelanzeigen innerhalb der sicheren Fläche direkt neben der Spielszene anordnen.
