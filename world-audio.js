@@ -1,6 +1,6 @@
 'use strict';
 (() => {
- const KEY='fcl-world-audio-v1',VERSION='98',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
+ const KEY='fcl-world-audio-v1',VERSION='99',groups={path:2,pitch:3,snow:3,stone:3,storage:2,wood:3};
  const effects={kiosk_drink:['kiosk_drink'],kiosk_grill:['kiosk_grill'],kiosk_fryer:['kiosk_fryer'],kiosk_ready:['kiosk_ready'],kiosk_burnt:['kiosk_burnt'],kiosk_plate:['kiosk_plate'],kiosk_customer_happy:['kiosk_customer_happy'],kiosk_customer_leave:['kiosk_customer_leave'],clean:['clean'],trash:['trash'],shock:['shock'],electric:['electric'],bottle_speedup:['bottle_speedup'],woosh:['woosh'],ball_kick:['ball_kick1','ball_kick2'],ball_post:['ball_post'],ball_net:['ball_net'],bottle_merge:['bottle_merge'],bottle_pick:['bottle_pick'],buy:['buy'],cloth_wipe:['cloth_wipe'],coin_gain:['coin_gain'],crate_drop:['crate_drop'],door_open:['door_open'],item_pick:['item_pick'],item_place:['item_place'],nail_pull:['nail_pull'],obstacle_bump:['obstacle_bump'],page_turn:['page_turn'],retry:['retry'],row_clear:['row_clear'],snow_push:['snow_push'],snow_scrape:['snow_scrape'],success:['sucess'],ui_click:['ui_click'],wood_creak:['wood_creak']};
  const musicFiles={outside:'ambient_outside',container:'ambient_container',kiosk:'ambient_kiosk'};
  let prefs={effects:true,effectsVolume:.5,music:true,musicVolume:.5};

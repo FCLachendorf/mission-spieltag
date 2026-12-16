@@ -1,4 +1,10 @@
-# Kiosk - Abnahme von 0.98
+# Kiosk - abgeschlossen mit 0.99
+
+Vom Nutzer abgenommen: Darstellung, Kreidetafel, Kunden, Pfand und Schwierigkeit. Letzte gewünschte Korrektur umgesetzt: Verlassenbutton während der Schicht entfernt, Hinweis allein unten links an dessen bisheriger Position. Keine übereinander angeordneten Buttons beim Mülleimer. Ergebnisfenster bietet weiterhin Verlassen; bestehende Escape-Bestätigung erhalten. Vollständige Touch-/Maus-Schicht und Tafel-/Pfand-/Layoutregression bestanden.
+
+Weiter mit der Elfmetervorbereitung an der Auswechselbank gemäß PENALTY-PLAN.md. Kiosk nur bei konkreten neuen Fehlern erneut öffnen, keine weitere ungefragte Balanceänderung.
+
+## Vorherige Abnahme 0.98
 
 Neue Originaltexturen mit verlängerter Kreidetafel eingebunden. Obere Leiste samt Vollbildbutton entfällt. Auf der Tafel oben drei X, am Personen-Symbol bedient/10 plus noch offene Kunden, an der Stoppuhr die Restzeit. Auch Tutorial zeigt dieselbe Tafel. Auf dem iPhone Lesbarkeit und Zuordnung zu den Kreidebildern prüfen.
 

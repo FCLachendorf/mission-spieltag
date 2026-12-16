@@ -1,4 +1,8 @@
-# Abnahme von 0.98
+# Stand 0.99 - Kiosk abgeschlossen
+
+Kiosk vom Nutzer abgenommen. Letzten Wunsch umgesetzt: während der Schicht nur Hinweis unten links, Verlassenbutton entfernt. Nächster Arbeitsbereich ist die Auswechselbank mit Keeperwahl und Schützenreihenfolge, danach das Finale. Details und offene Bewertungen in PENALTY-PLAN.md.
+
+## Vorherige Abnahme 0.98
 
 Kiosk-Test: Status auf der neuen Kreidetafel prüfen. Drei X oben, Kunden am Personenbild, Restzeit an der Stoppuhr. Keine obere Leiste/kein Kiosk-Vollbildbutton. Pfand als einzelne aufrechte Flaschen ohne sichtbare Zahl; auch sechs Flaschen einzeln zurückgeben. Verlassen/Hinweis bleiben verfügbar. Danach wie vereinbart Auswechselbank/Elfmetervorbereitung.
 
