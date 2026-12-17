@@ -1,12 +1,12 @@
 'use strict';
 (() => {
  const $=id=>document.getElementById(id),model=globalThis.FCLPenalty;
- let config=null,draft=model.selection(null),step='shooters',displayOrder=[],rows=[],flipping=false,flipTimers=[];
+ let config=null,draft=model.selection(null),step='shooters',rows=[],flipping=false,flipTimers=[];
  const format=n=>String(n).replace('.',',');
  const busy=()=>flipping||globalThis.FCLTutorial?.busy($('penalty-setup'));
  function portrait(player){
   const circle=document.createElement('span');circle.className='penalty-portrait';circle.setAttribute('aria-hidden','true');
-  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=106';face.alt='';face.draggable=false;
+  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=107';face.alt='';face.draggable=false;
   const selected=document.createElement('img');selected.className='penalty-selected';selected.src=config.assets.profile_selected.src;selected.alt='';selected.draggable=false;
   const overlay=document.createElement('canvas');overlay.className='penalty-number';overlay.width=overlay.height=64;
   const frame=document.createElement('img');frame.className='penalty-profile-frame';frame.src=config.assets.profile_circle.src;frame.alt='';frame.draggable=false;const crop=document.createElement('span');crop.className='penalty-head';crop.append(face);circle.append(crop,selected,overlay,frame);return circle;
@@ -29,15 +29,11 @@
   $('penalty-setup-next').hidden=!keeper;
   $('penalty-setup-count').hidden=keeper;$('penalty-setup-count').textContent=draft.selected.length+'/5';
  }
- function mixedPlayers(){
-  const list=[...model.players];for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}
-  if(list.every((p,i)=>p===model.players[i]))list.push(list.shift());return list;
- }
  function build(){
   const keeper=step==='keepers';$('penalty-setup').dataset.step=step;$('penalty-board-players').dataset.role=step;
   $('penalty-setup-title').textContent=keeper?'Torwart auswählen':'Schützenreihenfolge festlegen';$('penalty-board-players').setAttribute('aria-label',keeper?'Torwart auswählen':'Schützenreihenfolge');
   $('penalty-setup-back').textContent='Verlassen';$('penalty-setup-next').textContent='Aufstellen';rows=[];
-  const buttons=(keeper?model.players.filter(p=>p.keeping!==null):displayOrder).map(player=>{
+  const buttons=model.players.filter(p=>!keeper||p.keeping!==null).map(player=>{
    const b=document.createElement('button');b.type='button';b.className='penalty-person';b.dataset.player=player.id;
    const face=portrait(player),name=document.createElement('span'),values=document.createElement('span');name.className='penalty-name';name.textContent=player.name;values.className='penalty-values';
    if(keeper)values.append(rating(player.keeping,'Torwartstärke'),rating(player.height.toFixed(2),'Größe',' m'));
@@ -70,5 +66,5 @@
  $('penalty-setup').addEventListener('click',e=>{const start=outsideTap;outsideTap=null;if(start&&!busy()&&!e.target.closest?.('button')&&outsideBoard(e)&&Math.hypot(e.clientX-start.x,e.clientY-start.y)<8){e.preventDefault();e.stopPropagation();close();}});
  document.fonts.ready.then(()=>{if(config)update();});
  $('penalty-setup').addEventListener('cancel',e=>{e.preventDefault();if(!busy())close();});
- globalThis.FCLPenaltySetup={open(options){if($('penalty-setup').open)return false;config=options;draft=model.selection(options.selection);displayOrder=mixedPlayers();step='shooters';clearFlip();setBoard('front');build();$('penalty-setup').showModal();$('penalty-setup-list').scrollTop=0;rows[0]?.button.focus({preventScroll:true});return true;},close};
+ globalThis.FCLPenaltySetup={open(options){if($('penalty-setup').open)return false;config=options;draft=model.selection(options.selection);step='shooters';clearFlip();setBoard('front');build();$('penalty-setup').showModal();$('penalty-setup-list').scrollTop=0;rows[0]?.button.focus({preventScroll:true});return true;},close};
 })();

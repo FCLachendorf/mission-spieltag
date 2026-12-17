@@ -115,3 +115,7 @@ html body header #stats{background:#300804!important;isolation:isolate;border-im
 #chalk-progress{position:fixed;left:50%;top:calc(var(--edge-top,12px) + 52px);transform:translateX(-50%);z-index:4;padding:7px 12px;color:#fff0d3;background:#32140ddd;border:2px solid #ad8b59;font:12px Minecraftia,monospace;white-space:nowrap;pointer-events:none}
 #chalk-progress[hidden]{display:none}
 .character-choices{display:flex;flex-wrap:wrap;gap:6px}.character-choices button{flex:1;margin:0!important}.character-choices button[aria-pressed=true]{outline:2px solid #efcd76;outline-offset:1px}
+
+/* Rapid game taps must not trigger browser double-tap zoom; preserve pinch recovery in scrollable menus. */
+html,html body{touch-action:manipulation}
+html body button{touch-action:manipulation}

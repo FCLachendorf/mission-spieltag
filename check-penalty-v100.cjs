@@ -1,7 +1,7 @@
 const fs=require('fs'),assert=require('assert'),browser=require('./check-browser-harness.cjs');
 const roster=require('./penalty-roster.js'),{PenaltyMatch}=require('./matchday-engine.js');
-const expected=[[6,7],[3,10],[8,6],[1,4],[9,8],[9,5],[3,6],[5,5],[8,9],[2,6],[1,7],[8,10],[8,7],[7,6],[10,10],[4,8],[8,9],[5,3],[5,6],[2,10]];
-assert.deepEqual(roster.players.map(p=>[p.safety,p.power]),expected);
+const expected={chrissi:[6,7],florian:[3,10],jamie:[8,6],julio:[1,4],lauro:[9,8],lewin:[9,5],malte:[3,6],markus:[5,5],pierre:[8,9],marvin:[2,6],mauritz:[1,7],niklas:[8,10],patto:[8,7],phillip:[7,6],samuel:[10,10],simon:[4,8],soren:[8,9],timo:[5,3],tobi:[5,6],yannick:[2,10]};
+for(const p of roster.players)assert.deepEqual([p.safety,p.power],expected[p.id]);
 assert.equal(roster.get('pierre').keeping,7.8);assert.equal(roster.get('markus').height,1.67);
 const lineup={selected:['chrissi','markus','pierre','jamie','samuel'],keeper:'markus'};
 assert(roster.valid(lineup));assert(!roster.valid({...lineup,selected:lineup.selected.slice(0,4)}));

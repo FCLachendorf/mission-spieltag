@@ -4,6 +4,7 @@
  const editable=target=>(target?.nodeType===3?target.parentElement:target)?.closest?.('input,textarea,[contenteditable="true"]');
  for(const name of ['selectstart','dragstart'])document.addEventListener(name,e=>{if(!editable(e.target))e.preventDefault();});
  const open=()=>{$('gui-preview').showModal();},close=()=>{pointer=null;$('gui-demo-knob').style.transform='';$('gui-preview').close();};
+ document.addEventListener('dblclick',e=>{if(e.target.closest?.('button'))e.preventDefault();});
  $('gui-open').onclick=open;$('gui-close').onclick=close;
  $('gui-preview').addEventListener('cancel',e=>{e.preventDefault();close();});
  $('gui-demo-range').oninput=e=>{const n=Math.max(0,Math.min(100,Number(e.target.value)));$('gui-demo-fill').style.width=n+'%';$('gui-demo-percent').textContent=n+' %';$('gui-demo-track').setAttribute('aria-valuenow',String(n));};

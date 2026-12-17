@@ -2,13 +2,16 @@
 (() => {
  // Fictional joke ratings supplied by Simon, 16 December 2026. Display only; never used by physics.
  const rows = [
-  ['chrissi','Chrissi',6,7], ['florian','Florian',3,10], ['jamie','Jamie',8,6],
-  ['julio','Julio',1,4], ['lauro','Lauro',9,8], ['lewin','Lewin',9,5],
-  ['malte','Malte',3,6], ['markus','Markus',5,5,5,1.67], ['pierre','Pierre',8,9,7.8,1.61],
-  ['marvin','Marvin',2,6], ['mauritz','Mauritz',1,7], ['niklas','Niklas',8,10],
-  ['patto','Patto',8,7], ['phillip','Phillip',7,6], ['samuel','Samuel',10,10],
-  ['simon','Simon',4,8], ['soren','Sören',8,9], ['timo','Timo',5,3],
-  ['tobi','Tobi',5,6], ['yannick','Yannick',2,10]
+  ['chrissi','Chrissi',6,7], ['julio','Julio',1,4],
+  ['niklas','Niklas',8,10], ['malte','Malte',3,6],
+  ['simon','Simon',4,8], ['lauro','Lauro',9,8],
+  ['marvin','Marvin',2,6], ['samuel','Samuel',10,10],
+  ['lewin','Lewin',9,5], ['markus','Markus',5,5,5,1.67],
+  ['pierre','Pierre',8,9,7.8,1.61], ['timo','Timo',5,3],
+  ['yannick','Yannick',2,10], ['phillip','Phillip',7,6],
+  ['mauritz','Mauritz',1,7], ['soren','Sören',8,9],
+  ['patto','Patto',8,7], ['florian','Florian',3,10],
+  ['tobi','Tobi',5,6], ['jamie','Jamie',8,6]
  ];
  const players = Object.freeze(rows.map(([id,name,safety,power,keeping=null,height=null])=>Object.freeze({id,name,safety,power,keeping,height,sprite:id==='soren'?'s\u00f6ren':id==='tobi'?'tobias':id})));
  const byId = new Map(players.map(p=>[p.id,p]));

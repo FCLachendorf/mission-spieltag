@@ -1,3 +1,15 @@
+## Test 0.107 – Feste Kartenreihenfolge und mobile Bedienung
+
+Nutzerkorrektur: kein erneutes Mischen beim Öffnen. Eine bewusst festgelegte Reihenfolge liegt direkt im gemeinsamen Kader; jede der zehn Kartenpaarungen enthält stärkere und schwächere Anzeigenwerte. Aufstellung, Figurenauswahl und nicht ausgewählte Nachrücker verwenden dieselbe Kaderbasis. IDs, gespeicherte Auswahl und die Reihenfolge der aktiv gewählten Schützen bleiben kompatibel. Keeper in der Tafel weiterhin Markus oben/Pierre unten. Vorherigen Fisher-Yates-Code vollständig entfernt.
+
+Mobile Fußbuttons an die äußeren sicheren Bildschirmränder verschoben, statt sie vollständig auf die Tafel zu stellen. Aufstellen mindestens 120 Pixel breit und beide Knöpfe weiterhin 44 Pixel hoch; teilweise Überlappung bei schmalen Geräten bleibt zugunsten sicherer Ränder möglich. PC- und Tafelgrößen erhalten. Unterste native Porträtpixelzeile der Keeperquelle unter dem Kreisrahmen ausgeblendet, damit kein Trikotrest darunter hervorschaut; Hals/Kragen im Kreis bleibt erhalten.
+
+Browsergesten: explizites touch-action:manipulation für Rahmen und Buttons verhindert unbeabsichtigtes Doppeltipp-Zoomen. Die Tafel und ihr Dialog erlauben Scrollen plus Pinch-Zoom, damit ein manuell vergrößerter Ausschnitt wieder verkleinert werden kann. Die alte allgemeine Dialogregel pan-y hatte dies auch nach Freigabe am Scrollbereich weiter blockiert; jetzt lokal korrigiert. Aktive Spielcanvases behalten ihre eigenen Gestensperren. Kein user-scalable=no oder maximum-scale=1 eingeführt.
+
+Prüfungen: feste Reihenfolge bei erneutem Öffnen und Seitenwechsel, Werte nach ID statt alter Arrayposition, Farbmix pro Paar, native Safe-Area-Simulation, äußere Knopfpositionen und Portraitbeschnitt. Sechs schnelle echte Touch-Taps verändern keine Browser-Skalierung und verlieren keine Auswahlaktion; Alle Vorfahren der Tafel erlauben Pinch. Die native Pinch-Synthese ändert im lokalen Headless-Chrome auch auf einer leeren Kontrollseite die Skalierung nicht; deshalb kein behaupteter End-to-End-Nachweis der iPhone-Geste. Die Pinch-Rückkehr muss am echten Gerät gegengeprüft werden. Vollständiger Finale-/Wiederantritt-/Sieg-/Exportablauf weiterhin abgedeckt.
+
+Eigentliche Finalszene und neue 9/6-Mechanik in dieser Version noch unverändert. Konkrete nächste Baustufe samt Perspektive, Torlinienanker, Tiefenreihenfolge, Keeperanimation und priorisierten Sounds in FINALE-NEXT.md dokumentiert. Für die erste Szenenkorrektur reichen die vorhandenen Texturen; keine vorsorglichen neuen 20-Spieler-Animationspakete nötig.
+
 ## Test 0.106 – Handy-Tafel und Safe Areas
 
 Nur im Handy-Querformat (grober primärer Zeiger, ohne Hover, bis 1100 Pixel Breite) skaliert die gesamte Tafel samt Inhalt zusätzlich auf 82 %. Ein innerer, gemeinsam skalierter Bereich erhält Karten, Köpfe, Schrift und Original-Drehframes in denselben Proportionen. Der äußere Scrollkörper entspricht exakt der sichtbaren Größe. PC-Fenster und 1116-Pixel-Maximum unverändert, auch bei schmalem Mausfenster. Im Hochformat bleibt die bisherige optionale Darstellung erhalten.
