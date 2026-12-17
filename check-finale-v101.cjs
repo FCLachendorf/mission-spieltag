@@ -34,8 +34,8 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  // Play complete, legal three-pair matches through the actual aim/flight/keeper handlers.
  async function finishMatch(win){
   for(let i=0;i<3;i++){
-   await run(`preview.cupRun.match.keeperCell=8;preview.shotRun.lockedX=256;preview.shotRun.lockedY=119;preview.shotRun.powerInside=${win?1500:0};preview.releaseTimedShot();preview.drawShot(performance.now()+1700);preview.cupTick(preview.cupRun.transitionAt);preview.cupRun.match.botPlan.onTarget=${win?'false':'true'};preview.cupRun.match.botPlan.cell=5;preview.cupPick({x:280,y:133});preview.cupTick(preview.cupRun.selectionUntil);preview.cupRun.defendStarted=performance.now()-1700;preview.cupTick(performance.now());`);
-   await run('preview.cupTick(preview.cupRun.transitionAt)');
+   await run(`preview.cupRun.match.keeperCell=8;preview.shotRun.lockedX=256;preview.shotRun.lockedY=119;preview.shotRun.powerInside=${win?1500:0};preview.releaseTimedShot();preview.drawShot(performance.now()+1700);preview.cupTick((preview.cupRun.resultAt||preview.cupRun.transitionAt));preview.cupRun.match.botPlan.onTarget=${win?'false':'true'};preview.cupRun.match.botPlan.cell=5;preview.cupPick({x:280,y:133});preview.cupTick(preview.cupRun.selectionUntil);preview.cupRun.defendStarted=performance.now()-1700;preview.cupTick(performance.now());`);
+   await run('preview.cupTick((preview.cupRun.resultAt||preview.cupRun.transitionAt))');
   }
   await run('preview.cupTick(performance.now()+1000);if(preview.cupRun.ceremony)preview.cupTick(preview.cupRun.ceremony.until)');
  }

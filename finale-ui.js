@@ -3,9 +3,9 @@
  const $=id=>document.getElementById(id);let intro=null,result=null,exporting=false;
  function stopIntro(){if(!intro)return null;const current=intro;clearInterval(current.timer);intro=null;return current;}
  function finishIntro(){const current=stopIntro();if(!current)return;$('finale-intro').close();current.done();}
- function drawRays(angle){
-  const canvas=$('finale-intro-rays'),c=canvas.getContext('2d'),w=canvas.width,h=canvas.height,x=Math.round(w/2),y=h;
-  c.clearRect(0,0,w,h);c.fillStyle='#fff0ce';const radius=Math.ceil(Math.hypot(w,h));
+ function drawRays(angle,canvas=$('finale-intro-rays'),gold=false){
+  const c=canvas.getContext('2d'),w=canvas.width,h=canvas.height,x=Math.round(w/2),y=gold?Math.round(h/2):h;
+  c.clearRect(0,0,w,h);c.fillStyle=gold?'#f4c95d':'#fff0ce';const radius=Math.ceil(Math.hypot(w,h));
   for(let i=0;i<12;i++){const a=angle+i*Math.PI/6,b=a+.13;c.beginPath();c.moveTo(x,y);c.lineTo(Math.round(x+Math.cos(a)*radius),Math.round(y+Math.sin(a)*radius));c.lineTo(Math.round(x+Math.cos(b)*radius),Math.round(y+Math.sin(b)*radius));c.closePath();c.fill();}
  }
  function drawParticles(elapsed){
@@ -21,6 +21,7 @@
    }
   }c.globalAlpha=1;
  }
+ function drawHonour(time){const honour=$('finale-honour');if(honour.hidden||honour.dataset.won!=='true'||document.hidden)return;const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches,elapsed=Math.max(0,time-Number(honour.dataset.startedAt||time));drawRays(.1+(reduced?0:elapsed*.000065),$('finale-honour-rays'),true);$('finale-honour-badge').style.transform='translateY('+(reduced?0:Math.sin(elapsed*.0022)*-3)+'px)';}
  function showIntro({assets,onDone}){
   if(intro)return false;$('finale-intro-home').src=assets.home.src;$('finale-intro-away').src=assets.away.src;$('finale-intro-vs').src=assets.vs.src;
   const scene=$('finale-intro-scene'),c=scene.getContext('2d');scene.width=Math.max(1,Math.round(innerWidth/2));scene.height=Math.max(1,Math.round(innerHeight/2));c.imageSmoothingEnabled=false;
@@ -74,5 +75,5 @@
  }
  $('finale-result-exit').onclick=closeResult;$('finale-result-save').onclick=()=>exportCard(false);$('finale-result-share').onclick=()=>exportCard(true);
  $('finale-result').addEventListener('cancel',e=>{e.preventDefault();closeResult();});
- globalThis.FCLFinaleUI={showIntro,showResult,finishIntro,closeResult,drawCard,exportCard,busy:()=>!!intro||$('finale-result').open};
+ globalThis.FCLFinaleUI={showIntro,showResult,finishIntro,closeResult,drawCard,drawHonour,exportCard,busy:()=>!!intro||$('finale-result').open};
 })();

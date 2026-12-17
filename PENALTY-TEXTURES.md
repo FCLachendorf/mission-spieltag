@@ -44,15 +44,19 @@ Im Handy-Querformat wird seit 0.106 die gesamte Tafel samt Inhalt zusätzlich au
 Die mobilen Fußbuttons liegen seit 0.107 außen an den sicheren Bildschirmrändern und überlappen die Tafel nur noch teilweise. Der unterste native Pixelstreifen der Keeper-Porträtquelle wird unter dem Originalrahmen beschnitten. Weitere Finale-Grafiken und Sounds erst gezielt nach FINALE-NEXT.md.
 
 
-## Publikum hinter dem Tor (naechste neue Textur)
+## Publikum und Effekte - Stand 0.113
 
-| Datei unter assets/minigames/penalty/ | Native Groesse | Vorgabe |
+| Datei unter assets/minigames/penalty/ | Native Groesse | Verwendung |
 | --- | --- | --- |
-| crowd_idle_1.png | 320 x 64 px | Transparent; zwei versetzte Reihen Fans, Winterkleidung, rot/schwarze Schals, keine Schrift erforderlich. Keine Torpfosten, kein Netz und keinen Boden. |
-| crowd_idle_2.png (optional) | 320 x 64 px | Nur kleine Aenderungen an Armen/Koepfen, gleiche Fusspositionen und Leinwand. |
-| crowd_cheer.png (optional) | 320 x 64 px | Jubel mit erhobenen Armen, weiterhin innerhalb derselben Leinwand. |
+| crowd_idle_1_back.png / crowd_idle_1_front.png | je 480 x 96 px | Ruhiges Publikum, zwei deckungsgleiche Ebenen |
+| crowd_idle_2_back.png / crowd_idle_2_front.png | je 480 x 96 px | Jubel, gleiche Leinwand und Fussanker |
+| board_1.png bis board_4.png | je 320 x 96 px | Feste Bandenreihenfolge |
+| trophy.png | 96 x 96 px | Originalpokal, zentriert mit goldenem Strahlenkranz aus Pixelcanvas |
+| vignette.png | 320 x 180 px | Originale transparente Vignette, ueber der Szene und unter HUD/Bedienung/Konfetti |
 
-Der Streifen soll im Spiel auf 640 x 128 px hinter dem Tor erscheinen. Rund 4 native Pixel Platz oben fuer Bewegung lassen; Fuesse der hinteren Reihe etwa bei y=36, vordere Reihe etwa bei y=60. Keine leeren Tor-Ausschnitte einbauen: Fans duerfen auch hinter dem Netz stehen. Die bestehenden kleinen Originalfiguren dienen vorerst als Publikum.
+Die vier Crowd-Layer und die Vignette wurden in 0.113 gezielt anhand ihrer SHA-256-Werte unveraendert aus der Desktopquelle uebernommen. Die breitere Crowd deckt die sichtbare Szene vollstaendig ab, waehrend normale Bildschirme die Personengroesse aus 0.112 behalten. Goldene Strahlen und Schweben entstehen im Code; keine neuen Pflichtgrafiken erforderlich.
+
+Die 15 gelieferten Konfettisprites bleiben nativ 16x16, werden seit 0.113 im Spiel um 60 Prozent groesser gezeichnet. Vier seitliche Startpunkte, danach fortlaufender Regen bis zum Eintritt in das Freispiel; maximal 520 aktive Teile.
 
 Fuer spaeter optional zwei Schussphasen von hinten fuer EINEN Testspieler, je 64 x 128 px, Fussanker y=120 wie bei den vorhandenen Figuren, ohne eingezeichneten Ball. Noch keine neuen Saetze fuer alle 20 Spieler zeichnen. Keeper-Zwischen-/Landeposen erst nach Feedback zur neuen Bewegung; vorhandene nativen Leinwandgroessen beibehalten.
 

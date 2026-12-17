@@ -32,7 +32,7 @@
  const shadowCache=new WeakMap();
  function silhouette(image){let tile=shadowCache.get(image);if(!tile){tile=document.createElement('canvas');tile.width=image.naturalWidth;tile.height=image.naturalHeight;const c=tile.getContext('2d');c.drawImage(image,0,0);c.globalCompositeOperation='source-in';c.fillStyle='#071710';c.fillRect(0,0,tile.width,tile.height);shadowCache.set(image,tile);}return tile;}
  function castShadow(c,image,b,foot,alpha=.22,flatten=.18){if(!image?.naturalWidth)return;c.save();c.globalAlpha=alpha;c.translate(0,foot);c.transform(1,0,.32,-flatten,0,0);if(b.rotation){c.translate(b.x+b.w/2,b.y-foot+b.h/2);c.rotate(b.rotation);c.drawImage(silhouette(image),-b.w/2,-b.h/2,b.w,b.h);}else c.drawImage(silhouette(image),b.x,b.y-foot,b.w,b.h);c.restore();}
- function standLayout(v){const width=v.width/4,height=width*96/320,crowdWidth=Math.max(1000,v.width*1.12)*.8,crowdHeight=crowdWidth*96/320;return{left:v.left,width,height,top:212-height,crowdLeft:400-crowdWidth/2,crowdWidth,crowdHeight,crowdY:212-height-crowdHeight+15};}
+ function standLayout(v){const width=v.width/4,height=width*96/320,crowdWidth=Math.max(1200,v.width*1.04),crowdHeight=crowdWidth*96/480;return{left:v.left,width,height,top:212-height,crowdLeft:400-crowdWidth/2,crowdWidth,crowdHeight,crowdY:212-height-crowdHeight+15};}
  function drawCrowd(c,assets,now=0,v={left:0,width:800},cheer=false){
   const layout=standLayout(v),reduced=typeof matchMedia==='function'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
   c.fillStyle='#182a26';const backTop=Math.min(80,layout.crowdY-6);c.fillRect(v.left,backTop,v.width,layout.top-backTop);

@@ -54,9 +54,11 @@ html body #uwe-dialog[data-finale=true] .uwe-layout{left:max(var(--edge-left),5v
 
 @media(max-height:450px){#finale-honour[data-won=true]{top:2vh}#finale-honour[data-won=true] #finale-honour-badge{width:90px;height:90px}}
 
-/* Give the original trophy its own beat, then keep it above Uwe's modal backdrop. */
-#finale-honour[data-presentation=hero]{top:50%;transform:translateY(-50%)}
-#finale-honour[data-presentation=hero] #finale-honour-badge{width:clamp(130px,48vh,320px);height:clamp(130px,48vh,320px)}
-#finale-honour[data-presentation=hero] #finale-honour-title{font-size:clamp(32px,8vh,90px)}
-#uwe-dialog #finale-honour[data-presentation=dialog]{top:max(8px,env(safe-area-inset-top));transform:none}
-@media(orientation:portrait){#uwe-dialog #finale-honour[data-presentation=dialog] #finale-honour-badge{width:110px;height:110px}}
+/* One trophy stage keeps its position and scale when Uwe enters. */
+#finale-honour:is([data-presentation=hero],[data-presentation=dialog]){--trophy-size:clamp(130px,48vh,320px);position:fixed;top:50dvh;transform:translateY(-50%);display:flex;flex-direction:column;align-items:center;isolation:isolate;animation:none}
+#finale-honour[hidden]{display:none!important}
+#finale-honour:is([data-presentation=hero],[data-presentation=dialog]) #finale-honour-badge{width:var(--trophy-size);height:var(--trophy-size);display:block;flex:none;position:relative;z-index:1}
+#finale-honour:is([data-presentation=hero],[data-presentation=dialog]) #finale-honour-title{font-size:clamp(32px,8vh,90px);margin:0 0 6px;position:relative;z-index:2}
+#finale-honour-rays{position:absolute;left:50%;top:calc(100% - var(--trophy-size)/2);width:calc(var(--trophy-size)*2.6);height:calc(var(--trophy-size)*2.6);max-width:none;transform:translate(-50%,-50%);opacity:.32;z-index:0;pointer-events:none;background:radial-gradient(closest-side,#f8cf6a77,transparent);mask-image:radial-gradient(closest-side,#000 40%,transparent)}
+#finale-honour[data-won=false] #finale-honour-rays{display:none}
+#uwe-dialog[data-finale=true] .uwe-layout{z-index:6}
