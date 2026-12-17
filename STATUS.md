@@ -1,3 +1,15 @@
+## Test 0.112 - Klarer Pokalsieg und Finale-Feinschliff
+
+Nach einem entschiedenen Finale wird keine Schuetzenwechsel-Blende mehr gezeichnet und kein naechster Schuss mehr hervorgehoben. Ballflug, Keeperlandung und Ergebnisphase laufen zu Ende. Beim Sieg bekommt der Originalpokal anschliessend 1,8 Sekunden allein in der Bildmitte, bevor Uwe gratuliert. Waehrend seiner Gratulation liegt der Pokal im selben nativen Dialog ueber dessen Hintergrundabdunklung. Beim Verlassen wandert das Motiv zurueck in die Finalszene; kein zweites Motiv und keine neue Grafik. Die bestehende gespeicherte ceremony/card/thanks-Folge, Niederlage, Wiederantritt, Export und Freispiel bleiben erhalten. Hintergrundpause haelt auch den Pokalmoment an.
+
+Crowd exakt 20 Prozent kleiner als 0.111, weiterhin eine gemeinsame Flaeche mit zwei deckungsgleichen Ebenen. An den freigewordenen Seiten setzt sich der dunkle Stadionhintergrund fort. Bandenposition, Schatten und Vereinsfarben der regulaeren Rundenwechsel erhalten. Niklas: Elfmetersicherheit 1, Schusskraft 3; reine Anzeigewerte.
+
+Hofbank um 24 Weltpixel nach oben verschoben und bei gleichem horizontalem Mittelpunkt um 14 Prozent verkleinert. Kollision und Bodenschatten folgen der neuen Groesse/Position. Roter Schluessel um 18 Prozent kleiner, an die neue Sitzflaeche gebunden; weiterhin erst nach einer erfolgreichen Trainingsrunde sichtbar.
+
+Gezielt genau eine neue Originaldatei abgeglichen und unveraendert uebernommen: minigames/penalty/vignette.png, 320x180, SHA-256 56687b5b5251616e64216960fe7c003261b84737ee16fd3e8f71296895e0e8c7. Transparente Mitte, dunkle Aussenkanten. Die Vignette liegt ueber der Finalszene und unter HUD, Bedienung und Konfetti. Kein Abgleich anderer Assetbereiche und keine Aenderung der Desktopquelle.
+
+Pruefung: echter entscheidender eigener Schuss und eigene Parade, keine letzte Rundenwechsel-Blende, sichtbarer 1,8-Sekunden-Pokalmoment mit Hintergrundpause, Pokal im obersten Dialog in 667x375, 844x390, 956x440, 1920x1080 und Hochformat ohne Ueberdeckung des Uwe-Textes. Vollstaendiger Niederlage-/Wiederantritt-/Sieg-/Freispiel-/Exportablauf, Reload in allen drei Abschlussphasen und Hof-/Audio-Regression bestanden. Echte iPhone-Safari-Abnahme weiterhin am Geraet.
+
 ## Test 0.111 - Crowd, Schatten, Pokal und mobile Korrekturen
 
 Genau ein neuer Originalasset uebernommen: minigames/penalty/trophy.png, 96x96, transparent, SHA-256-identisch zur Desktopquelle. Keine Bildbearbeitung. Pokal im Siegesmoment statt FC-Platzhalter; auf kleinen Querformaten etwas groesser, ohne Dialogue zu ueberdecken.

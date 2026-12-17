@@ -3,7 +3,7 @@
  // Fictional joke ratings supplied by Simon, 16 December 2026. Display only; never used by physics.
  const rows = [
   ['chrissi','Chrissi',6,7], ['julio','Julio',1,4],
-  ['niklas','Niklas',8,10], ['malte','Malte',3,6],
+  ['niklas','Niklas',1,3], ['malte','Malte',3,6],
   ['simon','Simon',4,8], ['lauro','Lauro',9,8],
   ['marvin','Marvin',2,6], ['samuel','Samuel',10,10],
   ['lewin','Lewin',9,5], ['markus','Markus',5,5,5,1.67],

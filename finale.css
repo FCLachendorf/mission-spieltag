@@ -53,3 +53,10 @@ html body #uwe-dialog[data-finale=true] .uwe-layout{left:max(var(--edge-left),5v
 @media(prefers-reduced-motion:reduce){#finale-honour,#finale-card,html body #finale-result .finale-result-controls,#uwe-dialog[data-celebrate=true] #uwe-figure{animation:none}}
 
 @media(max-height:450px){#finale-honour[data-won=true]{top:2vh}#finale-honour[data-won=true] #finale-honour-badge{width:90px;height:90px}}
+
+/* Give the original trophy its own beat, then keep it above Uwe's modal backdrop. */
+#finale-honour[data-presentation=hero]{top:50%;transform:translateY(-50%)}
+#finale-honour[data-presentation=hero] #finale-honour-badge{width:clamp(130px,48vh,320px);height:clamp(130px,48vh,320px)}
+#finale-honour[data-presentation=hero] #finale-honour-title{font-size:clamp(32px,8vh,90px)}
+#uwe-dialog #finale-honour[data-presentation=dialog]{top:max(8px,env(safe-area-inset-top));transform:none}
+@media(orientation:portrait){#uwe-dialog #finale-honour[data-presentation=dialog] #finale-honour-badge{width:110px;height:110px}}
