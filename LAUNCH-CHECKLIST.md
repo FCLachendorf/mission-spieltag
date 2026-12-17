@@ -19,3 +19,5 @@ Das neue App-Icon kann als quadratische Masterdatei in 1024×1024 geliefert werd
 
 
 Stand 0.110: Banden, zweilagiges Publikum, Finale-Uwe, Konfettikanonen/-regen und Story-Popup ueber dem Stadion sind integriert. Pokal-Originaltextur (96x128) noch offen. Danach die oben aufgefuehrte echte Handyabnahme und den eigentlichen Spielstart angehen.
+
+Stand 0.111: Originalpokal integriert; keine offene Pflichttextur mehr fuer das Finale. Grosse Crowd, Schatten und teamfarbige Blenden umgesetzt. Optionaler Feinschliff (Netz-/Absprungreaktion) nur nach Nutzerentscheidung.

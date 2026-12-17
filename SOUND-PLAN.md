@@ -1,3 +1,11 @@
+# Kabel und Heizungsstart - Stand 0.111
+
+Jede korrekte Kabelverbindung spielt ui_click genau einmal. Elektrische Ports sind vom allgemeinen Dokument-Klickton ausgenommen, damit keine Doppeltoene entstehen. Falsche Verbindungen behalten den Schockton.
+
+generator_start.ogg wird beim Oeffnen gezielt vorbereitet. Beim letzten Kabel beginnt seine Wiedergabe noch vor den Speicher-/Erfolgs-Callbacks, ab Offset 0,72 s fuer 4,28 s. Die Aufnahme enthaelt einen leisen Anfang und eine Pause bis etwa 0,725 s; der eigentliche Motor soll sofort einsetzen. Originaldatei bleibt unveraendert. Das Erfolgspopup erscheint weiterhin sofort und wartet nicht auf das Soundende.
+
+## Vorheriger Stand
+
 # Finalabschluss - Stand 0.110
 
 Vier neue OGG-Dateien integriert: confetti_shoot (0,69 s) fuer den gemeinsamen Kanonenstart beider Seiten, confetti_flying (7,03 s) als leiser Loop waehrend Siegesdialog und Storypopup, win_penalty (7,65 s) und lose_penalty (1,20 s) je einmal beim neuen Matchabschluss. Aktualisierte generator_start.ogg ebenfalls bitgenau aus der Desktopquelle uebernommen; Ausloeser weiterhin letztes Kabel mit sofortigem Erfolgspopup.

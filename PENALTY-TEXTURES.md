@@ -1,3 +1,11 @@
+# Finalgrafik - Stand 0.111
+
+Original trophy.png aus der angekuendigten Desktopquelle SHA-256-identisch uebernommen. Nativ 96x96, transparent, ohne Umarbeitung eingebunden. Der Pokal ersetzt das Platzhalter-Wappen im Siegesmoment. Crowd wird jetzt pro Layer genau einmal gross gezeichnet, nicht mehr entlang der Banden wiederholt. Beide Layer haben denselben Ursprung und Massstab. Banden bleiben 1..4 und sitzen tiefer.
+
+Schatten werden aus den echten PNG-Silhouetten erzeugt und gecacht. Keine neuen Schattenbilder erforderlich. Derzeit keine weiteren Pflichtgrafiken fuer das Finale.
+
+## Vorheriger Stand
+
 # Neue Originaldateien - Stand 0.110
 
 23 neue PNGs integriert: vier board_1..4 (320x96), vier crowd_idle_1/2_front/back (320x96) und 15 confetti_black/gold/red_1..5 (16x16). Die fruehere Crowd-Vorgabe 320x64 ist damit ueberholt; die gelieferten 320x96 bleiben unveraendert. Vorder- und Hinterreihe teilen den Ursprung und bewegen sich versetzt. Banden von links nach rechts 1, 2, 3, 4. Alle 15 Partikel sind im Regen enthalten.

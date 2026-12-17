@@ -122,3 +122,6 @@
 
 /* Status is chalked onto the original board; no separate top bar or bottle count. */
 #kitchen .kitchen-top,#kitchen-return-count{display:none!important}
+
+#kitchen-rotate{display:none}
+@media(pointer:coarse) and (orientation:portrait) and (max-width:699px){#kitchen-rotate{position:absolute;inset:0;z-index:90;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:20px;background:#172b22f5;color:#f2d89b;font:22px/1.5 RasterForge,monospace;text-align:center;padding:24px}#kitchen-rotate span{font-size:60px}}

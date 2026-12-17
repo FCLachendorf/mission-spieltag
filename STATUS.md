@@ -1,3 +1,17 @@
+## Test 0.111 - Crowd, Schatten, Pokal und mobile Korrekturen
+
+Genau ein neuer Originalasset uebernommen: minigames/penalty/trophy.png, 96x96, transparent, SHA-256-identisch zur Desktopquelle. Keine Bildbearbeitung. Pokal im Siegesmoment statt FC-Platzhalter; auf kleinen Querformaten etwas groesser, ohne Dialogue zu ueberdecken.
+
+Publikum besteht jetzt aus genau zwei grossen, deckungsgleichen Bildern (Vorder-/Hinterreihe) mit versetztem Huepfen. Keine vier kleinen wiederholten Gruppen. Breite mindestens 1000 Szenenpixel beziehungsweise 112 Prozent der sichtbaren Breite; seitlicher/oberer Ueberstand ist erlaubt. Banden in Reihenfolge 1..4 um 24 Szenenpixel abgesenkt. Gerichtete gecachte Silhouettenschatten an Tor/Schuetze/Keeper, Kontakt- und Bodenschatten an Bande/Ball; Ballbodenpfad unabhaengig von seiner Flughoehe. Blendenfarbe und Wappen richten sich nach dem kommenden Schuetzen-Team: FC dunkelrot, TuS dunkelgruen.
+
+Kiosk vermisst die tatsaechliche Dialogflaeche nach Resize, Orientation, VisualViewport- und ResizeObserver-Ereignissen erneut. Verzoegerte Nachmessungen fangen mobile Browser-Chrome-/Layoutwechsel ab. Hochformat blendet einen lokalen Drehhinweis ueber der Szene ein und pausiert die Schicht, statt waehrenddessen Essen/Kunden weiterlaufen zu lassen. Kein neuer Spielstart oder Verlust der Runde beim Zurueckdrehen. Zusaetzliche Minimum-Scale-Bindung und zentraler Viewport-Reset bei vergroesserter Anzeige, ohne eigenes Scrollen der Dialoge anzutasten.
+
+Korrekte Kabelverbindung: einmal ui_click, keine zweite automatische Port-Klickwiedergabe. Generator vorladen und beim letzten Kabel vor den Erfolgs-Callbacks starten. Playback-Offset 0,72 s ueberspringt die stille/pausierte Anlaufstrecke der Aufnahme; Popup weiterhin unmittelbar, unabhaengig vom Soundende.
+
+Roter Schluessel vom Innenraum auf die sichtbare Holzbank im Containerhof verlegt. Er erscheint erst nach mindestens einer erfolgreichen Trainingsrunde, unabhaengig von freiwilliger Dekoration. Sichtbarkeit, Interaktionsziel und Renderer verwenden dieselbe Bedingung; innen entfernt. Originaler Fundstueck-/Raetseltext und Spielstaende erhalten.
+
+Pruefung: genau zwei Crowd-Layer mit gemeinsamen Koordinaten, Bandenreihenfolge und -absenkung, Teamfarben im tatsaechlichen Uebergang, Pokal-Siegesmoment, Schluessel vor/nach Training und nicht im Container. Drei native Hoch-/Querformat-Wechsel mit Pausenpruefung und wiederhergestellter Szenengeometrie; angeforderte Page-Scale 2 wird auf 1 zurueckgefuehrt. Fuenf korrekte Verbindungen erzeugen fuenf Klicks, der letzte startet genau einen Generator vor Popup und state.heating. Kiosk-Rendering/Bedienung, Welt-/Audio-Regression und Finaleabschluss-Reloadpruefung bestanden. Echte iPhone-Safari-Abnahme weiterhin am Geraet.
+
 ## Test 0.110 - Finale-Atmosphaere und Abschlusssequenz
 
 Gezielt 28 geaenderte/ergaenzte Dateien aus den angekuendigten Bereichen uebernommen, SHA-256-identisch zur Desktopquelle: 23 neue PNGs (4 Banden, 4 Crowd-Layer, 15 Konfettisprites), 4 neue OGGs und aktualisierter generator_start. Keine weiteren Bildbereiche abgeglichen. Nativ 320x96 fuer Banden/Crowd und 16x16 fuer Partikel; keine Bildbearbeitung oder Skalierung auf Dateiebene.

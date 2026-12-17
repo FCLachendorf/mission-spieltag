@@ -51,3 +51,5 @@ html body #uwe-dialog[data-finale=true] .uwe-layout{left:max(var(--edge-left),5v
 @media(max-height:450px){#finale-honour{top:5vh}#finale-honour-badge{width:70px;height:70px}#finale-honour-title{font-size:28px}html body #finale-result .finale-result-controls{padding:10px;gap:8px}#uwe-dialog[data-finale=true] #uwe-figure{height:58dvh}}
 @media(orientation:portrait){html body #finale-result .finale-result-controls{width:100%}#finale-honour{top:8vh}}
 @media(prefers-reduced-motion:reduce){#finale-honour,#finale-card,html body #finale-result .finale-result-controls,#uwe-dialog[data-celebrate=true] #uwe-figure{animation:none}}
+
+@media(max-height:450px){#finale-honour[data-won=true]{top:2vh}#finale-honour[data-won=true] #finale-honour-badge{width:90px;height:90px}}
