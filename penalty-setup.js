@@ -6,7 +6,7 @@
  const busy=()=>flipping||globalThis.FCLTutorial?.busy($('penalty-setup'));
  function portrait(player){
   const circle=document.createElement('span');circle.className='penalty-portrait';circle.setAttribute('aria-hidden','true');
-  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=113';face.alt='';face.draggable=false;
+  const face=document.createElement('img');face.className='penalty-face';face.src='assets/characters/penalty/fc/'+player.sprite+'/front_s.png?v=114';face.alt='';face.draggable=false;
   const selected=document.createElement('img');selected.className='penalty-selected';selected.src=config.assets.profile_selected.src;selected.alt='';selected.draggable=false;
   const overlay=document.createElement('canvas');overlay.className='penalty-number';overlay.width=overlay.height=64;
   const frame=document.createElement('img');frame.className='penalty-profile-frame';frame.src=config.assets.profile_circle.src;frame.alt='';frame.draggable=false;const crop=document.createElement('span');crop.className='penalty-head';crop.append(face);circle.append(crop,selected,overlay,frame);return circle;

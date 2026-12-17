@@ -1,0 +1,42 @@
+html body #launch-screen{position:fixed;inset:0;width:100vw;height:100dvh;background:#160d12;color:#fff0ce;z-index:110;overflow:hidden;isolation:isolate;--launch-left:max(20px,env(safe-area-inset-left));--launch-right:max(20px,env(safe-area-inset-right));--launch-top:max(12px,env(safe-area-inset-top));--launch-bottom:max(14px,env(safe-area-inset-bottom))}
+#launch-screen[hidden],#launch-screen [hidden]{display:none!important}
+#launch-title,#launch-select{position:absolute;inset:0;overflow:hidden}
+#launch-rays{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;z-index:-1}
+.launch-version{position:absolute;top:var(--launch-top);left:var(--launch-left);font:10px/1.5 Minecraftia,monospace;color:#f8e6c6b3;text-shadow:2px 2px #1a080c}
+#launch-icon{position:absolute;left:50%;top:3%;height:39%;max-height:300px;width:auto;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(3px 5px #1c080db3);animation:launch-float 3s ease-in-out infinite;transform:translateX(-50%)}
+#launch-title-art{position:absolute;left:50%;top:47%;transform:translate(-50%,-50%);width:min(70vw,690px);height:auto;max-height:25vh;object-fit:contain;image-rendering:pixelated;filter:drop-shadow(3px 5px #24090ccc)}
+.launch-actions{position:absolute;left:50%;bottom:calc(var(--launch-bottom) + 32px);transform:translateX(-50%);width:min(360px,60vw);display:grid;gap:8px}
+html body #launch-screen :is(#launch-primary,#launch-begin,#launch-confirm-new){min-height:50px;border-image-source:var(--gui-primary)!important;font-size:clamp(11px,1.7vw,17px)!important}
+html body #launch-screen :is(#launch-primary,#launch-begin,#launch-confirm-new):active:not(:disabled){border-image-source:var(--gui-primary-down)!important}
+html body #launch-screen button{margin:0;touch-action:manipulation}
+html body #launch-screen #launch-new{min-height:38px;font-size:10px!important}
+#launch-local-note{position:absolute;bottom:var(--launch-bottom);left:var(--launch-left);right:var(--launch-right);margin:0;text-align:center;font:8px/1.7 Minecraftia,monospace;color:#fff0ced9;text-shadow:2px 2px #210c13}
+#launch-retry{position:absolute;right:var(--launch-right);bottom:var(--launch-bottom)}
+#launch-player-scene{position:absolute;background:url('assets/gui/player_select_background.png?v=114') center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
+#launch-player-art{position:absolute;left:70.3125%;top:83.333333%;transform:translate(-50%,-93.75%);width:128px;height:256px;image-rendering:pixelated;filter:drop-shadow(2px 3px #0005)}
+.launch-select-heading{position:absolute;top:var(--launch-top);left:var(--launch-left);width:35%;margin:0;font:clamp(20px,3vw,34px)/1.2 RasterForge,monospace;text-shadow:3px 3px #070d13}
+#launch-player-list{position:absolute;top:calc(var(--launch-top) + 46px);bottom:calc(var(--launch-bottom) + 58px);left:var(--launch-left);width:min(34vw,350px);padding:4px 10px 4px 4px;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scrollbar-color:#b54843 #10182199;scrollbar-width:thin}
+html body #launch-player-list .launch-person{position:relative;display:flex;align-items:center;gap:16px;width:100%;min-height:64px;margin:0 0 7px;padding:4px 12px;text-align:left;background:#10121bd9!important;border:2px solid #b9b29a66!important;border-image:none!important;box-shadow:3px 3px #02070a88!important;color:#e5dfd1!important;font-size:12px!important}
+html body #launch-player-list .launch-person[aria-selected=true]{border-color:#f1d390!important;background:#821e29d9!important;color:#fff2cb!important;box-shadow:3px 3px #250b12!important}
+.launch-person img{width:24px;height:48px;object-fit:contain;flex:none;image-rendering:pixelated}
+.launch-preview-name{position:absolute;top:calc(var(--launch-top) + 4px);left:48%;right:5%;text-align:center;text-shadow:3px 3px #070c13;pointer-events:none}
+.launch-preview-name small{font:8px/1.8 Minecraftia,monospace;color:#c2c6c7;margin:0 0 4px}
+#launch-player-name{font:clamp(24px,4vw,48px)/1.2 RasterForge,monospace;color:#f4dfac}
+html body #launch-screen #launch-back{position:absolute;left:var(--launch-left);bottom:var(--launch-bottom);min-width:110px}
+html body #launch-screen #launch-begin{position:absolute;left:70.3125%;bottom:var(--launch-bottom);transform:translateX(-50%);width:min(300px,38vw)}
+#launch-select-status{position:absolute;bottom:calc(var(--launch-bottom) + 54px);left:45%;right:var(--launch-right);font:9px/1.7 Minecraftia,monospace;color:#ffe1b3;text-align:center;margin:0}
+#launch-confirm{position:absolute;inset:0;z-index:30;background:#070a10d9;display:grid;place-items:center;padding:24px}
+.launch-confirm-panel{width:min(490px,90vw);border:8px solid transparent;border-image:var(--gui-main) 8 fill stretch;padding:20px;box-shadow:5px 6px #0008}
+.launch-confirm-panel h2{font:28px/1.2 RasterForge,monospace;margin:0 0 16px;color:#f3d9a8}
+.launch-confirm-panel p{font:11px/1.8 Minecraftia,monospace;color:#f5e4c4;margin:0 0 20px}
+.launch-confirm-actions{display:flex;justify-content:flex-end;gap:10px;flex-wrap:wrap}
+#launch-orientation{position:absolute;inset:0;background:#111119f7;z-index:40;display:none;align-items:center;justify-content:center;text-align:center;padding:28px}
+#launch-orientation span{font-size:64px;line-height:1;color:#e9c986}
+#launch-orientation h2{font:30px/1.2 RasterForge,monospace;color:#f8e4bf}
+#launch-orientation p{font:11px/1.9 Minecraftia,monospace;color:#c6c9ce}
+body.launching :is(#game-hud,#map-panel,#interact,#pickup,#touch-tip,#desktop,#uwe-call,#world-focus,#rotate){visibility:hidden!important}
+@keyframes launch-float{0%,100%{translate:0 0}50%{translate:0 -7px}}
+@media(max-height:400px){#launch-icon{height:36%}#launch-title-art{top:45%;max-height:24vh}.launch-actions{gap:5px;bottom:calc(var(--launch-bottom) + 25px)}html body #launch-screen #launch-primary{min-height:46px}html body #launch-screen #launch-new{min-height:34px}.launch-select-heading{font-size:22px}#launch-player-list{top:calc(var(--launch-top) + 34px)}html body #launch-player-list .launch-person{min-height:58px}.launch-person img{height:42px;width:21px}}
+@media(orientation:portrait) and (max-width:700px){#launch-orientation{display:flex}}
+@media(min-width:900px) and (min-height:600px){#launch-icon{top:4%;max-height:360px}#launch-title-art{width:min(70vw,900px);max-height:30vh}.launch-actions{width:480px;bottom:17vh;gap:12px}html body #launch-screen #launch-primary{min-height:64px;font-size:19px!important}html body #launch-screen #launch-new{min-height:44px;font-size:12px!important}#launch-local-note{font-size:10px;bottom:3vh}html body #launch-player-list .launch-person{min-height:80px;font-size:16px!important}.launch-person img{width:32px;height:64px}}
+@media(prefers-reduced-motion:reduce){#launch-icon{animation:none}}

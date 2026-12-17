@@ -5,10 +5,10 @@ Diese Punkte stammen aus der Nutzerplanung vom 16.12.2026 und sind ausdrücklich
 - [ ] Elfmeterschießen, Sprungdarstellung, Schwierigkeit und kompletten Finale-Ablauf auf dem echten Handy abnehmen.
 - [ ] Finale Intro optisch und akustisch mit dem Nutzer fein abstimmen.
 - [x] Individuelle Abschluss-Hintergründe integriert (0.104): Niederlage blau, Pokalsieg rot/gold. Variable Stats und Endstand weiter im Code.
-- [ ] Danach wirklich vor den bisherigen Spielbeginn springen: eigener Startbildschirm mit Titel „Mission FC Stadion“.
-- [ ] Neue Partie und Fortsetzen klar trennen; bestehende Spielstände erhalten.
-- [ ] Charakterwahl als Teil des Starts mit allen 20 fertigen Figuren, gut sichtbarer Vorschau und Bestätigung.
-- [ ] Aktive Spielzeit beim tatsächlichen Spielstart beginnen lassen, nicht beim Betrachten des Startmenüs.
+- [x] Danach wirklich vor den bisherigen Spielbeginn springen: eigener Startbildschirm mit Titel „Mission FC Stadion“.
+- [x] Neue Partie und Fortsetzen klar trennen; bestehende Spielstände erhalten.
+- [x] Charakterwahl als Teil des Starts mit allen 20 fertigen Figuren, gut sichtbarer Vorschau und Bestätigung.
+- [x] Aktive Spielzeit beim tatsächlichen Spielstart beginnen lassen, nicht beim Betrachten des Startmenüs.
 - [x] Originales Nutzer-App-Icon in Webmanifest, Browser-Icon und Apple-Touch-Icon eingebunden (0.104), unveränderte 512×512-Vorlage.
 - [ ] Vollständigen Durchlauf ab neuem Spielstand prüfen: Einführung, alle Pflichtaufgaben, Geldfluss, Finale, Niederlage/Wiederantritt, Sieg/Freispiel.
 - [ ] Freispiel-Menü und Rückkehr zur Abschlusskarte abnehmen.
@@ -21,3 +21,7 @@ Das neue App-Icon kann als quadratische Masterdatei in 1024×1024 geliefert werd
 Stand 0.110: Banden, zweilagiges Publikum, Finale-Uwe, Konfettikanonen/-regen und Story-Popup ueber dem Stadion sind integriert. Pokal-Originaltextur (96x128) noch offen. Danach die oben aufgefuehrte echte Handyabnahme und den eigentlichen Spielstart angehen.
 
 Stand 0.111: Originalpokal integriert; keine offene Pflichttextur mehr fuer das Finale. Grosse Crowd, Schatten und teamfarbige Blenden umgesetzt. Optionaler Feinschliff (Netz-/Absprungreaktion) nur nach Nutzerentscheidung.
+
+Stand 0.114: Neuer Startbildschirm mit originalem intro_icon/intro_text und rot-schwarzen Pixelstrahlen. Frueher Querformat-Hinweis. Alle 20 Weltfiguren in einer echten Touch-Scrollliste, grosse animierte Vorschau auf dem gelieferten player_select_background und originaler scroll.ogg. Erst eine bestaetigte neue Partie ersetzt den bestehenden Fortschritt; Fortsetzen und alte Spielstaende bleiben erhalten. Titel und Figurenauswahl zaehlen keine aktive Spielzeit. Die generellen Teststarts bleiben bis zur gesonderten Freigabe in den Einstellungen.
+
+Das Elfmeterschiessen gilt nach Nutzerfeedback zu 0.113 vorerst als abgeschlossen. Der vollstaendige Enddurchlauf einer neuen Partie und die abschliessende echte iPhone-Abnahme bleiben fuer die Veroeffentlichung offen.
