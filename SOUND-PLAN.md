@@ -1,3 +1,7 @@
+# Pfiff im Finale - Stand 0.109
+
+whistle.ogg erklingt jetzt vor jedem gegnerischen Versuch, nicht beim ersten eigenen Schuss. Ab dem Pfiff bleiben vier Sekunden fuer eine der sechs Torwartecken; danach startet der Anlauf automatisch. Auswahl bis Fristende aenderbar. Geraueschregler und Hintergrundpause gelten weiterhin. Crowd-Fade, Jubel/Raunen und sofortiger Heizungsstart aus 0.108 bleiben erhalten.
+
 # Finalesounds und Heizungsstart - Stand 0.108
 
 Neue Originaldateien eingebaut: crowd_loop (7,96 s), crowd_cheer (1,85 s), crowd_groan (2,62 s), keeper_save (0,55 s), whistle (0,91 s), generator_start (6,13 s). Aktualisierte row_clear (1,91 s) ebenfalls uebernommen. Bestehende Hymnen nicht dupliziert.
