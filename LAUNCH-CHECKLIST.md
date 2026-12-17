@@ -25,3 +25,7 @@ Stand 0.111: Originalpokal integriert; keine offene Pflichttextur mehr fuer das 
 Stand 0.114: Neuer Startbildschirm mit originalem intro_icon/intro_text und rot-schwarzen Pixelstrahlen. Frueher Querformat-Hinweis. Alle 20 Weltfiguren in einer echten Touch-Scrollliste, grosse animierte Vorschau auf dem gelieferten player_select_background und originaler scroll.ogg. Erst eine bestaetigte neue Partie ersetzt den bestehenden Fortschritt; Fortsetzen und alte Spielstaende bleiben erhalten. Titel und Figurenauswahl zaehlen keine aktive Spielzeit. Die generellen Teststarts bleiben bis zur gesonderten Freigabe in den Einstellungen.
 
 Das Elfmeterschiessen gilt nach Nutzerfeedback zu 0.113 vorerst als abgeschlossen. Der vollstaendige Enddurchlauf einer neuen Partie und die abschliessende echte iPhone-Abnahme bleiben fuer die Veroeffentlichung offen.
+
+Stand 0.115: Leuchtendere abgestufte Startstrahlen, stabiles mittiges Wappen, Auswahl ueber die mittlere Listenzeile mit grauem Originalpfeil, angeschnittenen grossen Portraets und abgestuftem Fade. Name, Vorschau und Startbutton gemeinsam zentriert. Aktualisierte Originalfiguren und Scrollsound uebernommen.
+
+- [ ] Nach Abnahme der Figurenauswahl: kurzes Intro, das Aufgaben, Stadionvorbereitung und das abschliessende Pokalfinale erklaert.

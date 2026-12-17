@@ -1,3 +1,15 @@
+## Test 0.115 - Leuchtender Titel und mittige Figurenauswahl
+
+Startstrahlen mit vielen rot-schwarzen Zwischenstufen, schmalen hellen Lichtstreifen und zentralem Schein. Originalwappen vom horizontalen Zentrieren getrennt animiert: nur vertikales Wippen, stabile Mitte bereits beim Laden und nach Drehungen. Sichtbare Startversion und linke Auswahlueberschrift entfernt; Versionsnummer bleibt in den Einstellungen.
+
+Die mittlere Listenzeile bestimmt bei Touch-Scrollen, Mausrad, Klick und Tastatur automatisch die Vorschau. Originaler grauer selection_arrow steht rechts fest an dieser Mitte. Erste und letzte Figur lassen sich vollstaendig zentrieren. Die Nachbarzeilen werden stufenweise transparenter und dunkler; Listenraender laufen weich aus, mit Abstand zum Zurueck-Button und zu den Safe Areas. Schulternahe Originalportraets werden im jeweiligen Balken beschnitten, Namen sind groesser. Der grosse Name, die Figur und der Startbutton verwenden denselben horizontalen Anker. Beim Formatwechsel wird die Listenpolsterung neu berechnet, auch beim Rueckweg aus Hochformat.
+
+Gezielter Originalabgleich: 196 Dateien geprueft, 28 aktualisierte Figuren-PNGs, neuer selection_arrow.png und aktualisierter scroll.ogg bytegenau uebernommen. Keine Bild- oder Audiobearbeitung, Desktopquelle bleibt unveraendert. Auswahlentwurf schreibt weiterhin keinen Fortschritt.
+
+Pruefung: native Wischgeste mit mittiger Auswahl waehrend der Bewegung, Klick/Tastatur, erste/letzte Figur, Abstand und Fade, Logo direkt beim Start und nach neun Sekunden, mehrfacher Hoch-/Querformatwechsel sowie 667x375, 844x390, 956x440 und 1920x1080 mit simulierten Safe Areas. Bestehende Start-/Speichertests einschliesslich Altspielstand und Schreibfehler sowie Finale- und Audioregressionen. Echte iPhone-Abnahme bleibt am Geraet.
+
+Als naechster Schritt nach der Auswahl-Abnahme vorgesehen: kurzes erklaerendes Intro zu den Aufgaben und dem abschliessenden Pokalfinale.
+
 ## Test 0.114 - Startbildschirm und Spielerauswahl
 
 Eigener Einstieg vor der Welt und vor Uwes Einfuehrung: rot-schwarzer, langsam drehender Strahlenhintergrund mit hellen Akzenten auf niedrig aufgeloestem Pixelcanvas. Originales intro_icon wippt leicht, intro_text bleibt fest. Bestehende GUI-Buttons, Schriftarten und sichere Bildschirmraender. Querformat-Hinweis direkt im Einstieg, auch vor abgeschlossenem Laden und waehrend der Figurenauswahl. Reduzierte Bewegung wird respektiert.

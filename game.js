@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='114',WORLD_PLAYER_SCALE=1.17;
+const ASSET_VERSION='115',WORLD_PLAYER_SCALE=1.17;
 // Visible body height and foot anchor are independent of transparent file padding.
 const WORLD_CHARACTERS=FCLPenalty.players.map(({id,name,sprite})=>({id,name,sprite}));
 const WORLD_CHARACTER={id:'julio',folder:'characters/penalty/fc/julio/',width:64,height:128,foot:120,visibleHeight:113,worldHeight:40.425*WORLD_PLAYER_SCALE};
@@ -9,7 +9,7 @@ const WORLD_FOCUS_TEST_OFF=/[?&]worldFocus=off(?:&|$)/.test(globalThis.location?
 const KEY='fcl-mission-spieltag-v2',W=960,H=704,T=32;let restoringCheckpoint=false;
 const files={grass:'tiles/grass.png',path:'tiles/path.png',snow:'tiles/snow.png',ball:'props/ball.png',box:'props/box.png',red:'props/cone_red.png',yellow:'props/cone_yellow.png',kit:'props/kit.png',deposit_green:'props/deposit_crate_green.png',deposit_yellow:'props/deposit_crate_yellow.png',shelf:'minigames/material-sort/shelf_empty.png',shovel:'props/snow_shovel.png',snow_small:'environment/snow_pile_small.png',snow_mid:'environment/snow_pile_mid.png',snow_big:'environment/snow_pile_big.png',trash:'props/trash_bag.png'};
 for(const name of ['desktop_background','desktop_overlay','icon_folder','icon_pc','icon_recycle_bin','icon_winalachs','icon_text','icon_song','cursor','pointer','loading'])files['pc_'+name]='minigames/computer/'+name+'.png';
-Object.assign(files,{launch_icon:'gui/intro_icon.png',launch_text:'gui/intro_text.png',launch_background:'gui/player_select_background.png'});
+Object.assign(files,{launch_arrow:'gui/selection_arrow.png',launch_icon:'gui/intro_icon.png',launch_text:'gui/intro_text.png',launch_background:'gui/player_select_background.png'});
 Object.assign(files,{objective_ring:'gui/objective_ring.png',objective_marker:'gui/objective_marker.png',world_sign:'props/sign_board.png',snow_soft_top:'tiles/snow_soft_top.png'});
 for(let i=1;i<=3;i++){files['objective_halo'+i]='particles/halo_'+i+'.png';files['objective_sparkle'+i]='particles/sparkle_'+i+'.png';}
 Object.assign(files,{direction_arrow:'gui/direction_arrow.png',corner_flag:'props/corner_flag.png'});
