@@ -1,3 +1,11 @@
+# Finalabschluss - Stand 0.110
+
+Vier neue OGG-Dateien integriert: confetti_shoot (0,69 s) fuer den gemeinsamen Kanonenstart beider Seiten, confetti_flying (7,03 s) als leiser Loop waehrend Siegesdialog und Storypopup, win_penalty (7,65 s) und lose_penalty (1,20 s) je einmal beim neuen Matchabschluss. Aktualisierte generator_start.ogg ebenfalls bitgenau aus der Desktopquelle uebernommen; Ausloeser weiterhin letztes Kabel mit sofortigem Erfolgspopup.
+
+Crowd- und Konfettiloop verwenden gemeinsame Verwaltung mit eigenen Pegeln und Einblendungen, Hintergrundpause, Geraeuschregler und Ausblenden beim Verlassen. Stummschalten/Wiedereinschalten startet die noch gewollten Loops wieder, spielt aber Siegessound und Kanone nicht erneut. Historisches Oeffnen der letzten Storykarte bleibt ohne erneuten Jubel-Sound. Weitere Sounds sind momentan nicht erforderlich.
+
+## Vorheriger Stand
+
 # Pfiff im Finale - Stand 0.109
 
 whistle.ogg erklingt jetzt vor jedem gegnerischen Versuch, nicht beim ersten eigenen Schuss. Ab dem Pfiff bleiben vier Sekunden fuer eine der sechs Torwartecken; danach startet der Anlauf automatisch. Auswahl bis Fristende aenderbar. Geraueschregler und Hintergrundpause gelten weiterhin. Crowd-Fade, Jubel/Raunen und sofortiger Heizungsstart aus 0.108 bleiben erhalten.

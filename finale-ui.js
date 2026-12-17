@@ -64,11 +64,11 @@
   }catch(e){status.textContent=e.name==='AbortError'?'Teilen abgebrochen.':'Export nicht möglich: '+e.message;}finally{exporting=false;}
  }
  function closeResult(){if(!$('finale-result').open)return;const previous=result;result=null;$('finale-result').close();previous?.onClose?.();}
- function showResult(options){globalThis.FCLWorldAudio?.setCrowd?.(false);
+ function showResult(options){
   const snapshot=FCLFinale.snapshot(options.snapshot);if(!snapshot)return false;result={...options,snapshot};const won=snapshot.result==='home';
   $('finale-result').dataset.won=String(won);$('finale-result-title').textContent=won?'Pokal gewonnen!':'Finale verloren';$('finale-result-score').textContent='FC Lachendorf '+snapshot.home+' : '+snapshot.away+' TuS Rasendorf';
-  $('finale-result-info').textContent=options.freeplay?'Freies Spielen ist freigeschaltet. Alle Minispiele kannst du erneut besuchen.':'Ein neuer Finalantritt kostet '+FCLFinale.RETRY_PRICE+' Taler. Im Training kannst du weitere Taler verdienen.';
-  $('finale-result-exit').textContent=options.freeplay?'Zum freien Spielen':'Zurück zum Vereinsgelände';$('finale-export-status').textContent='Storyformat · 1080 × 1920 · PNG';
+  $('finale-result-info').textContent=options.freeplay?'':'Neuer Finalversuch: '+FCLFinale.RETRY_PRICE+' Taler.';
+  $('finale-result-exit').textContent=options.freeplay?'Zum freien Spielen':'Zurück zum Vereinsgelände';$('finale-export-status').textContent='';
   drawCard($('finale-card'),snapshot,options.assets);document.fonts.ready.then(()=>{if(result?.snapshot===snapshot)drawCard($('finale-card'),snapshot,options.assets);});
   $('finale-result').showModal();$('finale-result-exit').focus();return true;
  }

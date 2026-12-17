@@ -18,6 +18,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  }
  await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  async function tap(selector){const p=await run(`(()=>{const b=document.querySelector(${JSON.stringify(selector)});b.scrollIntoView({block:'nearest'});const r=b.getBoundingClientRect();return{x:r.x+r.width/2,y:r.y+r.height/2};})()`);await cdp('Input.dispatchTouchEvent',{type:'touchStart',touchPoints:[{...p,id:1}]});await cdp('Input.dispatchTouchEvent',{type:'touchEnd',touchPoints:[]});}
+ async function finishUwe(){for(let i=0;i<6&&await run('document.getElementById("uwe-dialog").open');i++)await tap('#uwe-next');}
  for(const [i,id]of ['chrissi','samuel','soren','tobi','markus'].entries()){await tap(`[data-player="${id}"]`);assert.equal(await run('document.getElementById("penalty-setup-next").disabled'),i<4);}
  await tap('#penalty-setup-forward');await sleep(350);await tap('[data-player=pierre]');await tap('#penalty-setup-next');
  assert(!await run('document.getElementById("penalty-setup").open'));assert(!await run('document.getElementById("shoot").open'));assert(!await run('document.getElementById("finale-intro").open'));
@@ -38,9 +39,9 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
   }
   await run('preview.cupTick(performance.now()+1000)');
  }
- await finishMatch(false);assert(await run('document.getElementById("finale-result").open'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'false');assert(!await run('preview.state.cupWon'));assert(!await run('preview.containerReplay()'));
+ await finishMatch(false);assert(await run('document.getElementById("uwe-dialog").open'));await finishUwe();assert(await run('document.getElementById("finale-result").open'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'false');assert(!await run('preview.state.cupWon'));assert(!await run('preview.containerReplay()'));
  const loss=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(loss).away,3);shots.push(await screenshot('loss-card'));
- await tap('#finale-result-exit');await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-forward").click()');await sleep(600);await tap('#penalty-setup-next');
+ await tap('#finale-result-exit');await finishUwe();await run('preview.state.x=214;preview.state.y=492;preview.openPenaltySetup();document.getElementById("penalty-setup-forward").click()');await sleep(600);await tap('#penalty-setup-next');
  assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),loss);
  await run('preview.state.economyCredit-=preview.coins();preview.save()');assert.equal(await run('preview.coins()'),0);await run('preview.state.zone="training";if(!preview.openShot("training"))throw Error("training locked after loss");preview.closeShot();preview.state.zone="stadium"');assert(!await run('preview.openFinaleAtPoint()'));assert.equal(await run('preview.state.cupAttempts'),1);assert.equal(await run('preview.state.cupRetrySpent'),0);
  await run('preview.state.trainingEarnings+=30;preview.save();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);
@@ -48,7 +49,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  // Reload during the intro must keep the paid entry, lineup and paused match.
  await cdp('Page.navigate',{url:await run('location.href')});await sleep(250);for(let i=0;i<180;i++){try{if(await run('!!globalThis.preview?.ready'))break;}catch{}await sleep(100);}
  await run('for(const d of document.querySelectorAll("dialog[open]"))d.close();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);assert(await run('document.getElementById("finale-intro").open'));
- await tap('#finale-intro-start');await finishMatch(true);assert(await run('preview.state.cupWon'));assert(await run('preview.containerReplay()'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'true');assert(!await run('document.getElementById("container-replays").hidden'));
+ await tap('#finale-intro-start');await finishMatch(true);assert(await run('document.getElementById("uwe-dialog").open'));await finishUwe();assert(await run('preview.state.cupWon'));assert(await run('preview.containerReplay()'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'true');assert(!await run('document.getElementById("container-replays").hidden'));
  const win=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(win).attempt,2);assert.equal(JSON.parse(win).home,3);
  for(const [w,h]of [[844,390],[956,440],[1920,1080],[390,844]]){
   await cdp('Emulation.setDeviceMetricsOverride',{width:w,height:h,deviceScaleFactor:w<1000?2:1,mobile:w<1000});
@@ -57,7 +58,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  }
  await cdp('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:exportDir,eventsEnabled:true});await tap('#finale-result-save');
  let exported;for(let i=0;i<100;i++){exported=fs.readdirSync(exportDir).find(n=>n.endsWith('.png'));if(exported)break;await sleep(50);}assert(exported,'no exported PNG');const png=fs.readFileSync(path.join(exportDir,exported));assert.equal(png.readUInt32BE(16),1080);assert.equal(png.readUInt32BE(20),1920);assert(png.length>10000);
- await tap('#finale-result-exit');await run('preview.state.trainingEarnings+=15;preview.save();document.getElementById("menu").click();document.getElementById("finale-card-open").click()');assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),win,'exported result changed during freeplay');
+ await tap('#finale-result-exit');await finishUwe();await run('preview.state.trainingEarnings+=15;preview.save();document.getElementById("menu").click();document.getElementById("finale-card-open").click()');assert.equal(await run('JSON.stringify(preview.state.lastFinale)'),win,'exported result changed during freeplay');
  await tap('#finale-result-exit');await cdp('Emulation.setDeviceMetricsOverride',{width:844,height:390,deviceScaleFactor:2,mobile:true});
  await cdp('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]});
  await run('preview.openPenaltySetup();document.querySelectorAll(".penalty-person[aria-pressed=false]").forEach(b=>b.click());document.getElementById("penalty-setup-forward").click()');await sleep(600);await run('document.getElementById("penalty-setup-next").click();preview.openFinaleAtPoint()');

@@ -1,3 +1,15 @@
+## Test 0.110 - Finale-Atmosphaere und Abschlusssequenz
+
+Gezielt 28 geaenderte/ergaenzte Dateien aus den angekuendigten Bereichen uebernommen, SHA-256-identisch zur Desktopquelle: 23 neue PNGs (4 Banden, 4 Crowd-Layer, 15 Konfettisprites), 4 neue OGGs und aktualisierter generator_start. Keine weiteren Bildbereiche abgeglichen. Nativ 320x96 fuer Banden/Crowd und 16x16 fuer Partikel; keine Bildbearbeitung oder Skalierung auf Dateiebene.
+
+Banden in fester Reihenfolge 1..4 ueber die gesamte sichtbare Breite. Crowd-Layer mit gemeinsamem Ursprung und leicht versetztem Huepfen; Jubelpose nach FC-Tor/Parade und Sieg. Vierhundertzwanzig-ms-Pixelblenden in Vereinsfarben mit FC-Wappen beim Rundenwechsel ersetzen die knappe Schwarzblende; Keeperlandung hat weiterhin Vorrang.
+
+Entscheidung -> Uwes Sieg-/Niederlagenreaktion -> Storykarte als transparentes Dialog-Overlay ueber der weiter animierten, abgedunkelten Finalszene -> Uwes Dankeschoen -> Freispiel beziehungsweise Vereinsgelaende/Training nach Niederlage. Kein direkter Sprung zur Karte. Sieg: einmaliger Siegessound und Konfettikanone von beiden Bildschirmraendern, danach fortlaufender Regen aus 15 Originalsprites (maximal 210). Niederlage: eigener Sound, kein Siegerkonfetti. Speichern/Teilen haelt das Popup offen; erst die Rueckkehr beendet die Loops. Bestehende Gebuehren- und Freispielregeln erhalten. Pflichtabschluss und historischer Kartenaufruf sind getrennt.
+
+Abschlussphase pro Versuch gespeichert; Neuladen waehrend Uwe, Storykarte und Dankeschoen setzt genau diese Phase fort, ohne neue Abbuchung. Originale Stats bleiben eingefroren. Pokalgrafik noch nicht vorhanden; vorhandenes FC-Wappen als Siegesmotiv, konkrete 96x128-Vorgabe in PENALTY-TEXTURES.md.
+
+Pruefung: native Touch-Abschlussfolge, Sieg/Niederlage, drei Reload-Phasen, Geraeusch-Aus/An mit echtem Konfettiloop, begrenzte Partikelzahl, reduzierte Bewegung, Reihenfolge und Abdeckung der Banden. Screenshots in 667x375, 844x390, 956x440, 1920x1080 und Hochformat, Export weiterhin 1080x1920. Vollstaendiger Niederlage/Wiederantritt/Intro-Reload/Sieg/Freeplay/Story-Export bestanden; bestehende 0.109-Touch-/Pinch-/Keeperpruefung und World-/Audio-Regression bestanden. Echte iPhone-Hoer-/Gestenprobe bleibt am Geraet zu beurteilen.
+
 ## Test 0.109 - Mobile Gesten und durchgehendes Pokalfinale
 
 Pinch-Freigabe der Taktiktafel entfernt, zweifingerige touchstart/touchmove- und Safari-gesture-Ereignisse zentral nicht-passiv gesperrt. Viewport begrenzt auf 1. Alle 15 Dialoge einschliesslich PC im Shadow-DOM werden durch denselben Document-Listener abgedeckt. Einfinger-Scrollen der Tafel bleibt erhalten. Ein bereits vom ersten Finger begonnener Schussbedienschritt wird bei Erkennung der zweiten Beruehrung zurueckgenommen; Zoomversuche stoppen keine Richtung/Hoehe. Browser-Ctrl-Zoom am Desktop wird nicht gesperrt.

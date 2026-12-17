@@ -16,3 +16,6 @@ Diese Punkte stammen aus der Nutzerplanung vom 16.12.2026 und sind ausdrücklich
 - [ ] Abschließende Texte, Sounds, Ladeverhalten und iPhone-Sicherheitsabstände prüfen.
 
 Das neue App-Icon kann als quadratische Masterdatei in 1024×1024 geliefert werden. Benötigte Exporte später: 192×192, 512×512 und Apple-Touch 180×180. Wichtige Motive mittig halten, damit runde und abgerundete Zuschnitte funktionieren.
+
+
+Stand 0.110: Banden, zweilagiges Publikum, Finale-Uwe, Konfettikanonen/-regen und Story-Popup ueber dem Stadion sind integriert. Pokal-Originaltextur (96x128) noch offen. Danach die oben aufgefuehrte echte Handyabnahme und den eigentlichen Spielstart angehen.

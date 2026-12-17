@@ -1,3 +1,11 @@
+# Neue Originaldateien - Stand 0.110
+
+23 neue PNGs integriert: vier board_1..4 (320x96), vier crowd_idle_1/2_front/back (320x96) und 15 confetti_black/gold/red_1..5 (16x16). Die fruehere Crowd-Vorgabe 320x64 ist damit ueberholt; die gelieferten 320x96 bleiben unveraendert. Vorder- und Hinterreihe teilen den Ursprung und bewegen sich versetzt. Banden von links nach rechts 1, 2, 3, 4. Alle 15 Partikel sind im Regen enthalten.
+
+Noch offen: trophy.png unter assets/minigames/penalty/, 96x128, transparent, Goldpokal mit optional rot/schwarzen Baendern. Kein Text; 6-8 Pixel Luft am Rand. Das FC-Wappen uebernimmt vorlaeufig den Platz im Siegesmoment. Keine weiteren Pflichttexturen fuer diesen Abschnitt.
+
+## Vorheriger Stand
+
 # Texturen für Bank, Finale und Abschluss – Stand 0.108
 
 Alle gelieferten Texturen sind eingebaut:

@@ -33,3 +33,21 @@ html body #finale-result p{font:11px/1.8 Minecraftia,monospace;margin:0}
 @media(orientation:portrait){html body #finale-result[open]{flex-direction:column;gap:12px;padding:14px 18px;overflow:auto;touch-action:pan-y}#finale-card{height:auto;max-height:57dvh;max-width:100%;width:auto;min-height:0}.finale-result-controls{width:100%;max-height:none;overflow:visible}.finale-export-buttons button{flex:1}html body #finale-result p{font-size:9px}.finale-result-controls{gap:7px}}
 @media(prefers-reduced-motion:reduce){#finale-intro *{animation:none!important}}
 
+
+/* Story card floats over the still-live final; there is no replacement black screen. */
+html body #finale-result{background:transparent}
+html body #finale-result::backdrop{background:#07120c88}
+html body #finale-result .finale-result-controls{padding:18px;border:6px solid transparent;border-image:var(--gui-secondary) 6 fill stretch;width:min(520px,53%);animation:finale-card-in .32s ease-out both}
+#finale-card{animation:finale-card-in .38s ease-out both;box-shadow:5px 6px 0 #0005}
+#finale-result-info:empty,#finale-export-status:empty{display:none}
+#finale-honour{position:absolute;top:6vh;left:var(--edge-left);right:var(--edge-right);text-align:center;z-index:5;pointer-events:none;animation:finale-card-in .4s ease-out both}
+#finale-honour[hidden]{display:none}#finale-honour-badge{width:clamp(70px,17vh,190px);height:clamp(70px,17vh,190px);object-fit:contain;image-rendering:pixelated;filter:drop-shadow(3px 4px #0006)}#finale-honour-title{font:clamp(28px,6vh,70px)/1.2 RasterForge,monospace;color:#f1ce7b;text-shadow:3px 4px #301a18;margin:6px 0}#finale-honour[data-won=false] #finale-honour-title{color:#c6dcef}
+html body #shoot.cup-outro :is(#final-score,.shot-controls,#final-call){display:none!important}
+html body #uwe-dialog[data-finale=true] .uwe-layout{left:max(var(--edge-left),5vw);right:max(var(--edge-right),5vw);bottom:var(--edge-bottom)}
+#uwe-dialog[data-finale=true] #uwe-page,#uwe-dialog[data-finale=true] #uwe-later{display:none}#uwe-dialog[data-finale=true] .uwe-actions{justify-content:flex-end}
+#uwe-dialog[data-celebrate=true] #uwe-figure{animation:uwe-cheer .7s steps(2) infinite}
+@keyframes uwe-cheer{0%,100%{transform:translateY(0) scale(1.15)}50%{transform:translateY(-5px) scale(1.15)}}
+@keyframes finale-card-in{from{opacity:0;translate:0 12px}to{opacity:1;translate:0 0}}
+@media(max-height:450px){#finale-honour{top:5vh}#finale-honour-badge{width:70px;height:70px}#finale-honour-title{font-size:28px}html body #finale-result .finale-result-controls{padding:10px;gap:8px}#uwe-dialog[data-finale=true] #uwe-figure{height:58dvh}}
+@media(orientation:portrait){html body #finale-result .finale-result-controls{width:100%}#finale-honour{top:8vh}}
+@media(prefers-reduced-motion:reduce){#finale-honour,#finale-card,html body #finale-result .finale-result-controls,#uwe-dialog[data-celebrate=true] #uwe-figure{animation:none}}
