@@ -1,3 +1,23 @@
+# Training - Feinschliff 0.117
+
+Aktuelle Aenderungen: knapp 50 Prozent groessere Lauffigur, Tempoanstieg 185 auf 430, feste Schritte/Ballkontakte (300/600 ms) und gespeicherte Erleichterung ab der ersten Kollision. Checkpoints bleiben; Unterstuetzung wird bis zum vollstaendigen Parcours erhalten.
+
+Schussabschluss nutzt Finale-Geometrie und -Animation: ausgewaehlte Figur laeuft an, Pierre reagiert, Originaltor 15 Prozent kleiner als im Finale. Gemeinsame Szenenkoordinaten fuer Bild, Zielmarker, Ballziel und Trefferpruefung. Zentrale tiefe Schuesse kann Pierre halten. Drei Treffer in Folge bleiben das Ziel und zahlen unveraendert 60/15 Taler. Fehlerhafte Sonderzeichen durch gezeichnetes Kreuz ersetzt.
+
+Automatisierte Pruefungen inklusive mobilem Querformat und Anleitung sind bestanden. Gefuehltes Tempo und Schwierigkeit bitte am echten iPhone abnehmen; der Nutzer war mit allen Schritten vor dem Training bereits zufrieden.
+
+# Trainingsfeld – aktuelle Fassung 0.80
+
+Zusätzlicher Abschlussfeinschliff: zunehmendes Lauftempo bis zum Tor, Erleichterung ab dem zweiten Zusammenstoß (höchstens 28 Prozent langsamer), bestehende Abschnitts-Checkpoints. Hilfe bis zum erfolgreichen Parcours gespeichert. 64 feste Schneepartikel, leise Rasenschritte, Ballkontakte passend zur Ballbewegung und Woosh beim Spurwechsel.
+
+Drei kurze Abnutzungsbereiche über zusammen 10 Prozent der Streckenlänge, mit den beiden gelieferten transparenten Schmutzgrafiken. Zwischengespeicherter Rasen bleibt erhalten. Zusätzliche Zeichenkosten im isolierten Full-HD-Test ungefähr 0,7 ms pro Bild für Schnee und Schmutz zusammen.
+
+Pflasterrand unter Schnee jetzt mit echten Pixeln geprüft, nicht nur mit Zeichenaufrufen. Frühes Knarzen beim Nagelziehen und dezenter Flutlichtschein ebenfalls ergänzt.
+
+Als Nächstes Containerhof begrenzt abnehmen, danach Spieltagsbereich fertigstellen. Neue Pflichtgrafiken fürs Training nicht erforderlich. Optionaler einzelner Path-Anschluss in WORLD-TEXTURES.md.
+
+## Vorheriger Stand
+
 # Trainingsfeld – aktuelle Fassung 0.78
 
 Training und Anleitung bleiben abgeschlossen. Außenareal jetzt mit flachen Schneeübergängen in allen Richtungen, wechselnden Bodenkacheln und zusammenhängenden dunkleren Rasenstreifen. Schmutz als transparente Auflage. Auffälliges Pflaster selten.

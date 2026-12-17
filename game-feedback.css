@@ -14,3 +14,7 @@
 @keyframes game-feedback-money{0%{opacity:0;transform:translate(-50%,0) scale(.8)}14%,28%{opacity:1;transform:translate(-50%,-12px) scale(1.08)}45%{opacity:1;transform:translate(-50%,-18px) scale(1)}100%{opacity:0;transform:translate(-50%,-54px) scale(1)}}
 @keyframes game-feedback-static{0%,80%{opacity:1}100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.feedback-pulse{display:none}.feedback-money{animation-name:game-feedback-static}}
+
+/* Wallet values and existing sounds provide action feedback without a central number popup. */
+.game-feedback-layer .feedback-money{display:none}
+#telefon .game-feedback-layer{display:none}
