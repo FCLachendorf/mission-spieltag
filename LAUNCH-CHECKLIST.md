@@ -29,3 +29,7 @@ Das Elfmeterschiessen gilt nach Nutzerfeedback zu 0.113 vorerst als abgeschlosse
 Stand 0.115: Leuchtendere abgestufte Startstrahlen, stabiles mittiges Wappen, Auswahl ueber die mittlere Listenzeile mit grauem Originalpfeil, angeschnittenen grossen Portraets und abgestuftem Fade. Name, Vorschau und Startbutton gemeinsam zentriert. Aktualisierte Originalfiguren und Scrollsound uebernommen.
 
 - [ ] Nach Abnahme der Figurenauswahl: kurzes Intro, das Aufgaben, Stadionvorbereitung und das abschliessende Pokalfinale erklaert.
+
+Stand 0.116: Originaler drehender Strahlenhintergrund mit Eckreserve und weichem Logo-Schein; gemeinsamer Weltschnee in beiden Startmenues; ambient_start als Menue-Musik mit Ausblenden beim Spielstart. Groesserer Auswahlpfeil, kuerzere Auswahlansicht und Mit diesem Spieler starten. Grosse Ortsbeschriftungen entfernt, Sammelaufgabe fuehrt bei Bedarf ueber beide Hofausgaenge, Trainingsstationen korrekt in der Tiefe sortiert und Dekokisten behalten ihre Groesse.
+
+- [ ] Minimap spaeter mit benannten Wegpunkten ueberarbeiten (Ortsnamen stehen nicht mehr gross in der Welt).

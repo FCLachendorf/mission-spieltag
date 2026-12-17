@@ -1,3 +1,19 @@
+## Test 0.116 - Originaler Strahlenstart, Schnee und klare Sammelwege
+
+Originales startscreen_background.png rotiert langsam als quadratische Ebene um seinen Mittelpunkt. Die benoetigte Seitenlaenge folgt dem Abstand zur entferntesten Viewportecke plus Reserve; auch gedreht entstehen keine freien Raender. Weicher heller Schein trennt Wappen/Titel vom Strahlenbild. Derselbe Schnee mit denselben 90 Originalpartikeln wie in der Welt liegt auf einer separaten, nicht anklickbaren Menueebene, sowohl im Titel als auch bei der Figurenauswahl. Reduzierte Bewegung deaktiviert Drehung, Wippen und Schnee. Grauer Auswahlpfeil von 32 auf 42 Pixel vergroessert, Zusatzzeile ueber dem Spielernamen entfernt, Startbutton heisst Mit diesem Spieler starten.
+
+ambient_start.ogg laeuft im Titel und in der Auswahl als Musikschleife ueber die vorhandenen Musikregler. Browsergesten entsperren Audio wie bisher. Beim bestaetigten Spielstart oder Fortsetzen blendet die Musik in 1,6 Sekunden aus und pausiert anschliessend. Rueckkehr zum Menue setzt dieselbe Spur fort; erneutes Oeffnen, Stummschalten und Hintergrundpause brechen alte Fade-Timer sicher ab. Web-Audio-Gain und HTML-Audio-Fallback getestet.
+
+Grosse schwebende Ortsbeschriftungen im Containerhof, Trainingsfeld, Stadion und Container entfernt. Aufgabenbezogene Regalbeschriftungen und kleine physische Wegweiser bleiben. Minimap-Ueberarbeitung ist weiterhin ein eigener spaeterer Schritt.
+
+Sammelfuehrung priorisiert weiterhin die Gegenstaende im aktuellen Gebiet. Sobald dort alles gefunden ist, zeigt sie zum Ausgang in die noch unvollstaendigen Bereiche. Im Containerhof zwei gleichzeitige Pfeile, solange Trainingsfeld und Spielfeld noch Funde enthalten; nach Abschluss eines Bereichs nur der verbleibende Weg. Auf fertig gesammelten Nebenfeldern weist der Pfeil zurueck zum Hof. Nach der gesamten Sammelaufgabe greift wieder die bestehende Aufgabenfuehrung.
+
+Aufgebaute Huetchen, einzelne Stangen, Aufstellfigur und Trainingskleintor sind nun nach ihrem Bodenpunkt zusammen mit der Spielfigur sortiert. Begehbarkeit und bestehende Kollisionen bleiben erhalten. Getragene Dekokisten haben exakt dieselbe Weltgroesse wie auf dem Boden; Innen-/Aussen- und Figurenskalierung wird kompensiert, fuer alle vier Blickrichtungen.
+
+Originalabgleich: 591 Dateien geprueft (588 Bilder, drei gezielte Audiodateien), zehn bytegenau uebernommen: gui/icon.png, intro_icon.png, intro_text.png, selection_arrow.png, neues startscreen_background.png; Lewin front_s/front_w; ambient_start.ogg, scroll.ogg, crowd_loop.ogg. Desktopquelle unveraendert.
+
+Pruefung: Start/Touch-Picker mit Safe Areas und Rotation in 667x375, 844x390, 956x440, 1920x1080 und Hochformat; Strahlenabdeckung bei acht Winkeln, lebender Schnee in beiden Menues und Stillstand bei reduzierter Bewegung. Speicher-/Neustart-/Altstand-/Schreibfehlerregression, Zweiwege-Sammelfuehrung und Wegfall erledigter Ziele, Stations-Tiefensortierung und gleich grosse Kisten drinnen/draussen. Hof-, Training-, Stromkasten- und Finaleabschlusspruefungen bestanden. Echte iPhone-Abnahme und Enddurchlauf bleiben offen.
+
 ## Test 0.115 - Leuchtender Titel und mittige Figurenauswahl
 
 Startstrahlen mit vielen rot-schwarzen Zwischenstufen, schmalen hellen Lichtstreifen und zentralem Schein. Originalwappen vom horizontalen Zentrieren getrennt animiert: nur vertikales Wippen, stabile Mitte bereits beim Laden und nach Drehungen. Sichtbare Startversion und linke Auswahlueberschrift entfernt; Versionsnummer bleibt in den Einstellungen.
