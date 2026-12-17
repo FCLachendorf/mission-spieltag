@@ -1,3 +1,15 @@
+# Finalesounds und Heizungsstart - Stand 0.108
+
+Neue Originaldateien eingebaut: crowd_loop (7,96 s), crowd_cheer (1,85 s), crowd_groan (2,62 s), keeper_save (0,55 s), whistle (0,91 s), generator_start (6,13 s). Aktualisierte row_clear (1,91 s) ebenfalls uebernommen. Bestehende Hymnen nicht dupliziert.
+
+Crowd wird im Finale-Intro ueber 2,5 s von null auf den leisen Loop-Pegel eingeblendet und ohne Neustart in die Partie uebernommen. FC-Tor/Parade: Jubel. Fehlschuss/Gegentor: Raunen. Ballkick erst am Ende des 700-ms-Anlaufs. Sichtbarkeit und Geraeuschregler wirken auch auf den Loop; Verlassen blendet in 350 ms aus. Test mit echtem AudioContext bestaetigt Fade, Loop und Pause/Resume.
+
+Letztes richtiges Heizungskabel: generator_start sofort, Erfolgspopup im selben Aufruf. Kein Timer und kein Warten auf ended. Der Sound spielt unter dem Popup weiter. Test verifiziert Popup und Tonanfrage innerhalb von 10 ms, nicht nach der sechssekundigen Aufnahme.
+
+Weitere Sounds sind momentan nicht erforderlich; finale Lautstaerken und Safari-Verhalten bitte beim Spielen beurteilen.
+
+## Vorheriger Stand
+
 # Tribüne – Stand 0.91
 
 cloth_wipe.ogg ist vorhanden: hörbarer kurzer Ausschnitt beim Entfernen von Netzen/Schmutz, weiterer Ausschnitt beim Glanzübergang. Die Tonne verwendet jetzt FCLWorldAudio.trashDrop(), einen kurzen eigenen gefilterten Raschelton statt crate_drop. Einmal erzeugter Web-Audio-Puffer, 90-ms-Mindestabstand, dieselben Geräusch-/Lautstärkeeinstellungen. Keine zusätzlichen Pflichtdateien nötig.

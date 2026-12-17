@@ -27,7 +27,7 @@
   if(assets.scene)c.drawImage(assets.scene,0,0,scene.width,scene.height);
   $('finale-intro').dataset.reduced=String(matchMedia('(prefers-reduced-motion: reduce)').matches);$('finale-intro').dataset.paused=String(document.hidden);
   const rays=$('finale-intro-rays');rays.width=240;rays.height=Math.max(1,Math.round(240*innerHeight/innerWidth));drawRays(.1);const particles=$('finale-intro-particles');particles.width=320;particles.height=Math.max(1,Math.round(320*innerHeight/innerWidth));drawParticles(-1);
-  const reduced=$('finale-intro').dataset.reduced==='true';intro={done:onDone,timer:null,elapsed:0,last:performance.now(),cue:0};$('finale-intro').showModal();$('finale-intro-start').focus();
+  const reduced=$('finale-intro').dataset.reduced==='true';globalThis.FCLWorldAudio?.setCrowd?.(true);intro={done:onDone,timer:null,elapsed:0,last:performance.now(),cue:0};$('finale-intro').showModal();$('finale-intro-start').focus();
   const cues=[[0,'woosh'],[280,'badge_hit'],[520,'woosh'],[800,'badge_hit']];
   if(!reduced)intro.timer=setInterval(()=>{
    if(!intro)return;const now=performance.now(),dt=now-intro.last;intro.last=now;if(document.hidden)return;
@@ -37,7 +37,7 @@
  }
  $('finale-intro-start').onclick=finishIntro;
  $('finale-intro').addEventListener('cancel',e=>{e.preventDefault();});
- $('finale-intro').addEventListener('close',()=>{if(!$('finale-intro').open)stopIntro();});
+ $('finale-intro').addEventListener('close',()=>{if(!$('finale-intro').open){stopIntro();if(!$('shoot').open)globalThis.FCLWorldAudio?.setCrowd?.(false);}});
  document.addEventListener('visibilitychange',()=>{if(intro){intro.last=performance.now();$('finale-intro').dataset.paused=String(document.hidden);}});
  function text(c,value,x,y,size,color='#fff0ce',font='Minecraftia',align='center',max=900){c.font=`${size}px ${font}, monospace`;c.fillStyle=color;c.textAlign=align;c.fillText(value,x,y,max);}
  function image(c,img,x,y,w,h){const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;c.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
@@ -64,7 +64,7 @@
   }catch(e){status.textContent=e.name==='AbortError'?'Teilen abgebrochen.':'Export nicht möglich: '+e.message;}finally{exporting=false;}
  }
  function closeResult(){if(!$('finale-result').open)return;const previous=result;result=null;$('finale-result').close();previous?.onClose?.();}
- function showResult(options){
+ function showResult(options){globalThis.FCLWorldAudio?.setCrowd?.(false);
   const snapshot=FCLFinale.snapshot(options.snapshot);if(!snapshot)return false;result={...options,snapshot};const won=snapshot.result==='home';
   $('finale-result').dataset.won=String(won);$('finale-result-title').textContent=won?'Pokal gewonnen!':'Finale verloren';$('finale-result-score').textContent='FC Lachendorf '+snapshot.home+' : '+snapshot.away+' TuS Rasendorf';
   $('finale-result-info').textContent=options.freeplay?'Freies Spielen ist freigeschaltet. Alle Minispiele kannst du erneut besuchen.':'Ein neuer Finalantritt kostet '+FCLFinale.RETRY_PRICE+' Taler. Im Training kannst du weitere Taler verdienen.';

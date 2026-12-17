@@ -1,3 +1,13 @@
+## Test 0.108 - Finalszene, Vorabwahl und neue Originalsounds
+
+Eigene Schuesse bleiben beim Trainingsablauf mit Richtung, Hoehe und Kraftkontrolle. Unsichtbares internes 3x3-Raster: gegnerischer Keeper deckt genau ein Feld ab. Eigener Keeper waehlt sichtbar eines von sechs Feldern (3x2); Auswahl bis Bereit aenderbar, kein Reaktionslimit. Native Touchbuttons, Tastatur 1-6/Enter und gesperrtes Bereit ohne Auswahl. Botplan bleibt unabhaengig von der Nutzerwahl. Alte 15-Feld-Spielstaende werden kontrolliert umgerechnet, ohne Abbuchung oder Ergebnisverlust.
+
+Neue gemeinsame Szenengeometrie mit Originaltor, Torlinie am nativen Pfostenboden (y=118), perspektivischem Rasen, Stand-/Handankern und Bodenschatten. Grosser Vordergrundschuetze schrumpft beim Anlauf zum Ball; Ball wird zuerst gezeichnet und teilweise verdeckt. Originale Keeperposen mit kurzer Bereitschaft und beschleunigter Streckbewegung. Die Zwischen-/Landebilder bleiben eine kuenstlerische Grenze des bestehenden Satzes, keine neuen Grafiken erfunden. Publikum vorerst aus vorhandenen Figuren; konkrete Streifenvorgabe 320x64 in PENALTY-TEXTURES.md.
+
+Gezielt sieben Originalsounddateien uebernommen: sechs neue (crowd_loop, crowd_cheer, crowd_groan, keeper_save, generator_start, whistle) und aktualisierte row_clear. Crowd beginnt im Intro bei Lautstaerke null, steigt in 2,5 Sekunden an und laeuft ohne Neustart in die Partie weiter; Verlassen blendet aus. Geraeuschregler und verborgener Tab respektiert. generator_start beginnt beim letzten korrekten Kabel zusammen mit dem sofortigen Erfolgspopup, ohne Soundende abzuwarten.
+
+Pruefung: erschopfende 9x9- und 6x6-Modellfaelle, Grenzen/Legacy-Migration, echter Touchablauf mit Auswahlwechsel und Bereit, beide Keeper, Ball-/Figuren-Tiefenreihenfolge, unsichtbares Schussraster, AudioContext-Fade/Loop/Pause/Resume und sofortige Heizungsmeldung. Browserbilder in 667x375, 844x390, 956x440 und 1920x1080 kontrolliert. Bestehende Niederlage/Bezahl-Wiederantritt/Reload/Sieg/Freeplay/Story-Export-Pruefung erfolgreich; keine Browserfehler. world-audio und world-update Regression bestanden. iPhone-Safari-Hoerprobe und subjektive Keeperbewegung weiterhin am echten Geraet abnehmen.
+
 ## Test 0.107 – Feste Kartenreihenfolge und mobile Bedienung
 
 Nutzerkorrektur: kein erneutes Mischen beim Öffnen. Eine bewusst festgelegte Reihenfolge liegt direkt im gemeinsamen Kader; jede der zehn Kartenpaarungen enthält stärkere und schwächere Anzeigenwerte. Aufstellung, Figurenauswahl und nicht ausgewählte Nachrücker verwenden dieselbe Kaderbasis. IDs, gespeicherte Auswahl und die Reihenfolge der aktiv gewählten Schützen bleiben kompatibel. Keeper in der Tafel weiterhin Markus oben/Pierre unten. Vorherigen Fisher-Yates-Code vollständig entfernt.

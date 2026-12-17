@@ -33,7 +33,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  // Play complete, legal three-pair matches through the actual aim/flight/keeper handlers.
  async function finishMatch(win){
   for(let i=0;i<3;i++){
-   await run(`preview.cupRun.match.keeperCell=14;preview.shotRun.lockedX=256;preview.shotRun.lockedY=119;preview.shotRun.powerInside=${win?1500:0};preview.releaseTimedShot();preview.drawShot(performance.now()+1100);preview.cupAdvance();preview.cupRun.match.botPlan.onTarget=${win?'false':'true'};preview.cupAdvance();preview.cupRun.defendStarted=performance.now()-1100;preview.cupTick(performance.now());`);
+   await run(`preview.cupRun.match.keeperCell=8;preview.shotRun.lockedX=256;preview.shotRun.lockedY=119;preview.shotRun.powerInside=${win?1500:0};preview.releaseTimedShot();preview.drawShot(performance.now()+1700);preview.cupAdvance();preview.cupRun.match.botPlan.onTarget=${win?'false':'true'};preview.cupRun.match.botPlan.cell=5;preview.cupPick({x:280,y:133});preview.cupAdvance();preview.cupRun.defendStarted=performance.now()-1700;preview.cupTick(performance.now());`);
    if(i<2)await run('preview.cupAdvance()');
   }
   await run('preview.cupTick(performance.now()+1000)');
@@ -46,7 +46,7 @@ browser({html,source,tag:'finale101',tempRoot:output,check:async({cdp,run,screen
  await run('preview.state.trainingEarnings+=30;preview.save();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);
  const originalBackup=await run('localStorage.getItem("fcl-mission-spieltag-v2-container-backup")');assert(originalBackup);
  // Reload during the intro must keep the paid entry, lineup and paused match.
- await run('location.reload()');for(let i=0;i<180;i++){try{if(await run('!!preview?.ready'))break;}catch{}await sleep(100);}
+ await cdp('Page.navigate',{url:await run('location.href')});await sleep(250);for(let i=0;i<180;i++){try{if(await run('!!globalThis.preview?.ready'))break;}catch{}await sleep(100);}
  await run('for(const d of document.querySelectorAll("dialog[open]"))d.close();preview.openFinaleAtPoint()');assert.equal(await run('preview.coins()'),5);assert.equal(await run('preview.state.cupRetrySpent'),25);assert.equal(await run('preview.state.cupAttempts'),2);assert(await run('document.getElementById("finale-intro").open'));
  await tap('#finale-intro-start');await finishMatch(true);assert(await run('preview.state.cupWon'));assert(await run('preview.containerReplay()'));assert.equal(await run('document.getElementById("finale-result").dataset.won'),'true');assert(!await run('document.getElementById("container-replays").hidden'));
  const win=await run('JSON.stringify(preview.state.lastFinale)');assert.equal(JSON.parse(win).attempt,2);assert.equal(JSON.parse(win).home,3);

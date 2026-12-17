@@ -32,11 +32,11 @@ Talerzahl meint die tatsächlich erspielten Aufgaben-/Trainingsbelohnungen vor A
 
 Pierre und Markus haben je sechs aktuelle Keeperposen: Stand 80×120, Seite 120×100, hoch 80×160, tief 80×100. Gemeinsame normalisierte Fuß-/Handanker und Faktor 1,25. Gegnerkeeper weiter mit eigenständigen 64er-/96er-Metadaten; seine Maße werden nicht aus Pierre abgeleitet. Desktop unverändert.
 
-Am 16.12. ausdrücklich korrigiert: Alle Bewertungen sind ein Gag. Für alle Schützen gelten identisches Zieltempo, 55 Pixel Kontrollhalbbereite und 650 ms Flugzeit. Beide Keeper haben 650 ms Reaktionszeit und 72 Pixel Reichweite. Körpergröße verändert nur die Zeichnung. Weder Werte noch fiktive Zehn-Elfmeter-Bilder beeinflussen das Ergebnis. Pierre 7,8/10 und Markus 5/10 bleiben reine Anzeigewerte.
+Am 16.12. ausdrücklich korrigiert: Alle Bewertungen sind ein Gag. Für alle Schützen gelten identisches Zieltempo, 55 Pixel Kontrollhalbbereite und 650 ms Flugzeit. Seit 0.108 haben beide Keeper dieselbe Vorabwahl ohne Reaktionsfrist und decken genau eines von sechs Feldern ab. Körpergröße verändert nur die Zeichnung. Weder Werte noch fiktive Zehn-Elfmeter-Bilder beeinflussen das Ergebnis. Pierre 7,8/10 und Markus 5/10 bleiben reine Anzeigewerte.
 
 ## Danach
 
-Nächster Szenen- und Mechanikumbau mit 3×3-Schussraster und 3×2-Vorabwahl für den Keeper: siehe FINALE-NEXT.md. Die vorhandenen Abschluss-Hintergründe sind eingebaut. Anschließend den Start vollständig überarbeiten. Verbindliche offene Punkte stehen in `LAUNCH-CHECKLIST.md`, Texturvorgaben in `PENALTY-TEXTURES.md`.
+Szenenumbau und 9/6-Mechanik sind seit 0.108 eingebaut: Das Schiessen bleibt wie beim Training, das interne 3x3-Raster ist unsichtbar. Beim Halten gibt es sechs sichtbare Felder und die Bestaetigung mit Bereit. Details und verbleibende Grafikbeitraege: siehe FINALE-NEXT.md. Die vorhandenen Abschluss-Hintergründe sind eingebaut. Anschließend den Start vollständig überarbeiten. Verbindliche offene Punkte stehen in `LAUNCH-CHECKLIST.md`, Texturvorgaben in `PENALTY-TEXTURES.md`.
 
 ## Stilkorrektur 0.102
 
