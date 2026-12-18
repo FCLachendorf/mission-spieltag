@@ -1,10 +1,12 @@
-# Training - Feinschliff 0.117
+# Training - Feinschliff 0.118
 
-Aktuelle Aenderungen: knapp 50 Prozent groessere Lauffigur, Tempoanstieg 185 auf 430, feste Schritte/Ballkontakte (300/600 ms) und gespeicherte Erleichterung ab der ersten Kollision. Checkpoints bleiben; Unterstuetzung wird bis zum vollstaendigen Parcours erhalten.
+Lauffigur, Beschleunigung 185 bis 430, feste Schritte/Ballkontakte (300/600 ms) und gespeicherte Erleichterung aus 0.117 bleiben erhalten.
 
-Schussabschluss nutzt Finale-Geometrie und -Animation: ausgewaehlte Figur laeuft an, Pierre reagiert, Originaltor 15 Prozent kleiner als im Finale. Gemeinsame Szenenkoordinaten fuer Bild, Zielmarker, Ballziel und Trefferpruefung. Zentrale tiefe Schuesse kann Pierre halten. Drei Treffer in Folge bleiben das Ziel und zahlen unveraendert 60/15 Taler. Fehlerhafte Sonderzeichen durch gezeichnetes Kreuz ersetzt.
+Schussabschluss wieder am originalen props/goal_small in alter Groesse, ohne Torwart. Ausgewaehlte Figur laeuft sichtbar an und schiesst, Sound beim Ballkontakt. Zielmarker und Trefferpruefung liegen auf der tatsaechlichen Kleintoroeffnung. Drei Treffer in Folge und unveraenderte Belohnung 60/15 Taler. Fehlschussanzeige als klarer Pixel-X-Sprite.
 
-Automatisierte Pruefungen inklusive mobilem Querformat und Anleitung sind bestanden. Gefuehltes Tempo und Schwierigkeit bitte am echten iPhone abnehmen; der Nutzer war mit allen Schritten vor dem Training bereits zufrieden.
+Aaron sitzt nach abgeschlossenem Training auf der Bank und spricht bei Annaeherung mit eigener hoeherer Stimme. Gemeinsame Minispiel-Ergebnisse haben eine eigene rot-schwarz-goldene Pixeloberflaeche.
+
+Automatisierte Browser- und Modellpruefungen bestanden. Schwierigkeit, Audiogefuehl und Touch-Bedienung bitte auf dem echten iPhone abnehmen.
 
 # Trainingsfeld – aktuelle Fassung 0.80
 

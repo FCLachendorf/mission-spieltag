@@ -1,3 +1,19 @@
+## Test 0.118 - Kleintor, direkter Telefonuebergang und Aaron
+
+Startmusik wird bereits auf dem Titel ohne Spielstart angefragt. Native Audiowiedergabe bleibt vor einer Geste vom gegebenenfalls gesperrten AudioContext getrennt. Falls der Browser Autoplay verweigert, erscheint Musik starten; auch ein Tippen auf die freie Titelflaeche entsperrt die Musik, ohne die Partie zu starten. Gleicher Track, Musikregler, Hintergrundpause und Ausblenden beim Spielstart bleiben erhalten. Browserkoennen den ersten Ton weiterhin bis zur ersten Geste sperren.
+
+Training wieder mit props/goal_small, urspruenglicher Torabmessung und ohne Keeper. Die ausgewaehlte Figur bleibt fuer Anlauf und Schuss sichtbar. Trefferflaeche und Zielmarker passen zum Kleintor; Sound und Ballkontakt bleiben gekoppelt. Serien-Fehlschuss mit scharfkantigem Pixelkreuz statt diagonaler CSS-Linien. Parcourstempo, feste Soundabstaende und Hilfe aus 0.117 bleiben.
+
+Telefon zentral im Viewport, Original-Post-it oben rechts an der Ecke. Keine Zusatztexte, Buttons oder Joerg-Unterhaltung im Fenster. Richtige Nummer und Hoererklick bauen den Container sofort um, schliessen das Telefon und lassen den Klingelton ueber einer kurzen abklingenden Blende weiterlaufen. Uwe nennt Joerg Rodewald vorher. Abdunklung auf 88 Prozent reduziert. Ungueltige Eingabe kostet nichts; Voraussetzungen, 70 Taler und Schutz gegen doppelte Abbuchung bleiben. Escape und Antippen ausserhalb brechen kostenlos ab.
+
+Eigene rot-schwarz-goldene Pixeloberflaeche fuer gemeinsame Minispiel-Ergebnisse, mit gestuftem Rahmen und Pixelstern beziehungsweise Fehlerkreuz, ohne panel_main und generischen gruenen Innenbalken. Positive und negative Taler-Zahlen sind wieder sichtbar. Die unerwuenschten zentralen Aktionsmeldungen bleiben ausgeblendet.
+
+Aaron sitzt erst nach mindestens einem abgeschlossenen Training auf bench_front im Trainingsbereich. Naehe oeffnet dieselbe Sprechblasenform wie bei Uwe mit Aarons Originalportraet und dem Satz: Hier auf der Bank ist es eigentlich ganz bequem. Hoehere Stimme mit Faktor 1,32, eigener Name, keine Uwe-Unterzeile. Kein staendiges Wiederholen am selben Platz; erneutes Ansprechen per Aktion oder nach Weggehen moeglich. Bestehende Spielstaende benoetigen kein neues Speichermerkmal.
+
+Gezielt vier neue Originaldateien geprueft und bytegenau uebernommen: characters/aaron_happy.png sowie aaron_sitting_left/right/straight.png. Kein Abgleich anderer Assets, keine Bildbearbeitung, Desktopquelle unveraendert.
+
+Pruefung: Browser-Autoplay erlaubt/verweigert, Geste ohne Spielstart, geroutete und native Audioausgabe; Kleintor ohne Keeper, sichtbarer Schuetze und Treffer; Telefon in fuenf Viewportgroessen einschliesslich asymmetrischer iPhone-Safe-Area, falsche Nummer, sofortiger Umbau, weiterlaufendes Klingeln und einmalige Abbuchung. NPC-Freischaltung, Sitzposition, Naehedialog, Pitch und Wiederholung; Taleranzeige und eigene Ergebniskarten mit erreichbaren Buttons. Speicher-, Altstand-, Neustart-, Trainingsserien-, Hof-, Feedback- und Finaleabschlusspruefungen bestanden. Echte iPhone-Abnahme und kompletter Enddurchlauf bleiben offen.
+
 ## Test 0.117 - Ruhige Welt, schnelleres Training und Joergs Telefon
 
 Nur die zwei angeforderten Startgrafiken aktualisiert: intro_icon.png (512x554) und startscreen_background.png (jetzt 1254x1254). Bestehendes Layout, Rotation, Schnee und Lichtschein erhalten.

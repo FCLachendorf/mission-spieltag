@@ -27,6 +27,7 @@
  function open(options){root.hidden=false;document.body.classList.add('launching');lockWorld(true);globalThis.FCLWorldAudio?.update({musicScene:'launch',playing:false});configure(options);fitRays();fit();run();}
  function fail(message){ready=false;$('launch-primary').textContent='Laden fehlgeschlagen';$('launch-primary').disabled=true;$('launch-local-note').textContent=message;$('launch-retry').hidden=false;}
  $('launch-primary').onclick=()=>{if(!ready||portrait())return;if(config.hasSave){if(config.onContinue()!==false)finish();}else showPlayers();};
+ $('launch-music').onclick=()=>globalThis.FCLWorldAudio?.unlock();addEventListener('fcl-launch-audio',e=>{$('launch-music').hidden=!e.detail.blocked;});
  $('launch-new').onclick=showPlayers;$('launch-back').onclick=showTitle;$('launch-retry').onclick=()=>location.reload();
  $('launch-begin').onclick=()=>{if(!ready||portrait())return;centerOn(nearestIndex(),{audible:false});if(config.hasSave){$('launch-confirm').hidden=false;$('launch-cancel-new').focus();}else commit();};
  $('launch-confirm-new').onclick=commit;$('launch-cancel-new').onclick=backFromConfirm;

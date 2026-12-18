@@ -36,7 +36,7 @@ html body #shoot #training-score[hidden]{display:none}
 #training-score .training-dot{position:relative;box-sizing:border-box;width:20%;height:100%;border:1px solid #827a68;background:#30322e;clip-path:none;border-radius:0}
 #training-score .training-dot.is-goal{background:#5dbd68;border-color:#bcf3a5}
 #training-score .training-dot.is-miss{background:#cc423b;border-color:#ffc1a8}
-#training-score[data-result="lost"] .training-series-track:after{content:'';position:absolute;right:-25%;top:-12%;width:18%;aspect-ratio:1;background:linear-gradient(45deg,transparent 37%,#ff6659 38% 62%,transparent 63%),linear-gradient(-45deg,transparent 37%,#ff6659 38% 62%,transparent 63%)}
+#training-score[data-result="lost"] .training-series-track:after{content:'';position:absolute;right:-25%;top:-12%;width:18%;aspect-ratio:1;background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%229%22%20height%3D%229%22%20viewBox%3D%220%200%209%209%22%20shape-rendering%3D%22crispEdges%22%3E%3Cpath%20fill%3D%22%23d94b43%22%20d%3D%22M0%200h2v1h1v1h1v1h1V2h1V1h1V0h2v2H8v1H7v1H6v1h1v1h1v1h1v2H7V8H6V7H5V6H4v1H3v1H2v1H0V7h1V6h1V5h1V4H2V3H1V2H0Z%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat;image-rendering:pixelated;filter:drop-shadow(1px 1px #461214)}
 #training-score[data-result="won"] .training-dot{box-shadow:0 0 0 1px #75ca71}
 /* Training fills the viewport; the final penalty stage keeps its own layout. */
 html body #shoot[data-mode="training"][open]{display:block}

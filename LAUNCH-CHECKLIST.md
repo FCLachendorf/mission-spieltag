@@ -35,3 +35,5 @@ Stand 0.116: Originaler drehender Strahlenhintergrund mit Eckreserve und weichem
 - [ ] Minimap spaeter mit benannten Wegpunkten ueberarbeiten (Ortsnamen stehen nicht mehr gross in der Welt).
 
 Stand 0.117: Start bis zum Trainingsbeginn vom Nutzer grundsaetzlich abgenommen; nur intro_icon und Strahlenbild aktualisiert. Zentrale Aktionsmeldungen entfernt. Groessere Lauffigur, staerkere Beschleunigung und fester Soundrhythmus; Schussabschluss im Finale-Stil mit 85-Prozent-Tor. Neuer Anruf bei Joerg Rodewald ueber Post-it-Nummer und Originaltelefon. Schwierigeres Training und Telefon am echten Handy abnehmen.
+
+Stand 0.118: Startmusik versucht sofortiges Autoplay; bei Browsersperre startet der erste Titeltipp oder Musik starten die Musik ohne Spielstart. Training wieder Kleintor ohne Keeper mit sichtbarer Schussfigur. Minimaltelefon schliesst beim erfolgreichen Hoererklick und zeigt sofort den renovierten Container. Gemeinsame Ergebniskarten mit eigenem Pixelrahmen, Taler-Zahlen wieder sichtbar. Aaron sitzt nach Training auf der Bank mit Naehedialog und hoeherer Stimme. iPhone-Erstton, Trainingsgefuehl, Telefonuebergang und NPC vor Ort abnehmen.
