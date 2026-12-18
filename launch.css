@@ -16,7 +16,7 @@ html body #launch-screen button{margin:0;touch-action:manipulation}
 html body #launch-screen #launch-new{min-height:38px;font-size:10px!important}
 #launch-local-note{position:absolute;bottom:var(--launch-bottom);left:var(--launch-left);right:var(--launch-right);margin:0;text-align:center;font:8px/1.7 Minecraftia,monospace;color:#fff0ced9;text-shadow:2px 2px #210c13}
 #launch-retry{position:absolute;right:var(--launch-right);bottom:var(--launch-bottom)}
-#launch-player-scene{position:absolute;background:url('assets/gui/player_select_background.png?v=124') center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
+#launch-player-scene{position:absolute;background:url('assets/gui/player_select_background.png?v=125') center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
 #launch-player-art{position:absolute;left:70.3125%;top:83.333333%;transform:translate(-50%,-93.75%);width:128px;height:256px;image-rendering:pixelated;filter:drop-shadow(2px 3px #0005)}
 .launch-carousel{--picker-top:max(var(--launch-top),6dvh);position:absolute;top:calc((var(--picker-top) + 100dvh - var(--launch-bottom) - 62px)/2);height:min(calc(100dvh - var(--picker-top) - var(--launch-bottom) - 62px),520px);transform:translateY(-50%);left:var(--launch-left);width:min(36vw,460px)}
 #launch-player-list{position:absolute;inset:0 50px 0 0;display:flex;flex-direction:column;gap:10px;padding:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scroll-snap-type:y mandatory;scrollbar-width:none;mask-image:linear-gradient(to bottom,transparent,#000 18%,#000 82%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 18%,#000 82%,transparent)}

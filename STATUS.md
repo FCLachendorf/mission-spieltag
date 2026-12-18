@@ -1,3 +1,15 @@
+## Test 0.125 - Vereins-PC und letzte GUI-Details
+
+Vereins-PC startet ohne kuenstlichen Monitorrahmen bildschirmfuellend; Gesamtansicht mit Originalmonitor bleibt umschaltbar. Verlassen/Gesamtansicht bleiben unten links, ueberfluessiger Fenstersatz entfernt. Coin, Mines und Plinko oeffnen maximiert. Eckige groessere Einsatzfelder mit ausreichend Platz fuer Minecraftia-Ziffern; Mines-Raster richtet sich nach der tatsaechlich freien Hoehe, ohne Einsatzzeile oder letzte Reihe abzuschneiden.
+
+Mines zeigt sichere Felder mit gruener Vignette, Minen mit kurzem pixeligem Explosionsblitz vor dem Ergebnis. Weiter spielen startet genau eine neue Runde und zeigt deren Einsatz direkt am Button. Kopf und Zahl sind zwei Schaltflaechen mit animierter Muenze dazwischen: Spielen bestaetigt den Einsatz, die Seite startet die einzelne Runde; jede Einsatzaenderung erfordert erneute Bestaetigung. Plinko mit groesserem rotgoldenem Feld, leuchtenden Pins, kurzer Kugelspur und ausgepraegteren ballistischen Rueckspruengen. Einsaetze bleiben sichtbar und werden fuer alle Spiele auf das verfuegbare Guthaben begrenzt; kein automatischer Spieleinsatz ohne Klick. Auszahlungen und Gewinnwahrscheinlichkeiten unveraendert.
+
+Winalachs: 16 Sekunden insgesamt, zwei Haelften von je 7,25 Sekunden plus 1,5 Sekunden Halbzeit. Weniger zufaellige Nebeneignisse, jeweils drei letzte Aktionen mit Farbsymbolen, kompakte Statistik. Spieler mit unterschiedlichen Phasen, Laufwegen und Ballorientierung statt gespiegelten Teams. Ergebnis-Weiterleitung zur Begegnungsauswahl. Gespeicherte laufende 53-Sekunden-Spiele werden zeitlich umgerechnet; feststehende Resultate bleiben erhalten.
+
+Abschlussbild nach jedem gespielten Finale direkt im normalen Menue erneut aufrufbar. Erneutes Ansehen erzeugt keinen weiteren Dank. Fundstuecke mit grosser mittiger Grafik, zentriertem Titel darueber und lesbarem Text darunter. Zusaetzliche Anleitung-Buttons fuer Schnee und Fenster entfernt; erste automatische Vorfuehrung und Hinweis bleiben. Containerabschluss und Dank erst zurueck auf dem Vereinsgelaende aus 0.124 bleiben erhalten.
+
+Pruefung: isolierter echter Browser bei 667x375, 844x390 und 1920x1080: bildschirmfuellender PC, Einsatzfeld/Raster ohne Ueberlagerung, einmalige Abbuchung, direkter Mines-Neustart mit 120/70/50, Kopf/Zahl und Einsatzbestaetigung, 16-Sekunden-Spiel mit Halbzeit und Rueckkehr zur Auswahl, mittige Fundstuecke und Abschlussbild im Menue. Keine Browser-Ausnahmen. 180 konsistente Fussballsimulationen, Einzelabrechnung und Spielstanderhalt, 50 Mines-/Plinko-Runden und acht sichtbare Pinspruenge bestanden. Container-/Uwe-Ausloeser und Finale-Abschlussvarianten einschliesslich gespeicherter Danke-Phase bestanden. Subjektives Ballgefuehl und Klang auf echtem iPhone bleiben der Spielabnahme vorbehalten.
+
 ## Test 0.124 - Containerabschluss und Dank auf dem Vereinsgelaende
 
 Neuer container-ready-Hinweis nach Materialsortieren und Pfandspiel, vor Anschluss der Rasenheizung. Optionale Deko ist keine Voraussetzung. Nutzersatz grammatikalisch geglaettet. Kennung wird gespeichert, dadurch kein staendiges Wiederholen.
