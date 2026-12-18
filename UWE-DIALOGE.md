@@ -1,6 +1,6 @@
 # Uwe-Dialoge – Vorlage zum Bearbeiten
 
-Stand: Version 0.122. Die Texte wurden unverändert aus dem Spiel ausgelesen. In dieser Version sind noch keine neuen Formulierungen eingesetzt.
+Stand: Version 0.123. Deine überarbeiteten Texte sind eingesetzt; Rechtschreibung und Grammatik sind geglättet.
 
 So kannst du sie zurückschicken: Die Kennung in [eckigen Klammern] beibehalten und die nummerierten Texte durch deine Fassung ersetzen. Jede Nummer ist eine Sprechblasenseite. Du kannst Seiten hinzufügen oder streichen. Wenn auch der Zeitpunkt geändert werden soll, schreibe „Auslöser ändern: …“ dazu. Nur geänderte Abschnitte zurückschicken reicht.
 
@@ -18,117 +18,107 @@ Die Einführung öffnet sich beim ersten kurzen Stillstand. Weitere neue Hinweis
 
 Wann: Beim ersten Spielstart, sobald du kurz stillstehst. Drei Textseiten.
 
-1. Moin! Uwe hier. Schön, dass du da bist! Unser Lachtestadion hat den Winter nicht ganz so gut überstanden.
+1. Moin! Uwe hier. Schön, dass du da bist! Der Winter hat dem Lachtestadion wohl ordentlich zugesetzt.
 
-2. Schau dich erst mal um und sammle die Fundstücke in allen drei Bereichen ein. Tippe auf Aufsammeln oder drück E.
+2. Schau dich mal um und sammle all unsere Trainingsmaterialien wieder zusammen, die überall verteilt sind.
 
-3. Oben links findest du immer deine nächste Aufgabe. Rechts geht's zum Training. Wir kriegen das zusammen hin!
+3. Wenn du dir mal nicht sicher bist, was deine nächste Aufgabe ist, kannst du oben links klicken oder mich noch mal oben rechts fragen. Wir kriegen das zusammen hin!
 
 ## [materials]
 
-Wann: Alle Fundstücke gesammelt; erstes Training noch nicht abgeschlossen, Fenster noch nicht gereinigt und Container noch nicht renoviert.
+Wann: Alle Fundstücke gesammelt, erstes Training noch nicht abgeschlossen. Enthält jetzt auch die Erklärung zum Trainingsmaterial.
 
 1. Na, das ging ja flott! Jetzt fehlt uns nur noch ein bisschen Geld für den Container.
 
 2. Bau drüben das Training auf und schieß drei Tore hintereinander. Dann können wir hier richtig loslegen.
 
-## [training]
-
-Wann: Trainingsmaterial ist freigeschaltet (alle Fundstücke gesammelt), aber noch nicht alle drei Stationen aufgebaut.
-
-1. Hol bitte das Material und den Ballsack am Geräteraum. Bring beides zum Trainingsfeld rechts und bau die drei Stationen auf.
+3. Dafür brauchst du das Material von der Garage. Bring beides zum Trainingsfeld und bau die drei Stationen auf.
 
 ## [training-ready]
 
 Wann: Alle drei Trainingsstationen stehen; Parcours oder die ersten drei Tore fehlen noch.
 
-1. Das Training steht! Jetzt will ich sehen, was du am Ball kannst.
+1. Das sieht nach einem ordentlichen Training aus! Jetzt will ich sehen, was du am Ball kannst.
 
-2. Dribbel durch den Parcours und weich den Hindernissen aus. Wenn du hängenbleibst, versuch den Abschnitt noch mal.
+2. Dribbel durch den Parcours und weich den Hindernissen aus.
 
-3. Danach brauchst du drei Tore in Folge: Erst Richtung und Höhe stoppen, dann 1,5 Sekunden dem grünen Bereich folgen.
+3. Dann möchte ich drei Buden sehen, vorher wird kein Feierabend gemacht!
 
 ## [practice-done]
 
 Wann: Parcours abgeschlossen und drei Tore geschafft. Einmalig; nicht nach jeder wiederholten Dreierserie.
 
-1. Stark! Drei Dinger in Folge. Dafür gibt's beim ersten Mal 60 Taler.
+1. Stark! Das waren ja drei ordentliche Fackeln. Dafür gibt’s beim ersten Mal 60 Taler.
 
-2. Weitere Dreierserien bringen jeweils 15 Taler. Jetzt können wir uns um den Container kümmern.
+2. Wenn du irgendwann noch mal ein bisschen Geld brauchst, schieß ein paarmal aufs Tor. Für drei Tore in Folge kannst du dir jeweils 15 Taler verdienen.
 
-## [snow]
+3. Jetzt kümmern wir uns um den Container. Dafür musst du bitte mal die Türen mit der Schaufel freiräumen und das Fenster reparieren.
 
-Wann: Alle Fundstücke gesammelt und Fenster gereinigt; beide Eingänge sind noch nicht vollständig frei und der Container noch nicht renoviert.
-
-1. Das Fenster sieht doch schon wieder ordentlich aus!
-
-2. Rechts an der Garage steht die Schaufel. Mach bitte beide Eingänge frei, dann kommen wir endlich wieder rein.
+Alternative für Seite 1, wenn die ersten drei Schüsse nicht alle getroffen haben: Na ja, war in Ordnung. An der Treffsicherheit müssen wir vielleicht noch feilen, aber sonst sah das schon ganz gut aus.
 
 ## [ready]
 
 Wann: Erstes Training, Fundstücke, Fenster und beide Eingänge sind erledigt; Container noch nicht renoviert.
 
-1. Prima, jetzt sind die Vorarbeiten erledigt. Ruf Jörg Rodewald am Telefon rechts neben dem Container an. Für 70 Taler bekommen wir das Material und den Container wieder fit.
+1. Das läuft ja super mit dir! Der Container ist aber eine Nummer zu groß. Ruf mal Jörg Rodewald per Telefon an, der kümmert sich drum. Aber das wird wohl ziemlich teuer.
 
 ## [container]
 
-Wann: Container gerade renoviert; Material noch nicht vollständig einsortiert.
+Wann: Container renoviert und erstmals betreten. Gilt für beide Innenräume.
 
-1. Mensch, von außen sieht unser Container wieder richtig gut aus!
+1. Hier drin sieht es aus wie im Schweinestall. Räum bitte die ganzen Materialien in die Regale.
 
-2. Drinnen ist noch Chaos. Am linken Regal gehören immer drei gleiche Sachen in ein Fach. Die drei freien Plätze helfen dir beim Umsortieren.
+2. Danach kannst du auch gerne die Pfandkisten sortieren. Natürlich gibt’s dafür auch eine kleine Belohnung.
 
-3. Weihnachtsdeko kannst du übrigens auch aufhängen, wenn du Lust hast. Das ist freiwillig.
-
-## [tidy]
-
-Wann: Der Text ist vorhanden, wird derzeit aber an keiner Stelle automatisch oder gezielt ausgelöst. Reservetext zur optionalen Deko.
-
-1. Neben der Bank stehen drei Kartons mit Weihnachtsdeko. Bring sie zu den Markierungen draußen, wenn du magst.
+3. Wenn dir langweilig ist, kannst du auch die alte Weihnachtsdeko neben der Bank draußen aufhängen.
 
 ## [deco]
 
 Wann: Alle drei Dekokartons draußen abgestellt; Dekoration noch nicht für zehn Taler aufgebaut. Optional.
 
-1. Jetzt fehlt nur noch das Schmücken! Für 10 Taler geht's an der mittleren Markierung los.
+1. Die Vorarbeit hast du jetzt schon geleistet, aber der Strom ist nicht gratis. Deswegen kostet das Aufhängen wohl ein paar Taler.
 
 ## [heating]
 
 Wann: Rasenheizung erfolgreich angeschlossen.
 
-1. Die Rasenheizung läuft! Der Platz taut langsam auf. Räume jetzt die Tribüne auf; danach können wir kreiden.
+1. Die Rasenheizung läuft! Der Platz taut langsam auf. Kümmer dich bitte um die Tribüne, damit wir auch ein paar Zuschauer beim großen Finale haben können.
+
+2. Wenn du das alles gemacht hast, brauchen wir auch jemanden, der den Platz kreidet. Mal schauen, wer sich da findet.
 
 ## [matchday]
 
-Wann: Erstes Training erledigt, Rasenheizung bereits an, Kiosk noch nicht renoviert. Kann direkt nach heating folgen.
+Wann: Nach dem Kreiden: Heizung und Tribüne fertig, alle Linien gekreidet, Kiosk-Schicht noch nicht abgeschlossen.
 
-1. Jetzt geht's ans Eingemachte: Wir wollen hier endlich wieder einen richtigen Spieltag erleben!
+1. Langsam ist das ganze Stadion nicht wiederzuerkennen.
 
-2. Verbinde die Rasenheizung, räume die Tribüne auf und kreide den aufgetauten Platz. Danach ist der Kiosk dran.
-
-3. Fehlen dir Taler? Drei weitere Trainingstore in Folge bringen dir jeweils 15.
+2. Hilf Pavel einmal beim Kiosk und sorg dafür, dass unsere Auswechselspieler während des Finales alle kräftig genährt sind.
 
 ## [final-ready]
 
 Wann: Training, Heizung, Tribüne, Kreiden, Kiosk-Renovierung und Kiosk-Schicht sind fertig; noch kein Pokalsieg.
 
-1. Geschafft! Alles ist bereit für das Pokalfinale. Geh zur Auswechselbank und wähle deine Schützen und deinen Torwart.
+1. Top, gut gemacht!
 
-2. Nach 90 Minuten steht es unentschieden. Du schießt Elfmeter und stehst danach selbst im Tor. Fünf Schüsse pro Team, bei Gleichstand Sudden Death.
+2. Leider steht es nach 90 Minuten unentschieden. Wir müssen wohl ins Elfmeterschießen.
 
-3. Viel Erfolg! Hol uns den Pokal nach Lachendorf.
+3. Geh zur Auswechselbank und wähle deine Schützen und deinen Torwart.
+
+4. Viel Erfolg! Hol den Pokal im Revierderby!
 
 ## [final-win]
 
 Wann: Direkt nach einem gewonnenen Elfmeterschießen, nach der Pokalpräsentation und vor der Abschlusskarte.
 
-1. Da ist das Ding! Wir haben den Pokal gewonnen! Den holen wir gemeinsam nach Lachendorf!
+1. Da ist das Ding! Wir haben den Pokal gewonnen!
 
 ## [final-loss]
 
 Wann: Direkt nach einem verlorenen Elfmeterschießen, vor der Abschlusskarte.
 
-1. Dieses Mal hat es leider nicht zum Pokal gereicht. Aber unser Lachtestadion steht wieder, und das haben wir dir zu verdanken!
+1. Was für eine Blamage, im Revierderby verloren.
+
+2. Na ja, hilft wohl alles nichts. Wenn du es noch gewinnen möchtest, müssen wir den Schiedsrichter bestechen. Dafür musst du noch mal 25 Taler bezahlen.
 
 ## [final-thanks:sieg]
 
@@ -140,24 +130,10 @@ Wann: Nach der Abschlusskarte, beim Übergang ins freie Spielen; Pokal schon min
 
 Wann: Nach der Abschlusskarte, beim Übergang zurück aufs Gelände; noch kein Pokalsieg.
 
-1. Danke fürs Spielen! Wir hoffen, es hat dir Spaß gemacht. Schau dich ruhig noch um. Im Training kannst du weitere Taler verdienen und dann noch einmal um den Pokal antreten.
+1. Danke fürs Spielen! Wir hoffen, es hat dir Spaß gemacht, auch wenn nicht alles rund lief.
 
-## [complete]
-
-Wann: Zusätzlicher allgemeiner Siegtext für ältere Spielstände. Im normalen neuen Finale wird er bereits als gesehen markiert, damit er nicht zusätzlich zu final-win erscheint.
-
-1. Da ist das Ding! Wir haben den Pokal gewonnen!
-
-2. Vom verschneiten Container bis zum Finale hast du alles mit aufgebaut. Danke für deinen Einsatz beim FC. Schau dich ruhig noch ein bisschen um!
+2. Schau dich ruhig noch um. Im Training kannst du weitere Taler verdienen und noch einmal um den Pokal antreten.
 
 ## [hint] – dynamischer Aufgabenhinweis
 
-Wann: Du drückst „Uwe“, obwohl gerade kein neuer Dialog ansteht. Uwe liest den aktuellen Aufgabentitel und die Aufgabenbeschreibung vor, genau wie sie oben links im Aufgabenfenster stehen. Dafür gibt es keinen einzelnen festen Satz. Beispiel: „Kiosk herrichten. Den alten Kiosk am Spielfeld für 20 Taler herrichten.“ Falls du diesen Fall ändern möchtest, kannst du entweder einen allgemeinen [hint]-Text vorgeben oder einen eigenen Hinweis pro Aufgabe.
-
-## Auffälligkeiten für deine Überarbeitung
-
-- [matchday] bittet noch darum, die Heizung anzuschließen, obwohl sie für diesen Dialog schon an sein muss.
-- [materials] und [training] erklären kurz nacheinander den Trainingsaufbau. Man könnte die beiden Texte später zusammenführen oder ihre Aufgaben klarer trennen.
-- [tidy] wird momentan nicht ausgelöst. Du kannst entscheiden, ob er künftig gebraucht wird.
-- [complete] ist im regulären Finale durch [final-win] ersetzt; für ältere Spielstände liegt er noch vor.
-- Aarons Satz ist ein eigener NPC-Dialog und gehört nicht zu Uwes Texten: „Hier auf der Bank ist es eigentlich ganz bequem.“
+Über Uwe ohne neuen Hinweis werden weiterhin der aktuelle Aufgabentitel und die Aufgabenbeschreibung vorgelesen.

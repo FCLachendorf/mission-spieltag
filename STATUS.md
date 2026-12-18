@@ -1,3 +1,11 @@
+## Test 0.123 - Uwes neue Dialoge und laengere NPC-Gespraeche
+
+Nutzervorlagen sprachlich geglaettet und nah am Wortlaut eingesetzt. Trainingsmaterial in materials zusammengefuehrt, Schneeanweisung in practice-done; training, snow, tidy und zusaetzlichen complete-Dialog aus dem aktiven Ablauf entfernt. practice-done hat je nach drei ersten Treffern oder vorherigen Fehlversuchen eine andere erste Seite. Container-Hinweis erst beim Betreten eines Innenraums, Kioskhinweis erst nach fertigem Kreiden. Sieg-/Niederlagen- und Danke-Seiten wie vorgegeben, inklusive 25-Taler-Scherz; Kaufpreise unveraendert. UWE-DIALOGE.md entspricht dem neuen Stand.
+
+NPC-Gespraeche dauern zwoelf Sekunden mit vier etwa dreisekuendigen Sprechphasen. Jede Antwort verwendet ein anderes Originalmotiv als die unmittelbar vorherige Blase. Linke Person verwendet gespiegelte Grafik, rechte das Original mit entsprechendem Zipfel. Gespraechsorte bleiben reserviert.
+
+Pruefung: gezielte Text-/Ausloesertests, 12-Sekunden-Gespraech mit Antwortwechsel und Spiegelung, 600-Sekunden-NPC-Simulation und Hof-/Spielstandlogik bestanden. Browser fuer Karten-/Kaufhinweise, Original-Sprechblasen und Finale-Abschlussvarianten geprueft.
+
 ## Test 0.122 - Schnellere Minimap, Kaufhinweise und Original-Sprechblasen
 
 M oeffnet und schliesst am PC die Karte, ohne Bildschirmhinweis. Keine Reaktion in Eingabefeldern, anderen Dialogen oder bei gehaltenem M; Grossbuchstabe ebenfalls unterstuetzt.
