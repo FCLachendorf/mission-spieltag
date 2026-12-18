@@ -1,3 +1,15 @@
+## Test 0.127 - Gleichzeitige Trainingsmarker und PC-Taskleiste
+
+Alle drei noch nicht aufgebauten Trainingsstationen erhalten gleichzeitig die vorhandenen Objective-Ringe und Marker. Freie Aufbaureihenfolge bleibt erhalten; bereits gebaute Stationen verschwinden aus den Zielen. Der Richtungspfeil orientiert sich am naechsten fehlenden Stationspunkt. Fruehe Interaktionskreise fuer Fenster, Telefon und Rasenheizung entfernt: Fenster erst nach dem ersten Trainingsabschluss, Telefon nach Fenster/Schnee, Heizung erst nach Container/Material/Pfand. Wiederholungen nach abgeschlossenem Spiel bleiben.
+
+Trainingsanleitung passt sich an den gespeicherten Parcoursabschluss an: davor gesamte Vorfuehrung, danach nur neun Sekunden Schussanleitung mit Richtung, Hoehe und Kraftkontrolle. Gleiche Anleitung-Schaltflaeche, kein weiterer Hilfeknopf. Tutorial pausiert die aktive Mechanik wie bisher.
+
+PC-Verlassen und Nah-/Gesamtansicht sind jetzt echte Windows-Schaltflaechen innerhalb der Taskleiste. Externe Leiste und ihr reservierter Bildschirmbereich entfallen. Taskleiste 40 Pixel, Fenstersymbole groesser; Safe Areas weiter beruecksichtigt. Beide Ansichten bleiben bedienbar, Startmenue begrenzt sich auf die verfuegbare Monitorhoehe und laesst sich scrollen. Bestehende normalisierte Symbolpositionen und verschobene eigene Anordnungen bleiben gespeichert. Ueberfluessige Winalachs-Fusszeile entfernt.
+
+BIERPONG-PLAN.md dokumentiert den vorhandenen Assetbestand, eine mobile Wischmechanik, Ball-/Becherrandphysik, Gegnerportraets aus vorhandenen Figuren und vier zuerst benoetigte neue Texturen. Minispiel noch nicht als fertiges neues Spiel eingebunden; Welt-Tisch unveraendert. Feste Kamera von Rot nach Blau vermeidet eine zweite Pflichtperspektive; weitere Regeln/Perspektiven erst nach getestetem Kern.
+
+Pruefung: freie Stationsreihenfolge 3-1-2, Markerzahl 3/2/1, Aufgabenfreischaltung und Heizung-Wiederholung bestanden. Trainingsmaterial-/Serien- und Sammlerrouten-Pruefungen bestanden. Echter isolierter Browser bei 667x375, 844x390 und 1920x1080: PC-Buttons innerhalb der Taskleiste anklickbar in beiden Ansichten, Taskleiste am blauen Bildschirm, Nahansicht nutzt volle Hoehe, Mines-Raster/Abrechnung/Wechsel, Plinko, Tippfelder und Winalachs unveraendert funktionsfaehig. Schussanleitung nach Parcours ohne Laufteil und vollstaendige Anleitung davor geprueft. Keine Browser-Ausnahmen. Echte iPhone-Safari-Abnahme weiterhin durch Spielen pruefen.
+
 ## Test 0.126 - Bedienbarer Vereins-PC und ruhigere Vereinsanlage
 
 Training: Verlassen statt Zurueck, daneben wieder Anleitung mit der vorhandenen Schuss-/Parcoursvorfuehrung. Anleitung pausiert die Trainingsmechanik. Finale-Steuerung unveraendert.
