@@ -14,7 +14,7 @@ module.exports=async function browserCheck({html,source,tag='mission-check',temp
   const run=async expression=>{const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw Error(r.exceptionDetails.exception?.description||r.exceptionDetails.text);return r.result.value;};
   const screenshot=async name=>{const result=await cdp('Page.captureScreenshot',{format:'png'}),file=path.join(tempRoot,tag+'-'+name+'.png');fs.writeFileSync(file,Buffer.from(result.data,'base64'));return file;};
   await cdp('Page.enable');await cdp('Runtime.enable');await cdp('Emulation.setFocusEmulationEnabled',{enabled:true});await cdp('Page.bringToFront');await cdp('Page.navigate',{url});for(let i=0;i<180;i++){if(await run('!!globalThis.preview?.ready'))break;if(i===179)throw Error('Game did not load '+JSON.stringify(await run('({url:location.href,status:document.getElementById("load-status")?.textContent,missing:globalThis.preview?.missing})'))+' Errors: '+JSON.stringify(errors));await sleep(100);}
-  const result=await check({cdp,run,screenshot,sleep});return{...result,errors};
+  let result;try{result=await check({cdp,run,screenshot,sleep});}catch(e){e.message+=" Browser errors: "+JSON.stringify(errors);throw e;}return{...result,errors};
  }finally{
   ws?.close();if(browserSocket)await new Promise(resolve=>{const s=new WebSocket(browserSocket),timer=setTimeout(resolve,2000);s.onopen=()=>s.send(JSON.stringify({id:1,method:'Browser.close'}));s.onclose=()=>{clearTimeout(timer);resolve();};s.onerror=()=>{clearTimeout(timer);resolve();};});chrome.kill();server.close();
  }

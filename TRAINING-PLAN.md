@@ -1,10 +1,10 @@
-# Training - Feinschliff 0.118
+# Training - Feinschliff 0.119
 
 Lauffigur, Beschleunigung 185 bis 430, feste Schritte/Ballkontakte (300/600 ms) und gespeicherte Erleichterung aus 0.117 bleiben erhalten.
 
 Schussabschluss wieder am originalen props/goal_small in alter Groesse, ohne Torwart. Ausgewaehlte Figur laeuft sichtbar an und schiesst, Sound beim Ballkontakt. Zielmarker und Trefferpruefung liegen auf der tatsaechlichen Kleintoroeffnung. Drei Treffer in Folge und unveraenderte Belohnung 60/15 Taler. Fehlschussanzeige als klarer Pixel-X-Sprite.
 
-Aaron sitzt nach abgeschlossenem Training auf der Bank und spricht bei Annaeherung mit eigener hoeherer Stimme. Gemeinsame Minispiel-Ergebnisse haben eine eigene rot-schwarz-goldene Pixeloberflaeche.
+Aaron sitzt nach abgeschlossenem Training auf der Bank und spricht nur nach manueller Aktion mit eigener hoeherer Stimme. Gemeinsame Minispiel-Ergebnisse haben eine eigene rot-schwarz-goldene Pixeloberflaeche.
 
 Automatisierte Browser- und Modellpruefungen bestanden. Schwierigkeit, Audiogefuehl und Touch-Bedienung bitte auf dem echten iPhone abnehmen.
 

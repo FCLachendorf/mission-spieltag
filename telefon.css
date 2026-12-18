@@ -4,7 +4,7 @@ html body dialog#telefon{width:100vw;height:100dvh;max-width:none;max-height:non
 .telefon-art{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);aspect-ratio:146/192;image-rendering:pixelated}
 #telefon-image{display:block;width:100%;height:100%;image-rendering:pixelated;filter:drop-shadow(5px 7px #0008)}
 #telefon-note{position:absolute;right:-22%;top:-2%;width:32%;height:auto;transform:rotate(5deg);image-rendering:pixelated;filter:drop-shadow(2px 3px #0005);pointer-events:none}
-#telefon-display{position:absolute;left:48%;top:16.5%;width:41%;height:9%;display:grid;place-items:center;overflow:hidden;font:clamp(16px,3.8dvh,27px)/1 Minecraftia,monospace;letter-spacing:2px;color:#19251c;text-shadow:1px 1px #91a18166;pointer-events:none}
+#telefon-display{position:absolute;left:48%;top:18.5%;width:41%;height:9%;display:grid;place-items:center;overflow:hidden;font:clamp(16px,3.8dvh,27px)/1 Minecraftia,monospace;letter-spacing:2px;color:#19251c;text-shadow:1px 1px #91a18166;pointer-events:none}
 html body #telefon :is(.telefon-key,#telefon-call){position:absolute;margin:0;padding:0!important;min-height:0;min-width:0;border:0!important;border-image:none!important;box-shadow:none!important;border-radius:0;background:transparent!important;touch-action:manipulation}
 html body #telefon .telefon-key:active:not(:disabled){background:#fff3b65c!important}
 html body #telefon :is(.telefon-key,#telefon-call):focus-visible{outline:2px solid #ffe6a0;outline-offset:-2px}

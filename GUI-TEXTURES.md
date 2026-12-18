@@ -65,3 +65,12 @@ Wenn die ersten drei Dateien vorliegen, bauen wir daraus die Pfandspiel-Referenz
 Gemeinsame CSS-Variablen und Klassen fuer Rahmen, Schriftgroessen, Buttonzustaende, Abstaende und Zaehler. Touchflaechen mindestens 44 logische Pixel, Hauptaktionen vorzugsweise 48. Rasterhoehen, Szenen und Spiellogik bleiben pro Minispiel passend zum Inhalt.
 
 Danach uebertragen wir die Grundlage auf Haupt-HUD und Minimap, Uwe, Einstellungen, Fenster-Minispiel, Regalsortieren, Pfandspiel, Kiosk und Training/Elfmeter. Das Sammelheft behaelt seine Seitengrafiken und bekommt dieselben Navigationsbuttons. Abschliessend entsteht eine Referenzseite mit Beispielbauteilen und allen Zustaenden als Vorlage fuer neue Minispiele.
+
+
+## Ergebnisfenster - Zeichenvorgabe 0.119
+
+Pflicht: assets/gui/result_panel.png, 192x112 Pixel, PNG mit Transparenz nur ausserhalb der Rahmenkontur. Gleiche Palette und Lichtkante wie button_primary/button_secondary, dunkles Weinrot beziehungsweise sehr dunkle Innenflaeche und feiner brauner Rahmen. Keine Schrift, Buttons, Zahlen oder fest eingebaute gruene Balken.
+
+Acht Pixel Rand an allen Seiten fuer feste Ecken und dehnbare gerade Kanten. Innenflaeche ruhig und moeglichst gleichmaessig, damit sie sich verzerrungsfrei fuellen laesst. Wichtige Verzierungen nur in den Ecken; keine Dekoration quer ueber dehnbare Kanten. Mittig mindestens 160x80 Pixel frei halten. Text und vorhandene Buttons werden separat daruebergelegt. Ein Panel reicht fuer Sieg und Fehlschlag.
+
+Optional: assets/gui/result_success.png und result_fail.png, je 24x24 Pixel, transparenter Hintergrund, dieselbe Palette. Kleiner Pixelhaken/Stern fuer Erfolg und kantiges Pixelkreuz fuer Fehlschlag. Keine zweiten Buttonvarianten erforderlich.
