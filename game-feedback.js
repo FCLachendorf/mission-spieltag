@@ -21,5 +21,6 @@
   if(!Number.isFinite(value))return;for(const node of document.querySelectorAll('[data-game-balance]'))node.textContent=String(value);
   const delta=previousBalance===null?0:value-previousBalance;previousBalance=value;if(!silent&&delta)money(delta);
  }
- globalThis.FCLFeedback={outcome,money,balance};
+ function notice(text,{host=activeHost()}={}){host.querySelector('.feedback-notice')?.remove();const pop=document.createElement('p');pop.className='feedback-notice';pop.dataset.world=String(host===document.body);pop.setAttribute('role','status');pop.setAttribute('aria-live','polite');pop.textContent=text;host.append(pop);removeLater(pop,2800);}
+ globalThis.FCLFeedback={outcome,money,balance,notice};
 })();

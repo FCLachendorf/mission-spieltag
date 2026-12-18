@@ -16,3 +16,7 @@
 @media(prefers-reduced-motion:reduce){.feedback-pulse{display:none}.feedback-money{animation-name:game-feedback-static}}
 
 #telefon .game-feedback-layer{display:none}
+.feedback-notice{position:absolute;z-index:1001;left:50%;top:50%;transform:translate(-50%,-50%);width:max-content;max-width:min(440px,calc(100% - 96px));margin:0;padding:12px 16px;background:#380c10ed;border:2px solid #a34a3d;box-shadow:3px 3px #10060980;color:#fff0ce;font:clamp(10px,1.5vw,14px)/1.9 Minecraftia,monospace;text-align:center;white-space:pre-line;pointer-events:none;animation:purchase-notice 2.7s linear both}
+.feedback-notice[data-world="true"]{position:fixed}
+@keyframes purchase-notice{0%,85%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){.feedback-notice{animation:none}}
