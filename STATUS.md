@@ -1,3 +1,11 @@
+## Test 0.124 - Containerabschluss und Dank auf dem Vereinsgelaende
+
+Neuer container-ready-Hinweis nach Materialsortieren und Pfandspiel, vor Anschluss der Rasenheizung. Optionale Deko ist keine Voraussetzung. Nutzersatz grammatikalisch geglaettet. Kennung wird gespeichert, dadurch kein staendiges Wiederholen.
+
+Dank nach Sieg und Niederlage erst nach Schliessen der Abschlusskarte auf der Weltkarte: Finalszene, Konfetti und Crowd-Audio werden vorher beendet, Weltbild sofort gezeichnet, Uwe verwendet die normale Welt-Sprechblase. Dank-Endbutton lautet Alles klar statt erneut Zum Vereinsgelaende. Gespeicherte thanks-Phase setzt beim Laden direkt auf dem Gelaende fort, ohne Finalszene erneut zu oeffnen. Abschlusskarte erneut ansehen loest weiterhin keinen weiteren Dank aus.
+
+Gezielter Browsertest fuer beide Dankvarianten einschliesslich gespeicherter thanks-Phase und Container-Ausloesertest bestanden. Finale-Regressionspruefung auf neuen Welt-Uebergang angepasst. UWE-DIALOGE.md aktualisiert.
+
 ## Test 0.123 - Uwes neue Dialoge und laengere NPC-Gespraeche
 
 Nutzervorlagen sprachlich geglaettet und nah am Wortlaut eingesetzt. Trainingsmaterial in materials zusammengefuehrt, Schneeanweisung in practice-done; training, snow, tidy und zusaetzlichen complete-Dialog aus dem aktiven Ablauf entfernt. practice-done hat je nach drei ersten Treffern oder vorherigen Fehlversuchen eine andere erste Seite. Container-Hinweis erst beim Betreten eines Innenraums, Kioskhinweis erst nach fertigem Kreiden. Sieg-/Niederlagen- und Danke-Seiten wie vorgegeben, inklusive 25-Taler-Scherz; Kaufpreise unveraendert. UWE-DIALOGE.md entspricht dem neuen Stand.

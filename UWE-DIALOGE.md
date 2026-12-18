@@ -1,6 +1,6 @@
 # Uwe-Dialoge – Vorlage zum Bearbeiten
 
-Stand: Version 0.123. Deine überarbeiteten Texte sind eingesetzt; Rechtschreibung und Grammatik sind geglättet.
+Stand: Version 0.124. Deine überarbeiteten Texte sind eingesetzt; Rechtschreibung und Grammatik sind geglättet.
 
 So kannst du sie zurückschicken: Die Kennung in [eckigen Klammern] beibehalten und die nummerierten Texte durch deine Fassung ersetzen. Jede Nummer ist eine Sprechblasenseite. Du kannst Seiten hinzufügen oder streichen. Wenn auch der Zeitpunkt geändert werden soll, schreibe „Auslöser ändern: …“ dazu. Nur geänderte Abschnitte zurückschicken reicht.
 
@@ -72,6 +72,12 @@ Wann: Container renoviert und erstmals betreten. Gilt für beide Innenräume.
 
 3. Wenn dir langweilig ist, kannst du auch die alte Weihnachtsdeko neben der Bank draußen aufhängen.
 
+## [container-ready]
+
+Wann: Material einsortiert und Pfandspiel abgeschlossen, Rasenheizung noch nicht angeschlossen. Optionale Deko ist nicht erforderlich.
+
+1. Sieht wieder alles gut hier drinnen aus. Dann würde ich sagen, kümmern wir uns jetzt mal ums Spielfeld fürs große Finale heute.
+
 ## [deco]
 
 Wann: Alle drei Dekokartons draußen abgestellt; Dekoration noch nicht für zehn Taler aufgebaut. Optional.
@@ -122,13 +128,13 @@ Wann: Direkt nach einem verlorenen Elfmeterschießen, vor der Abschlusskarte.
 
 ## [final-thanks:sieg]
 
-Wann: Nach der Abschlusskarte, beim Übergang ins freie Spielen; Pokal schon mindestens einmal gewonnen.
+Wann: Nach dem Verlassen des Finales auf dem Vereinsgelände; Pokal schon mindestens einmal gewonnen.
 
 1. Danke fürs Spielen! Wir hoffen, es hat dir Spaß gemacht. Du kannst jetzt in Ruhe übers Vereinsgelände laufen und alle Minispiele noch einmal spielen.
 
 ## [final-thanks:niederlage]
 
-Wann: Nach der Abschlusskarte, beim Übergang zurück aufs Gelände; noch kein Pokalsieg.
+Wann: Nach dem Verlassen des Finales auf dem Vereinsgelände; noch kein Pokalsieg.
 
 1. Danke fürs Spielen! Wir hoffen, es hat dir Spaß gemacht, auch wenn nicht alles rund lief.
 
