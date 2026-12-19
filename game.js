@@ -1,7 +1,7 @@
 'use strict';
 (() => {
 const $=id=>document.getElementById(id),canvas=$('world'),ctx=canvas.getContext('2d',{alpha:false});
-const ASSET_VERSION='130',WORLD_PLAYER_SCALE=1.17;
+const ASSET_VERSION='131',WORLD_PLAYER_SCALE=1.17;
 // Visible body height and foot anchor are independent of transparent file padding.
 const WORLD_CHARACTERS=FCLPenalty.players.map(({id,name,sprite})=>({id,name,sprite}));
 const WORLD_CHARACTER={id:'julio',folder:'characters/penalty/fc/julio/',width:64,height:128,foot:120,visibleHeight:113,worldHeight:40.425*WORLD_PLAYER_SCALE};

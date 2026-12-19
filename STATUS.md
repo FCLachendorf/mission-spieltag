@@ -1,3 +1,11 @@
+## Test 0.131 - Lesbare Grossansicht fuer die Homescreen-Vorfuehrung
+
+Sichtbarer GUI-Button Video vergroessern unter dem Clip, mindestens 44 Pixel hoch und mit groesserer Schrift. Der Hinweis behaelt einen festen Bedienbereich, auch bei nur 315 Pixel hoher mobiler Browserflaeche. Zusatzhinweis zum direkten Weiterspielen steht bei den Erklaerschritten.
+
+iPhone: vorhandenen nativen Video-Vollbildplayer direkt aus der Button-Geste oeffnen. Andere passende Browser: Fullscreen-API fuer die grosse Vorfuehrung mit ausgeblendeter Navigationsleiste anfragen. Ohne Unterstuetzung oder bei Ablehnung vergroessert dieselbe Ansicht innerhalb des Spiels; keine neue Datei, kein zweiter Player und kein Neustart des Clips. Sichtbare Rueckkehr zur Erklaerung, Pause/Abspielen, Escape-/Browser-Vollbild-Ende und iPhone-Ende-Ereignis. Titel/Weiterspielen raeumen den Vollbildzustand auf. Einmaliger Hinweisstand v3, damit die verbesserte mobile Erklaerung im Browser noch einmal erscheint; vorhandene Spielstaende bleiben erhalten.
+
+Gezielte Browserpruefung fuer iPhone-/Android-Ansichten bei 667x315, 667x375, 844x390 und 956x440 mit sicheren Raendern. Button sichtbar/antippbar, Video deutlich groesser, Rueckkehr ohne Sprung oder Aenderung einer Pause, nicht verfuegbares/abgelehntes Vollbild, nativer iPhone-API-Aufruf aus echter Button-Geste sowie echtes Chromium-Vollbild und dessen Rueckkehr. Echte iPhone-Systemplayer-Steuerung bleibt am Geraet zu pruefen. Keine Desktoptexturen angefordert oder abgeglichen; bestehende Clips unveraendert.
+
 ## Test 0.130 - Homescreen-Clips, gemischte Bierponggegner und Endkarte
 
 Zwei zwoelf Sekunden lange stumme MP4-Vorfuehrungen fuer iPhone/Safari und Android/Chrome, je mit dem vorhandenen Spiel und erkennbaren Beispiel-Browsermenues, Hinzufuegen/Installieren und Spielsymbol. Keine echten Handyaufnahmen. Text bleibt daneben. H.264/yuv420p/faststart, 768x432 bei 15 FPS, zusammen 303.219 Bytes. Poster statt Autoplay bei reduzierter Bewegung, eigener Pauseknopf, Pause beim Weiterspielen oder versteckter Seite. Laden erst beim mobilen Hinweis. Hinweis v2 einmalig; als Web-App und am Desktop weiterhin uebersprungen. Schritte anhand offizieller Apple-/Google-Hilfe formuliert.

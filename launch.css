@@ -16,7 +16,7 @@ html body #launch-screen button{margin:0;touch-action:manipulation}
 html body #launch-screen #launch-new{min-height:38px;font-size:10px!important}
 #launch-local-note{position:absolute;bottom:var(--launch-bottom);left:var(--launch-left);right:var(--launch-right);margin:0;text-align:center;font:8px/1.7 Minecraftia,monospace;color:#fff0ced9;text-shadow:2px 2px #210c13}
 #launch-retry{position:absolute;right:var(--launch-right);bottom:var(--launch-bottom)}
-#launch-player-scene{position:absolute;background:url('assets/gui/player_select_background.png?v=130') center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
+#launch-player-scene{position:absolute;background:url('assets/gui/player_select_background.png?v=131') center/100% 100% no-repeat;image-rendering:pixelated;pointer-events:none}
 #launch-player-art{position:absolute;left:70.3125%;top:83.333333%;transform:translate(-50%,-93.75%);width:128px;height:256px;image-rendering:pixelated;filter:drop-shadow(2px 3px #0005)}
 .launch-carousel{--picker-top:max(var(--launch-top),6dvh);position:absolute;top:calc((var(--picker-top) + 100dvh - var(--launch-bottom) - 62px)/2);height:min(calc(100dvh - var(--picker-top) - var(--launch-bottom) - 62px),520px);transform:translateY(-50%);left:var(--launch-left);width:min(36vw,460px)}
 #launch-player-list{position:absolute;inset:0 50px 0 0;display:flex;flex-direction:column;gap:10px;padding:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y;scroll-snap-type:y mandatory;scrollbar-width:none;mask-image:linear-gradient(to bottom,transparent,#000 18%,#000 82%,transparent);-webkit-mask-image:linear-gradient(to bottom,transparent,#000 18%,#000 82%,transparent)}
@@ -71,3 +71,24 @@ html body #launch-screen #launch-music{position:absolute;right:var(--launch-righ
 html body #launch-install-play{font-size:8px!important;min-height:26px;margin:0;padding:3px 6px;flex-shrink:0}
 
 #launch-install .launch-confirm-panel::-webkit-scrollbar{display:none}
+
+/* Large video button remains readable with the mobile browser chrome visible. */
+html body #launch-install-expand{min-height:44px;margin:0;font-size:clamp(12px,1.6vw,16px)!important;white-space:nowrap}
+#launch-install .launch-install-layout .launch-install-note{margin-top:8px}
+#launch-install[data-expanded=true]{position:fixed;inset:0;z-index:50;padding:0;background:#100b12;overflow:hidden}
+#launch-install[data-expanded=true] .launch-confirm-panel{position:relative;width:100%;height:100%;max-height:none;max-width:none;border:0!important;border-image:none!important;box-shadow:none;padding:var(--launch-top) var(--launch-right) var(--launch-bottom) var(--launch-left);display:flex;flex-direction:column;overflow:hidden}
+#launch-install[data-expanded=true] .launch-install-heading,#launch-install[data-expanded=true] .launch-confirm-panel>p,#launch-install[data-expanded=true] .launch-install-layout>div,#launch-install[data-expanded=true] #launch-install-continue,#launch-install[data-expanded=true] figcaption>span{display:none!important}
+#launch-install[data-expanded=true] .launch-install-layout{display:flex;flex:1;min-height:0;margin:0 0 10px;gap:0}
+#launch-install[data-expanded=true] figure{width:100%;height:100%;display:flex;flex-direction:column;min-height:0}
+#launch-install[data-expanded=true] #launch-install-video{width:100%;height:100%;max-height:none;min-height:0;flex:1;object-fit:contain;outline-offset:-3px}
+#launch-install[data-expanded=true] figcaption{height:0;min-height:0;margin:0;display:block}
+html body #launch-install[data-expanded=true] #launch-install-play{position:absolute;left:var(--launch-left);bottom:var(--launch-bottom);min-height:44px;min-width:105px;font-size:12px!important}
+#launch-install[data-expanded=true] .launch-install-footer{height:44px;flex-shrink:0;justify-content:flex-end}
+html body #launch-install[data-expanded=true] #launch-install-expand{min-height:44px;font-size:clamp(12px,1.7vw,16px)!important}
+#launch-install:fullscreen{width:100%;height:100%;background:#100b12}
+
+#launch-install:not([data-expanded=true]) .launch-confirm-panel{display:flex;flex-direction:column;overflow:hidden}
+#launch-install:not([data-expanded=true]) .launch-install-layout{min-height:0;overflow:auto;scrollbar-width:none;flex-shrink:1}
+#launch-install .launch-install-layout::-webkit-scrollbar{display:none}
+#launch-install .launch-install-heading,#launch-install .launch-confirm-panel>p,#launch-install .launch-install-footer{flex-shrink:0}
+#launch-install[data-expanded=true] .launch-install-layout{overflow:hidden}
