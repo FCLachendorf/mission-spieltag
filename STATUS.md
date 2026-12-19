@@ -1,3 +1,15 @@
+## Test 0.128 - Spielbares Bierpong mit Originaltexturen
+
+Vier neue PNGs im Desktopbereich assets/minigames/beerpong gezielt gelesen und bytegenau uebernommen: Tisch 320x240, beide Becher 32x40, Tischtennisball 16x16. Keine anderen Desktopdateien oder Quellbilder veraendert. Vorhandenen Welttisch beibehalten; bedienbarer Einstieg neben dessen rechter Seite nach aktiver Weihnachtsdeko, ausserhalb von Tisch-/Bankkollisionen.
+
+Gegnerauswahl aus vorhandenen Spielfiguren und Portraetrahmen, eigenes Gesicht ausgeschlossen. Horizontaler Touch-Scroll ohne versehentliche Auswahl, Tastatur-/Buttonbedienung. Sechs gegen sechs Becher, abwechselnde Wuerfe, gemeinsames Ergebnis-GUI und erneute Gegnerauswahl. Keine neuen Titelboxen, Tafeln oder Container; vollstaendige Originaltischgrafik, Randportraets und Zahlen, Verlassen unten links. Vorhandene gedimmte Umgebung und native Spielbuttons.
+
+Mobile Wischlaenge/Kraft und seitliche Richtung, kleine Zielhilfe, identische Maussteuerung. Reale berechnete Ballhoehe mit fester Zeitschrittphysik, Tisch-/Becherrand-/Becherwandabprallern, absteigender Becheroeffnungspruefung, Schatten und Verdeckung beim Versinken. Der Bot nutzt dieselbe Physik mit Zielstreuung, keine nachtraeglich vorgegebenen Treffer. Inklusive Kurzgesten-/Pointercancel-Schutz und Primary-Pointer-Filter.
+
+Lokaler Spielstand speichert Gegner, Becher und laufende Wurfphase. Verlassen, Neuladen, versteckte Seite und Hochformat pausieren; Rueckkehr passt das Canvas an. Welt-/Minimaprendering und NPCs werden waehrenddessen angehalten. Portraets nur bei Aenderung gezeichnet, Speicherung bei Phasenwechseln und begrenzt waehrend laufender Animation. Keine Aenderung von Talern, Pflichtfortschritt oder bisherigen Belohnungen. BIERPONG-PLAN.md auf umgesetzten Stand aktualisiert.
+
+Pruefung: zwoelf zentrierte Wuerfe in beide Richtungen, Treffer bei 20/30/60/120 FPS, normale und Rand-/Wandabpraller, skalierungsunabhaengige Wischdaten, gespeicherter Flug und vollstaendige Sechs-Becher-Partie ohne Doppelzaehlung. Echter Browser bei 667x375, 844x390 und 1920x1080 mit Touch-Scroll, echtem Wischen, Maus, Pointercancel, sichtbarem Treffer, beiden Ansichten der Auswahl, bestehendem Ergebnis-GUI, Rueckkehr und Seitenneuladen sowie Drehung ohne Spielverlust. Taler unveraendert. Bestehende Sammlerrouten, Aufgabenziele, Trainingsserien und Kauf-/Belohnungslogik bestanden. Keine Browser-Ausnahmen. Echtes iPhone bleibt fuer subjektives Wurfgefuehl zu spielen.
+
 ## Test 0.127 - Gleichzeitige Trainingsmarker und PC-Taskleiste
 
 Alle drei noch nicht aufgebauten Trainingsstationen erhalten gleichzeitig die vorhandenen Objective-Ringe und Marker. Freie Aufbaureihenfolge bleibt erhalten; bereits gebaute Stationen verschwinden aus den Zielen. Der Richtungspfeil orientiert sich am naechsten fehlenden Stationspunkt. Fruehe Interaktionskreise fuer Fenster, Telefon und Rasenheizung entfernt: Fenster erst nach dem ersten Trainingsabschluss, Telefon nach Fenster/Schnee, Heizung erst nach Container/Material/Pfand. Wiederholungen nach abgeschlossenem Spiel bleiben.

@@ -1,43 +1,36 @@
-# Bierpong am dekorierten Containerhof - Umsetzungsplan
+# Bierpong am dekorierten Containerhof
 
-Stand 0.127: Konzept und Asset-Briefing, noch kein neues spielbares Minispiel. Der Tisch in der Welt bleibt unveraendert. Zugang spaeter nach aufgebauter Weihnachtsdeko (state.lights), als optionale Beschaeftigung ohne Einfluss auf Hauptaufgaben oder deren Belohnungen.
+Stand 0.128: spielbares optionales Minispiel. Zugang an der rechten Seite des vorhandenen Welttisches nach aufgebauter Weihnachtsdeko. Kein Taler-Einsatz, keine neuen Pflichtaufgaben und keine Aenderung bestehender Belohnungen.
 
-## Spielbarer Kern
+## Ablauf
 
-Eine feste leicht erhoehte Kamera vom roten Tischende zum blauen. Mensch wirft von unten nach oben; Bot wirft sichtbar zurueck in die roten Becher. Eine zweite Tischperspektive wird fuer diesen Ablauf nicht gebraucht. Gegnerauswahl aus vorhandenen Spielfiguren mit Name und ausgeschnittenem Gesicht; keine neuen Portraets oder Ganzkoerper-Animationen noetig, Aussehen zunaechst rein kosmetisch.
+Gegner aus den vorhandenen Spielfiguren waehlen; das eigene Gesicht steht nicht zur Auswahl. Die Gesichter sind kosmetisch, alle Gegner verwenden dieselbe KI. Die Liste laesst sich mit dem Finger horizontal schieben. Ein normaler kurzer Tipp waehlt, eine Wischbewegung waehlt nicht versehentlich einen Spieler.
 
-Mobile: Ball unten beruehren, in Wurfrichtung ziehen/wischen und loslassen. Seitliche Bewegung setzt die Richtung, Zuglaenge die Kraft. Werte relativ zur Spielflaeche statt zur Bildschirmaufloesung; eine begrenzte Wischgeschwindigkeit kann spaeter Feintuning sein. Kleine Gesten/Taps werfen noch nicht, abgebrochene Beruehrungen brechen die Vorschau ab. Kurzer Richtungspfeil und gut lesbare Kraftanzeige, ohne die komplette perfekte Flugbahn vorzugeben. Maus verwendet dieselbe Geste. Safe Areas, Drehung und Pause beachten.
+Sechs rote und sechs blaue Becher (3-2-1). Mensch und Bot werfen abwechselnd. Wer die gegnerischen Becher zuerst entfernt, gewinnt. Gemeinsames vorhandenes Erfolgs-/Fehlschlagfenster mit Noch eine Runde und Zum Vereinsgelaende.
 
-Ballposition aus Tischkoordinaten plus Hoehe berechnen und perspektivisch zeichnen. Schwerkraft, Tischkontakt, elastischer Randkontakt, abnehmende Energie, sichtbarer Schatten und sauberer Eintritt in die Becheroeffnung. Treffer aus der Flugbahn bestimmen, nicht nachtraeglich zufaellig entscheiden. Der Bot benutzt dieselbe Physik mit begrenzter Zielstreuung. Groesster Abstimmungsaufwand: Randabpraller und eine verlaessliche Kraftkalibrierung auf unterschiedlich grossen Displays.
+Ball beruehren, in Wurfrichtung wischen, loslassen. Die Laenge bestimmt die Kraft und die seitliche Bewegung die Richtung. Kleine Beruehrungen und abgebrochene Gesten werfen nicht. Beim Zielen helfen ein kleiner Landering und eine kurze gestrichelte Richtungslinie. Maus funktioniert mit derselben Geste. Die Berechnung verwendet relative Bildschirmmasse, keine Geraetepixel oder zufaellig nachtraeglich bestimmten Treffer.
 
-Erste Version: sechs Becher pro Seite (3-2-1), abwechselnde Wuerfe, getroffene Becher werden entfernt. Eine Runde soll kurz genug fuer ein optionales Vereinsminispiel sein; nach ersten Tests bei Bedarf zehn Becher als laengere Variante. Aufsetzer-Sonderwertung, Abwehren, Umstellen und weitere Sonderregeln erst nach dem getesteten Kern. Normale Tisch-/Randabpraller koennen schon zur Physik gehoeren. Kein Taler-Einsatz oder Belohnungsbetrag vorweg festgelegt.
+Eine feste Kamera vom roten zum blauen Ende nutzt die gelieferte Tischtextur komplett. Keine neuen Titelboxen oder zusaetzlichen Panels im Spielfeld. Gesichter und Becherzahlen am Rand, Verlassen unten links, kurze Hinweise unten mittig. Hintergrund ist die eingefrorene vorhandene Vereinsumgebung, ohne zusaetzliche Illustration. Welt und NPCs pausieren im Minispiel; Welt-/Minimaprendering laeuft dahinter nicht weiter.
 
-## Vorhandene Dateien
+## Physik und Speichern
 
-- assets/props/beerpong_table.png: 204x72, Weltansicht; zehn Becher je Seite bereits fest eingezeichnet. Weiter als Welttisch verwendbar, fuer bewegliche Minispiel-Becher ungeeignet.
-- assets/props/cup_full.png und cup_empty.png: je 32x96, hohe Bierglaeser. Keine passenden roten/blauen Plastikbecher.
-- assets/props/ball.png: 32x32, Fussball. Kein Tischtennisball.
-- Spielfiguren, Portraetrahmen, Buttons, Titel-/Textschriften, Erfolgs-/Fehlschlagpanels und Umgebung vorhanden.
+Tischkoordinaten plus Hoehe werden perspektivisch abgebildet. Feste 1/120-Sekunden-Schritte, Schwerkraft, Energieverlust bei Tisch-/Randkontakt, Becherwand-Kollision, Ball-/Becherschatten und Verdeckung beim Versinken. Ein Treffer entsteht nur beim passenden absteigenden Durchqueren der Becheroeffnung. Der Bot verwendet dieselbe Physik und Zielstreuung.
 
-## Zuerst zeichnen - vier PNGs
+Ausgewaehlter Gegner, Becher, Wurfphase, Ballposition/Geschwindigkeit und Zug werden im bestehenden lokalen Spielstand gespeichert. Verlassen pausiert die Runde; Wiederkommen oder Neuladen setzt sie fort. Ins Hochformat drehen und versteckte Browserseiten pausieren ohne Ballfortschritt; Rueckkehr ins Querformat passt das Canvas neu an. Keine neue Anmeldung oder eigener Speicherbereich.
 
-Ordner assets/minigames/beerpong, Transparenz, gleicher Pixelmassstab und gleiche Lichtrichtung. Keine Schrift oder GUI in die Bilder einzeichnen.
+## Uebernommene Originale
 
-| Datei | Arbeitsgroesse | Inhalt |
-| --- | --- | --- |
-| table_red_view.png | 320x240 | Leerer Tisch von der roten Seite, blaues Ende hinten; leicht von oben, vorne breit/hinten schmal. Kompletter Tisch samt Beinen, ohne Becher, Ball und deren Schatten. |
-| cup_red.png | 32x40 | Einzelner roter Plastikbecher mit sichtbarer elliptischer Oeffnung, passend zur Tischperspektive. |
-| cup_blue.png | 32x40 | Exakt gleiche Form, Groesse und Oeffnung wie rot, nur blau. |
-| pingpong_ball.png | 16x16 | Weisser Tischtennisball, kleine Schattierung, ohne fest eingebauten Bodenschatten. |
+Gezielt vier neue Dateien aus dem Desktop-Assetordner bytegenau uebernommen, keine Quelldatei veraendert:
 
-Die Masse sind eine verbindliche Startvorlage fuer den ersten Prototyp, kein Grund vorhandene Welttexturen zu aendern. Becher werden einzeln gesetzt und je nach Entfernung skaliert. Deshalb keine Becher oder Ball in den Tisch zeichnen. Fuer eine spaetere zweite Kamerarichtung waere table_blue_view.png eine echte neue Perspektive; die perspektivische Tischgrafik einfach um 180 Grad zu drehen waere kein korrekter Blickwechsel.
+| Datei unter assets/minigames/beerpong | Masse |
+| --- | --- |
+| table_red_view.png | 320x240 |
+| cup_red.png | 32x40 |
+| cup_blue.png | 32x40 |
+| pingpong_ball.png | 16x16 |
 
-Optional: cup_red_empty.png / cup_blue_empty.png mit identischer Groesse und Position der Oeffnung; dreiteilige kleine Splash-Animation mit gleichen PNG-Abmessungen; separater winterlicher Partyhintergrund 480x270. Fuer den Prototyp erzeugt der Renderer Schatten und kleine Trefferpartikel, und die vorhandene Vereinsumgebung bleibt als Hintergrund nutzbar. Neue Toene fuer Tischkontakt, Becherrand und Treffer waeren spaeter sinnvoll.
+Der vorhandene 204x72-Welttisch bleibt unveraendert. Portraetrahmen, Schriften, Buttons und Ergebnis-Panels stammen aus dem bestehenden Spiel. Vorhandenes UI-Klicken fuer leise Kontakte und Woosh fuer Wuerfe; eigene Tisch-/Becherrand-/Treffertoene waeren spaeter austauschbar.
 
-## Nacheinander pruefen
+## Pruefung
 
-1. Ein Ball, ein Becher: Geste, nachvollziehbare Kraft, Flugkurve, Randabpraller und Eintritt auf Handy testen.
-2. Sechs Becher, Bot-Zuege, Trefferentfernung, Ergebnis, Verlassen/Pause und Neustart.
-3. Gegnerportraet-Auswahl und Einbindung am dekorierten Tisch; danach optionale Regeln und zehn Becher.
-
-Regelreferenz: https://bpong.com/wsobp/official-rules-of-the-world-series-of-beer-pong/ (Turniervariante mit zehn Bechern, Umstellen und Aufsetzerwertung). Die vorgeschlagene kurze Sechs-Becher-Version ist eine eigene vereinfachte Spielvariante.
+Zwoelf gezielte Wuerfe in beide Richtungen, 20/30/60/120 FPS, Rand-/Tisch-/Becherwandkontakte, normalisierte Touchgesten, unterbrochene Flugphase und komplette Partie ohne Doppelzaehlung. Echter isolierter Chromium-Browser mit 667x375, 844x390 und 1920x1080: Gegnerliste, antippbare Buttons, Touch- und Mauswurf, Treffer, Ergebnis, Abbruch, Rueckkehr, Neuladen und Drehung. Taler unveraendert. Echte iPhone-Safari-Spielabnahme fuer Wurfgefuehl bleibt offen.

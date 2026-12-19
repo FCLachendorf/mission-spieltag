@@ -1,0 +1,19 @@
+html body dialog#beerpong{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0!important;border-image:none!important;border-radius:0;background:#101b16;box-shadow:none!important;overflow:hidden;touch-action:none}
+#beerpong #pong-canvas{position:absolute;inset:0;width:100%;height:100%;outline:0;image-rendering:pixelated}
+#beerpong #pong-exit{position:absolute;left:var(--edge-left,24px);bottom:var(--edge-bottom,16px);min-height:40px;margin:0;z-index:3;font-size:11px}
+#beerpong .pong-score{position:absolute;top:var(--edge-top,12px);display:grid;grid-template-columns:48px auto;grid-template-rows:auto auto;align-items:center;gap:3px 8px;max-width:180px;pointer-events:none;color:#fff0ce;text-shadow:2px 2px #100b09}
+#beerpong .pong-home{left:var(--edge-left,24px)}#beerpong .pong-away{right:var(--edge-right,24px);text-align:right;grid-template-columns:auto 48px}
+#beerpong .pong-score canvas{width:48px;height:48px;grid-row:1/3;image-rendering:pixelated}#beerpong .pong-away canvas{grid-column:2}
+#beerpong .pong-score span{font:clamp(9px,1.3vw,12px)/1.8 Minecraftia,monospace;overflow-wrap:anywhere}#beerpong .pong-score strong{font:23px RasterForge,monospace;color:#e8c879}#beerpong .pong-away strong{grid-column:1}
+#beerpong #pong-status{position:absolute;bottom:calc(var(--edge-bottom,16px) + 32px);left:50%;transform:translateX(-50%);margin:0;width:48%;text-align:center;pointer-events:none;font:clamp(15px,2.1vw,22px)/1.4 RasterForge,monospace;color:#fff0ce;text-shadow:2px 2px #100b09}
+#beerpong #pong-hint{position:absolute;left:50%;bottom:var(--edge-bottom,16px);transform:translateX(-50%);width:54%;margin:0;pointer-events:none;text-align:center;font:clamp(8px,1.2vw,11px)/1.8 Minecraftia,monospace;color:#e8d8ba}
+#beerpong #pong-select{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;padding:var(--edge-top,12px) var(--edge-right,24px) var(--edge-bottom,16px) var(--edge-left,24px);pointer-events:none}
+#beerpong #pong-select h2{font:clamp(22px,3vw,34px)/1.3 RasterForge,monospace;text-align:center;margin:0 0 5px;color:#fff0ce;text-shadow:2px 2px #100b09;background:none;border:0}
+#beerpong #pong-opponent{width:72px;height:72px;image-rendering:pixelated}#beerpong #pong-opponent-name{font:clamp(15px,2.2vw,22px)/1.5 RasterForge,monospace;color:#fff0ce}
+#beerpong #pong-choices{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;max-width:min(560px,85vw);min-height:66px;padding:4px 6px;pointer-events:auto;touch-action:pan-x;scrollbar-width:thin;scroll-snap-type:x proximity}
+html body #beerpong #pong-choices button{flex:none;width:56px;height:56px;min-height:56px;margin:0;padding:0;border:0!important;border-image:none!important;background:none;box-shadow:none;scroll-snap-align:center;opacity:.7}
+#beerpong #pong-choices button.selected{opacity:1;outline:2px solid #e8c879;outline-offset:1px}#beerpong #pong-choices canvas{width:100%;height:100%}
+#beerpong #pong-start{pointer-events:auto;min-width:160px;min-height:42px;font-size:12px;margin:4px 0 0}
+#beerpong #pong-rotate{position:absolute;top:40%;left:10%;width:80%;text-align:center;font:24px/1.5 RasterForge,monospace;color:#fff0ce}
+#beerpong [hidden]{display:none!important}#beerpong[data-portrait=true] #pong-select,#beerpong[data-portrait=true] .pong-score,#beerpong[data-portrait=true] #pong-hint,#beerpong[data-portrait=true] #pong-status{display:none!important}
+@media(max-height:380px){#beerpong #pong-select{gap:4px}#beerpong #pong-select h2{font-size:23px;margin:0}#beerpong #pong-opponent{width:60px;height:60px}#beerpong #pong-opponent-name{font-size:18px}#beerpong #pong-choices{min-height:62px}#beerpong .pong-score{max-width:145px;grid-template-columns:40px auto}#beerpong .pong-away{grid-template-columns:auto 40px}#beerpong .pong-score canvas{width:40px;height:40px}}
