@@ -16,16 +16,16 @@ html body dialog#beerpong{position:fixed;inset:0;width:100vw;height:100dvh;max-w
 #beerpong #pong-opponent{width:72px;height:72px;image-rendering:pixelated}#beerpong #pong-opponent-name{font:clamp(15px,2.2vw,22px)/1.5 RasterForge,monospace;color:#fff0ce}
 #beerpong .pong-picker{position:relative;width:min(760px,100%);padding-top:32px}
 #beerpong #pong-selection-arrow{position:absolute;top:0;left:50%;width:28px;height:28px;transform:translateX(-50%);image-rendering:pixelated}
-#beerpong #pong-choices{position:relative;display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;width:100%;height:88px;box-sizing:border-box;pointer-events:auto;touch-action:none;scrollbar-width:none;scroll-snap-type:x mandatory}
+#beerpong #pong-choices{position:relative;display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;width:100%;height:92px;box-sizing:border-box;pointer-events:auto;touch-action:none;scrollbar-width:none;scroll-snap-type:x mandatory}
 #beerpong #pong-choices::-webkit-scrollbar{display:none}
 #beerpong #pong-choices.dragging{scroll-snap-type:none}
-html body #beerpong #pong-choices button{position:relative;flex:0 0 64px;width:64px;height:84px;min-height:84px;margin:0;padding:0;border:0!important;border-image:none!important;background:none;box-shadow:none;scroll-snap-align:center;outline-offset:1px;display:flex;flex-direction:column;align-items:center;gap:7px}
+html body #beerpong #pong-choices button{position:relative;flex:0 0 80px;width:80px;height:88px;min-height:88px;margin:0;padding:0;border:0!important;border-image:none!important;background:none;box-shadow:none;scroll-snap-align:center;outline-offset:1px;display:flex;flex-direction:column;align-items:center;gap:7px}
 #beerpong #pong-choices button.selected canvas{filter:drop-shadow(0 0 3px #e8c879)}
-#beerpong #pong-choices canvas{width:60px;height:60px;image-rendering:pixelated}
+#beerpong #pong-choices canvas{width:80px;height:80px;image-rendering:pixelated}
 #beerpong #pong-choices button span{font:9px/1.5 Minecraftia,monospace;white-space:nowrap;color:#e8c879}
-#beerpong #pong-choices .pong-victory{position:absolute;right:0;top:17px;width:20px;height:20px;image-rendering:pixelated}
+#beerpong #pong-choices .pong-victory{position:absolute;right:0;top:0;width:22px;height:22px;image-rendering:pixelated}
 #beerpong #pong-rank{font:10px/1.8 Minecraftia,monospace;color:#e8c879;text-align:center}
 #beerpong #pong-start{pointer-events:auto;min-width:160px;min-height:42px;font-size:12px;margin:4px 0 0}
 #beerpong #pong-rotate{position:absolute;top:40%;left:10%;width:80%;text-align:center;font:24px/1.5 RasterForge,monospace;color:#fff0ce}
 #beerpong [hidden]{display:none!important}#beerpong[data-portrait=true] #pong-select,#beerpong[data-portrait=true] .pong-score,#beerpong[data-portrait=true] #pong-hint,#beerpong[data-portrait=true] #pong-status{display:none!important}
-@media(max-height:380px){#beerpong #pong-select{gap:4px}#beerpong #pong-select h2{font-size:23px;margin:0}#beerpong #pong-opponent{width:60px;height:60px}#beerpong #pong-opponent-name{font-size:18px}#beerpong #pong-choices{height:88px}#beerpong .pong-score{max-width:145px;grid-template-columns:40px auto}#beerpong .pong-away{grid-template-columns:auto 40px}#beerpong .pong-score canvas{width:40px;height:40px}}
+@media(max-height:380px){#beerpong #pong-select{gap:4px}#beerpong #pong-select h2{font-size:23px;margin:0}#beerpong #pong-opponent{width:60px;height:60px}#beerpong #pong-opponent-name{font-size:18px}#beerpong #pong-choices{height:92px}#beerpong .pong-score{max-width:145px;grid-template-columns:40px auto}#beerpong .pong-away{grid-template-columns:auto 40px}#beerpong .pong-score canvas{width:40px;height:40px}}

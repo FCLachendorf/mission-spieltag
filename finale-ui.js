@@ -42,6 +42,9 @@
  document.addEventListener('visibilitychange',()=>{if(intro){intro.last=performance.now();$('finale-intro').dataset.paused=String(document.hidden);}});
  function text(c,value,x,y,size,color='#fff0ce',font='Minecraftia',align='center',max=900){c.font=`${size}px ${font}, monospace`;c.fillStyle=color;c.textAlign=align;c.fillText(value,x,y,max);}
  function image(c,img,x,y,w,h){const scale=Math.min(w/img.naturalWidth,h/img.naturalHeight),dw=img.naturalWidth*scale,dh=img.naturalHeight*scale;c.drawImage(img,x+(w-dw)/2,y+(h-dh)/2,dw,dh);}
+ // 16-pixel clock, enlarged without smoothing to match the supplied stat icons.
+ function clockIcon(c,x,y,size){x=Math.round(x);y=Math.round(y);const pixels=['.....GGGGGG.....','...GGWWWWWWGG...','..GWWWWWWWWWWG..','.GWWWWWWWWWWWWG.','.GWWWWWDWWWWWWG.','GWWWWWWDWWWWWWWG','GWWWWWWDWWWWWWWG','GWWWWWWDDDDWWWWG','GWWWWWWWWWWWWWWG','GWWWWWWWWWWWWWWG','GWWWWWWWWWWWWWWG','.GWWWWWWWWWWWWG.','.GWWWWWWWWWWWWG.','..GWWWWWWWWWWG..','...GGWWWWWWGG...','.....GGGGGG.....'],colors={G:'#d4ac58',W:'#ffebbb',D:'#581722'},scale=size/16;pixels.forEach((row,py)=>[...row].forEach((v,px)=>{if(!colors[v])return;c.fillStyle=colors[v];c.fillRect(x+px*scale,y+py*scale,scale,scale);}));}
+ function playerPortrait(c,s,assets,x,y,size){const known=globalThis.FCLPenalty?.players||[],id=s.characterId||known.find(p=>p.name.toLowerCase()===s.character.toLowerCase())?.id,portrait=assets.characters?.[id];if(!portrait?.naturalWidth)return false;c.save();c.beginPath();c.rect(x,y,size,size);c.clip();c.imageSmoothingEnabled=false;c.drawImage(portrait,0,0,portrait.naturalWidth,Math.min(portrait.naturalHeight,66),x,y,size,size);c.restore();return true;}
  function drawCard(canvas,s,assets){
   canvas.width=1080;canvas.height=1920;const c=canvas.getContext('2d');c.imageSmoothingEnabled=false;
   const won=s.result==='home',gold=won?'#f0cf75':'#b8daef',background=won?assets.win:assets.loss;
@@ -49,10 +52,14 @@
   text(c,'MISSION FC STADION',540,172,78,gold,'RasterForge');text(c,'FC LACHENDORF',540,232,28);
   image(c,assets.home,110,295,340,350);image(c,assets.away,630,295,340,350);if(assets.vs)image(c,assets.vs,470,445,140,90);else text(c,'VS',540,505,60,gold,'RasterForge');
   text(c,won?'POKALSIEGER!':'FINALE VERLOREN',540,770,100,gold,'RasterForge');
-  text(c,s.home+' : '+s.away,540,893,108,'#fff5df','RasterForge');text(c,'POKALFINALE · ELFMETERSCHIESSEN',540,952,23,gold);
-  const rows=[['TALER ERSPIELT',String(s.earned)], [s.timingComplete?'AKTIVE SPIELZEIT':'SPIELZEIT SEIT UPDATE',FCLFinale.clock(s.activeMs)],['TRAININGS-TORE',String(s.trainingGoals)],['FINALVERSUCH',String(s.attempt)]];
-  rows.forEach(([label,value],i)=>{const y=1040+i*125;text(c,label,125,y,23,gold,'Minecraftia','left',620);text(c,value,955,y+47,47,'#fff0ce','Minecraftia','right',500);});
-  text(c,'Taler aus Aufgaben und Training',540,s.beerpongMaster?1518:1568,20,gold);if(s.beerpongMaster){if(assets.success)image(c,assets.success,116,1550,70,70);text(c,'ULTIMATIVER BIERPONG-GOTT',585,1597,43,'#f0cf75','RasterForge','center',780);text(c,'Alle Gegner besiegt',540,1633,20,'#f0cf75');}text(c,'Gespielt mit '+s.character,540,s.beerpongMaster?1690:1650,26);text(c,won?'DER SPIELTAG IST GERETTET.':'DER NÄCHSTE VERSUCH WARTET.',540,1740,34,gold,'RasterForge');text(c,'fclachendorf.github.io/mission-spieltag',540,1810,20);
+  text(c,s.home+' : '+s.away,540,893,108,'#fff5df','RasterForge');
+  const rows=[['TALER ERSPIELT',String(s.earned),'coin'],[s.timingComplete?'AKTIVE SPIELZEIT':'SPIELZEIT SEIT UPDATE',FCLFinale.clock(s.activeMs),'clock'],['TRAININGS-TORE',String(s.trainingGoals),'ball'],['FINALVERSUCH',String(s.attempt),'trophy']];
+  rows.forEach(([label,value,icon],i)=>{const y=1025+i*112;text(c,label,125,y,23,gold,'Minecraftia','left',620);text(c,value,855,y+47,47,'#fff0ce','Minecraftia','right',500);const metrics=c.measureText(value),middle=y+47+(metrics.actualBoundingBoxDescent-metrics.actualBoundingBoxAscent)/2;if(icon==='clock')clockIcon(c,900,middle-32,64);else if(assets[icon]?.naturalWidth)image(c,assets[icon],892,middle-40,80,80);});
+  if(s.beerpongMaster){if(assets.success)image(c,assets.success,116,1435,64,64);text(c,'ULTIMATIVER BIERPONG-GOTT',585,1475,43,'#f0cf75','RasterForge','center',780);text(c,'Alle Gegner besiegt',540,1510,20,'#f0cf75');}
+  const size=s.beerpongMaster?180:240,y=s.beerpongMaster?1530:1475,portrait=playerPortrait(c,s,assets,230,y,size);
+  text(c,'GESPIELT MIT',portrait?650:540,y+size*.37,23,gold);text(c,s.character,portrait?650:540,y+size*.68,52,'#fff0ce','RasterForge','center',500);
+  text(c,won?'DER SPIELTAG IST GERETTET.':'DER NÄCHSTE VERSUCH WARTET.',540,1770,34,gold,'RasterForge');text(c,'fclachendorf.github.io/mission-spieltag',540,1840,20);
+
  }
  const mobile=()=>/Android|iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
  function exportButtons(disabled){$('finale-result-save').disabled=disabled;$('finale-result-share').disabled=disabled;}
