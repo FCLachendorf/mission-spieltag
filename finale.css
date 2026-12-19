@@ -62,3 +62,9 @@ html body #uwe-dialog[data-finale=true] .uwe-layout{left:max(var(--edge-left),5v
 #finale-honour-rays{position:absolute;left:50%;top:calc(100% - var(--trophy-size)/2);width:calc(var(--trophy-size)*2.6);height:calc(var(--trophy-size)*2.6);max-width:none;transform:translate(-50%,-50%);opacity:.32;z-index:0;pointer-events:none;background:radial-gradient(closest-side,#f8cf6a77,transparent);mask-image:radial-gradient(closest-side,#000 40%,transparent)}
 #finale-honour[data-won=false] #finale-honour-rays{display:none}
 #uwe-dialog[data-finale=true] .uwe-layout{z-index:6}
+
+#finale-photo-preview{position:absolute;inset:0;background:#130e16;display:flex;flex-direction:column;align-items:center;gap:12px;padding:20px max(24px,env(safe-area-inset-right)) 20px max(24px,env(safe-area-inset-left));overflow:auto;touch-action:pan-y;z-index:20}
+#finale-photo-preview[hidden]{display:none!important}
+#finale-photo-preview img{max-height:calc(100dvh - 130px);max-width:90%;width:auto;object-fit:contain;touch-action:auto;-webkit-touch-callout:default;user-select:auto;-webkit-user-select:auto}
+#finale-photo-preview p{text-align:center}
+#finale-photo-close{min-width:130px;flex-shrink:0}

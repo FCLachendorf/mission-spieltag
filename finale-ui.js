@@ -52,28 +52,32 @@
   text(c,s.home+' : '+s.away,540,893,108,'#fff5df','RasterForge');text(c,'POKALFINALE · ELFMETERSCHIESSEN',540,952,23,gold);
   const rows=[['TALER ERSPIELT',String(s.earned)], [s.timingComplete?'AKTIVE SPIELZEIT':'SPIELZEIT SEIT UPDATE',FCLFinale.clock(s.activeMs)],['TRAININGS-TORE',String(s.trainingGoals)],['FINALVERSUCH',String(s.attempt)]];
   rows.forEach(([label,value],i)=>{const y=1040+i*125;text(c,label,125,y,23,gold,'Minecraftia','left',620);text(c,value,955,y+47,47,'#fff0ce','Minecraftia','right',500);});
-  text(c,'Taler aus Aufgaben und Training',540,1568,20,gold);text(c,'Gespielt mit '+s.character,540,1650,26);text(c,won?'DER SPIELTAG IST GERETTET.':'DER NÄCHSTE VERSUCH WARTET.',540,1740,34,gold,'RasterForge');text(c,'fclachendorf.github.io/mission-spieltag',540,1810,20);
+  text(c,'Taler aus Aufgaben und Training',540,s.beerpongMaster?1518:1568,20,gold);if(s.beerpongMaster){if(assets.success)image(c,assets.success,116,1550,70,70);text(c,'ULTIMATIVER BIERPONG-GOTT',585,1597,43,'#f0cf75','RasterForge','center',780);text(c,'Alle Gegner besiegt',540,1633,20,'#f0cf75');}text(c,'Gespielt mit '+s.character,540,s.beerpongMaster?1690:1650,26);text(c,won?'DER SPIELTAG IST GERETTET.':'DER NÄCHSTE VERSUCH WARTET.',540,1740,34,gold,'RasterForge');text(c,'fclachendorf.github.io/mission-spieltag',540,1810,20);
  }
+ const mobile=()=>/Android|iPhone|iPad|iPod/.test(navigator.userAgent)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
+ function exportButtons(disabled){$('finale-result-save').disabled=disabled;$('finale-result-share').disabled=disabled;}
+ function hidePhoto(){const layer=$('finale-photo-preview');layer.hidden=true;for(const el of $('finale-result').children)if(el!==layer)el.inert=false;$('finale-result-save').focus();}
+ function showPhoto(){if(!result?.url)return;const layer=$('finale-photo-preview');$('finale-photo-image').src=result.url;layer.hidden=false;for(const el of $('finale-result').children)if(el!==layer)el.inert=true;$('finale-photo-close').focus();}
+ async function prepareCard(current){exportButtons(true);const status=$('finale-export-status');status.textContent='Storybild wird vorbereitet …';try{await document.fonts.ready;if(result!==current)return;drawCard($('finale-card'),current.snapshot,current.assets);const blob=await new Promise((resolve,reject)=>$('finale-card').toBlob(b=>b?resolve(b):reject(Error('PNG konnte nicht erstellt werden.')),'image/png'));if(result!==current)return;current.file=new File([blob],'mission-fc-stadion-'+(current.snapshot.result==='home'?'pokalsieg':'finale')+'.png',{type:'image/png'});current.url=URL.createObjectURL(blob);exportButtons(false);status.textContent=mobile()?'Beim Speichern öffnet sich das Teilen-Menü. Dort „Bild sichern“ bzw. die Foto-App wählen.':'';}catch(e){if(result===current)status.textContent='Export nicht möglich: '+e.message;}}
  async function exportCard(share){
-  if(!result||exporting)return;exporting=true;const status=$('finale-export-status');status.textContent='Storybild wird vorbereitet …';
+  if(!result?.file||exporting)return;const current=result,status=$('finale-export-status');exporting=true;exportButtons(true);
   try{
-   await document.fonts.ready;drawCard($('finale-card'),result.snapshot,result.assets);
-   const blob=await new Promise((resolve,reject)=>$('finale-card').toBlob(b=>b?resolve(b):reject(Error('PNG konnte nicht erstellt werden.')),'image/png'));
-   const file=new File([blob],'mission-fc-stadion-'+(result.snapshot.result==='home'?'pokalsieg':'finale')+'.png',{type:'image/png'});
-   if(share&&navigator.canShare?.({files:[file]})){await navigator.share({files:[file],title:'Mein Spieltag beim FC Lachendorf'});status.textContent='Storybild geteilt.';}
-   else{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(url),60000);status.textContent='PNG gespeichert. Du kannst es in deiner Story verwenden.';}
-  }catch(e){status.textContent=e.name==='AbortError'?'Teilen abgebrochen.':'Export nicht möglich: '+e.message;}finally{exporting=false;}
+   // File encoding has already finished: share runs inside this button's user gesture.
+   if((share||mobile())&&navigator.share&&navigator.canShare?.({files:[current.file]})){await navigator.share({files:[current.file],title:'Mein Spieltag beim FC Lachendorf'});if(result===current)status.textContent='Bild an das Teilen-Menü übergeben.';}
+   else if(mobile()){showPhoto();status.textContent='Bild lange berühren und in Fotos speichern.';}
+   else{const a=document.createElement('a');a.href=current.url;a.download=current.file.name;a.click();status.textContent='PNG heruntergeladen.';}
+  }catch(e){if(result===current){if(e.name==='AbortError')status.textContent='Teilen abgebrochen.';else if(mobile()){showPhoto();status.textContent='Bild lange berühren und in Fotos speichern.';}else status.textContent='Export nicht möglich: '+e.message;}}finally{exporting=false;if(result===current)exportButtons(false);}
  }
- function closeResult(){if(!$('finale-result').open)return;const previous=result;result=null;$('finale-result').close();previous?.onClose?.();}
+ function closeResult(){if(!$('finale-result').open)return;const previous=result;if(previous?.url)URL.revokeObjectURL(previous.url);$('finale-photo-preview').hidden=true;for(const el of $('finale-result').children)el.inert=false;result=null;$('finale-result').close();previous?.onClose?.();}
  function showResult(options){
-  const snapshot=FCLFinale.snapshot(options.snapshot);if(!snapshot)return false;result={...options,snapshot};const won=snapshot.result==='home';
+  const snapshot=FCLFinale.snapshot(options.snapshot);if(!snapshot)return false;if(result?.url)URL.revokeObjectURL(result.url);result={...options,snapshot};const won=snapshot.result==='home';
   $('finale-result').dataset.won=String(won);$('finale-result-title').textContent=won?'Pokal gewonnen!':'Finale verloren';$('finale-result-score').textContent='FC Lachendorf '+snapshot.home+' : '+snapshot.away+' TuS Rasendorf';
   $('finale-result-info').textContent=options.freeplay?'':'Neuer Finalversuch: '+FCLFinale.RETRY_PRICE+' Taler.';
   $('finale-result-exit').textContent=options.freeplay?'Zum freien Spielen':'Zurück zum Vereinsgelände';$('finale-export-status').textContent='';
-  drawCard($('finale-card'),snapshot,options.assets);document.fonts.ready.then(()=>{if(result?.snapshot===snapshot)drawCard($('finale-card'),snapshot,options.assets);});
+  drawCard($('finale-card'),snapshot,options.assets);prepareCard(result);
   $('finale-result').showModal();$('finale-result-exit').focus();return true;
  }
- $('finale-result-exit').onclick=closeResult;$('finale-result-save').onclick=()=>exportCard(false);$('finale-result-share').onclick=()=>exportCard(true);
- $('finale-result').addEventListener('cancel',e=>{e.preventDefault();closeResult();});
+ $('finale-photo-close').onclick=hidePhoto;$('finale-photo-preview').addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();e.stopPropagation();hidePhoto();}if(e.key==='Tab'){e.preventDefault();$('finale-photo-close').focus();}});$('finale-result-exit').onclick=closeResult;$('finale-result-save').onclick=()=>exportCard(false);$('finale-result-share').onclick=()=>exportCard(true);
+ $('finale-result').addEventListener('cancel',e=>{e.preventDefault();if(!$('finale-photo-preview').hidden)hidePhoto();else closeResult();});
  globalThis.FCLFinaleUI={showIntro,showResult,finishIntro,closeResult,drawCard,drawHonour,exportCard,busy:()=>!!intro||$('finale-result').open};
 })();

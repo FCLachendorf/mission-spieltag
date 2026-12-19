@@ -1,3 +1,15 @@
+## Test 0.129 - Bierpong-Stufen, Aufsetzer und mobile Abschluesse
+
+Fuenf Gegnerstufen in Simons Reihenfolge mit Ziel-Trefferquoten 20/40/60/75/90 %. Mittig ausgewaehlte horizontale Portraetliste, Original-Abwaertspfeil, Level ueber jedem Kopf und abgestuft ausblendende Nachbarn. Siege als status_success am Portraet, dauerhaft gespeicherte Siegmenge und Rang Ultimativer Bierpong-Gott nach allen 19 auswaehlbaren Gegnern. Rang bleibt verdient und wird beim erneuten Oeffnen auch alter Abschlusskarten eingeblendet.
+
+1,5 aktive Sekunden Zielen ab echtem Ziehen, danach automatischer Wurf ohne Doppelwurf bei spaeterem Loslassen. Neuer Aufsetzer-Schalter, berechneter Tischkontakt mit Geschwindigkeitsverlust und anschliessend freie zweite Becherwahl; Bonusauswahl wird mitgespeichert. Optionale Anleitung unten links neben Verlassen, Runde waehrenddessen pausiert. Neue Originale assets/sounds/pong_bounce.ogg, pong_cup.ogg und assets/gui/selection_arrow_down.png: genau drei genannte Dateien gelesen, SHA-256 geprueft und bytegenau kopiert; Desktop-Quellen unveraendert.
+
+Drehkorrektur: stabile Messung ueber zwei Animationsframes, ResizeObserver, Abgleich tatsaechlicher Canvas-Masse und neuer Transform bei jeder Zeichnung. Mobil einmaliger freiwilliger Homescreen-Hinweis nach Titel-Start fuer iPhone/Safari und Android/Chrome, inklusive In-App-Browser-Hinweis; vorhandene Web-App und Desktop ueberspringen ihn.
+
+Story-PNG vor dem Klick vorbereitet, Speichern mobil per nativer Datei-Teilen-Funktion mit echter Buttonaktivierung. Ohne Unterstuetzung Bildvorschau fuer langes Beruehren; Desktop-Download bleibt. Foto-/Galerie-Aktionen bestimmt das Betriebssystem, kein direkter stiller Schreibzugriff auf Fotos. Anleitungstexte anhand offizieller Apple-, Google- und MDN-Dokumentation geprueft.
+
+Pruefungen: 3.000 Botwuerfe je Stufe (19,0 / 41,3 / 58,8 / 74,3 / 89,7 %), 48 Aufsetzerkonstellationen, Bonus- und Siegstand-Wiederherstellung, letzter Becher, Timer, echte Touch-/Mausgesten und normale Flugphysik. Browser bei kleinen/grossen Querformaten, wiederholte Drehung, Dateiteilen mit PNG/Benutzergeste und Vorschau-Fallback, mobile Homescreen-Wege, Siegmarkierung und Rang auch auf zuvor erzeugter Storykarte. Echte iPhone-Safari-Rotation und native Betriebssystem-Fotos-Aktion bitte beim Spielen gegenpruefen; isoliertes Chromium kann diese nicht vollstaendig ersetzen.
+
 ## Test 0.128 - Spielbares Bierpong mit Originaltexturen
 
 Vier neue PNGs im Desktopbereich assets/minigames/beerpong gezielt gelesen und bytegenau uebernommen: Tisch 320x240, beide Becher 32x40, Tischtennisball 16x16. Keine anderen Desktopdateien oder Quellbilder veraendert. Vorhandenen Welttisch beibehalten; bedienbarer Einstieg neben dessen rechter Seite nach aktiver Weihnachtsdeko, ausserhalb von Tisch-/Bankkollisionen.
