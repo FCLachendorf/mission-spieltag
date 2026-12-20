@@ -25,7 +25,8 @@ html body #album-cards .album-cover{border:0;border-left:4px solid #6f292a;box-s
 html body #album-cards .album-cover.album-back{border-left:0;border-right:4px solid #6f292a}
 html body #album-cards .album-sheet{box-shadow:4px 6px 0 #1b101066}
 html body #album-cards .album-sticker{box-shadow:1px 2px 0 #4a3e3866}
-.album-back-note{position:absolute;left:35%;top:49%;width:58%;height:35%;display:flex;align-items:center;justify-content:center;padding:5%;font:clamp(7px,1.8dvh,13px)/1.8 Minecraftia,monospace;text-align:center;color:#392a22;white-space:pre-line}
+.album-back-note{position:absolute;left:36%;top:52%;width:59%;height:36%;display:flex;align-items:center;justify-content:center;padding:0 1%;font:calc(var(--album-height) * .021)/1.4 Minecraftia,monospace;text-align:center;color:#392a22;white-space:pre-line}
+html body #album .album-back-title{position:absolute;left:35%;top:41.5%;width:61%;height:8.5%;display:flex;align-items:center;justify-content:center;margin:0;padding:0 4%;font:400 min(32px,calc(var(--album-height) * .045))/.95 RasterForge,monospace;text-align:center;white-space:pre-line;color:#fff0ce;letter-spacing:0;background:none;border:0;text-shadow:1px 1px #68100e}
 html body #album .album-cover{position:relative}
 html body #souvenir{position:fixed;inset:0;width:100vw;max-width:none;height:100dvh;max-height:none;margin:0;padding:var(--edge-top) var(--edge-right) var(--edge-bottom) var(--edge-left);border:0!important;border-image:none!important;box-shadow:none!important;background:transparent!important}
 html body #souvenir::backdrop{background:#08120de6}

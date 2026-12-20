@@ -1,3 +1,9 @@
+## Test 0.132 - Das Wort zum Sonntag auf der Heft-Rueckseite
+
+Auf der bestehenden Rueckseiten-Grafik steht im roten Balken jetzt Das Wort zum Sonntag. Der bisherige kurze Platzhalter wurde durch Simons drei Strophen aus der Vorlage ersetzt: Lewin/Muenzen/Leiter, Fritze/Bahnhofsluft, Moods und Alter Bahnhof. Wortlaut beibehalten, Antwort grossgeschrieben und mit Doppelpunkt verbunden. Vorhandene RasterForge-Ueberschrift und Minecraftia-Fliesstext, drei getrennte Strophen. Schriftgroesse und Textfelder skalieren mit dem Heft, ohne die Originalgrafik oder die Sammelheft-Navigation zu aendern.
+
+Visuell im isolierten Browser bei 667x375, 844x390, 956x440 und 1920x1080 geprueft: Titel im roten Band, vollstaendiger Text im hellen Druckfeld, kein Textueberlauf und keine Browser-Ausnahmen. Cache-Version nur fuer die beiden geaenderten Laufzeitdateien (game.js und container-polish.css) erhoeht; unveraenderte Bild-/Audioadressen bleiben im Cache. Keine neuen Texturen oder Desktop-Aenderungen.
+
 ## Test 0.131 - Lesbare Grossansicht fuer die Homescreen-Vorfuehrung
 
 Sichtbarer GUI-Button Video vergroessern unter dem Clip, mindestens 44 Pixel hoch und mit groesserer Schrift. Der Hinweis behaelt einen festen Bedienbereich, auch bei nur 315 Pixel hoher mobiler Browserflaeche. Zusatzhinweis zum direkten Weiterspielen steht bei den Erklaerschritten.
