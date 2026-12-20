@@ -1,3 +1,7 @@
+## Test 0.133 - Heft-Ueberschrift etwas kleiner
+
+Das Wort zum Sonntag auf der Rueckseite um 8 % verkleinert; mittige Position und Vers bleiben bestehen. Nur CSS-Cacheversion angehoben.
+
 ## Test 0.132 - Das Wort zum Sonntag auf der Heft-Rueckseite
 
 Auf der bestehenden Rueckseiten-Grafik steht im roten Balken jetzt Das Wort zum Sonntag. Der bisherige kurze Platzhalter wurde durch Simons drei Strophen aus der Vorlage ersetzt: Lewin/Muenzen/Leiter, Fritze/Bahnhofsluft, Moods und Alter Bahnhof. Wortlaut beibehalten, Antwort grossgeschrieben und mit Doppelpunkt verbunden. Vorhandene RasterForge-Ueberschrift und Minecraftia-Fliesstext, drei getrennte Strophen. Schriftgroesse und Textfelder skalieren mit dem Heft, ohne die Originalgrafik oder die Sammelheft-Navigation zu aendern.
